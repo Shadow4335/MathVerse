@@ -1,0 +1,54 @@
+# Generates the remaining chapters in the cloud, resumably, and commits the new content/ files.
+# Runs once a day (free-tier AI quotas reset daily) and on demand from the Actions tab.
+# Secrets needed (Settings > Secrets and variables > Actions): GEMINI_API_KEY, GROQ_API_KEY.
+# Optional repository variables: GEMINI_MODEL, GEMINI_MODEL_POOL, GROQ_MODEL (defaults are used if unset).
+name: Generate content
+
+on:
+  schedule:
+    - cron: "30 8 * * *"   # 08:30 UTC = 14:00 IST, after the Gemini daily quota reset
+  workflow_dispatch:
+
+concurrency:
+  group: gen-content
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: npm ci
+      - run: pip install sympy
+
+      - name: Generate (resumable; stops cleanly when quota runs out)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.6-flash' }}
+          GEMINI_MODEL_POOL: ${{ vars.GEMINI_MODEL_POOL || 'gemini-3.6-flash,gemini-3.5-flash,gemini-3-flash-preview,gemini-3.1-flash-lite,gemini-3.5-flash-lite' }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-120b' }}
+        run: |
+          npm run gen:plan || true
+          timeout 335m npm run gen:all || echo "gen:all stopped early (quota or time limit); progress is kept"
+          python3 scripts/verify_answers.py || true
+          npm run content:check || true
+          npm run gen:report || true
+
+      - name: Commit new content
+        run: |
+          git config user.name "mathverse-gen"
+          git config user.email "mathverse-gen@users.noreply.github.com"
+          git add content docs/CONTENT_REPORT.md
+          if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+          git commit -m "content: generated chapters (automated run)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
