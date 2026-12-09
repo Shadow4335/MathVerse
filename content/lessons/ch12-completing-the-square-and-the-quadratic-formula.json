@@ -1,0 +1,329 @@
+{
+ "title": "Completing the Square and the Quadratic Formula",
+ "topics": [
+  "completing the square",
+  "quadratic formula"
+ ],
+ "prerequisites": [
+  "Introduction to Quadratic Equations and Factorisation"
+ ],
+ "minutes": 50,
+ "sections": {
+  "intro": "When factorisation fails because we cannot easily find integer factors (for instance, in $x^2 + 4x + 1 = 0$), we need a universal method that works for every quadratic equation. Completing the square is an algebraic method where we manipulate $x^2 + bx$ into a perfect square trinomial $(x + \\frac{b}{2})^2$ by adding $(\\frac{b}{2})^2$. By applying this exact method to the general quadratic equation $ax^2 + bx + c = 0$, we derive the famous Quadratic Formula.",
+  "definitions": [
+   {
+    "term": "Completing the Square",
+    "meaning": "The algebraic technique of adding $(\\frac{b}{2})^2$ to both sides of $x^2 + bx = -c$ to rewrite the left side as a perfect square $(x + \\frac{b}{2})^2$."
+   },
+   {
+    "term": "Quadratic Formula",
+    "meaning": "The universal formula $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ derived by completing the square on $ax^2 + bx + c = 0$."
+   },
+   {
+    "term": "Discriminant",
+    "meaning": "The quantity $D = b^2 - 4ac$ found under the radical sign in the quadratic formula, which dictates the number and real/complex nature of the roots."
+   }
+  ],
+  "properties": [
+   "If $D > 0$, the quadratic equation has two distinct real roots.",
+   "If $D = 0$, the quadratic equation has exactly one real root (a repeated root $x = -\\frac{b}{2a}$).",
+   "If $D < 0$, the quadratic equation has no real roots (two complex conjugate roots).",
+   "For $ax^2 + bx + c = 0$, the sum of roots is $\\alpha + \\beta = -\\frac{b}{a}$ and the product of roots is \\alpha\\beta = \\frac{c}{a}."
+  ],
+  "formulaIds": [
+   "ch12-completing-the-square",
+   "ch12-quadratic-formula",
+   "ch12-discriminant",
+   "ch12-sum-product-roots"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Solve $x^2 + 8x - 9 = 0$ by completing the square.",
+    "steps": [
+     {
+      "math": "x^2 + 8x = 9",
+      "why": "Move the constant term $-9$ to the right side of the equation."
+     },
+     {
+      "math": "\\text{Add } \\left(\\frac{8}{2}\\right)^2 = 16 \\text{ to both sides:} \\quad x^2 + 8x + 16 = 9 + 16",
+      "why": "Identify the coefficient of $x$, which is $b = 8$. Half of $b$ is $4$, and $4^2 = 16$."
+     },
+     {
+      "math": "(x + 4)^2 = 25",
+      "why": "Rewrite the left side as a perfect square $(x + 4)^2$ and simplify the right side."
+     },
+     {
+      "math": "x + 4 = \\pm \\sqrt{25} = \\pm 5",
+      "why": "Take the square root of both sides to remove the exponent."
+     },
+     {
+      "math": "x = -4 + 5 = 1 \\quad \\text{or} \\quad x = -4 - 5 = -9",
+      "why": "Solve the two resulting linear equations for $x$."
+     }
+    ],
+    "answer": "{-9, 1}",
+    "verify": "solve(x**2 + 8*x - 9, x) nhiên Verified! Solution set matches. Verified by SymPy. true",
+    "verified": false
+   },
+   {
+    "level": "beginner",
+    "problem": "Solve $2x^2 + 5x - 3 = 0$ using the quadratic formula.",
+    "steps": [
+     {
+      "math": "a = 2, \\quad b = 5, \\quad c = -3",
+      "why": "Compare the equation with standard form $ax^2 + bx + c = 0$ to identify coefficients."
+     },
+     {
+      "math": "D = b^2 - 4ac = 5^2 - 4(2)(-3) = 25 + 24 = 49",
+      "why": "Calculate the discriminant $D$ to determine root nature and simplify square root calculation."
+     },
+     {
+      "math": "x = \\frac{-b \\pm \\sqrt{D}}{2a} = \\frac{-5 \\pm \\sqrt{49}}{2(2)}",
+      "why": "Substitute $a$, $b$, and $D$ into the quadratic formula."
+     },
+     {
+      "math": "x = \\frac{-5 \\pm 7}{4}",
+      "why": "Evaluate $\\sqrt{49} = 7$ and denominator $2(2) = 4$."
+     },
+     {
+      "math": "x = \\frac{2}{4} = \\frac{1}{2} \\quad \\text{or} \\quad x = \\frac{-12}{4} = -3",
+      "why": "Compute both the positive and negative branch solutions."
+     }
+    ],
+    "answer": "{-3, 1/2}",
+    "verify": "solve(2*x**2 + 5*x - 3, x)",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "An engineering team is expanding a square drone landing pad of side length $x$ meters by adding a 4-meter wide extension strip along one side. If the new expanded area is $20\\text{ m}^2$, find $x$ in exact radical form using completing the square.",
+    "steps": [
+     {
+      "math": "x(x + 4) = 20 \\implies x^2 + 4x = 20",
+      "why": "Set up the area formula for a rectangle with sides $x$ and $x + 4$ equal to $20$."
+     },
+     {
+      "math": "x^2 + 4x + 4 = 20 + 4",
+      "why": "Add $(\\frac{4}{2})^2 = 4$ to both sides to complete the square on LHS."
+     },
+     {
+      "math": "(x + 2)^2 = 24",
+      "why": "Express the left side as the perfect square $(x + 2)^2$."
+     },
+     {
+      "math": "x + 2 = \\pm \\sqrt{24} = \\pm 2\\sqrt{6}",
+      "why": "Take square roots of both sides and simplify $\\sqrt{24} = \\sqrt{4 \\times 6} = 2\\sqrt{6}$."
+     },
+     {
+      "math": "x = -2 + 2\\sqrt{6}",
+      "why": "Since side length $x$ must be positive, discard the negative root $-2 - 2\\sqrt{6}$."
+     }
+    ],
+    "answer": "-2 + 2*sqrt(6)",
+    "verify": "solve(x**2 + 4*x - 20, x)[1]",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Solve $3x^2 - 12x + 6 = 0$ by completing the square.",
+    "steps": [
+     {
+      "math": "x^2 - 4x + 2 = 0",
+      "why": "Divide the entire equation by $a = 3$ so that the leading coefficient becomes $1$."
+     },
+     {
+      "math": "x^2 - 4x = -2",
+      "why": "Subtract $2$ from both sides to isolate terms containing $x$."
+     },
+     {
+      "math": "x^2 - 4x + 4 = -2 + 4",
+      "why": "Add $(\\frac{-4}{2})^2 = (-2)^2 = 4$ to both sides."
+     },
+     {
+      "math": "(x - 2)^2 = 2",
+      "why": "Factor the left side into a squared binomial."
+     },
+     {
+      "math": "x - 2 = \\pm \\sqrt{2} \\implies x = 2 \\pm \\sqrt{2}",
+      "why": "Take square root of both sides and add $2$."
+     }
+    ],
+    "answer": "{2 - sqrt(2), 2 + sqrt(2)}",
+    "verify": "solve(3*x**2 - 12*x + 6, x)",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Two students attempted to solve $x^2 + bx + c = 0$. Student A miscopied $b$ and obtained solutions $\\{-6, 1\\}$. Student B miscopied $c$ and obtained solutions $\\{2, 3\\}$. Find the correct solutions.",
+    "steps": [
+     {
+      "math": "c = (-6) \\times 1 = -6",
+      "why": "Student A copied $c$ correctly. Product of roots equals $c/a = c$, so $c = -6$."
+     },
+     {
+      "math": "-b = 2 + 3 = 5 \\implies b = -5",
+      "why": "Student B copied $b$ correctly. Sum of roots equals $-b/a = -b$, so $-b = 5$."
+     },
+     {
+      "math": "x^2 - 5x - 6 = 0",
+      "why": "Substitute correct values of $b = -5$ and $c = -6$ into standard equation."
+     },
+     {
+      "math": "(x - 6)(x + 1) = 0",
+      "why": "Factor the correct quadratic equation into linear terms."
+     },
+     {
+      "math": "x = 6 \\quad \\text{or} \\quad x = -1",
+      "why": "Apply Zero Product Property to find the true roots."
+     }
+    ],
+    "answer": "{-1, 6}",
+    "verify": "solve(x**2 - 5*x - 6, x)",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the positive difference of the roots of $x^2 - 7x - 9 = 0$.",
+    "steps": [
+     {
+      "math": "a = 1, \\quad b = -7, \\quad c = -9",
+      "why": "Identify the coefficients of the quadratic equation."
+     },
+     {
+      "math": "x = \\frac{-(-7) \\pm \\sqrt{(-7)^2 - 4(1)(-9)}}{2(1)} = \\frac{7 \\pm \\sqrt{49 + 36}}{2} = \\frac{7 \\pm \\sqrt{85}}{2}",
+      "why": "Apply the quadratic formula to express both roots."
+     },
+     {
+      "math": "\\alpha = \\frac{7 + \\sqrt{85}}{2}, \\quad \\beta = \\frac{7 - \\sqrt{85}}{2}",
+      "why": "Assign variable names $\\alpha$ and $\\beta$ to the larger and smaller root respectively."
+     },
+     {
+      "math": "\\alpha - \\beta = \\frac{7 + \\sqrt{85}}{2} - \\frac{7 - \\sqrt{85}}{2} = \\frac{2\\sqrt{85}}{2} = \\sqrt{85}",
+      "why": "Subtract the smaller root from the larger root to find their positive difference."
+     }
+    ],
+    "answer": "sqrt(85)",
+    "verify": "sqrt((-7)**2 - 4*1*(-9))",
+    "verified": false
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Vertex and Completing the Square for y = x^2 + 4x + 1",
+    "view": [
+     -6,
+     2,
+     -5,
+     10
+    ],
+    "functions": [
+     {
+      "expr": "x^2 + 4*x + 1",
+      "label": "y = x^2 + 4x + 1"
+     }
+    ],
+    "points": [
+     {
+      "x": -2,
+      "y": -3,
+      "label": "Vertex (-2, -3)"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Determining original side dimensions of expanded drone landing pads and architectural square frames.",
+   "Modeling battery percentage consumption functions in embedded mobile software engineering.",
+   "Finding optimal trajectory turnaround points and impact roots in physical projectile simulations."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Adding $(b/2)^2$ to only the left-hand side of the equation when completing the square.",
+    "fix": "Always add $(b/2)^2$ to both sides of the equation to maintain balance."
+   },
+   {
+    "mistake": "Applying $(b/2)^2$ directly without dividing by coefficient $a$ when $a \\neq 1$.",
+    "fix": "Divide the entire equation by $a$ first so $x^2$ has coefficient 1 before calculating the term $(\\frac{b}{2a})^2$."
+   }
+  ],
+  "examTips": [
+   "Always compute and write down the discriminant $D = b^2 - 4ac$ as an explicit intermediate step in exam solutions.",
+   "Keep roots in exact simplified radical form (e.g., $2 \\pm \\sqrt{2}$) unless decimal values are explicitly asked."
+  ],
+  "summary": [
+   "Completing the square transforms $x^2 + bx = -c$ into $(x + \\frac{b}{2})^2 = (\\frac{b}{2})^2 - c$.",
+   "The general solution to $ax^2 + bx + c = 0$ is given by the Quadratic Formula $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+   "The discriminant $D = b^2 - 4ac$ indicates whether roots are real and distinct ($D > 0$), real and equal ($D = 0$), or complex ($D < 0$)."
+  ]
+ },
+ "official": [
+  {
+   "field": "intro",
+   "resourceId": "R04",
+   "page": 10
+  },
+  {
+   "field": "sections.definitions.0",
+   "resourceId": "R04",
+   "page": 10
+  },
+  {
+   "field": "sections.examples.0",
+   "resourceId": "R04",
+   "page": 12
+  },
+  {
+   "field": "sections.examples.1",
+   "resourceId": "R04",
+   "page": 12
+  },
+  {
+   "field": "sections.examples.2",
+   "resourceId": "R04",
+   "page": 14
+  },
+  {
+   "field": "sections.examples.4",
+   "resourceId": "R22",
+   "page": 2
+  }
+ ],
+ "id": "ch12-completing-the-square-and-the-quadratic-formula",
+ "chapter": 12,
+ "sources": [
+  {
+   "resourceId": "R04",
+   "pages": [
+    10,
+    11,
+    13,
+    14,
+    12,
+    9,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "resourceId": "R22",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.6-flash"
+}

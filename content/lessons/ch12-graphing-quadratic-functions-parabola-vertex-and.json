@@ -1,0 +1,410 @@
+{
+ "title": "Graphing Quadratic Functions: Parabola, Vertex, and Symmetry",
+ "topics": [
+  "graphs",
+  "vertex",
+  "axis of symmetry"
+ ],
+ "prerequisites": [
+  "Introduction to Quadratic Equations and Factorisation",
+  "Completing the Square and the Quadratic Formula"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "When we plot a quadratic function on a Cartesian plane, it creates a curved, U-shaped graph called a parabola. Unlike linear equations which form straight lines, quadratic functions change direction at a single critical location known as the vertex. Understanding how to find the vertex, locate the vertical axis of symmetry, and plot key points enables us to visualize quadratic relationships—whether we are analyzing the trajectory of a projectile, optimizing costs in engineering, or determining maximum and minimum values.",
+  "definitions": [
+   {
+    "term": "Parabola",
+    "meaning": "The symmetrical U-shaped curve that represents the graphical plot of a quadratic function f(x) = ax^2 + bx + c."
+   },
+   {
+    "term": "Vertex",
+    "meaning": "The turning point of a parabola (h, k), which serves as the absolute minimum point when the parabola opens upwards (a > 0) or the absolute maximum point when it opens downwards (a < 0)."
+   },
+   {
+    "term": "Axis of Symmetry",
+    "meaning": "The vertical line x = h passing through the vertex that divides the parabola into two congruent, mirror-image halves."
+   },
+   {
+    "term": "Vertex Form",
+    "meaning": "The algebraic representation of a quadratic function written as f(x) = a(x - h)^2 + k, directly revealing the vertex (h, k) and scale factor a."
+   }
+  ],
+  "properties": [
+   "If a > 0, the parabola opens upwards (convex shape) and possesses a minimum value at the vertex.",
+   "If a < 0, the parabola opens downwards (concave shape) and possesses a maximum value at the vertex.",
+   "The axis of symmetry is always given by the vertical line equation x = -b / (2a).",
+   "The y-intercept of the parabola f(x) = ax^2 + bx + c is always located at (0, c).",
+   "Points on the parabola are symmetric across the axis of symmetry: if (h + d, y) lies on the graph, then (h - d, y) also lies on the graph."
+  ],
+  "formulaIds": [
+   "ch12-standard-form-parabola",
+   "ch12-vertex-form-parabola",
+   "ch12-vertex-coordinates",
+   "ch12-axis-of-symmetry",
+   "ch12-y-intercept"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the vertex and axis of symmetry of the quadratic function $f(x) = x^2 - 4x + 3$.",
+    "steps": [
+     {
+      "math": "a = 1, \\quad b = -4, \\quad c = 3",
+      "why": "Identify the coefficients $a, b, c$ from standard form $f(x) = ax^2 + bx + c$."
+     },
+     {
+      "math": "h = -\\frac{b}{2a} = -\\frac{-4}{2(1)} = 2",
+      "why": "Calculate the x-coordinate of the vertex using the vertex formula $h = -b/(2a)$."
+     },
+     {
+      "math": "k = f(2) = (2)^2 - 4(2) + 3 = 4 - 8 + 3 = -1",
+      "why": "Substitute $x = 2$ back into the function to find the corresponding y-coordinate $k$."
+     },
+     {
+      "math": "\\text{Vertex: } (2, -1), \\quad \\text{Axis of Symmetry: } x = 2",
+      "why": "Combine $h$ and $k$ to state the vertex point and write the vertical line equation for the axis of symmetry."
+     }
+    ],
+    "answer": "(2, -1)",
+    "verify": "Rational(-(-4), 2*1) == 2 and (2)**2 - 4*(2) + 3 == -1",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Determine whether the parabola $f(x) = -2x^2 + 8x - 5$ opens upwards or downwards, and find its maximum value.",
+    "steps": [
+     {
+      "math": "a = -2 < 0",
+      "why": "Check the leading coefficient $a$. Since $a$ is negative, the parabola opens downwards."
+     },
+     {
+      "math": "h = -\\frac{8}{2(-2)} = -\\frac{8}{-4} = 2",
+      "why": "Find the x-value at which the maximum value occurs using $h = -b/(2a)$."
+     },
+     {
+      "math": "k = f(2) = -2(2)^2 + 8(2) - 5 = -2(4) + 16 - 5 = 3",
+      "why": "Evaluate the function at $x = 2$ to compute the peak (maximum) y-value."
+     }
+    ],
+    "answer": "3",
+    "verify": "Rational(-8, 2*(-2)) == 2 and -2*(2)**2 + 8*(2) - 5 == 3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Convert $f(x) = 3x^2 + 12x + 7$ into vertex form $f(x) = a(x - h)^2 + k$ by completing the square. State the vertex and axis of symmetry.",
+    "steps": [
+     {
+      "math": "f(x) = 3(x^2 + 4x) + 7",
+      "why": "Group the $x$-terms together and factor out the coefficient of $x^2$, which is $3$."
+     },
+     {
+      "math": "\\left(\\frac{4}{2}\\right)^2 = 4",
+      "why": "Find the value needed to complete the square inside the bracket by taking half of $4$ and squaring it."
+     },
+     {
+      "math": "f(x) = 3(x^2 + 4x + 4 - 4) + 7",
+      "why": "Add and subtract $4$ inside the parenthesis to keep the expression balanced."
+     },
+     {
+      "math": "f(x) = 3((x + 2)^2 - 4) + 7 = 3(x + 2)^2 - 12 + 7 = 3(x + 2)^2 - 5",
+      "why": "Distribute $3$ to $-4$ outside the bracket and simplify to reach vertex form $a(x-h)^2 + k$."
+     },
+     {
+      "math": "\\text{Vertex: } (-2, -5), \\quad \\text{Axis of Symmetry: } x = -2",
+      "why": "Compare $3(x - (-2))^2 - 5$ with $a(x-h)^2 + k$ to extract $h = -2$ and $k = -5$."
+     }
+    ],
+    "answer": "3*(x+2)**2 - 5",
+    "verify": "expand(3*(Symbol('x') + 2)**2 - 5) - (3*Symbol('x')**2 + 12*Symbol('x') + 7) == 0",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the y-intercept, x-intercepts, and vertex of $f(x) = x^2 - 6x + 8$, and list all key points to plot the graph.",
+    "steps": [
+     {
+      "math": "f(0) = 0^2 - 6(0) + 8 = 8 \\implies (0, 8)",
+      "why": "Set $x = 0$ to find the y-intercept."
+     },
+     {
+      "math": "x^2 - 6x + 8 = 0 \\implies (x - 2)(x - 4) = 0 \\implies x = 2, 4",
+      "why": "Set $f(x) = 0$ and factorize to find the x-intercepts $(2, 0)$ and $(4, 0)$."
+     },
+     {
+      "math": "h = -\\frac{-6}{2(1)} = 3, \\quad k = 3^2 - 6(3) + 8 = 9 - 18 + 8 = -1",
+      "why": "Find the vertex $(h, k)$ using $h = -b/(2a)$ and evaluating $f(3)$."
+     },
+     {
+      "math": "\\text{Reflected point of } (0, 8) \\text{ across } x = 3 \\text{ is } (6, 8)",
+      "why": "Use symmetry across $x = 3$: since $(0, 8)$ is $3$ units left of axis, moving $3$ units right gives $(6, 8)$."
+     }
+    ],
+    "answer": "(3, -1)",
+    "verify": "solve(Symbol('x')**2 - 6*Symbol('x') + 8, Symbol('x')) == [2, 4]",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the quadratic function in standard form $f(x) = ax^2 + bx + c$ whose graph has its vertex at $(1, -4)$ and passes through the point $(3, 8)$.",
+    "steps": [
+     {
+      "math": "f(x) = a(x - 1)^2 - 4",
+      "why": "Substitute the known vertex $(h, k) = (1, -4)$ into the vertex form equation $f(x) = a(x-h)^2 + k$."
+     },
+     {
+      "math": "8 = a(3 - 1)^2 - 4",
+      "why": "Plug in the given point $(x, y) = (3, 8)$ into the vertex form equation to solve for $a$."
+     },
+     {
+      "math": "8 = a(2)^2 - 4 \\implies 8 = 4a - 4 \\implies 12 = 4a \\implies a = 3",
+      "why": "Simplify the algebraic equation to find the scaling coefficient $a$."
+     },
+     {
+      "math": "f(x) = 3(x - 1)^2 - 4 = 3(x^2 - 2x + 1) - 4 = 3x^2 - 6x + 3 - 4 = 3x^2 - 6x - 1",
+      "why": "Expand the squared term and combine like terms to write the final answer in standard form $ax^2 + bx + c$."
+     }
+    ],
+    "answer": "3*x**2 - 6*x - 1",
+    "verify": "expand(3*(Symbol('x') - 1)**2 - 4) == 3*Symbol('x')**2 - 6*Symbol('x') - 1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A delivery drone's trajectory is modeled by $h(t) = -5t^2 + 20t + 15$, where $h$ is height in meters and $t \\ge 0$ is time in seconds. Find the maximum height reached, the time taken to reach maximum height, and the time when it lands ($h(t) = 0$).",
+    "steps": [
+     {
+      "math": "t_{\\text{max}} = -\\frac{b}{2a} = -\\frac{20}{2(-5)} = 2 \\text{ seconds}",
+      "why": "Calculate time $t$ at the vertex using $h = -b/(2a)$ for quadratic function with $a = -5, b = 20$."
+     },
+     {
+      "math": "h_{\\text{max}} = h(2) = -5(2)^2 + 20(2) + 15 = -20 + 40 + 15 = 35 \\text{ meters}",
+      "why": "Evaluate $h(2)$ to find the peak height."
+     },
+     {
+      "math": "-5t^2 + 20t + 15 = 0 \\implies t^2 - 4t - 3 = 0",
+      "why": "Set $h(t) = 0$ to find landing time and divide the entire equation by $-5$."
+     },
+     {
+      "math": "t = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(-3)}}{2(1)} = \\frac{4 \\pm \\sqrt{16 + 12}}{2} = \\frac{4 \\pm \\sqrt{28}}{2} = 2 \\pm \\sqrt{7}",
+      "why": "Use the quadratic formula to solve $t^2 - 4t - 3 = 0$."
+     },
+     {
+      "math": "t = 2 + \\sqrt{7} \\approx 4.65 \\text{ seconds}",
+      "why": "Discard the negative time solution $2 - \\sqrt{7} \\approx -0.65$ because time $t \\ge 0$."
+     }
+    ],
+    "answer": "2 + sqrt(7)",
+    "verify": "Rational(-20, 2*(-5)) == 2 and -5*(2)**2 + 20*(2) + 15 == 35",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Find the y-intercept and the direction of opening for the parabola $f(x) = 4x^2 - 12x + 5$.",
+    "steps": [
+     {
+      "math": "f(0) = 4(0)^2 - 12(0) + 5 = 5",
+      "why": "Evaluate $f(x)$ at $x = 0$ to determine where the graph crosses the y-axis."
+     },
+     {
+      "math": "a = 4 > 0",
+      "why": "Examine the coefficient of $x^2$. Since $4 > 0$, the parabola opens upwards."
+     }
+    ],
+    "answer": "(0, 5)",
+    "verify": "(4*(0)**2 - 12*(0) + 5) == 5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Given $f(x) = -x^2 + 6x - 5$, write down the coordinates of the vertex, the equation of the axis of symmetry, and state the range of the function.",
+    "steps": [
+     {
+      "math": "h = -\\frac{6}{2(-1)} = 3",
+      "why": "Find $h$ using the formula $-b/(2a)$ with $a = -1$ and $b = 6$."
+     },
+     {
+      "math": "k = -(3)^2 + 6(3) - 5 = -9 + 18 - 5 = 4",
+      "why": "Evaluate $f(3)$ to find the maximum y-coordinate."
+     },
+     {
+      "math": "\\text{Vertex: } (3, 4), \\quad \\text{Axis: } x = 3",
+      "why": "Write down the vertex coordinates and the vertical line equation."
+     },
+     {
+      "math": "\\text{Range: } (-\\infty, 4]",
+      "why": "Since $a = -1 < 0$, the parabola opens downwards, so $y$ takes all values less than or equal to the maximum value $k = 4$."
+     }
+    ],
+    "answer": "Interval.open(-oo, 4)",
+    "verify": "Rational(-6, 2*(-1)) == 3 and -(3)**2 + 6*(3) - 5 == 4",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Graph of f(x) = x^2 - 4x + 3",
+    "view": [
+     -1,
+     5,
+     -2,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "x^2 - 4*x + 3",
+      "label": "f(x) = x^2 - 4x + 3"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": -1,
+      "label": "Vertex (2, -1)"
+     },
+     {
+      "x": 0,
+      "y": 3,
+      "label": "y-intercept (0, 3)"
+     },
+     {
+      "x": 1,
+      "y": 0,
+      "label": "x-intercept (1, 0)"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "label": "x-intercept (3, 0)"
+     }
+    ],
+    "lines": [
+     {
+      "a": 1,
+      "b": 0,
+      "c": -2
+     }
+    ]
+   },
+   {
+    "title": "Projectile Trajectory h(t) = -5t^2 + 20t + 15",
+    "view": [
+     -1,
+     5,
+     -5,
+     40
+    ],
+    "functions": [
+     {
+      "expr": "-5*x^2 + 20*x + 15",
+      "label": "h(t) = -5t^2 + 20t + 15"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": 35,
+      "label": "Peak (2, 35)"
+     },
+     {
+      "x": 0,
+      "y": 15,
+      "label": "Initial Height (0, 15)"
+     }
+    ],
+    "lines": [
+     {
+      "a": 1,
+      "b": 0,
+      "c": -2
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Modeling physics problems such as projectile paths, vehicle braking distances, and rocket trajectories.",
+   "Optimizing civil engineering design, such as structural arch load capacity and parabolic bridge construction.",
+   "Calculating profit maximization and cost minimization models in economics and business operations."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing the axis of symmetry as just a single number (e.g. 2) instead of a line equation (x = 2).",
+    "fix": "Always write the axis of symmetry as an equation of a vertical line: x = h."
+   },
+   {
+    "mistake": "Misidentifying h when reading vertex form, e.g., assuming f(x) = (x + 3)^2 + 4 has vertex (3, 4).",
+    "fix": "Remember vertex form is a(x - h)^2 + k. Express (x + 3) as (x - (-3)), giving h = -3 and vertex (-3, 4)."
+   },
+   {
+    "mistake": "Forgetting to multiply the constant term by the leading factor 'a' when taking it out of brackets during completing the square.",
+    "fix": "When factoring out 'a', ensure any subtracted value outside the parenthesis is scaled by 'a'."
+   }
+  ],
+  "examTips": [
+   "Check the sign of coefficient 'a' first: a > 0 opens UP (minimum), a < 0 opens DOWN (maximum).",
+   "Use h = -b/(2a) to quickly find the vertex x-coordinate instead of completing the square unless specified.",
+   "Always write the axis of symmetry as an equation 'x = h', not just a raw number, to avoid losing marks."
+  ],
+  "summary": [
+   "A quadratic function f(x) = ax^2 + bx + c produces a symmetrical U-shaped curve called a parabola.",
+   "The turning point is the vertex (h, k), where h = -b / (2a) and k = f(h).",
+   "The axis of symmetry is the vertical line x = h that splits the parabola into two identical mirror halves.",
+   "Converting to vertex form f(x) = a(x - h)^2 + k reveals the vertex directly as (h, k)."
+  ]
+ },
+ "official": [],
+ "id": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+ "chapter": 12,
+ "sources": [
+  {
+   "resourceId": "R04",
+   "pages": [
+    7,
+    8,
+    3,
+    4,
+    5,
+    6,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "resourceId": "R22",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    11,
+    12,
+    13,
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.6-flash"
+}

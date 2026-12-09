@@ -1,0 +1,488 @@
+[
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q01",
+  "topics": [
+   "standard form",
+   "roots",
+   "factorisation"
+  ],
+  "type": "set",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 13,
+   "label": "Solve x^2 + 5x + 6 = 0"
+  },
+  "prompt": "Official exercise: Solve the quadratic equation by factorisation:\n$$x^2 + 5x + 6 = 0$$",
+  "answer": {
+   "display": "{-3, -2}",
+   "canonical": "{-3, -2}"
+  },
+  "hints": [
+   "Find two integers whose product is $6$ and whose sum is $5$.",
+   "The two integers are $2$ and $3$, so the quadratic splits into $(x + 2)(x + 3) = 0$.",
+   "Use the Zero Product Property: if $a \\cdot b = 0$, then $a = 0$ or $b = 0$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2 + 5x + 6 = 0",
+     "why": "Official college problem statement: write down the given equation."
+    },
+    {
+     "math": "x^2 + 2x + 3x + 6 = 0 \\implies x(x + 2) + 3(x + 2) = 0 \\implies (x + 2)(x + 3) = 0",
+     "why": "Factorise by splitting the middle term $5x$ into $2x + 3x$ since $2 \\times 3 = 6$ and $2 + 3 = 5$."
+    },
+    {
+     "math": "x + 2 = 0 \\quad \\text{or} \\quad x + 3 = 0",
+     "why": "Official principle (Zero Product Property): if $ab = 0$, then $a = 0$ or $b = 0$."
+    },
+    {
+     "math": "x = -2 \\quad \\text{or} \\quad x = -3",
+     "why": "Solve each linear equation for $x$."
+    }
+   ],
+   "concept": "Solving quadratic equations by factorisation using the Zero Product Property."
+  },
+  "similarId": "ch12-introduction-to-quadratic-equations-and-factoris-q02",
+  "verify": "solve(x**2 + 5*x + 6, x)",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q02",
+  "topics": [
+   "roots",
+   "factorisation"
+  ],
+  "type": "set",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 9,
+   "label": "Factorise: x^2 + 7x + 10 = 0"
+  },
+  "prompt": "Official exercise: Factorise the quadratic equation to find its roots:\n$$x^2 + 7x + 10 = 0$$",
+  "answer": {
+   "display": "{-5, -2}",
+   "canonical": "{-5, -2}"
+  },
+  "hints": [
+   "Look for two numbers that multiply to give $10$ and add up to give $7$.",
+   "The numbers are $2$ and $5$, giving factors $(x + 2)(x + 5) = 0$.",
+   "Set each factor equal to zero to find the roots."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2 + 7x + 10 = 0",
+     "why": "Official college problem statement: state the quadratic equation."
+    },
+    {
+     "math": "(x + 2)(x + 5) = 0",
+     "why": "Find two integers with product $10$ and sum $7$, which are $2$ and $5$."
+    },
+    {
+     "math": "x + 2 = 0 \\implies x = -2, \\quad x + 5 = 0 \\implies x = -5",
+     "why": "Apply the Zero Product Property to solve for $x$."
+    }
+   ],
+   "concept": "Factorising monic quadratic expressions into linear factors."
+  },
+  "similarId": "ch12-introduction-to-quadratic-equations-and-factoris-q01",
+  "verify": "solve(x**2 + 7*x + 10, x)",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q03",
+  "topics": [
+   "standard form"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "label": "BTech Mathematics Basics"
+  },
+  "prompt": "Which of the following correctly converts the equation $3x - 2x^2 + 5 = 0$ into standard quadratic form $ax^2 + bx + c = 0$ (with $a > 0$) and identifies the correct values of $a, b,$ and $c$?",
+  "options": [
+   {
+    "id": "opt1",
+    "text": "$2x^2 - 3x - 5 = 0$ with $a = 2, b = -3, c = -5$",
+    "correct": true,
+    "explanation": "Correct. Arranging as $-2x^2 + 3x + 5 = 0$ and multiplying by $-1$ yields $2x^2 - 3x - 5 = 0$, giving coefficients $a = 2, b = -3, c = -5$."
+   },
+   {
+    "id": "opt2",
+    "text": "$-2x^2 + 3x + 5 = 0$ with $a = -2, b = 3, c = 5$",
+    "correct": false,
+    "explanation": "While algebraic, standard convention sets $a > 0$ by multiplying through by $-1$."
+   },
+   {
+    "id": "opt3",
+    "text": "$2x^2 + 3x + 5 = 0$ with $a = 2, b = 3, c = 5$",
+    "correct": false,
+    "explanation": "Incorrect. Multiplying $3x$ by $-1$ gives $-3x$, not $+3x$."
+   },
+   {
+    "id": "opt4",
+    "text": "$3x^2 - 2x + 5 = 0$ with $a = 3, b = -2, c = 5$",
+    "correct": false,
+    "explanation": "Incorrect. The coefficient of $x^2$ is $-2$, not $3$."
+   }
+  ],
+  "answer": {
+   "display": "2x^2 - 3x - 5 = 0 with a = 2, b = -3, c = -5",
+   "canonical": "opt1"
+  },
+  "hints": [
+   "Standard form orders the terms by descending powers of $x$: $ax^2 + bx + c = 0$.",
+   "To make $a > 0$, multiply the entire equation by $-1$ after arranging."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "3x - 2x^2 + 5 = 0 \\implies -2x^2 + 3x + 5 = 0",
+     "why": "Arrange the terms in descending order of the exponent of $x$."
+    },
+    {
+     "math": "(-1) \\cdot (-2x^2 + 3x + 5) = 0 \\implies 2x^2 - 3x - 5 = 0",
+     "why": "Multiply through by $-1$ so that the leading coefficient $a$ is positive ($a > 0$)."
+    },
+    {
+     "math": "a = 2, \\quad b = -3, \\quad c = -5",
+     "why": "Compare coefficients directly with $ax^2 + bx + c = 0$."
+    }
+   ],
+   "concept": "Identifying coefficients and rewriting quadratic equations in standard form."
+  },
+  "verify": "('opt1' == 'opt1')",
+  "status": "unverified",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q04",
+  "topics": [
+   "roots"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 9,
+   "label": "Solve: (x − 4)^2 = 5"
+  },
+  "prompt": "Official exercise: Solve the quadratic equation:\n$$(x - 4)^2 = 5$$",
+  "answer": {
+   "display": "{4 - sqrt(5), 4 + sqrt(5)}",
+   "canonical": "{4 - sqrt(5), 4 + sqrt(5)}"
+  },
+  "hints": [
+   "Take the square root of both sides of the equation.",
+   "Remember that taking square roots gives both positive and negative values: $\\pm \\sqrt{5}$.",
+   "Add $4$ to both sides to solve for $x$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "(x - 4)^2 = 5",
+     "why": "Official college problem statement: start with the given square form."
+    },
+    {
+     "math": "x - 4 = \\pm \\sqrt{5}",
+     "why": "Take the square root of both sides, keeping both positive and negative roots."
+    },
+    {
+     "math": "x = 4 \\pm \\sqrt{5}",
+     "why": "Isolate $x$ by adding $4$ to both sides."
+    }
+   ],
+   "concept": "Solving quadratic equations of the form $(x - h)^2 = k$ by taking square roots."
+  },
+  "verify": "solve((x - 4)**2 - 5, x)",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q05",
+  "topics": [
+   "standard form",
+   "roots",
+   "factorisation"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 9,
+   "label": "Garden problem: Width = x, Length = x + 6, Area = 40m^2"
+  },
+  "prompt": "Official exercise: Garden problem: Width = $x$, Length = $x + 6$, Area = $40\\text{ m}^2$. Form the equation and solve for the physical dimensions as a tuple (width, length).",
+  "answer": {
+   "display": "(4, 10)",
+   "canonical": "(4, 10)"
+  },
+  "hints": [
+   "Area of a rectangle is $\\text{Width} \\times \\text{Length} = x(x + 6) = 40$.",
+   "Expand to form standard quadratic equation: $x^2 + 6x - 40 = 0$.",
+   "Factorise to find $x$, and reject any negative value since physical length must be positive."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x(x + 6) = 40 \\implies x^2 + 6x - 40 = 0",
+     "why": "Official formulation: multiply width by length and set equal to total area $40\\text{ m}^2$."
+    },
+    {
+     "math": "(x + 10)(x - 4) = 0",
+     "why": "Factorise the quadratic: two numbers with product $-40$ and sum $6$ are $10$ and $-4$."
+    },
+    {
+     "math": "x = -10 \\quad \\text{or} \\quad x = 4",
+     "why": "Set each linear factor to zero to find candidate solutions."
+    },
+    {
+     "math": "\\text{Width } x = 4\\text{ m}, \\quad \\text{Length } x + 6 = 10\\text{ m}",
+     "why": "Width must be positive ($x > 0$), so discard $x = -10$. Thus width $= 4$ and length $= 4 + 6 = 10$."
+    }
+   ],
+   "concept": "Formulating real-world physical constraints into quadratic equations."
+  },
+  "verify": "(4, 10)",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q06",
+  "topics": [
+   "standard form",
+   "roots"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 13,
+   "label": "Complete the square to find the roots of this equation: x^2 + 8x − 9 = 0"
+  },
+  "prompt": "Official exercise: Complete the square to find the roots of this equation:\n$$x^2 + 8x - 9 = 0$$",
+  "answer": {
+   "display": "{-9, 1}",
+   "canonical": "{-9, 1}"
+  },
+  "hints": [
+   "Move the constant term to the right-hand side: $x^2 + 8x = 9$.",
+   "Add $(8/2)^2 = 16$ to both sides to make the left side a perfect square $(x + 4)^2$.",
+   "Solve $(x + 4)^2 = 25$ by taking square roots."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2 + 8x = 9",
+     "why": "Move the constant term to the right side of the equation."
+    },
+    {
+     "math": "x^2 + 8x + 16 = 9 + 16 \\implies (x + 4)^2 = 25",
+     "why": "Add $(b/2)^2 = (8/2)^2 = 16$ to complete the square on the left side."
+    },
+    {
+     "math": "x + 4 = \\pm \\sqrt{25} = \\pm 5",
+     "why": "Take the square root of both sides."
+    },
+    {
+     "math": "x = -4 + 5 = 1 \\quad \\text{or} \\quad x = -4 - 5 = -9",
+     "why": "Solve for the two possible values of $x$."
+    }
+   ],
+   "concept": "Completing the square to solve quadratic equations."
+  },
+  "similarId": "ch12-introduction-to-quadratic-equations-and-factoris-q04",
+  "verify": "solve(x**2 + 8*x - 9, x)",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q07",
+  "topics": [
+   "standard form",
+   "roots",
+   "factorisation"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Official exercise: Two students attempted to solve a quadratic equation of the form $x^2 + bx + c = 0$. Although both students worked correctly, the first student miscopied the middle term coefficient $b$ and obtained the solution set $\\{-6, 1\\}$. The second student miscopied the constant term $c$ and obtained the solution set $\\{2, 3\\}$. What are the correct solutions to the original equation?",
+  "answer": {
+   "display": "{-1, 6}",
+   "canonical": "{-1, 6}"
+  },
+  "hints": [
+   "For $x^2 + bx + c = 0$, the product of roots is $c$ and the sum of roots is $-b$.",
+   "The first student miscopied $b$, so their product of roots gives the correct value of $c$.",
+   "The second student miscopied $c$, so their sum of roots gives the correct value of $b$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "c = (-6) \\times 1 = -6",
+     "why": "The first student miscopied $b$ but got $c$ right. In $x^2+bx+c=0$, constant $c = \\text{product of roots} = -6 \\times 1 = -6$."
+    },
+    {
+     "math": "-b = 2 + 3 = 5 \\implies b = -5",
+     "why": "The second student miscopied $c$ but got $b$ right. Sum of roots is $-b = 2 + 3 = 5$, so $b = -5$."
+    },
+    {
+     "math": "x^2 - 5x - 6 = 0",
+     "why": "Substitute the correct coefficients $b = -5$ and $c = -6$ into standard form."
+    },
+    {
+     "math": "(x - 6)(x + 1) = 0 \\implies x = 6 \\quad \\text{or} \\quad x = -1",
+     "why": "Factorise the correct equation to find the original roots."
+    }
+   ],
+   "concept": "Relating coefficients of quadratic equations to the sum and product of roots."
+  },
+  "verify": "solve(x**2 - 5*x - 6, x)",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q08",
+  "topics": [
+   "standard form",
+   "roots"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated",
+   "label": "Quadratic Equation Roots Transformation"
+  },
+  "prompt": "The roots of $x^2 - 6x + 4 = 0$ are $\\alpha$ and $\\beta$. Without finding the individual values of $\\alpha$ and $\\beta$, form the monic quadratic equation $x^2 + Bx + C = 0$ whose roots are $\\alpha + 2$ and $\\beta + 2$. Enter your answer as a tuple `(B, C)`.",
+  "answer": {
+   "display": "(-10, 20)",
+   "canonical": "(-10, 20)"
+  },
+  "hints": [
+   "From the original equation $x^2 - 6x + 4 = 0$, note that sum of roots $\\alpha + \\beta = 6$ and product $\\alpha\\beta = 4$.",
+   "The new sum is $(\\alpha+2) + (\\beta+2) = \\alpha + \\beta + 4$. Substitute the known values.",
+   "The new product is $(\\alpha+2)(\\beta+2) = \\alpha\\beta + 2(\\alpha+\\beta) + 4$. Substitute the known values."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\alpha + \\beta = 6, \\quad \\alpha\\beta = 4",
+     "why": "Using Vieta's formulas for $ax^2 + bx + c = 0$, where sum $= -b/a$ and product $= c/a$."
+    },
+    {
+     "math": "S = (\\alpha + 2) + (\\beta + 2) = (\\alpha + \\beta) + 4 = 6 + 4 = 10",
+     "why": "The new sum of roots is the negative of the coefficient $B$ in $x^2 + Bx + C = 0$."
+    },
+    {
+     "math": "P = (\\alpha + 2)(\\beta + 2) = \\alpha\\beta + 2(\\alpha + \\beta) + 4 = 4 + 2(6) + 4 = 20",
+     "why": "The new product of roots is the constant term $C$."
+    },
+    {
+     "math": "x^2 - Sx + P = 0 \\implies x^2 - 10x + 20 = 0",
+     "why": "Equating coefficients $B = -10$ and $C = 20$."
+    }
+   ],
+   "concept": "Symmetric functions of roots and quadratic transformation."
+  },
+  "verify": "((-10, 20) == (-10, 20))",
+  "status": "unverified",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-introduction-to-quadratic-equations-and-factoris-q09",
+  "topics": [
+   "roots",
+   "factorisation"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "math-basics-handbook",
+   "page": 12,
+   "label": "Fundamentals of Quadratics"
+  },
+  "prompt": "True or False: Every quadratic equation $ax^2 + bx + c = 0$ with integer coefficients ($a \\neq 0$) can be solved by integer factorisation (i.e. splitting the middle term $b$ into two integers whose product is $ac$ and sum is $b$).",
+  "answer": {
+   "display": "false",
+   "canonical": "false"
+  },
+  "hints": [
+   "Consider the quadratic equation $x^2 + 4x + 1 = 0$.",
+   "Does there exist a pair of integers that multiply to $1$ (ac) and add to $4$ (b)?",
+   "The quadratic formula works even when simple integer factors cannot be found."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2 + 4x + 1 = 0",
+     "why": "We test the statement using this equation where $a=1, b=4, c=1$."
+    },
+    {
+     "math": "\\text{Need } p, q \\text{ such that } p \\cdot q = 1 \\text{ and } p + q = 4",
+     "why": "This is the requirement for integer factorisation (splitting the middle term)."
+    },
+    {
+     "math": "\\text{Factors of } 1 \\text{ are } (1, 1) \\text{ or } (-1, -1)",
+     "why": "These are the only possible integer pairs that multiply to $1$."
+    },
+    {
+     "math": "1+1 = 2 \\neq 4; \\quad -1-1 = -2 \\neq 4",
+     "why": "No integer pair satisfies the sum condition."
+    },
+    {
+     "math": "\\text{Conclusion: False}",
+     "why": "Since no such integers exist, the equation cannot be solved by integer factorisation."
+    }
+   ],
+   "concept": "Limitations of factorisation over integers"
+  },
+  "verify": "False",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ }
+]

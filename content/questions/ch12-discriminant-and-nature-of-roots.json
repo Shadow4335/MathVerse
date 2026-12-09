@@ -1,0 +1,499 @@
+[
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q01",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Use the discriminant formula $D = b^2 - 4ac$ to find the value of the discriminant for the quadratic equation $x^2 + 4x - 1 = 0$.",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Identify the coefficients $a$, $b$, and $c$ from the standard form $ax^2 + bx + c = 0$.",
+   "Here, $a = 1$, $b = 4$, and $c = -1$.",
+   "Substitute these values into $D = b^2 - 4ac$."
+  ],
+  "formulaIds": [
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Compare $x^2 + 4x - 1 = 0$ with $ax^2 + bx + c = 0$ to get $a = 1$, $b = 4$, $c = -1$.",
+     "why": "Identifying the coefficients correctly is the first step before applying the formula."
+    },
+    {
+     "math": "D = b^2 - 4ac = 4^2 - 4(1)(-1)",
+     "why": "Substitute $a=1$, $b=4$, and $c=-1$ into the discriminant formula."
+    },
+    {
+     "math": "D = 16 - (-4) = 16 + 4 = 20",
+     "why": "Simplify the arithmetic terms to find the final discriminant value."
+    }
+   ],
+   "concept": "The discriminant $D = b^2 - 4ac$ determines the number and nature of real solutions of a quadratic equation."
+  },
+  "similarId": "ch12-discriminant-and-nature-of-roots-q03",
+  "verify": "4**2 - 4*1*(-1)",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q02",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "label": "Quadratic Roots Analysis"
+  },
+  "prompt": "Use the discriminant to determine how many real solutions the equation $4x^2 - 12x + 9 = 0$ has.",
+  "options": [
+   {
+    "id": "opt_a",
+    "text": "Exactly one real solution (a repeated real root)",
+    "correct": true,
+    "explanation": "The discriminant $D = (-12)^2 - 4(4)(9) = 144 - 144 = 0$. When $D = 0$, the quadratic equation has exactly one real solution."
+   },
+   {
+    "id": "opt_b",
+    "text": "Two distinct real solutions",
+    "correct": false,
+    "explanation": "Two distinct real solutions occur when $D > 0$. Here $D = 0$."
+   },
+   {
+    "id": "opt_c",
+    "text": "No real solutions",
+    "correct": false,
+    "explanation": "No real solutions occur when $D < 0$. Here $D = 0$."
+   },
+   {
+    "id": "opt_d",
+    "text": "Infinitely many real solutions",
+    "correct": false,
+    "explanation": "A quadratic equation with non-zero leading coefficient can have at most two solutions, never infinitely many."
+   }
+  ],
+  "answer": {
+   "display": "Exactly one real solution (a repeated real root)",
+   "canonical": "opt_a"
+  },
+  "hints": [
+   "Calculate $D = b^2 - 4ac$ for $a = 4$, $b = -12$, $c = 9$.",
+   "Check whether $D > 0$, $D = 0$, or $D < 0$."
+  ],
+  "formulaIds": [
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a = 4, b = -12, c = 9",
+     "why": "Matching the equation to the standard quadratic form $ax^2 + bx + c = 0$."
+    },
+    {
+     "math": "D = (-12)^2 - 4(4)(9) = 144 - 144 = 0",
+     "why": "Substitute the coefficients into the discriminant formula $D = b^2 - 4ac$."
+    },
+    {
+     "math": "D = 0",
+     "why": "When the discriminant is zero, the roots are real and equal, resulting in exactly one distinct real value."
+    }
+   ],
+   "concept": "If $D > 0$, there are 2 distinct real roots; if $D = 0$, there is 1 real root (repeated); if $D < 0$, there are no real roots."
+  },
+  "verify": "True",
+  "status": "unverified",
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q03",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Calculate the value of the discriminant $D$ for the quadratic equation $\\frac{1}{3}x^2 - 2x + 4 = 0$.",
+  "answer": {
+   "display": "-4/3",
+   "canonical": "-4/3"
+  },
+  "hints": [
+   "Identify $a = \\frac{1}{3}$, $b = -2$, and $c = 4$.",
+   "Substitute these values into $D = b^2 - 4ac$."
+  ],
+  "formulaIds": [
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Identify values: $a = \\frac{1}{3}$, $b = -2$, $c = 4$.",
+     "why": "Extract coefficients from $\\frac{1}{3}x^2 - 2x + 4 = 0$."
+    },
+    {
+     "math": "D = (-2)^2 - 4\\left(\\frac{1}{3}\\right)(4) = 4 - \\frac{16}{3}",
+     "why": "Substitute into $D = b^2 - 4ac$ and compute products."
+    },
+    {
+     "math": "D = \\frac{12}{3} - \\frac{16}{3} = -\\frac{4}{3}",
+     "why": "Subtract the fractions by using a common denominator of 3."
+    }
+   ],
+   "concept": "The discriminant formula applies equally when coefficients are fractions."
+  },
+  "similarId": "ch12-discriminant-and-nature-of-roots-q01",
+  "verify": "(-2)**2 - 4*Rational(1,3)*4",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q04",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "About the equation $ax^2 - 2\\sqrt{2}x + c = 0$, with $a$ and $c$ real constants ($a \\neq 0$), we are told that the discriminant is zero. Which of the following must the roots be?",
+  "options": [
+   {
+    "id": "opt_a",
+    "text": "Real",
+    "correct": true,
+    "explanation": "When $D = 0$, the roots are given by $x = -b / (2a) = 2\\sqrt{2} / (2a) = \\sqrt{2} / a$. Since $a$ is a non-zero real number, $x$ is guaranteed to be a real number."
+   },
+   {
+    "id": "opt_b",
+    "text": "Rational",
+    "correct": false,
+    "explanation": "The root is $\\sqrt{2}/a$. If $a = 1$, the root is $\\sqrt{2}$, which is irrational. So the roots are not necessarily rational."
+   },
+   {
+    "id": "opt_c",
+    "text": "Integral",
+    "correct": false,
+    "explanation": "The root $\\sqrt{2}/a$ is not necessarily an integer."
+   },
+   {
+    "id": "opt_d",
+    "text": "Imaginary",
+    "correct": false,
+    "explanation": "The roots are real because $D = 0 \\ge 0$ and all terms are real numbers."
+   }
+  ],
+  "answer": {
+   "display": "Real",
+   "canonical": "opt_a"
+  },
+  "hints": [
+   "Recall what $D = 0$ implies for any quadratic equation with real coefficients.",
+   "Write down the expression for the single root $x = \\frac{-b}{2a}$."
+  ],
+  "formulaIds": [
+   "quadratic-formula",
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Using the quadratic formula, $x = \\frac{-b \\pm \\sqrt{D}}{2a}$.",
+     "why": "This formula gives the roots for any quadratic equation."
+    },
+    {
+     "math": "Since $D = 0$, $x = \\frac{-(-2\\sqrt{2})}{2a} = \\frac{\\sqrt{2}}{a}$.",
+     "why": "Substituting $D=0$ simplifies the formula to a single real value."
+    },
+    {
+     "math": "Because $a$ is a non-zero real constant, $\\frac{\\sqrt{2}}{a}$ is a real number. However, since $\\sqrt{2}$ is irrational, $\\frac{\\sqrt{2}}{a}$ need not be rational or integral.",
+     "why": "Analyzing the classification of the expression $\\sqrt{2}/a$."
+    }
+   ],
+   "concept": "If a quadratic equation has real coefficients and its discriminant is zero, its roots are real and equal."
+  },
+  "status": "blind_agreed",
+  "verify": null,
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini",
+  "blindBy": "groq"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q05",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all real values of $k$ for which the quadratic equation $x^2 - kx + (k + 3) = 0$ has two distinct real roots.",
+  "answer": {
+   "display": "(-∞, -2) ∪ (6, ∞)",
+   "canonical": "Union(Interval.open(-oo, -2), Interval.open(6, oo))"
+  },
+  "hints": [
+   "For two distinct real roots, the discriminant must be strictly positive: $D > 0$.",
+   "Calculate $D = (-k)^2 - 4(1)(k+3)$ and set it $> 0$.",
+   "Factor the resulting quadratic inequality in terms of $k$."
+  ],
+  "formulaIds": [
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Identify $a = 1$, $b = -k$, $c = k + 3$.",
+     "why": "Read coefficients from $x^2 - kx + (k + 3) = 0$."
+    },
+    {
+     "math": "D = (-k)^2 - 4(1)(k+3) = k^2 - 4k - 12",
+     "why": "Compute the discriminant expression in terms of $k$."
+    },
+    {
+     "math": "Set $D > 0 \\implies k^2 - 4k - 12 > 0$.",
+     "why": "Distinct real roots require $D > 0$."
+    },
+    {
+     "math": "(k - 6)(k + 2) > 0",
+     "why": "Factor the quadratic $k^2 - 4k - 12 = (k-6)(k+2)$."
+    },
+    {
+     "math": "k \\in (-\\infty, -2) \\cup (6, \\infty)",
+     "why": "The product of two terms is positive outside the roots $k = -2$ and $k = 6$."
+    }
+   ],
+   "concept": "A quadratic equation $ax^2 + bx + c = 0$ has two distinct real roots if and only if $D = b^2 - 4ac > 0$."
+  },
+  "verify": "solve(k**2 - 4*k - 12 > 0, k)",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q06",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all values of $m$ for which the quadratic equation $3x^2 - 6x + m = 0$ has exactly one real solution (a repeated root).",
+  "answer": {
+   "display": "{3}",
+   "canonical": "{3}"
+  },
+  "hints": [
+   "For exactly one real solution, the discriminant must equal zero: $D = 0$.",
+   "Express $D$ in terms of $m$ using $a=3$, $b=-6$, $c=m$.",
+   "Solve the linear equation $D = 0$ for $m$."
+  ],
+  "formulaIds": [
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Identify coefficients: $a = 3$, $b = -6$, $c = m$.",
+     "why": "Compare $3x^2 - 6x + m = 0$ with $ax^2 + bx + c = 0$."
+    },
+    {
+     "math": "D = (-6)^2 - 4(3)(m) = 36 - 12m",
+     "why": "Substitute into $D = b^2 - 4ac$."
+    },
+    {
+     "math": "36 - 12m = 0 \\implies 12m = 36 \\implies m = 3",
+     "why": "Set $D = 0$ and solve for $m$."
+    }
+   ],
+   "concept": "A quadratic equation has a repeated real root if and only if $D = 0$."
+  },
+  "verify": "solve((-6)**2 - 4*3*m, m)",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q07",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or False: If $a, b, c$ are rational numbers ($a \\neq 0$) and the discriminant $D = b^2 - 4ac$ is the square of a rational number, then both roots of $ax^2 + bx + c = 0$ must be rational numbers.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Look at the quadratic formula $x = \\frac{-b \\pm \\sqrt{D}}{2a}$.",
+   "If $D = q^2$ where $q$ is rational, what can you say about $\\sqrt{D}$?",
+   "Is the combination of rational numbers under addition, subtraction, multiplication, and division rational?"
+  ],
+  "formulaIds": [
+   "quadratic-formula",
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "By the quadratic formula, $x = \\frac{-b \\pm \\sqrt{D}}{2a}$.",
+     "why": "The quadratic formula gives all roots of $ax^2 + bx + c = 0$."
+    },
+    {
+     "math": "If $D = q^2$ for some rational $q$, then $\\sqrt{D} = q$, which is rational.",
+     "why": "Taking the square root of a rational square yields a rational number."
+    },
+    {
+     "math": "Since $a, b, q \\in \\mathbb{Q}$ and $a \\neq 0$, both $x_1 = \\frac{-b + q}{2a}$ and $x_2 = \\frac{-b - q}{2a}$ are rational numbers.",
+     "why": "Rational numbers are closed under addition, subtraction, and division by non-zero rationals."
+    }
+   ],
+   "concept": "The quotient and sum of rational numbers are always rational numbers."
+  },
+  "status": "blind_agreed",
+  "verify": null,
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini",
+  "blindBy": "groq"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q08",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For the quadratic equation $x^2 - 6x + (2k + 1) = 0$, find the value of $k$ that gives a repeated real root, and find the value of that repeated root $x_0$. Write your answer as the tuple $(k, x_0)$.",
+  "answer": {
+   "display": "(4, 3)",
+   "canonical": "(4, 3)"
+  },
+  "hints": [
+   "Set the discriminant $D = b^2 - 4ac = 0$ to solve for $k$.",
+   "Once $k$ is found, use $x_0 = -b / (2a)$ to find the repeated root."
+  ],
+  "formulaIds": [
+   "quadratic-discriminant",
+   "quadratic-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Identify $a = 1$, $b = -6$, $c = 2k + 1$.",
+     "why": "Extract coefficients from $x^2 - 6x + (2k + 1) = 0$."
+    },
+    {
+     "math": "D = (-6)^2 - 4(1)(2k + 1) = 36 - 8k - 4 = 32 - 8k",
+     "why": "Calculate the discriminant in terms of $k$."
+    },
+    {
+     "math": "32 - 8k = 0 \\implies 8k = 32 \\implies k = 4",
+     "why": "Set $D = 0$ for equal roots and solve for $k$."
+    },
+    {
+     "math": "x_0 = -\\frac{b}{2a} = -\\frac{-6}{2(1)} = 3",
+     "why": "Calculate the repeated root when $D = 0$."
+    }
+   ],
+   "concept": "When $D = 0$, the quadratic equation has a single repeated root given by $x_0 = -b / (2a)$."
+  },
+  "verify": "(solve((-6)**2 - 4*1*(2*k+1), k)[0], solve(x**2 - 6*x + 9, x)[0])",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant-and-nature-of-roots-q09",
+  "topics": [
+   "discriminant",
+   "nature of roots"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why a quadratic equation $ax^2 + bx + c = 0$ with real coefficients $a, b, c$ ($a \\neq 0$) can never have exactly one real root and one non-real complex root.",
+  "answer": {
+   "display": "If coefficients are real, non-real complex roots must occur in conjugate pairs. Thus a quadratic equation either has two real roots (distinct or repeated) or two non-real complex conjugate roots, never a mix of one real and one non-real root.",
+   "canonical": "If coefficients are real, non-real complex roots must occur in conjugate pairs. Thus a quadratic equation either has two real roots (distinct or repeated) or two non-real complex conjugate roots, never a mix of one real and one non-real root."
+  },
+  "hints": [
+   "Think about the quadratic formula $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+   "What happens to the term $\\sqrt{b^2 - 4ac}$ when $b^2 - 4ac < 0$?",
+   "Consider the Complex Conjugate Root Theorem."
+  ],
+  "formulaIds": [
+   "quadratic-formula",
+   "quadratic-discriminant"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "By the quadratic formula, the two roots are $x_1 = \\frac{-b + \\sqrt{D}}{2a}$ and $x_2 = \\frac{-b - \\sqrt{D}}{2a}$.",
+     "why": "This formula defines both roots of any quadratic equation."
+    },
+    {
+     "math": "Case 1: If $D \\ge 0$, $\\sqrt{D}$ is a real number, so both $x_1$ and $x_2$ are real numbers.",
+     "why": "Real numbers under standard arithmetic operations remain real."
+    },
+    {
+     "math": "Case 2: If $D < 0$, $\\sqrt{D} = i\\sqrt{|D|}$. Thus $x_1 = -\\frac{b}{2a} + i\\frac{\\sqrt{|D|}}{2a}$ and $x_2 = -\\frac{b}{2a} - i\\frac{\\sqrt{|D|}}{2a}$.",
+     "why": "A negative discriminant introduces the imaginary unit $i = \\sqrt{-1}$."
+    },
+    {
+     "math": "Notice that $x_1$ and $x_2$ are complex conjugates ($u + iv$ and $u - iv$ with $v \\neq 0$). Thus both roots are non-real complex numbers.",
+     "why": "It is impossible for one root to be real while the other is non-real complex."
+    }
+   ],
+   "concept": "Non-real complex roots of polynomials with real coefficients always occur in conjugate pairs."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 12,
+  "lesson": "ch12-discriminant-and-nature-of-roots",
+  "generatedBy": "gemini"
+ }
+]

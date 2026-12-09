@@ -1,0 +1,358 @@
+{
+ "title": "Relationships Between Roots and Coefficients",
+ "topics": [
+  "sum and product of roots",
+  "roots–coefficients"
+ ],
+ "prerequisites": [
+  "Introduction to Quadratic Equations and Factorisation"
+ ],
+ "minutes": 40,
+ "sections": {
+  "intro": "When working with quadratic equations, finding the roots directly using factorisation or the quadratic formula can sometimes be lengthy. Fortunately, there is a deep and simple relationship between the coefficients of a quadratic equation $ax^2 + bx + c = 0$ ($a \\neq 0$) and its roots $\\alpha$ and $\\beta$. Without solving the equation, we can determine the sum of the roots $\\alpha + \\beta = -\\frac{b}{a}$ and the product of the roots $\\alpha\\beta = \\frac{c}{a}$. These relations, known as Vieta's formulas, allow us to analyze symmetrical expressions of roots, reconstruct equations, and solve optimization problems efficiently.",
+  "definitions": [
+   {
+    "term": "Roots of a Quadratic Equation",
+    "meaning": "The values of $x$ (conventionally denoted as $\\alpha$ and $\\beta$) that satisfy the equation $ax^2 + bx + c = 0$."
+   },
+   {
+    "term": "Coefficients",
+    "meaning": "The real constants $a$, $b$, and $c$ in the quadratic equation $ax^2 + bx + c = 0$, where $a \\neq 0$ is the quadratic coefficient, $b$ is the linear coefficient, and $c$ is the constant term."
+   },
+   {
+    "term": "Vieta's Formulas for Quadratics",
+    "meaning": "The algebraic relations stating that for any quadratic equation $ax^2 + bx + c = 0$ with roots $\\alpha$ and $\\beta$, the sum of roots is $\\alpha + \\beta = -\\frac{b}{a}$ and the product of roots is $\\alpha\\beta = \\frac{c}{a}$."
+   },
+   {
+    "term": "Symmetric Functions of Roots",
+    "meaning": "Algebraic expressions in $\\alpha$ and $\\beta$ whose values remain unchanged when $\\alpha$ and $\\beta$ are swapped, such as $\\alpha^2 + \\beta^2$ or $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$."
+   }
+  ],
+  "properties": [
+   "Sum of roots: $\\alpha + \\beta = -\\frac{b}{a}$",
+   "Product of roots: $\\alpha\\beta = \\frac{c}{a}$",
+   "Difference of roots: $|\\alpha - \\beta| = \\frac{\\sqrt{b^2 - 4ac}}{|a|} = \\frac{\\sqrt{D}}{|a|}$",
+   "Sum of squares of roots: $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = \\frac{b^2 - 2ac}{a^2}$",
+   "Forming a quadratic equation from sum $S$ and product $P$ of roots: $x^2 - Sx + P = 0$"
+  ],
+  "formulaIds": [
+   "ch12-sum-of-roots",
+   "ch12-product-of-roots",
+   "ch12-sum-of-squares-roots",
+   "ch12-form-quadratic-equation",
+   "ch12-difference-of-roots"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the sum and product of the roots of the quadratic equation $9z^2 - 3z - 2 = 0$.",
+    "steps": [
+     {
+      "math": "a = 9, \\quad b = -3, \\quad c = -2",
+      "why": "Identify coefficients by comparing $9z^2 - 3z - 2 = 0$ with standard form $az^2 + bz + c = 0$."
+     },
+     {
+      "math": "\\text{Sum of roots } \\alpha + \\beta = -\\frac{b}{a} = -\\frac{-3}{9} = \\frac{1}{3}",
+      "why": "Apply the sum of roots formula $\\alpha + \\beta = -b/a$."
+     },
+     {
+      "math": "\\text{Product of roots } \\alpha\\beta = \\frac{c}{a} = \\frac{-2}{9} = -\\frac{2}{9}",
+      "why": "Apply the product of roots formula $\\alpha\\beta = c/a$."
+     }
+    ],
+    "answer": "sum = 1/3, product = -2/9",
+    "verify": "Rational(-(-3), 9) - Rational(1, 3) + Rational(-2, 9) - Rational(-2, 9) + 0",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Find the sum and product of the roots of the quadratic equation $x^2 - 7x - 9 = 0$.",
+    "steps": [
+     {
+      "math": "a = 1, \\quad b = -7, \\quad c = -9",
+      "why": "Identify the coefficients $a, b, c$ from $x^2 - 7x - 9 = 0$."
+     },
+     {
+      "math": "\\text{Sum of roots } \\alpha + \\beta = -\\frac{-7}{1} = 7",
+      "why": "Use the relation $\\alpha + \\beta = -b/a$."
+     },
+     {
+      "math": "\\text{Product of roots } \\alpha\\beta = \\frac{-9}{1} = -9",
+      "why": "Use the relation $\\alpha\\beta = c/a$."
+     }
+    ],
+    "answer": "sum = 7, product = -9",
+    "verify": "(-(-7)/1 - 7) + (-9/1 - (-9))",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "The roots of $x^2 - 6x + 4 = 0$ are $\\alpha$ and $\\beta$. Without finding individual values of $\\alpha$ and $\\beta$, form the quadratic equation whose roots are $\\alpha + 2$ and $\\beta + 2$.",
+    "steps": [
+     {
+      "math": "\\alpha + \\beta = 6, \\quad \\alpha\\beta = 4",
+      "why": "From the given equation $x^2 - 6x + 4 = 0$, $a=1, b=-6, c=4$."
+     },
+     {
+      "math": "S_{new} = (\\alpha + 2) + (\\beta + 2) = (\\alpha + \\beta) + 4 = 6 + 4 = 10",
+      "why": "Calculate the sum of the new roots."
+     },
+     {
+      "math": "P_{new} = (\\alpha + 2)(\\beta + 2) = \\alpha\\beta + 2(\\alpha + \\beta) + 4 = 4 + 2(6) + 4 = 20",
+      "why": "Expand and compute the product of the new roots in terms of $\\alpha+\\beta$ and $\\alpha\\beta$."
+     },
+     {
+      "math": "x^2 - S_{new}x + P_{new} = 0 \\implies x^2 - 10x + 20 = 0",
+      "why": "Construct the new quadratic equation using $x^2 - Sx + P = 0$."
+     }
+    ],
+    "answer": "x^2 - 10*x + 20 = 0",
+    "verify": "((6 + 4) - 10) + ((4 + 2*6 + 4) - 20)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Two students attempted to solve a quadratic equation $x^2 + bx + c = 0$. The first student miscopied the middle term $b$ and obtained roots $\\{-6, 1\\}$. The second student miscopied the constant term $c$ and obtained roots $\\{2, 3\\}$. Find the correct roots of the original equation.",
+    "steps": [
+     {
+      "math": "c = (-6) \\times 1 = -6",
+      "why": "The first student miscopied $b$ but got $c$ right, so the correct constant term equals the product of their roots."
+     },
+     {
+      "math": "-b = 2 + 3 = 5 \\implies b = -5",
+      "why": "The second student miscopied $c$ but got $b$ right, so the correct linear coefficient is derived from the sum of their roots."
+     },
+     {
+      "math": "x^2 - 5x - 6 = 0",
+      "why": "Write down the correct original quadratic equation using the verified values of $b$ and $c$."
+     },
+     {
+      "math": "(x - 6)(x + 1) = 0 \\implies x = 6 \\text{ or } x = -1",
+      "why": "Factorise the correct equation to solve for the true roots."
+     }
+    ],
+    "answer": "{-1, 6}",
+    "verify": "(solve(x**2 - 5*x - 6, x)[0] + 1) + (solve(x**2 - 5*x - 6, x)[1] - 6)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the value of $a$ for which the sum of the squares of the roots of $x^2 - (a-2)x - a - 1 = 0$ assumes the least value.",
+    "steps": [
+     {
+      "math": "\\alpha + \\beta = a - 2, \\quad \\alpha\\beta = -(a + 1)",
+      "why": "Identify sum and product of roots from coefficients $b = -(a-2)$ and $c = -(a+1)$ with coefficient of $x^2$ being $1$."
+     },
+     {
+      "math": "S(a) = \\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta",
+      "why": "Use the algebraic identity $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$."
+     },
+     {
+      "math": "S(a) = (a - 2)^2 - 2(-(a + 1)) = a^2 - 4a + 4 + 2a + 2 = a^2 - 2a + 6",
+      "why": "Substitute expressions for sum and product and simplify."
+     },
+     {
+      "math": "S(a) = (a - 1)^2 + 5",
+      "why": "Complete the square to find the minimum of the quadratic expression in $a$."
+     },
+     {
+      "math": "a = 1",
+      "why": "Since $(a-1)^2 \\ge 0$, the minimum value $S_{min} = 5$ occurs precisely when $a - 1 = 0$, giving $a = 1$."
+     }
+    ],
+    "answer": "1",
+    "verify": "solve(diff(a**2 - 2*a + 6, a), a)[0] - 1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Let $a$ and $b$ be constants. The two distinct quadratic equations $x^2 + ax + b = 0$ and $x^2 + bx + a = 0$ have at least one common root. Find the value of $a + b$.",
+    "steps": [
+     {
+      "math": "\\alpha^2 + a\\alpha + b = 0 \\quad \\text{and} \\quad \\alpha^2 + b\\alpha + a = 0",
+      "why": "Let $\\alpha$ be the shared common root; substitute $x = \\alpha$ into both equations."
+     },
+     {
+      "math": "(\\alpha^2 + a\\alpha + b) - (\\alpha^2 + b\\alpha + a) = 0 \\implies (a - b)\\alpha + (b - a) = 0",
+      "why": "Subtract the second equation from the first to eliminate $\\alpha^2$."
+     },
+     {
+      "math": "(a - b)(\\alpha - 1) = 0",
+      "why": "Factor out $(a - b)$ from the linear expression."
+     },
+     {
+      "math": "\\alpha = 1",
+      "why": "Since the two equations are distinct, $a \\neq b$, which forces $\\alpha - 1 = 0$, so $\\alpha = 1$."
+     },
+     {
+      "math": "1^2 + a(1) + b = 0 \\implies 1 + a + b = 0 \\implies a + b = -1",
+      "why": "Substitute $\\alpha = 1$ back into $x^2 + ax + b = 0$ to calculate $a + b$."
+     }
+    ],
+    "answer": "-1",
+    "verify": "(1 + a + b).subs(a, -b - 1)",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Roots and Coefficients of x^2 - 5x - 6 = 0",
+    "view": [
+     -3,
+     8,
+     -15,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "x^2 - 5*x - 6",
+      "label": "f(x) = x^2 - 5x - 6"
+     }
+    ],
+    "points": [
+     {
+      "x": -1,
+      "y": 0,
+      "label": "alpha = -1"
+     },
+     {
+      "x": 6,
+      "y": 0,
+      "label": "beta = 6"
+     }
+    ]
+   },
+   {
+    "title": "Minimum Value of S(a) = a^2 - 2a + 6",
+    "view": [
+     -2,
+     4,
+     0,
+     12
+    ],
+    "functions": [
+     {
+      "expr": "x^2 - 2*x + 6",
+      "label": "S(a) = a^2 - 2a + 6"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 5,
+      "label": "Minimum at a = 1"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Determining dynamic response and stability parameters (damping factor, natural frequency) in BTech engineering control systems from characteristic quadratic equations.",
+   "Designing analogue and digital signal processing filters where pole-zero positions depend directly on polynomial coefficient ratios.",
+   "Analyzing trajectory kinetics in mechanical engineering where total flight duration equals the sum of parabolic height equation roots."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Forgetting the negative sign in the sum of roots formula, writing $\\alpha + \\beta = b/a$ instead of $-b/a$.",
+    "fix": "Recall that expanding $(x - \\alpha)(x - \\beta) = x^2 - (\\alpha + \\beta)x + \\alpha\\beta = 0$ shows that the linear term coefficient is negative of the sum."
+   },
+   {
+    "mistake": "Incorrectly assuming $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2$.",
+    "fix": "Use the complete identity $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$ to account for cross-terms."
+   },
+   {
+    "mistake": "Extracting coefficients $a, b, c$ before bringing all terms of the quadratic equation to one side ($ax^2 + bx + c = 0$).",
+    "fix": "Always re-arrange the given equation into standard form $ax^2 + bx + c = 0$ before reading $a, b,$ and $c$."
+   }
+  ],
+  "examTips": [
+   "Always write down the values of $a, b, c$ explicitly on your answer sheet before applying Vieta's formulas.",
+   "For problems involving symmetric functions like $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ or $\\alpha^3 + \\beta^3$, express them in terms of $(\\alpha + \\beta)$ and $\\alpha\\beta$ first.",
+   "In miscopied equation problems: miscopied middle term implies correct product ($c/a$); miscopied constant term implies correct sum ($-b/a$)."
+  ],
+  "summary": [
+   "For any quadratic equation $ax^2 + bx + c = 0$ ($a \\neq 0$), sum of roots is $\\alpha + \\beta = -b/a$ and product of roots is $\\alpha\\beta = c/a$.",
+   "Symmetric expressions in roots can be calculated without explicitly solving the equation by using $S = \\alpha + \\beta$ and $P = \\alpha\\beta$.",
+   "A quadratic equation with given sum of roots $S$ and product of roots $P$ is given by $x^2 - Sx + P = 0$."
+  ]
+ },
+ "official": [
+  {
+   "field": "definitions.2",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "properties.0",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.2",
+   "resourceId": "R38",
+   "page": 3
+  },
+  {
+   "field": "examples.3",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.4",
+   "resourceId": "R22",
+   "page": 2
+  },
+  {
+   "field": "examples.5",
+   "resourceId": "R22",
+   "page": 2
+  }
+ ],
+ "id": "ch12-relationships-between-roots-and-coefficients",
+ "chapter": 12,
+ "sources": [
+  {
+   "resourceId": "R04",
+   "pages": [
+    8,
+    9,
+    11,
+    5,
+    6,
+    7,
+    12,
+    13
+   ]
+  },
+  {
+   "resourceId": "R22",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.6-flash"
+}

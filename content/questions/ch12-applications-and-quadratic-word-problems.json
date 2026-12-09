@@ -1,0 +1,541 @@
+[
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q01",
+  "topics": [
+   "word problems"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 9,
+   "label": "Garden problem: Width = x, Length = x + 6, Area = 40m^2"
+  },
+  "prompt": "A rectangular garden has width $x$ meters and length $(x + 6)$ meters. If the total area of the garden is $40\\text{ m}^2$, form a quadratic equation and solve for the width $x$ of the garden.",
+  "answer": {
+   "display": "4 m",
+   "canonical": "4"
+  },
+  "hints": [
+   "Recall that the area of a rectangle is width multiplied by length.",
+   "Set up the equation $x(x + 6) = 40$ and rearrange it into the form $ax^2 + bx + c = 0$ by subtracting 40 from both sides.",
+   "Factor the quadratic expression to find the possible values for $x$ and choose the one that makes sense for a physical width."
+  ],
+  "formulaIds": [
+   "area_rectangle_formula",
+   "quadratic_factorization"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x(x + 6) = 40",
+     "why": "In geometry, the area of a rectangle is found by multiplying the width ($x$) and the length ($x + 6$)."
+    },
+    {
+     "math": "x^2 + 6x = 40",
+     "why": "We distribute $x$ into the parentheses by calculating $x \\cdot x$ and $x \\cdot 6$."
+    },
+    {
+     "math": "x^2 + 6x - 40 = 0",
+     "why": "To solve a quadratic equation, we move all terms to one side by subtracting $40$ from both sides so that the equation equals zero."
+    },
+    {
+     "math": "(x + 10)(x - 4) = 0",
+     "why": "We factor the quadratic by finding two numbers that multiply to $-40$ and add up to $6$. These numbers are $10$ and $-4$."
+    },
+    {
+     "math": "x = -10 \\text{ or } x = 4",
+     "why": "Setting each factor to zero ($x + 10 = 0$ and $x - 4 = 0$) gives us the potential values for $x$."
+    },
+    {
+     "math": "x = 4",
+     "why": "A physical measurement like width cannot be negative, so we discard $-10$ and keep $4$."
+    }
+   ],
+   "concept": "Translate rectangular area geometry into a quadratic equation and solve by factoring."
+  },
+  "similarId": "ch12-applications-and-quadratic-word-problems-q04",
+  "verify": "solve(x*(x + 6) - 40, x)[1]",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q02",
+  "topics": [
+   "word problems"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 13,
+   "label": "Phone battery usage problem: B(x)=x^2+4x, find brightness level when usage = 45"
+  },
+  "prompt": "A phone's battery usage per hour is modelled by $B(x) = x^2 + 4x$, where $x$ is the brightness level ($0 \\le x \\le 10$). If the phone uses exactly $45$ units of battery per hour, find the brightness level $x$ by forming and solving a quadratic equation.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Set the battery usage function $B(x) = x^2 + 4x$ equal to $45$.",
+   "Rearrange the equation to $x^2 + 4x - 45 = 0$.",
+   "Factor the quadratic expression into $(x + 9)(x - 5) = 0$."
+  ],
+  "formulaIds": [
+   "quadratic_standard_form",
+   "zero_product_property"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2 + 4x = 45",
+     "why": "Equate the battery usage function $B(x)$ to the given usage of 45 units."
+    },
+    {
+     "math": "x^2 + 4x - 45 = 0",
+     "why": "Subtract 45 from both sides to set the equation to zero."
+    },
+    {
+     "math": "(x + 9)(x - 5) = 0",
+     "why": "Find two numbers multiplying to $-45$ and adding to $4$, which are $9$ and $-5$."
+    },
+    {
+     "math": "x = -9 \\text{ or } x = 5",
+     "why": "Set each linear factor equal to zero using the zero product property."
+    },
+    {
+     "math": "x = 5",
+     "why": "The brightness level must satisfy $0 \\le x \\le 10$ as per the problem constraints, so $x = 5$ is the only valid solution."
+    }
+   ],
+   "concept": "Solve a real-world quadratic model by equating the given usage to the function."
+  },
+  "similarId": "ch12-applications-and-quadratic-word-problems-q01",
+  "verify": "solve(x**2 + 4*x - 45, x)[1]",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q03",
+  "topics": [
+   "word problems"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The product of two consecutive positive integers is $156$. If $x$ represents the smaller integer, which quadratic equation models this problem?",
+  "options": [
+   {
+    "id": "opt_a",
+    "text": "$x^2 + x - 156 = 0$",
+    "correct": true,
+    "explanation": "Correct. The consecutive integer is $(x + 1)$, so $x(x + 1) = 156 \\implies x^2 + x - 156 = 0$."
+   },
+   {
+    "id": "opt_b",
+    "text": "$x^2 + 2x - 156 = 0$",
+    "correct": false,
+    "explanation": "Incorrect. Consecutive integers differ by $1$, not $2$."
+   },
+   {
+    "id": "opt_c",
+    "text": "$x^2 - x - 156 = 0$",
+    "correct": false,
+    "explanation": "Incorrect. If $x$ is the smaller integer, the next is $x+1$, not $x-1$."
+   },
+   {
+    "id": "opt_d",
+    "text": "$x^2 + x + 156 = 0$",
+    "correct": false,
+    "explanation": "Incorrect. Moving $156$ to the left side changes its sign to negative."
+   }
+  ],
+  "answer": {
+   "display": "x^2 + x - 156 = 0",
+   "canonical": "x**2 + x - 156"
+  },
+  "hints": [
+   "Let the smaller integer be $x$. The next consecutive integer is $(x + 1)$.",
+   "Write the product of $x$ and $(x + 1)$ and set it equal to $156$.",
+   "Expand and move $156$ to the left-hand side."
+  ],
+  "formulaIds": [
+   "consecutive_integers_representation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{First integer} = x, \\quad \\text{Second integer} = x + 1",
+     "why": "Consecutive integers differ by $1$."
+    },
+    {
+     "math": "x(x + 1) = 156",
+     "why": "The product of the two consecutive integers is given as $156$."
+    },
+    {
+     "math": "x^2 + x = 156",
+     "why": "Distribute $x$ across $(x + 1)$."
+    },
+    {
+     "math": "x^2 + x - 156 = 0",
+     "why": "Subtract $156$ from both sides to form a standard quadratic equation."
+    }
+   ],
+   "concept": "Formulating quadratic equations from verbal descriptions of consecutive numbers."
+  },
+  "verify": "x**2 + x - 156",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q04",
+  "topics": [
+   "word problems"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 14,
+   "label": "Drone Landing Pad Challenge – write quadratic equation for expanded area 20 m^2"
+  },
+  "prompt": "The Drone Landing Pad Challenge: An engineering team is designing a square landing pad for an automated delivery drone. To ensure safe clearance, they expand the pad by adding a 4-meter wide extension strip along one side, turning the square pad into a rectangle. If the total area of the new expanded landing pad must be exactly $20\\text{ m}^2$, let the original side of the square be $x$. Use completing the square to solve for $x$ in exact radical form.",
+  "answer": {
+   "display": "-2 + 2\\sqrt{6}",
+   "canonical": "-2 + 2*sqrt(6)"
+  },
+  "hints": [
+   "Write the rectangle's dimensions as $x$ and $(x + 4)$, so the area equation is $x(x + 4) = 20$.",
+   "Rewrite as $x^2 + 4x = 20$ and add $(4/2)^2 = 4$ to both sides.",
+   "Write as $(x + 2)^2 = 24$, take square roots, and discard the negative root."
+  ],
+  "formulaIds": [
+   "completing_the_square"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x(x + 4) = 20 \\implies x^2 + 4x = 20",
+     "why": "Area of the expanded rectangle is width $x$ times length $(x + 4)$."
+    },
+    {
+     "math": "x^2 + 4x + 4 = 20 + 4",
+     "why": "Add $(b/2)^2 = (4/2)^2 = 4$ to both sides to complete the square."
+    },
+    {
+     "math": "(x + 2)^2 = 24",
+     "why": "Factor the left side as a perfect square trinomial."
+    },
+    {
+     "math": "x + 2 = \\pm \\sqrt{24} = \\pm 2\\sqrt{6}",
+     "why": "Take the square root of both sides."
+    },
+    {
+     "math": "x = -2 + 2\\sqrt{6}",
+     "why": "Subtract $2$ from both sides and choose the positive root since side length $x > 0$."
+    }
+   ],
+   "concept": "Solve non-factorable quadratic word problems using the completing the square method."
+  },
+  "similarId": "ch12-applications-and-quadratic-word-problems-q01",
+  "verify": "-2 + 2*sqrt(6)",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q05",
+  "topics": [
+   "word problems"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 14,
+   "label": "Square image with border problem"
+  },
+  "prompt": "A square image has side length $x$ pixels. A uniform border $100$ pixels wide is added around the image, increasing both its length and width. If the total area of the bordered image is $1{,}440{,}000$ square pixels, find the side length $x$ of the original image.",
+  "answer": {
+   "display": "1000",
+   "canonical": "1000",
+   "tolerance": 0
+  },
+  "hints": [
+   "Adding a uniform border of $100$ pixels on all sides adds $100 + 100 = 200$ pixels to both length and width.",
+   "The new side length is $(x + 200)$, so the total area is $(x + 200)^2 = 1{,}440{,}000$.",
+   "Take the square root of both sides: $x + 200 = \\sqrt{1{,}440{,}000} = 1200$."
+  ],
+  "formulaIds": [
+   "area_square_formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{New side length} = x + 100 + 100 = x + 200",
+     "why": "A uniform border adds $100$ pixels to each of the two opposite sides."
+    },
+    {
+     "math": "(x + 200)^2 = 1440000",
+     "why": "The area of a square is side squared, which is given as $1{,}440{,}000$."
+    },
+    {
+     "math": "x + 200 = \\sqrt{1440000} = 1200",
+     "why": "Take the positive square root of both sides (since length must be positive)."
+    },
+    {
+     "math": "x = 1200 - 200 = 1000",
+     "why": "Subtract $200$ from both sides to solve for $x$."
+    }
+   ],
+   "concept": "Solve area extension problems by setting up perfect square equations."
+  },
+  "similarId": "ch12-applications-and-quadratic-word-problems-q04",
+  "verify": "solve((x + 200)**2 - 1440000, x)[1]",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q06",
+  "topics": [
+   "word problems"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R04",
+   "page": 15,
+   "label": "Find when the ball hits the ground for h = 2 + 20t − 5t^2"
+  },
+  "prompt": "A ball is thrown upward from a height of $2\\text{ m}$ with an initial velocity of $20\\text{ m/s}$. Its height in meters after $t$ seconds is modelled by $h(t) = 2 + 20t - 5t^2$. Find the exact time $t$ (in seconds) when the ball hits the ground, expressed in simplified radical form.",
+  "answer": {
+   "display": "2 + \\frac{\\sqrt{110}}{5}",
+   "canonical": "2 + sqrt(110)/5"
+  },
+  "hints": [
+   "The ball hits the ground when height $h(t) = 0$, giving $2 + 20t - 5t^2 = 0$.",
+   "Multiply by $-1$ to rearrange: $5t^2 - 20t - 2 = 0$.",
+   "Use the quadratic formula $t = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ and select the positive time value."
+  ],
+  "formulaIds": [
+   "quadratic_formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2 + 20t - 5t^2 = 0 \\implies 5t^2 - 20t - 2 = 0",
+     "why": "Set height $h(t) = 0$ and multiply by $-1$ to put in standard form $at^2+bt+c=0$."
+    },
+    {
+     "math": "a = 5, \\quad b = -20, \\quad c = -2",
+     "why": "Identify the quadratic coefficients to apply the quadratic formula."
+    },
+    {
+     "math": "t = \\frac{-(-20) \\pm \\sqrt{(-20)^2 - 4(5)(-2)}}{2(5)}",
+     "why": "Substitute coefficients $a, b, c$ into the quadratic formula $t = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$."
+    },
+    {
+     "math": "t = \\frac{20 \\pm \\sqrt{400 + 40}}{10} = \\frac{20 \\pm \\sqrt{440}}{10}",
+     "why": "Simplify the values inside the square root."
+    },
+    {
+     "math": "t = \\frac{20 \\pm \\sqrt{4 \\times 110}}{10} = \\frac{20 \\pm 2\\sqrt{110}}{10}",
+     "why": "Extract the perfect square $4$ from $440$."
+    },
+    {
+     "math": "t = \\frac{20}{10} \\pm \\frac{2\\sqrt{110}}{10} = 2 \\pm \\frac{\\sqrt{110}}{5}",
+     "why": "Divide both terms in the numerator by $10$."
+    },
+    {
+     "math": "t = 2 + \\frac{\\sqrt{110}}{5}",
+     "why": "Since time $t$ must be positive, and $2 - \\frac{\\sqrt{110}}{5}$ is negative because $\\sqrt{110} > \\sqrt{100}=10$, we take the positive root."
+    }
+   ],
+   "concept": "Apply the quadratic formula to solve projectile motion equations for time."
+  },
+  "verify": "2 + sqrt(110)/5",
+  "status": "official_key",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q07",
+  "topics": [
+   "word problems"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "When solving quadratic word problems representing real-world quantities (such as lengths, width, time, or speed), we frequently obtain two mathematical roots. Explain why one of the roots is often rejected, and give a specific geometric or physical example.",
+  "answer": {
+   "display": "In physical and geometric contexts, quantities like distance, side length, time, or speed are restricted to non-negative real numbers. Although the quadratic equation yields two mathematical solutions, any negative solution is extraneous to the physical context and must be discarded. For example, if a garden's width is x and solving x^2 + 6x - 40 = 0 gives x = 4 or x = -10, we discard x = -10 because a length cannot be negative.",
+   "canonical": "In physical and geometric contexts, quantities like distance, side length, time, or speed are restricted to non-negative real numbers. Although the quadratic equation yields two mathematical solutions, any negative solution is extraneous to the physical context and must be discarded. For example, if a garden's width is x and solving x^2 + 6x - 40 = 0 gives x = 4 or x = -10, we discard x = -10 because a length cannot be negative."
+  },
+  "hints": [
+   "Consider physical constraints on variables like distance, speed, and time.",
+   "Differentiate between mathematical domain (all real numbers) and contextual domain ($x > 0$)."
+  ],
+  "formulaIds": [
+   "quadratic_domain_restrictions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "ax^2 + bx + c = 0 \\implies x_1, x_2 \\in \\mathbb{R}",
+     "why": "Mathematically, a quadratic equation can produce two distinct real roots."
+    },
+    {
+     "math": "\\text{Physical Domain: } x > 0",
+     "why": "Real-world quantities such as distance, height, duration, or speed cannot take negative values."
+    },
+    {
+     "math": "\\text{If } x_1 > 0 \\text{ and } x_2 < 0, \\text{ choose } x = x_1",
+     "why": "The negative solution $x_2$ is discarded as an extraneous solution in the context of the word problem."
+    }
+   ],
+   "concept": "Understanding contextual restrictions and extraneous roots in physical word problems."
+  },
+  "similarId": "ch12-applications-and-quadratic-word-problems-q01",
+  "status": "unverified",
+  "verify": null,
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q08",
+  "topics": [
+   "word problems"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or False: If the height of a drone above ground in meters is given by $h(t) = -5t^2 + 10t + 15$ for $t \\ge 0$, the maximum height reached by the drone is $20\\text{ meters}$, occurring at $t = 1\\text{ second}$.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Write the quadratic function in vertex form by completing the square or using $t = -b/(2a)$.",
+   "Calculate the vertex time $t = -10 / (2 \\cdot (-5)) = 1$.",
+   "Evaluate $h(1) = -5(1)^2 + 10(1) + 15$."
+  ],
+  "formulaIds": [
+   "vertex_form_quadratic"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "t_{\\text{vertex}} = -\\frac{b}{2a} = -\\frac{10}{2(-5)} = 1",
+     "why": "The maximum of a downward-opening parabola $a < 0$ occurs at time $t = -b/(2a)$."
+    },
+    {
+     "math": "h(1) = -5(1)^2 + 10(1) + 15 = 20",
+     "why": "Substitute the vertex time $t = 1$ into the height function to find the height at that peak moment."
+    },
+    {
+     "math": "\\text{Maximum height is } 20\\text{ m at } t = 1\\text{ s}",
+     "why": "The calculated maximum height and time values match the statement exactly, confirming it is true."
+    }
+   ],
+   "concept": "Finding maximum/minimum values of a quadratic application by vertex evaluation."
+  },
+  "verify": "(-5*(1)**2 + 10*(1) + 15 == 20)",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-applications-and-quadratic-word-problems-q09",
+  "topics": [
+   "word problems"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A delivery drone flies a distance of $60\\text{ km}$ at a constant speed of $v\\text{ km/h}$. If its speed is increased by $10\\text{ km/h}$, the flight time is reduced by $1\\text{ hour}$. Form a quadratic equation to find the ordered pair $(v, t)$ representing the drone's original speed $v$ (in km/h) and original flight time $t$ (in hours).",
+  "answer": {
+   "display": "(20, 3)",
+   "canonical": "(20, 3)"
+  },
+  "hints": [
+   "Express initial time as $t = \\frac{60}{v}$ and new time as $t - 1 = \\frac{60}{v + 10}$.",
+   "Subtract the two equations to eliminate $t$: $\\frac{60}{v} - \\frac{60}{v + 10} = 1$.",
+   "Multiply by $v(v + 10)$ to obtain $600 = v^2 + 10v$, solve for $v$, then find $t = 60/v$."
+  ],
+  "formulaIds": [
+   "speed_distance_time_formula",
+   "quadratic_standard_form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "t = \\frac{60}{v} \\quad \\text{and} \\quad t - 1 = \\frac{60}{v + 10}",
+     "why": "Time equals distance divided by speed for both the original trip and the faster trip."
+    },
+    {
+     "math": "\\frac{60}{v} - \\frac{60}{v + 10} = 1",
+     "why": "The difference between the original flight time ($t$) and the faster flight time ($t-1$) is exactly $1$ hour."
+    },
+    {
+     "math": "60(v + 10) - 60v = 1 \\cdot v(v + 10)",
+     "why": "Clear the denominators by multiplying the entire equation by the common denominator $v(v + 10)$."
+    },
+    {
+     "math": "60v + 600 - 60v = v^2 + 10v \\implies v^2 + 10v - 600 = 0",
+     "why": "Simplify the left side and rearrange the equation into the standard quadratic form $ax^2 + bx + c = 0$."
+    },
+    {
+     "math": "(v + 30)(v - 20) = 0 \\implies v = 20, v = -30",
+     "why": "Factor the quadratic equation. Since speed cannot be negative, we choose $v = 20$."
+    },
+    {
+     "math": "t = \\frac{60}{20} = 3",
+     "why": "Substitute $v = 20$ back into the original time formula $t = 60/v$."
+    },
+    {
+     "math": "(v, t) = (20, 3)",
+     "why": "Combine the speed and time results into the required ordered pair."
+    }
+   ],
+   "concept": "Solve speed-distance-time problems by constructing and solving a quadratic equation."
+  },
+  "verify": "solve([60/v - t, 60/(v + 10) - (t - 1)], [v, t])[1]",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-applications-and-quadratic-word-problems",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ }
+]

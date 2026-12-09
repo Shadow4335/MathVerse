@@ -1,0 +1,352 @@
+{
+ "title": "Introduction to Quadratic Equations and Factorisation",
+ "topics": [
+  "standard form",
+  "roots",
+  "factorisation"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "In algebra, multiplying two changing quantities gives rise to a second-degree polynomial term, $x^2$. For example, if you have $24\\text{ m}$ of fencing to enclose a rectangular garden of length $x\\text{ m}$, the width becomes $(12 - x)\\text{ m}$, giving an area of $A = x(12 - x) = 12x - x^2$. Setting this area equal to a fixed value gives a quadratic equation. Standard form arranges every quadratic equation as $ax^2 + bx + c = 0$, where $a \\neq 0$. Solving a quadratic equation means finding values of $x$ (called roots or solutions) that satisfy the equation. Factorisation transforms a quadratic expression into a product of two linear factors $(px + q)(rx + s) = 0$, allowing us to use the Zero Product Property to solve for $x$ easily.",
+  "definitions": [
+   {
+    "term": "Quadratic Equation in Standard Form",
+    "meaning": "An equation of the form $ax^2 + bx + c = 0$, where $a, b, c$ are real constants and $a \\neq 0$."
+   },
+   {
+    "term": "Root (or Solution)",
+    "meaning": "A specific numerical value of $x$ that, when substituted into the quadratic equation, makes the left-hand side equal to zero."
+   },
+   {
+    "term": "Zero Product Property",
+    "meaning": "If the product of two numbers or algebraic expressions is zero ($ab = 0$), then at least one of the factors must be zero ($a = 0$ or $b = 0$)."
+   },
+   {
+    "term": "Factorisation",
+    "meaning": "The process of expressing a quadratic polynomial $ax^2 + bx + c$ as a product of two linear factors $(px + q)(rx + s)$."
+   }
+  ],
+  "properties": [
+   "A quadratic equation has at most two real roots.",
+   "If $a = 1$, the quadratic $x^2 + bx + c = 0$ can be factorised into $(x - \\alpha)(x - \\beta) = 0$, where $\\alpha + \\beta = -b$ and $\\alpha \\beta = c$.",
+   "If $a \\neq 1$, to factorise $ax^2 + bx + c$, find two numbers whose product is $ac$ and whose sum is $b$, then factor by grouping."
+  ],
+  "formulaIds": [
+   "ch12-standard-form",
+   "ch12-zero-product-property",
+   "ch12-factorisation-method"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Solve the quadratic equation $x^2 + 7x + 10 = 0$ by factorisation.",
+    "steps": [
+     {
+      "math": "x^2 + 7x + 10 = 0",
+      "why": "Identify coefficients: $a = 1, b = 7, c = 10$. We need two numbers with product $10$ and sum $7$."
+     },
+     {
+      "math": "7x = 2x + 5x",
+      "why": "The factors of $10$ that sum to $7$ are $2$ and $5$, so split the middle term $7x$ into $2x + 5x$."
+     },
+     {
+      "math": "x(x + 2) + 5(x + 2) = (x + 2)(x + 5) = 0",
+      "why": "Group terms to extract the common linear factor $(x + 2)$."
+     },
+     {
+      "math": "x + 2 = 0 \\implies x = -2 \\quad \\text{or} \\quad x + 5 = 0 \\implies x = -5",
+      "why": "Apply the Zero Product Property: if $(x + 2)(x + 5) = 0$, then either factor can equal zero."
+     }
+    ],
+    "answer": "{-5, -2}",
+    "verify": "solve(x**2 + 7*x + 10, x)",
+    "verified": false
+   },
+   {
+    "level": "beginner",
+    "problem": "Check by substitution whether $x = -2$ and $x = -3$ are roots of $x^2 + 5x + 6 = 0$.",
+    "steps": [
+     {
+      "math": "(-2)^2 + 5(-2) + 6 = 4 - 10 + 6 = 0",
+      "why": "Substitute $x = -2$ into the left-hand side. Since LHS equals 0, $x = -2$ is a root."
+     },
+     {
+      "math": "(-3)^2 + 5(-3) + 6 = 9 - 15 + 6 = 0",
+      "why": "Substitute $x = -3$ into the left-hand side. Since LHS equals 0, $x = -3$ is also a root."
+     }
+    ],
+    "answer": "true",
+    "verify": "solve(x**2 + 5*x + 6, x)",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find all real solutions of $9z^2 - 3z - 2 = 0$.",
+    "steps": [
+     {
+      "math": "ac = 9 \\times (-2) = -18, \\quad b = -3",
+      "why": "For $a \\neq 1$, find two integers whose product is $ac = -18$ and whose sum is $b = -3$."
+     },
+     {
+      "math": "-18 = (-6) \\times 3 \\quad \\text{and} \\quad -6 + 3 = -3",
+      "why": "The required numbers are $-6$ and $3$."
+     },
+     {
+      "math": "9z^2 - 6z + 3z - 2 = 3z(3z - 2) + 1(3z - 2) = (3z + 1)(3z - 2) = 0",
+      "why": "Split $-3z$ into $-6z + 3z$ and factor by grouping."
+     },
+     {
+      "math": "3z + 1 = 0 \\implies z = -1/3 \\quad \\text{or} \\quad 3z - 2 = 0 \\implies z = 2/3",
+      "why": "Set each linear factor to zero to solve for $z$."
+     }
+    ],
+    "answer": "{-1/3, 2/3}",
+    "verify": "solve(9*z**2 - 3*z - 2, z)",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "A rectangular garden has width $x$ meters and length $(x + 6)$ meters. If its area is $40\\text{ m}^2$, form the quadratic equation and find the width.",
+    "steps": [
+     {
+      "math": "A = x(x + 6) = 40",
+      "why": "The area of a rectangle is length multiplied by width."
+     },
+     {
+      "math": "x^2 + 6x - 40 = 0",
+      "why": "Expand the brackets and subtract $40$ to bring the equation into standard form."
+     },
+     {
+      "math": "(x + 10)(x - 4) = 0",
+      "why": "Find two numbers with product $-40$ and sum $6$. The numbers are $10$ and $-4$."
+     },
+     {
+      "math": "x = -10 \\quad \\text{or} \\quad x = 4",
+      "why": "Apply Zero Product Property to get solutions."
+     },
+     {
+      "math": "x = 4\\text{ m}",
+      "why": "Discard $x = -10$ because physical dimensions (width) must be positive."
+     }
+    ],
+    "answer": "4",
+    "verify": "solve(x*(x + 6) - 40, x)",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Two students attempted to solve $x^2 + bx + c = 0$. The first student miscopied the middle term and obtained the solution set $\\{-6, 1\\}$. The second student miscopied the constant term and obtained the solution set $\\{2, 3\\}$. Find the correct solution set.",
+    "steps": [
+     {
+      "math": "c = (-6) \\times 1 = -6",
+      "why": "The first student miscopied $b$, but got $c$ correct. Product of roots equals constant term $c$."
+     },
+     {
+      "math": "-b = 2 + 3 = 5 \\implies b = -5",
+      "why": "The second student miscopied $c$, but got $b$ correct. Sum of roots equals $-b$."
+     },
+     {
+      "math": "x^2 - 5x - 6 = 0",
+      "why": "Substitute the correct values $b = -5$ and $c = -6$ into standard form."
+     },
+     {
+      "math": "(x - 6)(x + 1) = 0 \\implies x = 6 \\quad \\text{or} \\quad x = -1",
+      "why": "Factorise the correct equation to find the true solutions."
+     }
+    ],
+    "answer": "{-1, 6}",
+    "verify": "solve(x**2 - 5*x - 6, x)",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Let $m, n$ be integers. Prove that if $t^2 - (2m + 1)t + 2n = 0$ has two integer roots $\\alpha$ and $\\beta$, then one root is even and the other is odd.",
+    "steps": [
+     {
+      "math": "\\alpha + \\beta = 2m + 1",
+      "why": "By Vieta's relations, the sum of roots equals the negative of the middle coefficient, which is an odd integer."
+     },
+     {
+      "math": "\\alpha \\cdot \\beta = 2n",
+      "why": "By Vieta's relations, the product of roots equals the constant term, which is an even integer."
+     },
+     {
+      "math": "\\text{At least one of } \\alpha, \\beta \\text{ is even}",
+      "why": "If both roots were odd, their product would be odd, contradicting $\\alpha \\beta = 2n$."
+     },
+     {
+      "math": "\\text{One root is even and the other is odd}",
+      "why": "Since their sum $\\alpha + \\beta = 2m + 1$ is odd, one root must be even and the other odd (even + odd = odd)."
+     }
+    ],
+    "answer": "explain",
+    "verify": "True",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Roots of y = x^2 + 5x + 6",
+    "view": [
+     -5,
+     1,
+     -2,
+     6
+    ],
+    "functions": [
+     {
+      "expr": "x^2 + 5*x + 6",
+      "label": "y = x^2 + 5x + 6"
+     }
+    ],
+    "points": [
+     {
+      "x": -2,
+      "y": 0,
+      "label": "Root (-2, 0)"
+     },
+     {
+      "x": -3,
+      "y": 0,
+      "label": "Root (-3, 0)"
+     }
+    ]
+   },
+   {
+    "title": "Garden Area vs Width",
+    "view": [
+     0,
+     12,
+     0,
+     40
+    ],
+    "functions": [
+     {
+      "expr": "12*x - x^2",
+      "label": "Area = 12x - x^2"
+     }
+    ],
+    "points": [
+     {
+      "x": 4,
+      "y": 32,
+      "label": "Width 4m, Area 32m^2"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Determining maximum area for rectangular enclosures given fixed boundary/fencing materials.",
+   "Modeling trajectory heights of thrown objects under constant gravitational acceleration.",
+   "Finding break-even points in business revenue functions where changing price affects quantity sold."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Forgetting to set the quadratic equation to 0 before factorising (e.g. factorising $x^2 + 6x = 40$ directly without subtracting 40).",
+    "fix": "Always rearrange the equation into standard form $ax^2 + bx + c = 0$ before finding factors."
+   },
+   {
+    "mistake": "Accepting negative root values as final answers in real-world word problems (like length or width).",
+    "fix": "Check physical constraints of the problem and reject non-sensical solutions (e.g., negative length)."
+   }
+  ],
+  "examTips": [
+   "Always write down the values of $a, b, c$ explicitly before attempting factorisation.",
+   "Verify your factored roots by plugging them back into the original quadratic equation to check if LHS = RHS."
+  ],
+  "summary": [
+   "A quadratic equation has the standard form $ax^2 + bx + c = 0$ with $a \\neq 0$.",
+   "Roots are values of $x$ that satisfy the equation.",
+   "Factorisation reduces one quadratic equation into two linear equations via the Zero Product Property."
+  ]
+ },
+ "official": [
+  {
+   "field": "intro",
+   "resourceId": "R04",
+   "page": 2
+  },
+  {
+   "field": "intro",
+   "resourceId": "R04",
+   "page": 5
+  },
+  {
+   "field": "examples.0",
+   "resourceId": "R04",
+   "page": 8
+  },
+  {
+   "field": "examples.1",
+   "resourceId": "R04",
+   "page": 5
+  },
+  {
+   "field": "examples.2",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.3",
+   "resourceId": "R04",
+   "page": 8
+  },
+  {
+   "field": "examples.4",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.5",
+   "resourceId": "R08",
+   "page": 6
+  }
+ ],
+ "id": "ch12-introduction-to-quadratic-equations-and-factoris",
+ "chapter": 12,
+ "sources": [
+  {
+   "resourceId": "R04",
+   "pages": [
+    8,
+    9,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    2,
+    3,
+    15
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "resourceId": "R22",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.6-flash"
+}

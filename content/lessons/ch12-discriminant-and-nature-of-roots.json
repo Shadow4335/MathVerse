@@ -1,0 +1,350 @@
+{
+ "title": "Discriminant and Nature of Roots",
+ "topics": [
+  "discriminant",
+  "nature of roots"
+ ],
+ "prerequisites": [
+  "Completing the Square and the Quadratic Formula"
+ ],
+ "minutes": 40,
+ "sections": {
+  "intro": "When solving a standard quadratic equation $ax^2 + bx + c = 0$ (where $a \\neq 0$), the quadratic formula gives the solutions as $$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$ The quantity under the square root sign, $b^2 - 4ac$, plays a crucial role in deciding what kind of numbers the solutions (roots) will be. We call this quantity the **discriminant**, denoted by $D = b^2 - 4ac$. Because we cannot take the real square root of a negative number, the sign of $D$ completely determines whether the equation has two distinct real roots, one repeated real root, or non-real complex roots, without needing to fully solve the equation.",
+  "definitions": [
+   {
+    "term": "Discriminant (D)",
+    "meaning": "The expression $D = b^2 - 4ac$ found under the radical sign in the quadratic formula."
+   },
+   {
+    "term": "Real and Distinct Roots",
+    "meaning": "Two different real number solutions, occurring when $D > 0$."
+   },
+   {
+    "term": "Real and Equal (Repeated) Roots",
+    "meaning": "Two identical real number solutions (a single repeated root $x = -b / (2a)$), occurring when $D = 0$."
+   },
+   {
+    "term": "Complex / Non-Real Roots",
+    "meaning": "Solutions that involve imaginary numbers, occurring when $D < 0$."
+   },
+   {
+    "term": "Rational Roots",
+    "meaning": "Roots that can be expressed as a ratio of integers, occurring when $a, b, c$ are rational numbers and $D \\ge 0$ is a perfect square."
+   }
+  ],
+  "properties": [
+   "If $D > 0$, the equation has two distinct real roots.",
+   "If $D = 0$, the equation has two real and equal (repeated) roots given by $x = -b / (2a)$.",
+   "If $D < 0$, the equation has no real roots (it has two complex conjugate roots).",
+   "If $a, b, c$ are rational numbers and $D > 0$ is a perfect square, the roots are rational and distinct.",
+   "If $a, b, c$ are rational numbers and $D > 0$ is NOT a perfect square, the roots are irrational and occur in conjugate pairs.",
+   "Graphically, $D > 0$ means the parabola crosses the x-axis twice; $D = 0$ means it touches the x-axis at one point (the vertex); $D < 0$ means it does not intersect the x-axis."
+  ],
+  "formulaIds": [
+   "ch12-discriminant-formula",
+   "ch12-quadratic-formula",
+   "ch12-equal-roots-condition"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Use the discriminant to determine how many real solutions the equation $x^2 + 4x - 1 = 0$ has.",
+    "steps": [
+     {
+      "math": "a = 1,\\ b = 4,\\ c = -1",
+      "why": "Identify the coefficients by comparing $x^2 + 4x - 1 = 0$ with standard form $ax^2 + bx + c = 0$."
+     },
+     {
+      "math": "D = b^2 - 4ac = 4^2 - 4(1)(-1)",
+      "why": "Substitute the values of $a$, $b$, and $c$ into the discriminant formula."
+     },
+     {
+      "math": "D = 16 + 4 = 20",
+      "why": "Simplify the numerical expression."
+     },
+     {
+      "math": "D = 20 > 0",
+      "why": "Compare the value of $D$ to zero. Since $20 > 0$, there are two distinct real solutions."
+     }
+    ],
+    "answer": "Discriminant D = 20; Two distinct real roots",
+    "verify": "4**2 - 4*1*(-1) - 20",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Determine the discriminant and the nature of roots for the equation $4x^2 - 12x + 9 = 0$.",
+    "steps": [
+     {
+      "math": "a = 4,\\ b = -12,\\ c = 9",
+      "why": "Identify the coefficients of the quadratic equation."
+     },
+     {
+      "math": "D = b^2 - 4ac = (-12)^2 - 4(4)(9)",
+      "why": "Plug $a=4$, $b=-12$, and $c=9$ into the discriminant formula $D = b^2 - 4ac$."
+     },
+     {
+      "math": "D = 144 - 144 = 0",
+      "why": "Evaluate $(-12)^2 = 144$ and $4 \\cdot 4 \\cdot 9 = 144$."
+     },
+     {
+      "math": "D = 0",
+      "why": "Since $D = 0$, the equation has exactly two real and equal roots (one repeated root)."
+     }
+    ],
+    "answer": "Discriminant D = 0; Two real and equal roots",
+    "verify": "(-12)**2 - 4*4*9",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Determine the nature of the roots of the equation $\\frac{1}{3}x^2 - 2x + 4 = 0$.",
+    "steps": [
+     {
+      "math": "a = \\frac{1}{3},\\ b = -2,\\ c = 4",
+      "why": "Extract coefficients from $\\frac{1}{3}x^2 - 2x + 4 = 0$."
+     },
+     {
+      "math": "D = (-2)^2 - 4\\left(\\frac{1}{3}\\right)(4)",
+      "why": "Substitute $a, b, c$ into $D = b^2 - 4ac$."
+     },
+     {
+      "math": "D = 4 - \\frac{16}{3} = \\frac{12 - 16}{3} = -\\frac{4}{3}",
+      "why": "Simplify the fraction subtraction."
+     },
+     {
+      "math": "D = -\\frac{4}{3} < 0",
+      "why": "Since $D < 0$, the equation has no real solutions (two complex conjugate roots)."
+     }
+    ],
+    "answer": "Discriminant D = -4/3; No real roots (complex conjugate roots)",
+    "verify": "(-2)**2 - 4*Rational(1,3)*4 - Rational(-4,3)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find all real values of $k$ for which the quadratic equation $x^2 + kx + 9 = 0$ has equal real roots.",
+    "steps": [
+     {
+      "math": "a = 1,\\ b = k,\\ c = 9",
+      "why": "Identify coefficients $a, b, c$ in terms of parameter $k$."
+     },
+     {
+      "math": "D = k^2 - 4(1)(9) = k^2 - 36",
+      "why": "Write down the expression for discriminant $D$."
+     },
+     {
+      "math": "k^2 - 36 = 0",
+      "why": "Set $D = 0$ because the equation must have equal real roots."
+     },
+     {
+      "math": "k^2 = 36 \\implies k = \\pm 6",
+      "why": "Take the square root on both sides to find $k$."
+     }
+    ],
+    "answer": "{-6, 6}",
+    "verify": "solve(Symbol('k')**2 - 4*1*9, Symbol('k'))",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Find all real values of $k$ for which the quadratic equation $x^2 - (k+2)x + (k+5) = 0$ has equal real roots.",
+    "steps": [
+     {
+      "math": "a = 1,\\ b = -(k+2),\\ c = k+5",
+      "why": "Identify coefficients $a, b, c$ from $x^2 - (k+2)x + (k+5) = 0$."
+     },
+     {
+      "math": "D = [-(k+2)]^2 - 4(1)(k+5)",
+      "why": "Substitute coefficients into $D = b^2 - 4ac$."
+     },
+     {
+      "math": "D = (k^2 + 4k + 4) - (4k + 20) = k^2 - 16",
+      "why": "Expand the square and distribute $-4$, then combine like terms."
+     },
+     {
+      "math": "k^2 - 16 = 0",
+      "why": "Set $D = 0$ for the condition of equal roots."
+     },
+     {
+      "math": "k = \\pm 4",
+      "why": "Solve $k^2 = 16$ for $k$."
+     }
+    ],
+    "answer": "{-4, 4}",
+    "verify": "solve(Symbol('k')**2 - 16, Symbol('k'))",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Consider the equation $x^2 - 2\\sqrt{2}x + 2 = 0$. Calculate its discriminant, determine the nature of its roots, and state whether the roots are rational or irrational.",
+    "steps": [
+     {
+      "math": "a = 1,\\ b = -2\\sqrt{2},\\ c = 2",
+      "why": "Identify coefficients from $x^2 - 2\\sqrt{2}x + 2 = 0$."
+     },
+     {
+      "math": "D = (-2\\sqrt{2})^2 - 4(1)(2) = 8 - 8 = 0",
+      "why": "Compute $(-2\\sqrt{2})^2 = 4 \\times 2 = 8$ and subtract $4ac = 8$."
+     },
+     {
+      "math": "x = \\frac{-(-2\\sqrt{2})}{2(1)} = \\frac{2\\sqrt{2}}{2} = \\sqrt{2}",
+      "why": "Since $D = 0$, compute the repeated root using $x = -b / (2a)$."
+     },
+     {
+      "math": "x = \\sqrt{2} \\notin \\mathbb{Q}",
+      "why": "Analyze the calculated root: $\\sqrt{2}$ cannot be written as a fraction of integers, so the root is irrational."
+     }
+    ],
+    "answer": "Irrational (real and equal roots equal to sqrt(2))",
+    "verify": "(-2*sqrt(2))**2 - 4*1*2",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Parabolas with Different Discriminants",
+    "view": [
+     -5,
+     5,
+     -4,
+     6
+    ],
+    "functions": [
+     {
+      "expr": "x^2 - 4",
+      "label": "D > 0: x^2 - 4 = 0 (2 distinct real roots)"
+     },
+     {
+      "expr": "x^2",
+      "label": "D = 0: x^2 = 0 (1 repeated root)"
+     },
+     {
+      "expr": "x^2 + 2",
+      "label": "D < 0: x^2 + 2 = 0 (No real roots)"
+     }
+    ],
+    "points": [
+     {
+      "x": -2,
+      "y": 0,
+      "label": "x = -2"
+     },
+     {
+      "x": 2,
+      "y": 0,
+      "label": "x = 2"
+     },
+     {
+      "x": 0,
+      "y": 0,
+      "label": "x = 0"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Engineering Optimization: Checking if physical boundary constraints (such as load capacities) yield feasible real solutions.",
+   "Control Theory: Determining system oscillation behavior based on whether the characteristic equation has real or complex roots.",
+   "Computer Graphics: Ray-tracing algorithms test whether a ray intersects a 3D sphere by checking if the intersection quadratic equation has $D \\ge 0$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Forgetting to put parentheses around a negative value of $b$ when squaring, writing $-3^2 = -9$ instead of $(-3)^2 = 9$.",
+    "fix": "Always write $(-b)^2$ with brackets so the negative sign is properly squared to give a positive value."
+   },
+   {
+    "mistake": "Assuming $D > 0$ guarantees rational roots.",
+    "fix": "$D > 0$ guarantees real roots. The roots are rational only if $D$ is a perfect square (given rational coefficients). If $D$ is not a perfect square, roots are irrational."
+   },
+   {
+    "mistake": "Extracting coefficients $a, b, c$ before bringing the equation into standard form $ax^2 + bx + c = 0$.",
+    "fix": "Move all terms to one side so the right side is zero before assigning values to $a$, $b$, and $c$."
+   }
+  ],
+  "examTips": [
+   "Always write down the standard form $ax^2 + bx + c = 0$ first to ensure correct signs for $a, b,$ and $c$.",
+   "If a problem specifies 'real roots' without stating distinct, use $D \\ge 0$ (combining $D > 0$ and $D = 0$).",
+   "If a problem asks for 'equal roots' or states that the graph 'touches the x-axis', set $D = 0$ and solve for the unknown parameter."
+  ],
+  "summary": [
+   "The discriminant of $ax^2 + bx + c = 0$ is $D = b^2 - 4ac$.",
+   "If $D > 0$, there are two distinct real roots (rational if $D$ is a perfect square, irrational otherwise).",
+   "If $D = 0$, there are two equal real roots given by $x = -b / (2a)$.",
+   "If $D < 0$, there are no real roots (two non-real complex conjugate roots)."
+  ]
+ },
+ "official": [
+  {
+   "field": "intro",
+   "resourceId": "R04",
+   "page": 11
+  },
+  {
+   "field": "definitions",
+   "resourceId": "R04",
+   "page": 11
+  },
+  {
+   "field": "examples.0",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.1",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.2",
+   "resourceId": "R22",
+   "page": 1
+  },
+  {
+   "field": "examples.5",
+   "resourceId": "R22",
+   "page": 1
+  }
+ ],
+ "id": "ch12-discriminant-and-nature-of-roots",
+ "chapter": 12,
+ "sources": [
+  {
+   "resourceId": "R04",
+   "pages": [
+    11,
+    12,
+    13,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "resourceId": "R22",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.6-flash"
+}

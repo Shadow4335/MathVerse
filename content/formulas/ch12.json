@@ -1,0 +1,983 @@
+[
+ {
+  "id": "ch12-quadratic-formula",
+  "name": "Quadratic Formula",
+  "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+  "explanation": "Gives the exact roots (solutions) of any quadratic equation in standard form $ax^2 + bx + c = 0$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2 (a != 0)"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Unknown variable / root"
+   }
+  ],
+  "conditions": [
+   "a != 0",
+   "b^2 - 4ac >= 0 for real roots"
+  ],
+  "whenToUse": "Use to find roots when a quadratic equation cannot be easily factorised.",
+  "example": {
+   "problem": "Solve $x^2 - 5x + 6 = 0$ using the quadratic formula.",
+   "steps": [
+    "Identify coefficients: $a=1$, $b=-5$, $c=6$. (Why: Matching with standard form $ax^2+bx+c=0$).",
+    "Substitute into formula: $x = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4(1)(6)}}{2(1)}$. (Why: Direct formula substitution).",
+    "Simplify discriminant: $\\sqrt{25 - 24} = \\sqrt{1} = 1$. (Why: Calculate value under square root).",
+    "Calculate roots: $x = \\frac{5 + 1}{2} = 3$ and $x = \\frac{5 - 1}{2} = 2$. (Why: Evaluate both plus and minus cases)."
+   ],
+   "answer": "{2, 3}",
+   "verify": "(5 + (25 - 24)**Rational(1,2))/2 - 3"
+  },
+  "mistakes": [
+   "Forgetting the negative sign in front of b",
+   "Dividing only the square root part by 2a instead of the whole numerator",
+   "Incorrectly evaluating (-b)^2 as a negative number"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-vertex-x",
+  "name": "Vertex X-Coordinate Formula",
+  "latex": "x_v = -\\frac{b}{2a}",
+  "explanation": "Finds the x-coordinate of the vertex (turning point) of a parabolic function $y = ax^2 + bx + c$.",
+  "variables": [
+   {
+    "symbol": "x_v",
+    "meaning": "x-coordinate of vertex"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use when you need to find the maximum or minimum point of a quadratic function.",
+  "example": {
+   "problem": "Find the x-coordinate of the vertex for $y = 2x^2 - 8x + 3$.",
+   "steps": [
+    "Identify $a = 2$ and $b = -8$. (Why: Compare equation with $y = ax^2 + bx + c$).",
+    "Apply the vertex formula: $x_v = -\\frac{-8}{2(2)}$. (Why: Use formula $x_v = -b / (2a)$).",
+    "Simplify: $x_v = \\frac{8}{4} = 2$. (Why: Division of integers)."
+   ],
+   "answer": "2",
+   "verify": "-(-8)/Rational(2*2, 1) - 2"
+  },
+  "mistakes": [
+   "Forgetting the minus sign in -b/(2a)",
+   "Confusing x-coordinate of vertex with y-coordinate"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-projectile-height",
+  "name": "Vertical Projectile Height Formula",
+  "latex": "h(t) = -\\frac{1}{2}gt^2 + v_0 t + h_0",
+  "explanation": "Models the vertical position $h(t)$ of an object launched upwards at time $t$ under acceleration due to gravity $g$.",
+  "variables": [
+   {
+    "symbol": "h(t)",
+    "meaning": "Height at time t"
+   },
+   {
+    "symbol": "g",
+    "meaning": "Acceleration due to gravity"
+   },
+   {
+    "symbol": "v_0",
+    "meaning": "Initial vertical velocity"
+   },
+   {
+    "symbol": "h_0",
+    "meaning": "Initial height"
+   },
+   {
+    "symbol": "t",
+    "meaning": "Time elapsed"
+   }
+  ],
+  "conditions": [
+   "Constant gravitational acceleration g",
+   "Neglecting air resistance"
+  ],
+  "whenToUse": "Use to solve word problems involving objects thrown vertically or projectiles under gravity.",
+  "example": {
+   "problem": "An object is launched from height $h_0 = 10$ m with initial velocity $v_0 = 20$ m/s under gravity $g = 10$ m/s$^2$. Find height at $t = 2$ s.",
+   "steps": [
+    "Identify parameters: $g=10$, $v_0=20$, $h_0=10$, $t=2$. (Why: Extract values from problem statement).",
+    "Substitute into height formula: $h(2) = -\\frac{1}{2}(10)(2)^2 + 20(2) + 10$. (Why: Apply formula $h(t) = -\\frac{1}{2}gt^2 + v_0 t + h_0$).",
+    "Calculate: $h(2) = -5(4) + 40 + 10 = -20 + 40 + 10 = 30$. (Why: Perform arithmetic operations)."
+   ],
+   "answer": "30",
+   "verify": "-Rational(1,2)*10*(2**2) + 20*2 + 10 - 30"
+  },
+  "mistakes": [
+   "Using wrong sign for gravity g when g is given as a positive magnitude",
+   "Forgetting to square the time t in the -1/2 g t^2 term"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-pythagorean-theorem",
+  "name": "Pythagorean Theorem",
+  "latex": "a^2 + b^2 = c^2",
+  "explanation": "States that in a right-angled triangle, the sum of squares of the two perpendicular legs equals the square of the hypotenuse.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Length of one leg"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Length of other leg"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Length of hypotenuse"
+   }
+  ],
+  "conditions": [
+   "Triangle must be a right-angled triangle (90 degree angle between legs a and b)"
+  ],
+  "whenToUse": "Use to construct quadratic equations in geometry word problems involving right-angled triangles.",
+  "example": {
+   "problem": "The legs of a right triangle are $x$ and $x+2$, and the hypotenuse is $x+4$. Find $x$.",
+   "steps": [
+    "Set up equation: $x^2 + (x+2)^2 = (x+4)^2$. (Why: Apply Pythagorean theorem $a^2 + b^2 = c^2$).",
+    "Expand: $x^2 + x^2 + 4x + 4 = x^2 + 8x + 16$. (Why: Expand binomial squares).",
+    "Rearrange to standard form: $x^2 - 4x - 12 = 0$. (Why: Subtract RHS from LHS).",
+    "Factorise: $(x-6)(x+2) = 0$, giving positive solution $x = 6$. (Why: Triangle leg lengths must be positive)."
+   ],
+   "answer": "6",
+   "verify": "6**2 + (6+2)**2 - (6+4)**2"
+  },
+  "mistakes": [
+   "Confusing hypotenuse with one of the legs",
+   "Expanding (x+a)^2 as x^2 + a^2 instead of x^2 + 2ax + a^2"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-completing-the-square",
+  "name": "Completing the Square",
+  "latex": "ax^2 + bx + c = a\\left(x + \\frac{b}{2a}\\right)^2 + \\left(c - \\frac{b^2}{4a}\\right)",
+  "explanation": "Rewrites a quadratic expression into a perfect square plus a constant term.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Variable"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use to convert standard quadratic form to vertex form, derive the quadratic formula, or solve quadratics.",
+  "example": {
+   "problem": "Complete the square for $x^2 + 6x + 5$.",
+   "steps": [
+    "Identify coefficients $a=1, b=6, c=5$. (Why: Standard quadratic form).",
+    "Find half of $b$ and square it: $(6/2)^2 = 9$. (Why: Needed to form perfect square $(x+3)^2$).",
+    "Add and subtract 9: $(x^2 + 6x + 9) - 9 + 5$. (Why: Maintain equality).",
+    "Write as perfect square: $(x + 3)^2 - 4$. (Why: Factor $x^2+6x+9 = (x+3)^2$ and simplify $-9+5=-4$)."
+   ],
+   "answer": "(x + 3)^2 - 4",
+   "verify": "((2 + 3)**2 - 4) - (2**2 + 6*2 + 5)"
+  },
+  "mistakes": [
+   "Forgetting to divide by coefficient 'a' first if a != 1",
+   "Adding (b/2)^2 inside the parentheses without subtracting it outside"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant",
+  "name": "Discriminant Definition",
+  "latex": "D = b^2 - 4ac",
+  "explanation": "The discriminant $D$ determines the nature of the roots of a quadratic equation $ax^2 + bx + c = 0$.",
+  "variables": [
+   {
+    "symbol": "D",
+    "meaning": "Discriminant"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0",
+   "Coefficients a, b, c are real numbers"
+  ],
+  "whenToUse": "Use to check whether roots are real and distinct ($D > 0$), real and equal ($D = 0$), or complex ($D < 0$).",
+  "example": {
+   "problem": "Find the discriminant of $2x^2 - 4x + 3 = 0$ and state the nature of roots.",
+   "steps": [
+    "Identify $a=2$, $b=-4$, $c=3$. (Why: Extract coefficients).",
+    "Calculate $D = b^2 - 4ac = (-4)^2 - 4(2)(3)$. (Why: Apply discriminant formula).",
+    "Simplify: $D = 16 - 24 = -8$. (Why: Evaluate arithmetic expression).",
+    "Conclude nature: Since $D < 0$, the roots are complex/imaginary. (Why: Negative discriminant means no real roots)."
+   ],
+   "answer": "-8",
+   "verify": "(-4)**2 - 4*2*3 - (-8)"
+  },
+  "mistakes": [
+   "Evaluating (-b)^2 as negative",
+   "Misinterpreting D = 0 as having no roots instead of two equal roots"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-sum-product-roots",
+  "name": "Sum and Product of Roots",
+  "latex": "\\alpha + \\beta = -\\frac{b}{a}, \\quad \\alpha \\beta = \\frac{c}{a}",
+  "explanation": "Relates the roots $\\alpha$ and $\\beta$ of $ax^2 + bx + c = 0$ directly to its coefficients.",
+  "variables": [
+   {
+    "symbol": "\\alpha",
+    "meaning": "First root"
+   },
+   {
+    "symbol": "\\beta",
+    "meaning": "Second root"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use to find algebraic expressions involving roots without explicitly solving for individual roots.",
+  "example": {
+   "problem": "For $3x^2 - 9x + 5 = 0$, find the sum and product of the roots.",
+   "steps": [
+    "Identify $a=3, b=-9, c=5$. (Why: Standard form coefficients).",
+    "Calculate sum: $\\alpha + \\beta = -\\frac{-9}{3} = 3$. (Why: Formula $\\alpha+\\beta = -b/a$).",
+    "Calculate product: $\\alpha \\beta = \\frac{5}{3}$. (Why: Formula $\\alpha\\beta = c/a$)."
+   ],
+   "answer": "sum = 3, product = 5/3",
+   "verify": "(-(-9)/Rational(3,1) - 3) == 0 and (Rational(5,3) - Rational(5,3) == 0)"
+  },
+  "mistakes": [
+   "Forgetting the minus sign in sum of roots (-b/a)",
+   "Swapping the formulas for sum and product"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-discriminant-formula",
+  "name": "Discriminant Formula",
+  "latex": "D = b^2 - 4ac",
+  "explanation": "Formula for calculating the value of the discriminant $D$ from quadratic coefficients.",
+  "variables": [
+   {
+    "symbol": "D",
+    "meaning": "Discriminant"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use specifically to compute $D$ to classify root types or determine parameters for specified root conditions.",
+  "example": {
+   "problem": "Compute the discriminant for $x^2 - 6x + 9 = 0$.",
+   "steps": [
+    "Identify $a=1, b=-6, c=9$. (Why: Extract coefficients).",
+    "Apply formula: $D = (-6)^2 - 4(1)(9)$. (Why: Formula $D = b^2 - 4ac$).",
+    "Calculate: $D = 36 - 36 = 0$. (Why: Simplified value is zero)."
+   ],
+   "answer": "0",
+   "verify": "(-6)**2 - 4*1*9"
+  },
+  "mistakes": [
+   "Sign errors when evaluating -4ac when c is negative",
+   "Forgetting to square negative b correctly"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-equal-roots-condition",
+  "name": "Condition for Equal Roots",
+  "latex": "b^2 - 4ac = 0",
+  "explanation": "Condition under which a quadratic equation $ax^2 + bx + c = 0$ has two equal real roots (a repeated root).",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use when given that a quadratic equation has real and equal roots to solve for unknown parameter(s).",
+  "example": {
+   "problem": "Find $k$ if $x^2 - kx + 9 = 0$ has equal roots.",
+   "steps": [
+    "Identify coefficients: $a=1, b=-k, c=9$. (Why: Standard form comparison).",
+    "Set $D = 0$: $(-k)^2 - 4(1)(9) = 0$. (Why: Equal roots condition $b^2 - 4ac = 0$).",
+    "Solve for $k$: $k^2 - 36 = 0 \\implies k^2 = 36 \\implies k = \\pm 6$. (Why: Take square root of both sides)."
+   ],
+   "answer": "k = 6 or k = -6",
+   "verify": "((-6)**2 - 4*1*9 == 0) and ((6)**2 - 4*1*9 == 0)"
+  },
+  "mistakes": [
+   "Setting D > 0 instead of D = 0 for equal roots",
+   "Missing the negative solution when taking square root"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-standard-form-parabola",
+  "name": "Standard Form of a Parabola",
+  "latex": "y = ax^2 + bx + c",
+  "explanation": "Standard algebraic form of a vertical parabola / quadratic function.",
+  "variables": [
+   {
+    "symbol": "y",
+    "meaning": "Dependent variable (output)"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Independent variable (input)"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Leading coefficient (determines direction of opening)"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Linear coefficient"
+   },
+   {
+    "symbol": "c",
+    "meaning": "y-intercept constant"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use when analyzing general quadratic functions, expanding quadratic expressions, or finding y-intercepts.",
+  "example": {
+   "problem": "Expand $y = 2(x - 3)^2 + 1$ into standard parabolic form.",
+   "steps": [
+    "Expand square: $(x - 3)^2 = x^2 - 6x + 9$. (Why: Binomial square expansion).",
+    "Multiply by 2: $2(x^2 - 6x + 9) = 2x^2 - 12x + 18$. (Why: Distributive property).",
+    "Add 1: $y = 2x^2 - 12x + 18 + 1 = 2x^2 - 12x + 19$. (Why: Combine constant terms)."
+   ],
+   "answer": "y = 2x^2 - 12x + 19",
+   "verify": "(2*(2 - 3)**2 + 1) - (2*(2)**2 - 12*(2) + 19)"
+  },
+  "mistakes": [
+   "Confusing standard form y = ax^2 + bx + c with vertex form y = a(x-h)^2 + k",
+   "Incorrect expansion of squared terms"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-vertex-form-parabola",
+  "name": "Vertex Form of a Parabola",
+  "latex": "y = a(x - h)^2 + k",
+  "explanation": "Vertex form of a parabola directly showing its vertex coordinates $(h, k)$.",
+  "variables": [
+   {
+    "symbol": "y",
+    "meaning": "Dependent variable"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Independent variable"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Vertical stretch factor / direction of opening"
+   },
+   {
+    "symbol": "h",
+    "meaning": "x-coordinate of the vertex"
+   },
+   {
+    "symbol": "k",
+    "meaning": "y-coordinate of the vertex"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use when vertex coordinates $(h, k)$ are known, or when graphing transformations of $y = x^2$.",
+  "example": {
+   "problem": "Convert $y = x^2 - 4x + 7$ into vertex form.",
+   "steps": [
+    "Group x terms: $y = (x^2 - 4x) + 7$. (Why: Isolate variable terms for square completion).",
+    "Complete the square inside: $(-4/2)^2 = 4$. (Why: Find constant needed for perfect square).",
+    "Add and subtract 4: $y = (x^2 - 4x + 4) - 4 + 7$. (Why: Maintain equality).",
+    "Simplify: $y = (x - 2)^2 + 3$. (Why: Factor perfect square and combine constants)."
+   ],
+   "answer": "y = (x - 2)^2 + 3",
+   "verify": "((3 - 2)**2 + 3) - (3**2 - 4*3 + 7)"
+  },
+  "mistakes": [
+   "Mixing up signs of h in (x - h)^2",
+   "Forgetting the vertical stretch factor 'a'"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-vertex-coordinates",
+  "name": "Vertex Coordinates Formula",
+  "latex": "(h, k) = \\left(-\\frac{b}{2a}, c - \\frac{b^2}{4a}\\right)",
+  "explanation": "Coordinates of the turning point (maximum or minimum) of the parabola $y = ax^2 + bx + c$.",
+  "variables": [
+   {
+    "symbol": "h",
+    "meaning": "x-coordinate of vertex"
+   },
+   {
+    "symbol": "k",
+    "meaning": "y-coordinate of vertex"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use to find the maximum/minimum value of a quadratic function and the point at which it occurs.",
+  "example": {
+   "problem": "Find the vertex coordinates of $y = x^2 - 6x + 11$.",
+   "steps": [
+    "Identify $a=1, b=-6, c=11$. (Why: Standard form coefficients).",
+    "Find $h = -b/(2a) = -(-6)/(2*1) = 3$. (Why: x-coordinate formula).",
+    "Find $k = c - b^2/(4a) = 11 - (-6)^2/(4*1) = 11 - 36/4 = 11 - 9 = 2$. (Why: y-coordinate formula).",
+    "Combine: Vertex is $(3, 2)$. (Why: Write as ordered pair $(h, k)$)."
+   ],
+   "answer": "(3, 2)",
+   "verify": "(-(-6)/Rational(2*1,1) - 3 == 0) and (11 - (-6)**2/Rational(4*1,1) - 2 == 0)"
+  },
+  "mistakes": [
+   "Mixing up x and y coordinates",
+   "Sign error in -b/(2a)"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-axis-of-symmetry",
+  "name": "Axis of Symmetry",
+  "latex": "x = -\\frac{b}{2a}",
+  "explanation": "Vertical line that divides the parabola into two symmetrical mirror halves.",
+  "variables": [
+   {
+    "symbol": "x",
+    "meaning": "Equation of axis of symmetry"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use to find the vertical mirror line of a parabola.",
+  "example": {
+   "problem": "Find the axis of symmetry for the parabola $y = 3x^2 + 12x - 5$.",
+   "steps": [
+    "Identify $a=3, b=12$. (Why: Extract coefficients).",
+    "Substitute into formula: $x = -\\frac{12}{2(3)}$. (Why: Axis formula $x = -b/(2a)$).",
+    "Simplify: $x = -\\frac{12}{6} = -2$. (Why: Perform division)."
+   ],
+   "answer": "x = -2",
+   "verify": "-12/Rational(2*3, 1) - (-2)"
+  },
+  "mistakes": [
+   "Writing answer as a number instead of line equation x = ...",
+   "Using +b/(2a) instead of -b/(2a)"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-y-intercept",
+  "name": "Y-Intercept of a Parabola",
+  "latex": "(0, c)",
+  "explanation": "Point where the parabola intersects the y-axis, obtained by evaluating $y$ at $x = 0$.",
+  "variables": [
+   {
+    "symbol": "c",
+    "meaning": "Constant term in y = ax^2 + bx + c"
+   }
+  ],
+  "conditions": [
+   "None"
+  ],
+  "whenToUse": "Use to find the point where a parabola crosses the y-axis.",
+  "example": {
+   "problem": "Find the y-intercept of $y = 4x^2 - 7x + 9$.",
+   "steps": [
+    "Set $x = 0$: $y = 4(0)^2 - 7(0) + 9$. (Why: y-intercept occurs where x is zero).",
+    "Simplify: $y = 9$. (Why: Terms with x evaluate to zero).",
+    "Write as coordinates: $(0, 9)$. (Why: Express as point on Cartesian plane)."
+   ],
+   "answer": "(0, 9)",
+   "verify": "4*(0)**2 - 7*(0) + 9 - 9"
+  },
+  "mistakes": [
+   "Writing y-intercept as x-intercept (setting y=0 instead of x=0)",
+   "Giving only y-value instead of ordered pair when point is requested"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-standard-form",
+  "name": "Standard Form of Quadratic Equation",
+  "latex": "ax^2 + bx + c = 0",
+  "explanation": "Standard algebraic form of a quadratic equation in one variable $x$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2 (a != 0)"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Unknown variable"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use as the starting point for solving quadratic equations via factoring, completing the square, or quadratic formula.",
+  "example": {
+   "problem": "Rewrite $3x + 5 = 2x^2$ in standard form.",
+   "steps": [
+    "Move all terms to one side: $0 = 2x^2 - 3x - 5$. (Why: Standard form requires RHS = 0).",
+    "Arrange terms by descending powers of x: $2x^2 - 3x - 5 = 0$. (Why: Match $ax^2 + bx + c = 0$ format)."
+   ],
+   "answer": "2x^2 - 3x - 5 = 0",
+   "verify": "(2*(2)**2 - 3*(2) - 5) - (2*(2)**2 - (3*(2) + 5))"
+  },
+  "mistakes": [
+   "Not placing terms on one side so RHS equals 0",
+   "Assuming 'a' can be equal to 0 in a quadratic equation"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-zero-product-property",
+  "name": "Zero Product Property",
+  "latex": "AB = 0 \\implies A = 0 \\text{ or } B = 0",
+  "explanation": "If the product of two algebraic expressions is zero, at least one of the expressions must equal zero.",
+  "variables": [
+   {
+    "symbol": "A",
+    "meaning": "First factor/expression"
+   },
+   {
+    "symbol": "B",
+    "meaning": "Second factor/expression"
+   }
+  ],
+  "conditions": [
+   "Expressions A and B are defined over real or complex numbers"
+  ],
+  "whenToUse": "Use to solve a quadratic equation after it has been fully factorised into linear factors.",
+  "example": {
+   "problem": "Solve $(x - 4)(x + 7) = 0$.",
+   "steps": [
+    "Set first factor to zero: $x - 4 = 0 \\implies x = 4$. (Why: Zero product property).",
+    "Set second factor to zero: $x + 7 = 0 \\implies x = -7$. (Why: Zero product property)."
+   ],
+   "answer": "{-7, 4}",
+   "verify": "((4 - 4)*(4 + 7) == 0) and ((-7 - 4)*(-7 + 7) == 0)"
+  },
+  "mistakes": [
+   "Applying property when RHS is not 0 (e.g. AB = 5)",
+   "Forgetting one of the factors/solutions"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-factorisation-method",
+  "name": "Factorisation Method (Splitting Middle Term)",
+  "latex": "ax^2 + bx + c = (px + q)(rx + s) = 0",
+  "explanation": "Solves a quadratic by splitting the middle term $b$ into two numbers whose product is $ac$ and sum is $b$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   },
+   {
+    "symbol": "p, q, r, s",
+    "meaning": "Integers such that pr = a, ps+qr = b, qs = c"
+   }
+  ],
+  "conditions": [
+   "Equation must be factorisable over rational numbers (discriminant is a perfect square)"
+  ],
+  "whenToUse": "Use when the quadratic expression can be factored easily into linear factors with integer/rational coefficients.",
+  "example": {
+   "problem": "Solve $x^2 + 7x + 12 = 0$ by factorisation.",
+   "steps": [
+    "Find two numbers with sum 7 and product 12: numbers are 3 and 4. (Why: Splitting middle term $7x = 3x + 4x$).",
+    "Rewrite expression: $x^2 + 3x + 4x + 12 = 0$. (Why: Group terms for factoring).",
+    "Factor by grouping: $x(x + 3) + 4(x + 3) = (x + 3)(x + 4) = 0$. (Why: Common factor $(x+3)$).",
+    "Apply zero product property: $x = -3$ or $x = -4$. (Why: Set each factor to zero)."
+   ],
+   "answer": "{-4, -3}",
+   "verify": "((-3)**2 + 7*(-3) + 12 == 0) and ((-4)**2 + 7*(-4) + 12 == 0)"
+  },
+  "mistakes": [
+   "Choosing factors of ac that do not sum to b",
+   "Incorrect sign handling while splitting middle term"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-sum-of-roots",
+  "name": "Sum of Roots",
+  "latex": "\\alpha + \\beta = -\\frac{b}{a}",
+  "explanation": "Formula for the sum of roots of $ax^2 + bx + c = 0$.",
+  "variables": [
+   {
+    "symbol": "\\alpha",
+    "meaning": "First root"
+   },
+   {
+    "symbol": "\\beta",
+    "meaning": "Second root"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use when you need the sum of roots directly from coefficients without solving for roots.",
+  "example": {
+   "problem": "Find the sum of roots for $4x^2 - 12x + 5 = 0$.",
+   "steps": [
+    "Identify $a=4, b=-12$. (Why: Standard form coefficients).",
+    "Substitute into formula: $\\alpha + \\beta = -\\frac{-12}{4}$. (Why: Formula $\\alpha+\\beta = -b/a$).",
+    "Simplify: $\\alpha + \\beta = 3$. (Why: $-(-12)/4 = 3$)."
+   ],
+   "answer": "3",
+   "verify": "-(-12)/Rational(4,1) - 3"
+  },
+  "mistakes": [
+   "Forgetting negative sign in -b/a",
+   "Using +b/a instead of -b/a"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-product-of-roots",
+  "name": "Product of Roots",
+  "latex": "\\alpha \\beta = \\frac{c}{a}",
+  "explanation": "Formula for the product of roots of $ax^2 + bx + c = 0$.",
+  "variables": [
+   {
+    "symbol": "\\alpha",
+    "meaning": "First root"
+   },
+   {
+    "symbol": "\\beta",
+    "meaning": "Second root"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use when you need the product of roots directly from coefficients without solving for roots.",
+  "example": {
+   "problem": "Find the product of roots for $5x^2 + 8x - 15 = 0$.",
+   "steps": [
+    "Identify $a=5, c=-15$. (Why: Standard form coefficients).",
+    "Substitute into formula: $\\alpha \\beta = \\frac{-15}{5}$. (Why: Formula $\\alpha\\beta = c/a$).",
+    "Simplify: $\\alpha \\beta = -3$. (Why: $-15/5 = -3$)."
+   ],
+   "answer": "-3",
+   "verify": "-15/Rational(5,1) - (-3)"
+  },
+  "mistakes": [
+   "Confusing product c/a with sum -b/a",
+   "Making sign mistakes when c or a is negative"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-sum-of-squares-roots",
+  "name": "Sum of Squares of Roots",
+  "latex": "\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = \\left(-\\frac{b}{a}\\right)^2 - 2\\left(\\frac{c}{a}\\right)",
+  "explanation": "Algebraic identity expressing the sum of squares of roots in terms of sum and product of roots.",
+  "variables": [
+   {
+    "symbol": "\\alpha",
+    "meaning": "First root"
+   },
+   {
+    "symbol": "\\beta",
+    "meaning": "Second root"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Coefficient of x"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Constant term"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Use to compute $\\alpha^2 + \\beta^2$ without finding individual roots $\\alpha$ and $\\beta$.",
+  "example": {
+   "problem": "For $x^2 - 5x + 6 = 0$, find $\\alpha^2 + \\beta^2$.",
+   "steps": [
+    "Identify $a=1, b=-5, c=6$. (Why: Standard form coefficients).",
+    "Find sum: $\\alpha + \\beta = -(-5)/1 = 5$. (Why: Sum formula $-b/a$).",
+    "Find product: $\\alpha \\beta = 6/1 = 6$. (Why: Product formula $c/a$).",
+    "Compute sum of squares: $\\alpha^2 + \\beta^2 = 5^2 - 2(6) = 25 - 12 = 13$. (Why: Identity $(\\alpha+\\beta)^2 - 2\\alpha\\beta$)."
+   ],
+   "answer": "13",
+   "verify": "5**2 - 2*6 - 13"
+  },
+  "mistakes": [
+   "Assuming alpha^2 + beta^2 = (alpha + beta)^2 without subtracting 2*alpha*beta",
+   "Sign errors when calculating sum of roots squared"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-form-quadratic-equation",
+  "name": "Forming a Quadratic Equation from Roots",
+  "latex": "x^2 - (\\text{Sum of roots})x + (\\text{Product of roots}) = 0",
+  "explanation": "Constructs a monic quadratic equation given its roots $\\alpha$ and $\\beta$ or their sum $S$ and product $P$.",
+  "variables": [
+   {
+    "symbol": "S",
+    "meaning": "Sum of roots (alpha + beta)"
+   },
+   {
+    "symbol": "P",
+    "meaning": "Product of roots (alpha * beta)"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Variable"
+   }
+  ],
+  "conditions": [
+   "None"
+  ],
+  "whenToUse": "Use to form a quadratic equation when its roots or sum and product of roots are given.",
+  "example": {
+   "problem": "Form a quadratic equation whose roots are 2 and 5.",
+   "steps": [
+    "Calculate sum of roots: $S = 2 + 5 = 7$. (Why: $S = \\alpha + \\beta$).",
+    "Calculate product of roots: $P = 2 \\times 5 = 10$. (Why: $P = \\alpha \\beta$).",
+    "Substitute into formula: $x^2 - 7x + 10 = 0$. (Why: Form is $x^2 - Sx + P = 0$)."
+   ],
+   "answer": "x^2 - 7x + 10 = 0",
+   "verify": "(2**2 - 7*2 + 10 == 0) and (5**2 - 7*5 + 10 == 0)"
+  },
+  "mistakes": [
+   "Using x^2 + Sx + P = 0 instead of x^2 - Sx + P = 0 (wrong sign for sum)",
+   "Swapping sum and product terms"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-difference-of-roots",
+  "name": "Difference of Roots",
+  "latex": "|\\alpha - \\beta| = \\frac{\\sqrt{b^2 - 4ac}}{|a|} = \\frac{\\sqrt{D}}{|a|}",
+  "explanation": "Formula for absolute difference between two roots of quadratic equation $ax^2 + bx + c = 0$.",
+  "variables": [
+   {
+    "symbol": "\\alpha, \\beta",
+    "meaning": "Roots of quadratic equation"
+   },
+   {
+    "symbol": "D",
+    "meaning": "Discriminant (b^2 - 4ac)"
+   },
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of x^2"
+   }
+  ],
+  "conditions": [
+   "a != 0",
+   "D >= 0 for real roots"
+  ],
+  "whenToUse": "Use to find distance between roots or difference of roots directly from coefficients.",
+  "example": {
+   "problem": "Find the absolute difference of roots for $x^2 - 7x + 10 = 0$.",
+   "steps": [
+    "Identify $a=1, b=-7, c=10$. (Why: Standard coefficients).",
+    "Calculate discriminant $D = (-7)^2 - 4(1)(10) = 49 - 40 = 9$. (Why: Formula $D = b^2 - 4ac$).",
+    "Apply difference formula: $|\\alpha - \\beta| = \\frac{\\sqrt{9}}{|1|} = 3$. (Why: Formula $\\sqrt{D}/|a|$)."
+   ],
+   "answer": "3",
+   "verify": "((-7)**2 - 4*1*10)**Rational(1,2) / abs(1) - 3"
+  },
+  "mistakes": [
+   "Forgetting to take square root of discriminant D",
+   "Forgetting absolute value around 'a' when a is negative"
+  ],
+  "chapter": 12,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ }
+]

@@ -1,0 +1,481 @@
+[
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q01",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "label": "Quadratic Equations Basics"
+  },
+  "prompt": "For the quadratic equation $2x^2 - 8x + 5 = 0$, what are the values of the sum of the roots ($\\alpha + \\beta$) and the product of the roots ($\\alpha \\beta$)?",
+  "options": [
+   {
+    "id": "opt_a",
+    "text": "$\\alpha + \\beta = 4$, $\\alpha \\beta = 2.5$",
+    "correct": true,
+    "explanation": "Correct! $\\alpha + \\beta = -(-8)/2 = 4$ and $\\alpha \\beta = 5/2 = 2.5$."
+   },
+   {
+    "id": "opt_b",
+    "text": "$\\alpha + \\beta = -4$, $\\alpha \\beta = 2.5$",
+    "correct": false,
+    "explanation": "Incorrect. Do not forget the negative sign in the sum formula: $-(-8)/2 = +4$."
+   },
+   {
+    "id": "opt_c",
+    "text": "$\\alpha + \\beta = 8$, $\\alpha \\beta = 5$",
+    "correct": false,
+    "explanation": "Incorrect. You must divide both coefficients by the leading coefficient $a=2$."
+   },
+   {
+    "id": "opt_d",
+    "text": "$\\alpha + \\beta = 4$, $\\alpha \\beta = 5$",
+    "correct": false,
+    "explanation": "Incorrect. The product is $c/a = 5/2$, not 5."
+   }
+  ],
+  "answer": {
+   "display": "\\alpha + \\beta = 4, \\alpha \\beta = 2.5",
+   "canonical": "opt_a",
+   "tolerance": 0
+  },
+  "hints": [
+   "Identify the coefficients $a = 2$, $b = -8$, and $c = 5$.",
+   "Recall Vieta's formulas: sum of roots = $-b/a$ and product of roots = $c/a$."
+  ],
+  "formulaIds": [
+   "vieta_formulas"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a = 2, \\quad b = -8, \\quad c = 5",
+     "why": "Identify coefficients by comparing $2x^2 - 8x + 5 = 0$ with the standard form $ax^2 + bx + c = 0$."
+    },
+    {
+     "math": "\\alpha + \\beta = -\\frac{b}{a} = -\\left(\\frac{-8}{2}\\right) = 4",
+     "why": "Vieta's formula states the sum of roots is negative of the coefficient of $x$ divided by the coefficient of $x^2$."
+    },
+    {
+     "math": "\\alpha \\beta = \\frac{c}{a} = \\frac{5}{2} = 2.5",
+     "why": "Vieta's formula states the product of roots is the constant term divided by the coefficient of $x^2$."
+    }
+   ],
+   "concept": "Vieta's Formulas"
+  },
+  "verify": "True",
+  "status": "unverified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q02",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "set",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "math_problems_bank",
+   "page": 1,
+   "label": "Quadratic Reconstruction"
+  },
+  "prompt": "Two students attempted to solve a quadratic equation, $x^2 + bx + c = 0$. Although both students did the work correctly, the first miscopied the middle term and obtained the solution set $\\{-6, 1\\}$. The second student miscopied the constant term and obtained the solution set $\\{2, 3\\}$. What is the correct solution set of the original equation?",
+  "answer": {
+   "display": "{-1, 6}",
+   "canonical": "{-1, 6}"
+  },
+  "hints": [
+   "The first student miscopied $b$, so their product of roots gives the correct constant term $c$.",
+   "The second student miscopied $c$, so their sum of roots gives the correct coefficient $b$.",
+   "Combine the correct $b$ and $c$ to write the true quadratic equation and solve it."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "c = (-6) \\times 1 = -6",
+     "why": "Student 1 miscopied $b$, meaning they copied the constant term $c$ correctly. For $x^2 + bx + c = 0$, the product of roots $x_1 x_2 = c/1 = c$."
+    },
+    {
+     "math": "-b = 2 + 3 = 5 \\implies b = -5",
+     "why": "Student 2 miscopied $c$, meaning they copied the linear coefficient $b$ correctly. Using Vieta's formulas, the sum of roots $x_1 + x_2 = -b/1 = -b$."
+    },
+    {
+     "math": "x^2 - 5x - 6 = 0",
+     "why": "Substitute the correct coefficients $b = -5$ and $c = -6$ back into the standard form $x^2 + bx + c = 0$."
+    },
+    {
+     "math": "(x - 6)(x + 1) = 0 \\implies x = 6 \\text{ or } x = -1",
+     "why": "Factor the quadratic expression: find two numbers that multiply to $-6$ and add to $-5$. These are $-6$ and $1$."
+    }
+   ],
+   "concept": "Reconstructing a quadratic equation from partial information using Vieta's relations."
+  },
+  "verify": "{6, -1}",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q03",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the sum of the solutions of the equation $8^{x^2+3x+10} = 4^{x^2-x}$.",
+  "answer": {
+   "display": "-11",
+   "canonical": "-11"
+  },
+  "hints": [
+   "Express both $8$ and $4$ as powers of $2$: $8 = 2^3$ and $4 = 2^2$.",
+   "Equate the exponents to get a quadratic equation in $x$.",
+   "Apply Vieta's formula for the sum of roots ($\\text{sum} = -b/a$) on the resulting quadratic equation."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "(2^3)^{x^2+3x+10} = (2^2)^{x^2-x} \\implies 2^{3(x^2+3x+10)} = 2^{2(x^2-x)}",
+     "why": "Rewrite bases 8 and 4 in base 2 using exponent rules."
+    },
+    {
+     "math": "3x^2 + 9x + 30 = 2x^2 - 2x \\implies x^2 + 11x + 30 = 0",
+     "why": "Equate the exponents since the bases are identical and group all terms on one side."
+    },
+    {
+     "math": "\\text{Sum of solutions} = -\\frac{b}{a} = -\\frac{11}{1} = -11",
+     "why": "By Vieta's formula, the sum of roots for $ax^2 + bx + c = 0$ is $-\\frac{b}{a}$."
+    }
+   ],
+   "concept": "Simplifying exponential equations to quadratics and using Vieta's formulas to find root properties directly."
+  },
+  "verify": "sum(solve(x**2 + 11*x + 30, x))",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q04",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "explain",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Consider the quadratic equation $ax^2 + bx + c = 0$, $a \\neq 0$. Using the quadratic formula, show that if the roots of the equation are $\\alpha$ and $\\beta$, then $\\alpha + \\beta = -\\frac{b}{a}$ and $\\alpha\\beta = \\frac{c}{a}$.",
+  "answer": {
+   "display": "Proof using quadratic formula roots \\alpha = \\frac{-b + \\sqrt{b^2-4ac}}{2a} and \\beta = \\frac{-b - \\sqrt{b^2-4ac}}{2a}.",
+   "canonical": "Proof based on adding and multiplying the two roots explicitly."
+  },
+  "hints": [
+   "Write out the expressions for $\\alpha$ and $\\beta$ from the quadratic formula.",
+   "Add $\\alpha$ and $\\beta$ to evaluate the sum $\\alpha + \\beta$.",
+   "Multiply $\\alpha$ and $\\beta$ using the difference of squares identity $(A+B)(A-B) = A^2 - B^2$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\alpha = \\frac{-b + \\sqrt{b^2 - 4ac}}{2a}, \\quad \\beta = \\frac{-b - \\sqrt{b^2 - 4ac}}{2a}",
+     "why": "By the quadratic formula, these are the two roots of $ax^2 + bx + c = 0$."
+    },
+    {
+     "math": "\\alpha + \\beta = \\frac{-b + \\sqrt{b^2 - 4ac} + (-b - \\sqrt{b^2 - 4ac})}{2a} = \\frac{-2b}{2a} = -\\frac{b}{a}",
+     "why": "Adding the two expressions causes the square root terms to cancel out."
+    },
+    {
+     "math": "\\alpha \\beta = \\left(\\frac{-b + \\sqrt{b^2 - 4ac}}{2a}\\right)\\left(\\frac{-b - \\sqrt{b^2 - 4ac}}{2a}\\right) = \\frac{(-b)^2 - (b^2 - 4ac)}{4a^2} = \\frac{4ac}{4a^2} = \\frac{c}{a}",
+     "why": "Multiplying the numerators applies $(A+B)(A-B) = A^2 - B^2$ where $A = -b$ and $B = \\sqrt{b^2 - 4ac}$."
+    }
+   ],
+   "concept": "Deriving Vieta's formulas algebraically from the explicit expressions of the quadratic formula."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q05",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated",
+   "label": "Optimization of root expressions"
+  },
+  "prompt": "Find the value of $a$ for which the sum of the squares of the roots of the equation $x^2 - (a - 2)x - a - 1 = 0$ assumes the least value.",
+  "answer": {
+   "display": "1",
+   "canonical": "1",
+   "tolerance": 0
+  },
+  "hints": [
+   "Express $\\alpha^2 + \\beta^2$ as $(\\alpha + \\beta)^2 - 2\\alpha\\beta$.",
+   "Use Vieta's formulas to write $\\alpha + \\beta$ and $\\alpha\\beta$ in terms of $a$.",
+   "Complete the square for the resulting quadratic expression in $a$ to find its minimum."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\alpha + \\beta = a - 2, \\quad \\alpha \\beta = -(a + 1)",
+     "why": "From Vieta's relations for a quadratic equation $Ax^2+Bx+C=0$, the sum of roots is $-B/A$ and product is $C/A$."
+    },
+    {
+     "math": "S(a) = \\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = (a - 2)^2 - 2(-(a + 1))",
+     "why": "Use the algebraic identity $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$."
+    },
+    {
+     "math": "S(a) = (a^2 - 4a + 4) + (2a + 2) = a^2 - 2a + 6",
+     "why": "Expand the squared term and distribute the negative sign into the parenthesis."
+    },
+    {
+     "math": "S(a) = (a^2 - 2a + 1) + 5 = (a - 1)^2 + 5",
+     "why": "Complete the square to express $S(a)$ as $(a-h)^2 + k$. Since $(a-1)^2$ is always $\\ge 0$, the minimum occurs when $a-1=0$."
+    }
+   ],
+   "concept": "Optimization of root-dependent expressions using Vieta's formulas and quadratic minimization."
+  },
+  "verify": "1",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q06",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated",
+   "label": "Algebraic Identities and Vieta's formulas"
+  },
+  "prompt": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 + px + q = 0$, find the expression for $\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2}$ in terms of $p$ and $q$.",
+  "answer": {
+   "display": "\\frac{p^2 - 2q}{q^2}",
+   "canonical": "(p**2 - 2*q)/q**2"
+  },
+  "hints": [
+   "Combine the terms into a single fraction: $\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} = \\frac{\\alpha^2 + \\beta^2}{\\alpha^2 \\beta^2}$.",
+   "Rewrite the numerator $\\alpha^2 + \\beta^2$ as $(\\alpha + \\beta)^2 - 2\\alpha\\beta$.",
+   "Substitute $\\alpha + \\beta = -p$ and $\\alpha\\beta = q$ into the fraction."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\alpha + \\beta = -p, \\quad \\alpha \\beta = q",
+     "why": "Apply Vieta's formulas to $x^2 + px + q = 0$."
+    },
+    {
+     "math": "\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} = \\frac{\\alpha^2 + \\beta^2}{(\\alpha \\beta)^2}",
+     "why": "Find a common denominator $(\\alpha \\beta)^2$."
+    },
+    {
+     "math": "\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = (-p)^2 - 2q = p^2 - 2q",
+     "why": "Express the sum of squares using the sum and product of roots identity: $a^2+b^2=(a+b)^2-2ab$."
+    },
+    {
+     "math": "\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} = \\frac{p^2 - 2q}{q^2}",
+     "why": "Substitute $\\alpha^2 + \\beta^2 = p^2 - 2q$ and $(\\alpha\\beta)^2 = q^2$ into the fraction."
+    }
+   ],
+   "concept": "Expressing symmetric algebraic functions of roots in terms of elementary symmetric polynomials."
+  },
+  "verify": "(p**2 - 2*q)/q**2",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q07",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated",
+   "label": "algebra"
+  },
+  "prompt": "Let $a$ and $b$ be constants such that $a \\neq b$. The two quadratic equations $x^2 + ax + b = 0$ and $x^2 + bx + a = 0$ have at least one common root. Find the value of $a + b$.",
+  "answer": {
+   "display": "-1",
+   "canonical": "-1",
+   "tolerance": 0
+  },
+  "hints": [
+   "Let $r$ be the common root so that $r^2 + ar + b = 0$ and $r^2 + br + a = 0$.",
+   "Subtract the two equations to eliminate $r^2$ and solve for $r$.",
+   "Use the fact that the equations are distinct ($a \\neq b$) to show $r = 1$, then substitute $r=1$ back into one equation."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "r^2 + ar + b = 0 \\quad (1), \\quad r^2 + br + a = 0 \\quad (2)",
+     "why": "Since $r$ is a common root, it must satisfy both quadratic equations."
+    },
+    {
+     "math": "(r^2 + ar + b) - (r^2 + br + a) = 0 \\implies (a - b)r + (b - a) = 0",
+     "why": "Subtract equation (2) from equation (1) to eliminate the $r^2$ term."
+    },
+    {
+     "math": "(a - b)r - (a - b) = 0 \\implies (a - b)(r - 1) = 0",
+     "why": "Factor the expression $(a - b)r - (a - b)$ as $(a - b)(r - 1)$."
+    },
+    {
+     "math": "r = 1",
+     "why": "Since $a \\neq b$, we know $a - b \\neq 0$. Therefore, $(r - 1)$ must be $0$ for the product to be zero."
+    },
+    {
+     "math": "1^2 + a(1) + b = 0 \\implies 1 + a + b = 0 \\implies a + b = -1",
+     "why": "Substitute $r=1$ into the first equation to find the value of $a + b$."
+    }
+   ],
+   "concept": "Finding common roots of polynomial equations by linear combination and elimination."
+  },
+  "verify": "-1",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q08",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated",
+   "label": "custom-problem-set"
+  },
+  "prompt": "If $3p^2 = 5p + 2$ and $3q^2 = 5q + 2$, where $p \\neq q$, find the quadratic expression with leading coefficient $1$ in $x$ whose roots are $3p - 2q$ and $3q - 2p$.",
+  "answer": {
+   "display": "x^2 - \\frac{5}{3}x - \\frac{100}{3}",
+   "canonical": "x**2 - (5/3)*x - 100/3",
+   "tolerance": 0
+  },
+  "hints": [
+   "Recognize that $p$ and $q$ are the roots of $3t^2 - 5t - 2 = 0$.",
+   "Find $p + q = 5/3$ and $pq = -2/3$ using Vieta's formulas.",
+   "Compute the sum $S$ and product $P$ of the new roots $u = 3p - 2q$ and $v = 3q - 2p$, then construct $x^2 - Sx + P$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "3t^2 - 5t - 2 = 0 \\implies p + q = \\frac{5}{3}, \\quad pq = -\\frac{2}{3}",
+     "why": "Since $p$ and $q$ are distinct roots of $3t^2 - 5t - 2 = 0$, Vieta's relations apply."
+    },
+    {
+     "math": "S = (3p - 2q) + (3q - 2p) = p + q = \\frac{5}{3}",
+     "why": "Combining terms: $(3p-2p) + (3q-2q) = p+q$."
+    },
+    {
+     "math": "P = (3p - 2q)(3q - 2p) = 9pq - 6p^2 - 6q^2 + 4pq = 13pq - 6(p^2 + q^2)",
+     "why": "Expanding the product of the two new roots."
+    },
+    {
+     "math": "p^2 + q^2 = (p + q)^2 - 2pq = (5/3)^2 - 2(-2/3) = 25/9 + 4/3 = 37/9",
+     "why": "Calculating the sum of squares using the identity $p^2+q^2 = (p+q)^2 - 2pq$."
+    },
+    {
+     "math": "P = 13(-2/3) - 6(37/9) = -26/3 - 74/3 = -100/3",
+     "why": "Substituting values into the product expression."
+    }
+   ],
+   "concept": "Vieta's formulas and symmetric functions of roots."
+  },
+  "verify": "x**2 - (5/3)*x - 100/3",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-relationships-between-roots-and-coefficients-q09",
+  "topics": [
+   "sum and product of roots",
+   "roots–coefficients"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or False: If $\\alpha$ and $\\beta$ are the roots of $ax^2 + bx + c = 0$ ($a \\neq 0, c \\neq 0$), then the quadratic equation whose roots are the reciprocals $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is $cx^2 + bx + a = 0$.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Find the sum of reciprocal roots: $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha \\beta}$.",
+   "Find the product of reciprocal roots: $\\frac{1}{\\alpha \\beta}$.",
+   "Substitute $\\alpha + \\beta = -b/a$ and $\\alpha\\beta = c/a$ into these formulas and clear the denominator."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{New Sum} = \\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha \\beta} = \\frac{-b/a}{c/a} = -\\frac{b}{c}",
+     "why": "Express the sum of reciprocals using the original sum and product of roots."
+    },
+    {
+     "math": "\\text{New Product} = \\frac{1}{\\alpha} \\cdot \\frac{1}{\\beta} = \\frac{1}{\\alpha \\beta} = \\frac{1}{c/a} = \\frac{a}{c}",
+     "why": "Express the product of reciprocals using the original product of roots."
+    },
+    {
+     "math": "x^2 - \\left(-\\frac{b}{c}\\right)x + \\frac{a}{c} = 0 \\implies cx^2 + bx + a = 0",
+     "why": "Form the equation $x^2 - S x + P = 0$ and multiply through by $c$ to obtain integer coefficients."
+    }
+   ],
+   "concept": "Transforming quadratic equations to find reciprocal roots by reversing coefficient order."
+  },
+  "verify": "True",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-relationships-between-roots-and-coefficients",
+  "generatedBy": "gemini"
+ }
+]

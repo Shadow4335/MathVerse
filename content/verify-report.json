@@ -1,0 +1,110 @@
+{
+ "problems": [
+  {
+   "id": "ch12-discriminant-and-nature-of-roots-q02",
+   "detail": "mismatch: verify gave True, canonical opt_a",
+   "canonical": "opt_a",
+   "key": "ai_generated"
+  },
+  {
+   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
+   "detail": "mismatch: verify gave 2, canonical opt1",
+   "canonical": "opt1",
+   "key": "ai_generated"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q03",
+   "detail": "mismatch: verify gave True, canonical opt1",
+   "canonical": "opt1",
+   "key": "ai_generated"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q08",
+   "detail": "error: TypeError: 'bool' object is not iterable",
+   "canonical": "(-10, 20)",
+   "key": "ai_generated"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q01",
+   "detail": "mismatch: verify gave True, canonical opt_a",
+   "canonical": "opt_a",
+   "key": "ai_generated"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems#ex0",
+   "detail": "error: TypeError: can't multiply sequence by non-int of type 'Symbol'"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems#ex1",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems#ex2",
+   "detail": "nonzero/false: 2 + sqrt(110)/5"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems#ex4",
+   "detail": "nonzero/false: 50"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems#ex5",
+   "detail": "nonzero/false: 5"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula#ex0",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula#ex1",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula#ex2",
+   "detail": "nonzero/false: -2*sqrt(6) - 2"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula#ex3",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula#ex4",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula#ex5",
+   "detail": "nonzero/false: sqrt(85)"
+  },
+  {
+   "id": "ch12-discriminant-and-nature-of-roots#ex3",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-discriminant-and-nature-of-roots#ex4",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and#ex3",
+   "detail": "error: TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris#ex0",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris#ex1",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris#ex2",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris#ex3",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris#ex4",
+   "detail": "error: AttributeError: 'list' object has no attribute 'replace'"
+  }
+ ]
+}

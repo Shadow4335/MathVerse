@@ -1,0 +1,486 @@
+[
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
+  "topics": [
+   "graphs",
+   "axis of symmetry",
+   "vertex"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "manual",
+   "page": 1,
+   "label": "Quadratic Functions Basics"
+  },
+  "prompt": "Find the equation of the axis of symmetry for the parabola given by $y = 2x^2 - 8x + 5$.",
+  "options": [
+   {
+    "id": "opt1",
+    "text": "$x = 2$",
+    "correct": true,
+    "explanation": "Correct. Using $x = -b / (2a)$, we get $x = -(-8)/(2 \\cdot 2) = 2$."
+   },
+   {
+    "id": "opt2",
+    "text": "$x = -2$",
+    "correct": false,
+    "explanation": "Incorrect. Be careful with the negative sign in $-\\frac{b}{2a}$; since $b = -8$, $-b$ becomes $+8$."
+   },
+   {
+    "id": "opt3",
+    "text": "$x = 4$",
+    "correct": false,
+    "explanation": "Incorrect. Remember to divide by $2a = 4$, not just $a = 2$."
+   },
+   {
+    "id": "opt4",
+    "text": "$x = -4$",
+    "correct": false,
+    "explanation": "Incorrect. Check both sign manipulation and division by $2a$."
+   }
+  ],
+  "answer": {
+   "display": "$x = 2$",
+   "canonical": "opt1"
+  },
+  "hints": [
+   "The standard form of a quadratic equation is $y = ax^2 + bx + c$. Identify the coefficients $a$ and $b$.",
+   "The formula for the axis of symmetry is $x = -\\frac{b}{2a}$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "a = 2, \\quad b = -8, \\quad c = 5",
+     "why": "Compare $y = 2x^2 - 8x + 5$ with the standard form $y = ax^2 + bx + c$ to extract coefficients."
+    },
+    {
+     "math": "x = -\\frac{b}{2a} = -\\frac{-8}{2(2)} = \\frac{8}{4} = 2",
+     "why": "Substitute $a = 2$ and $b = -8$ into the axis of symmetry formula."
+    }
+   ],
+   "concept": "The axis of symmetry of a parabola in standard form $y = ax^2 + bx + c$ is the vertical line $x = -\\frac{b}{2a}$."
+  },
+  "verify": "2",
+  "status": "unverified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q02",
+  "topics": [
+   "vertex",
+   "graphs"
+  ],
+  "type": "tuple",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A parabola is given in vertex form as $y = 3(x + 4)^2 - 7$. What are the coordinates of its vertex $(h, k)$?",
+  "answer": {
+   "display": "(-4, -7)",
+   "canonical": "(-4, -7)"
+  },
+  "hints": [
+   "The standard vertex form of a quadratic function is $y = a(x - h)^2 + k$.",
+   "Compare $x + 4$ with $x - h$ to determine $h$, and look at the constant term to find $k$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "y = a(x - h)^2 + k",
+     "why": "Recall the vertex form definition where $(h, k)$ represents the vertex."
+    },
+    {
+     "math": "y = 3(x - (-4))^2 + (-7)",
+     "why": "Rewrite $x + 4$ as $x - (-4)$ and subtract 7 as adding $-7$ to match $y = a(x - h)^2 + k$."
+    },
+    {
+     "math": "h = -4, \\quad k = -7 \\implies (h, k) = (-4, -7)",
+     "why": "Read off the values of $h$ and $k$ directly."
+    }
+   ],
+   "concept": "For a parabola given in vertex form $y = a(x - h)^2 + k$, the vertex is located at the point $(h, k)$."
+  },
+  "verify": "(solve(x + 4, x)[0], 3*(solve(x + 4, x)[0] + 4)**2 - 7)",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q03",
+  "topics": [
+   "graphs",
+   "vertex"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Determine the minimum value of the quadratic function $f(x) = x^2 - 6x + 13$.",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Identify the coefficients $a, b, c$ and check if the parabola opens upwards.",
+   "Find the $x$-coordinate of the vertex using the formula $x = -\\frac{b}{2a}$.",
+   "The minimum value of the function is the $y$-coordinate, found by plugging the $x$-coordinate of the vertex back into $f(x)$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "a = 1, b = -6, c = 13",
+     "why": "We identify the constants from the standard form $f(x) = ax^2 + bx + c$. Since $a = 1$ is positive, the parabola opens upwards and has a minimum point."
+    },
+    {
+     "math": "x = -\\frac{b}{2a} = -\\frac{-6}{2(1)} = 3",
+     "why": "The vertex (turning point) of a parabola always occurs at $x = -\\frac{b}{2a}$."
+    },
+    {
+     "math": "f(3) = (3)^2 - 6(3) + 13",
+     "why": "To find the actual minimum value, we substitute the $x$-coordinate of the vertex back into the original function."
+    },
+    {
+     "math": "f(3) = 9 - 18 + 13 = 4",
+     "why": "Perform the arithmetic: $9 - 18 = -9$, and $-9 + 13 = 4$."
+    }
+   ],
+   "concept": "For any quadratic function $f(x) = ax^2 + bx + c$ where $a > 0$, the minimum value is the $y$-coordinate of the vertex, given by $f\\left(-\\frac{b}{2a}\\right)$."
+  },
+  "similarId": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
+  "verify": "(3)**2 - 6*(3) + 13",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q04",
+  "topics": [
+   "vertex",
+   "graphs"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Rewrite the quadratic function $y = -2x^2 + 12x - 10$ in vertex form $y = a(x - h)^2 + k$. Enter the expression for $y$ in terms of $x$.",
+  "answer": {
+   "display": "-2(x - 3)^2 + 8",
+   "canonical": "-2*(x - 3)**2 + 8"
+  },
+  "hints": [
+   "Factor out the leading coefficient $a = -2$ from the first two terms.",
+   "Complete the square inside the parentheses for $x^2 - 6x$.",
+   "Distribute and combine constants to get $a(x - h)^2 + k$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "y = -2(x^2 - 6x) - 10",
+     "why": "We factor out the leading coefficient $-2$ from the quadratic and linear terms to prepare for completing the square."
+    },
+    {
+     "math": "y = -2(x^2 - 6x + 9 - 9) - 10",
+     "why": "To complete the square for $x^2 - 6x$, we find half of the coefficient of $x$ (which is $-3$) and square it (giving $9$). We add and subtract this $9$ inside the parentheses."
+    },
+    {
+     "math": "y = -2((x - 3)^2 - 9) - 10",
+     "why": "The trinomial $x^2 - 6x + 9$ is recognized as the perfect square $(x - 3)^2$."
+    },
+    {
+     "math": "y = -2(x - 3)^2 + 18 - 10",
+     "why": "We distribute the $-2$ to the $-9$ inside the bracket to move it outside, resulting in $+18$."
+    },
+    {
+     "math": "y = -2(x - 3)^2 + 8",
+     "why": "Finally, we combine the constant terms $18$ and $-10$ to arrive at the vertex form."
+    }
+   ],
+   "concept": "Completing the square converts standard form $ax^2 + bx + c$ into vertex form $a(x - h)^2 + k$, revealing the vertex $(h, k)$ directly."
+  },
+  "verify": "-2*(x - 3)**2 + 8",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q05",
+  "topics": [
+   "graphs",
+   "quadratic equations"
+  ],
+  "type": "set",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the set of all $x$-intercepts of the parabola $y = (x - 2)^2 - 9$.",
+  "answer": {
+   "display": "{-1, 5}",
+   "canonical": "{-1, 5}"
+  },
+  "hints": [
+   "To find the $x$-intercept, set $y = 0$ in the equation and solve for $x$ because that is where the curve crosses the $x$-axis.",
+   "Isolate the squared term $(x - 2)^2$ on one side of the equation.",
+   "When taking the square root of both sides, remember that you get both a positive and a negative result (using the $\\pm$ symbol)."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "0 = (x - 2)^2 - 9",
+     "why": "An $x$-intercept is a point where the graph crosses the $x$-axis. At any such point, the vertical position $y$ must be $0$."
+    },
+    {
+     "math": "9 = (x - 2)^2",
+     "why": "We add $9$ to both sides of the equation to isolate the term containing $x$."
+    },
+    {
+     "math": "\\pm \\sqrt{9} = x - 2",
+     "why": "To undo the square, we take the square root of both sides. We include both plus and minus because both $(3)^2$ and $(-3)^2$ result in $9$."
+    },
+    {
+     "math": "\\pm 3 = x - 2",
+     "why": "The square root of $9$ is $3$."
+    },
+    {
+     "math": "x = 2 + 3 \\text{ or } x = 2 - 3",
+     "why": "We move $-2$ to the other side by adding $2$ to both sides, which gives us two separate equations to solve."
+    },
+    {
+     "math": "x = 5 \\text{ or } x = -1",
+     "why": "Performing the final addition and subtraction gives us the two $x$-coordinates where the parabola crosses the axis."
+    }
+   ],
+   "concept": "The $x$-intercepts are the roots of the quadratic equation formed by setting the function value to zero."
+  },
+  "verify": "set(solve((x - 2)**2 - 9, x))",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q06",
+  "topics": [
+   "graphs",
+   "vertex"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the range of the quadratic function $f(x) = -x^2 + 4x + 5$. Express your answer using standard SymPy interval notation.",
+  "answer": {
+   "display": "(-\\infty, 9]",
+   "canonical": "Interval(-oo, 9)"
+  },
+  "hints": [
+   "Determine whether the parabola opens upwards or downwards from the sign of the coefficient $a$.",
+   "Find the maximum value of $f(x)$ by identifying the $y$-coordinate of the vertex."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "a = -1",
+     "why": "We identify the coefficients of the quadratic function $f(x) = ax^2 + bx + c$, where $a = -1$, $b = 4$, and $c = 5$."
+    },
+    {
+     "math": "a < 0",
+     "why": "Because the coefficient of $x^2$ is negative, the parabola opens downwards, meaning the vertex is the highest point (maximum) on the graph."
+    },
+    {
+     "math": "x = -\\frac{b}{2a} = -\\frac{4}{2(-1)} = 2",
+     "why": "The $x$-coordinate of the vertex for any quadratic function is given by the formula $x = -b/(2a)$."
+    },
+    {
+     "math": "f(2) = -(2)^2 + 4(2) + 5 = -4 + 8 + 5 = 9",
+     "why": "To find the maximum $y$-value, we substitute the $x$-coordinate of the vertex back into the original function."
+    },
+    {
+     "math": "\\text{Range} = (-\\infty, 9]",
+     "why": "Since the maximum value is 9 and the function extends downwards towards negative infinity, the range includes all real numbers less than or equal to 9."
+    }
+   ],
+   "concept": "For a quadratic function $f(x) = ax^2 + bx + c$, if $a < 0$, the function has a maximum value at its vertex $k$, and the range is $(-\\infty, k]$."
+  },
+  "similarId": "ch12-graphing-quadratic-functions-parabola-vertex-and-q03",
+  "verify": "Interval(-oo, 5 - Rational(4**2, 4*-1))",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q07",
+  "topics": [
+   "axis of symmetry",
+   "graphs"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain algebraically why the line $x = h$ is the axis of symmetry for the parabola $y = a(x - h)^2 + k$. Specifically, show that any two distinct points $(x_1, y_0)$ and $(x_2, y_0)$ on the parabola with the same $y$-value are equidistant from $x = h$.",
+  "answer": {
+   "display": "The line x = h is the axis of symmetry because setting f(x1) = f(x2) gives (x1 - h)^2 = (x2 - h)^2. For distinct points, x1 - h = -(x2 - h), which simplifies to (x1 + x2)/2 = h.",
+   "canonical": "The line x = h is the axis of symmetry because setting f(x1) = f(x2) gives (x1 - h)^2 = (x2 - h)^2. For distinct points, x1 - h = -(x2 - h), which simplifies to (x1 + x2)/2 = h."
+  },
+  "hints": [
+   "Set $a(x_1 - h)^2 + k = a(x_2 - h)^2 + k$ and solve for the relation between $x_1$ and $x_2$.",
+   "Express the midpoint $\\frac{x_1 + x_2}{2}$ in terms of $h$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "a(x_1 - h)^2 + k = a(x_2 - h)^2 + k",
+     "why": "Assume two distinct points $(x_1, y_0)$ and $(x_2, y_0)$ lie on the parabola with the same $y$-coordinate $y_0$."
+    },
+    {
+     "math": "(x_1 - h)^2 = (x_2 - h)^2",
+     "why": "Subtract $k$ from both sides and divide by $a \\neq 0$."
+    },
+    {
+     "math": "x_1 - h = -(x_2 - h)",
+     "why": "Since $x_1 \\neq x_2$, taking square roots gives $x_1 - h = -(x_2 - h)$ (the case $x_1 - h = x_2 - h$ would imply $x_1 = x_2$)."
+    },
+    {
+     "math": "x_1 + x_2 = 2h \\implies \\frac{x_1 + x_2}{2} = h",
+     "why": "Rearrange terms to find that $h$ is the exact midpoint between $x_1$ and $x_2$."
+    }
+   ],
+   "concept": "The axis of symmetry $x = h$ bisects every horizontal segment connecting points on the parabola with equal $y$-coordinates."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q08",
+  "topics": [
+   "vertex",
+   "graphs"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A parabola $y = a(x - h)^2 + k$ has its vertex at $(3, -4)$ and passes through the point $(1, 4)$. Find the exact coordinates of its $x$-intercepts as an ordered tuple $(x_1, x_2)$ where $x_1 < x_2$.",
+  "answer": {
+   "display": "(3 - \\sqrt{2}, 3 + \\sqrt{2})",
+   "canonical": "(3 - sqrt(2), 3 + sqrt(2))"
+  },
+  "hints": [
+   "Use the vertex $(3, -4)$ to write $y = a(x - 3)^2 - 4$.",
+   "Substitute $(1, 4)$ into the equation to determine the leading coefficient $a$.",
+   "Set $y = 0$ and solve for $x$ to find the $x$-intercepts."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "y = a(x - 3)^2 - 4",
+     "why": "The vertex form of a parabola is $y = a(x - h)^2 + k$. Here, the vertex $(h, k)$ is given as $(3, -4)$."
+    },
+    {
+     "math": "4 = a(1 - 3)^2 - 4 \\implies 4 = 4a - 4",
+     "why": "We substitute the point $(1, 4)$ into the equation to solve for $a$."
+    },
+    {
+     "math": "4a = 8 \\implies a = 2",
+     "why": "Solving the simple linear equation gives us the leading coefficient."
+    },
+    {
+     "math": "2(x - 3)^2 - 4 = 0 \\implies (x - 3)^2 = 2",
+     "why": "To find the $x$-intercepts, we set $y = 0$ and isolate the squared term."
+    },
+    {
+     "math": "x - 3 = \\pm \\sqrt{2} \\implies x = 3 \\pm \\sqrt{2}",
+     "why": "Taking the square root of both sides gives two solutions, which we then solve for $x$."
+    }
+   ],
+   "concept": "A parabola's equation is uniquely determined by its vertex and one extra point. Solving for $y = 0$ provides the $x$-intercepts."
+  },
+  "similarId": "ch12-graphing-quadratic-functions-parabola-vertex-and-q05",
+  "verify": "tuple(sorted(solve(2*(x - 3)**2 - 4, x)))",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q09",
+  "topics": [
+   "graphs",
+   "vertex"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or False: If a quadratic function $f(x) = ax^2 + bx + c$ has coefficient $a > 0$ and discriminant $D = b^2 - 4ac < 0$, then the vertex of the parabola lies strictly above the $x$-axis.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Recall that the $y$-coordinate of the vertex of $ax^2 + bx + c$ is given by $k = c - \\frac{b^2}{4a} = \\frac{4ac - b^2}{4a} = -\\frac{D}{4a}$.",
+   "Analyze the signs of $-D$ and $4a$ when $D < 0$ and $a > 0$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "k = -\\frac{D}{4a} = \\frac{4ac - b^2}{4a}",
+     "why": "Express the $y$-coordinate $k$ of the vertex in terms of the discriminant $D = b^2 - 4ac$."
+    },
+    {
+     "math": "D < 0 \\implies -D > 0",
+     "why": "Given that $D$ is negative, its negation $-D$ is strictly positive."
+    },
+    {
+     "math": "a > 0 \\implies 4a > 0 \\implies k = \\frac{-D}{4a} > 0",
+     "why": "The quotient of two positive real numbers is strictly positive."
+    },
+    {
+     "math": "k > 0 \\implies \\text{Vertex lies strictly above the } x\\text{-axis}",
+     "why": "A positive $y$-coordinate means the point $(h, k)$ lies above $y = 0$."
+    }
+   ],
+   "concept": "The sign of the vertex $y$-coordinate $k = -D/(4a)$ reveals the location of the vertex relative to the $x$-axis."
+  },
+  "verify": "((- (2**2 - 4*1*5) / (4*1))) > 0",
+  "status": "auto_verified",
+  "chapter": 12,
+  "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+  "generatedBy": "gemini"
+ }
+]

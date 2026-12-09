@@ -1,0 +1,349 @@
+{
+ "title": "Applications and Quadratic Word Problems",
+ "topics": [
+  "word problems"
+ ],
+ "prerequisites": [
+  "Introduction to Quadratic Equations and Factorisation",
+  "Completing the Square and the Quadratic Formula"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "Quadratic equations frequently appear when solving real-world problems involving area, perimeter, distance-speed-time relationships, free-fall motion, and optimization. Translating a word problem into a mathematical model requires defining variables clearly, building equations from verbal descriptions, solving the quadratic equation using factorisation or the quadratic formula, and finally interpreting the roots physically to discard unphysical or extraneous solutions (such as negative time or distance).",
+  "definitions": [
+   {
+    "term": "Word Problem Translation",
+    "meaning": "The systematic process of identifying unknown quantities, declaring variable symbols, and expressing given constraints as algebraic equations."
+   },
+   {
+    "term": "Extraneous / Unphysical Root",
+    "meaning": "A mathematically correct solution to a quadratic equation that must be rejected because it violates real-world constraints such as non-negativity of length, speed, or time."
+   },
+   {
+    "term": "Vertex of a Quadratic",
+    "meaning": "The peak or trough point of a quadratic curve $f(x) = ax^2 + bx + c$, located at $x = -\\frac{b}{2a}$, representing maximum or minimum value."
+   },
+   {
+    "term": "Projectile Motion Model",
+    "meaning": "A quadratic equation $h(t) = h_0 + v_0 t - \\frac{1}{2}g t^2$ representing the vertical height $h$ of a thrown object as a function of time $t$ under constant gravity $g$."
+   }
+  ],
+  "properties": [
+   "If a quadratic function $f(x) = ax^2 + bx + c$ has coefficient $a < 0$, it attains a maximum value of $f\\left(-\\frac{b}{2a}\\right) = c - \\frac{b^2}{4a}$ at the vertex $x = -\\frac{b}{2a}$.",
+   "If $a > 0$, the quadratic function attains its minimum value at $x = -\\frac{b}{2a}$.",
+   "Physical dimensions such as distance, area, speed, and time duration must be non-negative; any negative root produced by quadratic solving must be rejected.",
+   "Consecutive integers are modeled as $x$ and $x+1$, while consecutive even or odd integers are modeled as $x$ and $x+2$."
+  ],
+  "formulaIds": [
+   "ch12-quadratic-formula",
+   "ch12-vertex-x",
+   "ch12-projectile-height",
+   "ch12-pythagorean-theorem"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "The sum of two real numbers is 12, and their product is 35. Find the two numbers.",
+    "steps": [
+     {
+      "math": "\\text{Let the two numbers be } x \\text{ and } y. \\text{ Given } x + y = 12 \\implies y = 12 - x.",
+      "why": "Express one variable in terms of the other using the given sum equation."
+     },
+     {
+      "math": "x(12 - x) = 35 \\implies 12x - x^2 = 35 \\implies x^2 - 12x + 35 = 0",
+      "why": "Substitute $y$ into the product formula and rewrite in standard form $ax^2 + bx + c = 0$."
+     },
+     {
+      "math": "(x - 5)(x - 7) = 0",
+      "why": "Factorize the quadratic expression by finding two numbers with product 35 and sum -12."
+     },
+     {
+      "math": "x = 5 \\implies y = 7 \\quad \\text{or} \\quad x = 7 \\implies y = 5",
+      "why": "Solve for $x$ and determine the corresponding value of $y$."
+     }
+    ],
+    "answer": "{5, 7}",
+    "verify": "solve(x*(12-x) - 35, x) Bourbaki",
+    "verified": false
+   },
+   {
+    "level": "beginner",
+    "problem": "A rectangular field has a perimeter of 28 meters and an area of 40 square meters. Find the dimensions of the field.",
+    "steps": [
+     {
+      "math": "\\text{Let length } = L \\text{ and width } = W. \\text{ Perimeter } 2(L + W) = 28 \\implies L + W = 14 \\implies W = 14 - L.",
+      "why": "Relate length and width using the perimeter formula."
+     },
+     {
+      "math": "L \\cdot W = 40 \\implies L(14 - L) = 40 \\implies 14L - L^2 = 40",
+      "why": "Substitute width expression into the area equation."
+     },
+     {
+      "math": "L^2 - 14L + 40 = 0 \\implies (L - 4)(L - 10) = 0",
+      "why": "Rearrange into standard form and factorize."
+     },
+     {
+      "math": "L = 10 \\implies W = 4 \\quad \\text{or} \\quad L = 4 \\implies W = 10",
+      "why": "Solve for dimensions and select length as the longer side."
+     }
+    ],
+    "answer": "(10, 4)",
+    "verify": "solve(L*(14-L) - 40, L)",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "A ball is thrown upward from a height of 2 m with an initial velocity of 20 m/s. Its height after $t$ seconds is given by $h(t) = 2 + 20t - 5t^2$. Find the time $t$ when it hits the ground.",
+    "steps": [
+     {
+      "math": "h(t) = 0 \\implies 2 + 20t - 5t^2 = 0 \\implies 5t^2 - 20t - 2 = 0",
+      "why": "Set height to zero to represent ground level and multiply by -1 for positive leading coefficient."
+     },
+     {
+      "math": "t = \\frac{-(-20) \\pm \\sqrt{(-20)^2 - 4(5)(-2)}}{2(5)}",
+      "why": "Apply the quadratic formula with $a=5$, $b=-20$, $c=-2$."
+     },
+     {
+      "math": "t = \\frac{20 \\pm \\sqrt{400 + 40}}{10} = \\frac{20 \\pm \\sqrt{440}}{10} = \\frac{20 \\pm 2\\sqrt{110}}{10} = 2 \\pm \\frac{\\sqrt{110}}{5}",
+      "why": "Simplify the discriminant and radical expression."
+     },
+     {
+      "math": "t_1 = 2 + \\frac{\\sqrt{110}}{5} \\approx 4.098 \\text{ s}, \\quad t_2 = 2 - \\frac{\\sqrt{110}}{5} \\approx -0.098 \\text{ s}",
+      "why": "Evaluate roots numerically."
+     },
+     {
+      "math": "t = 2 + \\frac{\\sqrt{110}}{5} \\text{ s}",
+      "why": "Reject negative time $t_2 < 0$ since motion begins at $t=0$."
+     }
+    ],
+    "answer": "2 + sqrt(110)/5",
+    "verify": "solve(5*t**2 - 20*t - 2, t)[1]",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Let $x, y \\ge 0$ such that $x + y = 12$. Determine the maximum possible value of $xy$ without using calculus, and state when it is attained.",
+    "steps": [
+     {
+      "math": "y = 12 - x \\implies P(x) = x(12 - x) = 12x - x^2",
+      "why": "Express the product $P$ purely as a function of $x$."
+     },
+     {
+      "math": "P(x) = -(x^2 - 12x) = -((x - 6)^2 - 36) = 36 - (x - 6)^2",
+      "why": "Complete the square to write the quadratic expression in vertex form."
+     },
+     {
+      "math": "\\text{Since } (x - 6)^2 \\ge 0 \\text{ for all } x \\implies P(x) \\le 36",
+      "why": "Recognize that subtracting a non-negative term reaches maximum when that term is zero."
+     },
+     {
+      "math": "P_{\\text{max}} = 36 \\quad \\text{attained when } x = 6 \\text{ and } y = 12 - 6 = 6",
+      "why": "Identify the point of maximum product and compute variables."
+     }
+    ],
+    "answer": "36",
+    "verify": "36 - (6*(12-6))",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A train travels a distance of 300 km at a constant speed. If the speed had been 10 km/h more, the journey would have taken 1 hour less. Find the original speed of the train.",
+    "steps": [
+     {
+      "math": "\\text{Let original speed } = v \\text{ km/h}. \\text{ Time } t_1 = \\frac{300}{v} \\text{ hours}.",
+      "why": "Define initial speed variable and calculate baseline duration."
+     },
+     {
+      "math": "\\text{Increased speed } = v + 10 \\text{ km/h}. \\text{ New time } t_2 = \\frac{300}{v + 10} \\text{ hours}.",
+      "why": "Formulate time taken at the increased speed."
+     },
+     {
+      "math": "\\frac{300}{v} - \\frac{300}{v + 10} = 1",
+      "why": "Set up the equation matching given time difference of 1 hour."
+     },
+     {
+      "math": "300 \\left( \\frac{v + 10 - v}{v(v + 10)} \\right) = 1 \\implies \\frac{3000}{v^2 + 10v} = 1 \\implies v^2 + 10v - 3000 = 0",
+      "why": "Clear fractions by multiplying by $v(v+10)$ and simplify."
+     },
+     {
+      "math": "(v + 60)(v - 50) = 0 \\implies v = 50 \\quad \\text{or} \\quad v = -60",
+      "why": "Factorize quadratic equation to solve for $v$."
+     },
+     {
+      "math": "v = 50 \\text{ km/h}",
+      "why": "Reject negative speed $v = -60$ as physical speed must be positive."
+     }
+    ],
+    "answer": "50",
+    "verify": "solve(300/v - 300/(v+10) - 1, v)[1]",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "The hypotenuse of a right-angled triangle is 13 cm. If one leg is 7 cm longer than the other leg, find the lengths of the two legs.",
+    "steps": [
+     {
+      "math": "\\text{Let shorter leg } = x \\text{ cm}. \\text{ Then longer leg } = x + 7 \\text{ cm}.",
+      "why": "Assign variable $x$ to the shorter leg."
+     },
+     {
+      "math": "x^2 + (x + 7)^2 = 13^2",
+      "why": "Apply Pythagorean theorem $a^2 + b^2 = c^2$."
+     },
+     {
+      "math": "x^2 + x^2 + 14x + 49 = 169 \\implies 2x^2 + 14x - 120 = 0",
+      "why": "Expand binomial terms and collect terms on one side."
+     },
+     {
+      "math": "x^2 + 7x - 60 = 0 \\implies (x + 12)(x - 5) = 0",
+      "why": "Divide by 2 to simplify coefficients and factorize."
+     },
+     {
+      "math": "x = 5 \\quad \\text{or} \\quad x = -12",
+      "why": "Solve factorized linear equations."
+     },
+     {
+      "math": "x = 5 \\text{ cm} \\implies \\text{Legs are } 5 \\text{ cm and } 12 \\text{ cm}",
+      "why": "Discard $x = -12$ because side lengths must be strictly positive."
+     }
+    ],
+    "answer": "(5, 12)",
+    "verify": "solve(x**2 + (x+7)**2 - 13**2, x)[1]",
+    "verified": false
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Projectile Motion Height Trajectory",
+    "view": [
+     -0.5,
+     4.5,
+     -2,
+     25
+    ],
+    "functions": [
+     {
+      "expr": "2 + 20*x - 5*x^2",
+      "label": "h(t) = 2 + 20t - 5t^2"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": 22,
+      "label": "Vertex (2, 22)"
+     },
+     {
+      "x": 4.098,
+      "y": 0,
+      "label": "Ground hit t ≈ 4.10"
+     }
+    ]
+   },
+   {
+    "title": "Optimization of Product Function P(x) = 12x - x^2",
+    "view": [
+     -1,
+     13,
+     -5,
+     40
+    ],
+    "functions": [
+     {
+      "expr": "12*x - x^2",
+      "label": "P(x) = 12x - x^2"
+     }
+    ],
+    "points": [
+     {
+      "x": 6,
+      "y": 36,
+      "label": "Max product at x = 6"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Designing rectangular enclosures or land plots with optimal area under perimeter constraints.",
+   "Modeling projectile trajectories in physics and ballistics to predict maximum altitude and flight duration.",
+   "Optimizing cost, revenue, and product dimensions in engineering management without differential calculus."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Accepting negative roots in physical problems like speed, time, or distance without validation.",
+    "fix": "Always explicitly write a physical domain check (e.g. $t \\ge 0$, $v > 0$) and discard negative extraneous solutions."
+   },
+   {
+    "mistake": "Setting up speed-time equations with addition instead of subtraction of time durations.",
+    "fix": "Remember that higher speed leads to lower time; subtract faster time from slower time: $t_{\\text{slow}} - t_{\\text{fast}} = \\Delta t$."
+   }
+  ],
+  "examTips": [
+   "Always write variable definitions with units at the start of your solution (e.g., Let $x$ be speed in km/h).",
+   "When finding maximum or minimum of a quadratic $ax^2+bx+c$, explicitly complete the square or state $x = -b/(2a)$ to secure full marks."
+  ],
+  "summary": [
+   "Quadratic word problems model real-world geometry, speed-distance-time, projectile motion, and optimization problems.",
+   "Translating text to algebra requires assigning explicit variable names and converting statements into equations.",
+   "Solving yields mathematical roots; physical context requires discarding negative or impossible values.",
+   "Maximum and minimum values of $ax^2 + bx + c$ occur at the vertex $x = -b/(2a)$."
+  ]
+ },
+ "official": [
+  {
+   "field": "examples.2",
+   "resourceId": "R04",
+   "page": 15
+  },
+  {
+   "field": "examples.3",
+   "resourceId": "R08",
+   "page": 8
+  }
+ ],
+ "id": "ch12-applications-and-quadratic-word-problems",
+ "chapter": 12,
+ "sources": [
+  {
+   "resourceId": "R08",
+   "pages": [
+    10,
+    8,
+    9,
+    5,
+    6,
+    7,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "resourceId": "R04",
+   "pages": [
+    7,
+    8,
+    1,
+    2,
+    15
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.6-flash"
+}
