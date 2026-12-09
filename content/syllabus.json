@@ -1,0 +1,979 @@
+{
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Algebraic Expressions and Equations",
+      "slug": "algebraic-expressions-and-equations",
+      "topics": [
+        {
+          "id": "ch01-variables-and-constants",
+          "title": "variables and constants",
+          "extra": false
+        },
+        {
+          "id": "ch01-algebraic-expressions",
+          "title": "algebraic expressions",
+          "extra": false
+        },
+        {
+          "id": "ch01-terms-coefficients-and-factors",
+          "title": "terms, coefficients and factors",
+          "extra": false
+        },
+        {
+          "id": "ch01-like-and-unlike-terms",
+          "title": "like and unlike terms",
+          "extra": false
+        },
+        {
+          "id": "ch01-simplification",
+          "title": "simplification",
+          "extra": false
+        },
+        {
+          "id": "ch01-algebraic-identities",
+          "title": "algebraic identities",
+          "extra": false
+        },
+        {
+          "id": "ch01-linear-equations",
+          "title": "linear equations",
+          "extra": false
+        },
+        {
+          "id": "ch01-solving-equations",
+          "title": "solving equations",
+          "extra": false
+        },
+        {
+          "id": "ch01-applications-and-word-problems",
+          "title": "applications and word problems",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Coordinate Geometry — Lines",
+      "slug": "coordinate-geometry-lines",
+      "topics": [
+        {
+          "id": "ch02-cartesian-system",
+          "title": "Cartesian system",
+          "extra": false
+        },
+        {
+          "id": "ch02-coordinates-and-quadrants",
+          "title": "coordinates and quadrants",
+          "extra": false
+        },
+        {
+          "id": "ch02-distance",
+          "title": "distance",
+          "extra": false
+        },
+        {
+          "id": "ch02-midpoint",
+          "title": "midpoint",
+          "extra": false
+        },
+        {
+          "id": "ch02-slope",
+          "title": "slope",
+          "extra": false
+        },
+        {
+          "id": "ch02-rise-over-run",
+          "title": "rise over run",
+          "extra": false
+        },
+        {
+          "id": "ch02-equation-of-a-line",
+          "title": "equation of a line",
+          "extra": false
+        },
+        {
+          "id": "ch02-slope-intercept",
+          "title": "slope-intercept",
+          "extra": false
+        },
+        {
+          "id": "ch02-point-slope",
+          "title": "point-slope",
+          "extra": false
+        },
+        {
+          "id": "ch02-two-point",
+          "title": "two-point",
+          "extra": false
+        },
+        {
+          "id": "ch02-intercept-form",
+          "title": "intercept form",
+          "extra": false
+        },
+        {
+          "id": "ch02-general-form",
+          "title": "general form",
+          "extra": false
+        },
+        {
+          "id": "ch02-parallel",
+          "title": "parallel",
+          "extra": false
+        },
+        {
+          "id": "ch02-perpendicular",
+          "title": "perpendicular",
+          "extra": false
+        },
+        {
+          "id": "ch02-intersecting-lines",
+          "title": "intersecting lines",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Coordinate Geometry — Circles",
+      "slug": "coordinate-geometry-circles",
+      "topics": [
+        {
+          "id": "ch03-standard-equation",
+          "title": "standard equation",
+          "extra": false
+        },
+        {
+          "id": "ch03-general-equation",
+          "title": "general equation",
+          "extra": false
+        },
+        {
+          "id": "ch03-centre-and-radius",
+          "title": "centre and radius",
+          "extra": false
+        },
+        {
+          "id": "ch03-completing-the-square",
+          "title": "completing the square",
+          "extra": false
+        },
+        {
+          "id": "ch03-position-of-a-point",
+          "title": "position of a point",
+          "extra": false
+        },
+        {
+          "id": "ch03-line-circle-intersection",
+          "title": "line–circle intersection",
+          "extra": false
+        },
+        {
+          "id": "ch03-tangents",
+          "title": "tangents",
+          "extra": false
+        },
+        {
+          "id": "ch03-radius-tangent-relationship",
+          "title": "radius–tangent relationship",
+          "extra": false
+        },
+        {
+          "id": "ch03-tangent-equations",
+          "title": "tangent equations",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Counting — Foundations",
+      "slug": "counting-foundations",
+      "topics": [
+        {
+          "id": "ch04-addition-principle",
+          "title": "addition principle",
+          "extra": false
+        },
+        {
+          "id": "ch04-multiplication-principle",
+          "title": "multiplication principle",
+          "extra": false
+        },
+        {
+          "id": "ch04-factorials",
+          "title": "factorials",
+          "extra": false
+        },
+        {
+          "id": "ch04-permutations",
+          "title": "permutations",
+          "extra": false
+        },
+        {
+          "id": "ch04-combinations",
+          "title": "combinations",
+          "extra": false
+        },
+        {
+          "id": "ch04-repeated-objects",
+          "title": "repeated objects",
+          "extra": false
+        },
+        {
+          "id": "ch04-complementary-counting",
+          "title": "complementary counting",
+          "extra": false
+        },
+        {
+          "id": "ch04-restricted-arrangements",
+          "title": "restricted arrangements",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Counting — Advanced",
+      "slug": "counting-advanced",
+      "topics": [
+        {
+          "id": "ch05-inclusion-exclusion",
+          "title": "inclusion–exclusion",
+          "extra": false
+        },
+        {
+          "id": "ch05-pigeonhole",
+          "title": "pigeonhole",
+          "extra": false
+        },
+        {
+          "id": "ch05-generalised-pigeonhole",
+          "title": "generalised pigeonhole",
+          "extra": false
+        },
+        {
+          "id": "ch05-recurrence-relations",
+          "title": "recurrence relations",
+          "extra": false
+        },
+        {
+          "id": "ch05-double-counting",
+          "title": "double counting",
+          "extra": false
+        },
+        {
+          "id": "ch05-stars-and-bars",
+          "title": "stars and bars",
+          "extra": false
+        },
+        {
+          "id": "ch05-distributing-identical-objects",
+          "title": "distributing identical objects",
+          "extra": false
+        },
+        {
+          "id": "ch05-restricted-distributions",
+          "title": "restricted distributions",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Divisibility, GCD/HCF, LCM, Euclidean Algorithm",
+      "slug": "divisibility-gcd-hcf-lcm-euclidean-algorithm",
+      "topics": [
+        {
+          "id": "ch06-divisibility",
+          "title": "divisibility",
+          "extra": false
+        },
+        {
+          "id": "ch06-multiples-and-factors",
+          "title": "multiples and factors",
+          "extra": false
+        },
+        {
+          "id": "ch06-primes-and-composites",
+          "title": "primes and composites",
+          "extra": false
+        },
+        {
+          "id": "ch06-prime-factorisation",
+          "title": "prime factorisation",
+          "extra": false
+        },
+        {
+          "id": "ch06-fundamental-theorem-of-arithmetic",
+          "title": "Fundamental Theorem of Arithmetic",
+          "extra": false
+        },
+        {
+          "id": "ch06-gcd-hcf",
+          "title": "GCD/HCF",
+          "extra": false
+        },
+        {
+          "id": "ch06-lcm",
+          "title": "LCM",
+          "extra": false
+        },
+        {
+          "id": "ch06-prime-factorisation-method",
+          "title": "prime factorisation method",
+          "extra": false
+        },
+        {
+          "id": "ch06-gcd-lcm-relationship",
+          "title": "GCD–LCM relationship",
+          "extra": false
+        },
+        {
+          "id": "ch06-coprime-numbers",
+          "title": "coprime numbers",
+          "extra": false
+        },
+        {
+          "id": "ch06-division-algorithm",
+          "title": "division algorithm",
+          "extra": false
+        },
+        {
+          "id": "ch06-euclidean-algorithm",
+          "title": "Euclidean algorithm",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Graphs of Functions",
+      "slug": "graphs-of-functions",
+      "topics": [
+        {
+          "id": "ch07-functions-through-graphs",
+          "title": "functions through graphs",
+          "extra": false
+        },
+        {
+          "id": "ch07-tables-and-graphs",
+          "title": "tables and graphs",
+          "extra": false
+        },
+        {
+          "id": "ch07-plotting-points",
+          "title": "plotting points",
+          "extra": false
+        },
+        {
+          "id": "ch07-reading-values",
+          "title": "reading values",
+          "extra": false
+        },
+        {
+          "id": "ch07-intercepts",
+          "title": "intercepts",
+          "extra": false
+        },
+        {
+          "id": "ch07-increasing-decreasing",
+          "title": "increasing/decreasing",
+          "extra": false
+        },
+        {
+          "id": "ch07-maxima-and-minima",
+          "title": "maxima and minima",
+          "extra": false
+        },
+        {
+          "id": "ch07-asymptotes",
+          "title": "asymptotes",
+          "extra": false
+        },
+        {
+          "id": "ch07-parent-graphs",
+          "title": "parent graphs",
+          "extra": false
+        },
+        {
+          "id": "ch07-interpretation",
+          "title": "interpretation",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Inequalities",
+      "slug": "inequalities",
+      "topics": [
+        {
+          "id": "ch08-notation",
+          "title": "notation",
+          "extra": false
+        },
+        {
+          "id": "ch08-properties",
+          "title": "properties",
+          "extra": false
+        },
+        {
+          "id": "ch08-linear-inequalities",
+          "title": "linear inequalities",
+          "extra": false
+        },
+        {
+          "id": "ch08-solving",
+          "title": "solving",
+          "extra": false
+        },
+        {
+          "id": "ch08-reversing-the-sign",
+          "title": "reversing the sign",
+          "extra": false
+        },
+        {
+          "id": "ch08-number-line",
+          "title": "number line",
+          "extra": false
+        },
+        {
+          "id": "ch08-interval-notation",
+          "title": "interval notation",
+          "extra": false
+        },
+        {
+          "id": "ch08-compound-inequalities",
+          "title": "compound inequalities",
+          "extra": false
+        },
+        {
+          "id": "ch08-quadratic-inequalities",
+          "title": "quadratic inequalities",
+          "extra": false
+        },
+        {
+          "id": "ch08-sign-charts",
+          "title": "sign charts",
+          "extra": false
+        },
+        {
+          "id": "ch08-critical-points",
+          "title": "critical points",
+          "extra": false
+        },
+        {
+          "id": "ch08-interval-testing",
+          "title": "interval testing",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Limits and Continuity",
+      "slug": "limits-and-continuity",
+      "topics": [
+        {
+          "id": "ch09-introduction",
+          "title": "introduction",
+          "extra": false
+        },
+        {
+          "id": "ch09-numerical-patterns",
+          "title": "numerical patterns",
+          "extra": false
+        },
+        {
+          "id": "ch09-tables-and-graphs",
+          "title": "tables and graphs",
+          "extra": false
+        },
+        {
+          "id": "ch09-notation",
+          "title": "notation",
+          "extra": false
+        },
+        {
+          "id": "ch09-direct-substitution",
+          "title": "direct substitution",
+          "extra": false
+        },
+        {
+          "id": "ch09-factorisation",
+          "title": "factorisation",
+          "extra": false
+        },
+        {
+          "id": "ch09-rationalisation",
+          "title": "rationalisation",
+          "extra": false
+        },
+        {
+          "id": "ch09-left-hand-limits",
+          "title": "left-hand limits",
+          "extra": false
+        },
+        {
+          "id": "ch09-right-hand-limits",
+          "title": "right-hand limits",
+          "extra": false
+        },
+        {
+          "id": "ch09-one-sided-behaviour",
+          "title": "one-sided behaviour",
+          "extra": false
+        },
+        {
+          "id": "ch09-continuity",
+          "title": "continuity",
+          "extra": false
+        },
+        {
+          "id": "ch09-conditions",
+          "title": "conditions",
+          "extra": false
+        },
+        {
+          "id": "ch09-discontinuities",
+          "title": "discontinuities",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Logarithms and Exponents",
+      "slug": "logarithms-and-exponents",
+      "topics": [
+        {
+          "id": "ch10-additive-patterns",
+          "title": "additive patterns",
+          "extra": false
+        },
+        {
+          "id": "ch10-multiplicative-patterns",
+          "title": "multiplicative patterns",
+          "extra": false
+        },
+        {
+          "id": "ch10-repeated-multiplication",
+          "title": "repeated multiplication",
+          "extra": false
+        },
+        {
+          "id": "ch10-exponents",
+          "title": "exponents",
+          "extra": false
+        },
+        {
+          "id": "ch10-exponent-laws",
+          "title": "exponent laws",
+          "extra": false
+        },
+        {
+          "id": "ch10-negative-and-fractional-exponents",
+          "title": "negative and fractional exponents",
+          "extra": false
+        },
+        {
+          "id": "ch10-logs-as-hidden-exponents",
+          "title": "logs as hidden exponents",
+          "extra": false
+        },
+        {
+          "id": "ch10-log-laws",
+          "title": "log laws",
+          "extra": false
+        },
+        {
+          "id": "ch10-change-of-base",
+          "title": "change of base",
+          "extra": false
+        },
+        {
+          "id": "ch10-logarithmic-scales",
+          "title": "logarithmic scales",
+          "extra": false
+        },
+        {
+          "id": "ch10-binary-search",
+          "title": "binary search",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Congruence and Modular Arithmetic",
+      "slug": "congruence-and-modular-arithmetic",
+      "topics": [
+        {
+          "id": "ch11-quotient-and-remainder",
+          "title": "quotient and remainder",
+          "extra": false
+        },
+        {
+          "id": "ch11-division-with-remainder",
+          "title": "division with remainder",
+          "extra": false
+        },
+        {
+          "id": "ch11-modulo",
+          "title": "modulo",
+          "extra": false
+        },
+        {
+          "id": "ch11-standard-remainders",
+          "title": "standard remainders",
+          "extra": false
+        },
+        {
+          "id": "ch11-negative-representatives",
+          "title": "negative representatives",
+          "extra": false
+        },
+        {
+          "id": "ch11-congruence-mod-n",
+          "title": "congruence mod n",
+          "extra": false
+        },
+        {
+          "id": "ch11-remainder-families",
+          "title": "remainder families",
+          "extra": false
+        },
+        {
+          "id": "ch11-properties",
+          "title": "properties",
+          "extra": false
+        },
+        {
+          "id": "ch11-cyclic-patterns",
+          "title": "cyclic patterns",
+          "extra": false
+        },
+        {
+          "id": "ch11-large-calculations",
+          "title": "large calculations",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Quadratic Equations",
+      "slug": "quadratic-equations",
+      "topics": [
+        {
+          "id": "ch12-standard-form",
+          "title": "standard form",
+          "extra": false
+        },
+        {
+          "id": "ch12-roots",
+          "title": "roots",
+          "extra": false
+        },
+        {
+          "id": "ch12-factorisation",
+          "title": "factorisation",
+          "extra": false
+        },
+        {
+          "id": "ch12-completing-the-square",
+          "title": "completing the square",
+          "extra": false
+        },
+        {
+          "id": "ch12-quadratic-formula",
+          "title": "quadratic formula",
+          "extra": false
+        },
+        {
+          "id": "ch12-discriminant",
+          "title": "discriminant",
+          "extra": false
+        },
+        {
+          "id": "ch12-nature-of-roots",
+          "title": "nature of roots",
+          "extra": false
+        },
+        {
+          "id": "ch12-sum-and-product-of-roots",
+          "title": "sum and product of roots",
+          "extra": false
+        },
+        {
+          "id": "ch12-roots-coefficients",
+          "title": "roots–coefficients",
+          "extra": false
+        },
+        {
+          "id": "ch12-graphs",
+          "title": "graphs",
+          "extra": false
+        },
+        {
+          "id": "ch12-vertex",
+          "title": "vertex",
+          "extra": false
+        },
+        {
+          "id": "ch12-axis-of-symmetry",
+          "title": "axis of symmetry",
+          "extra": false
+        },
+        {
+          "id": "ch12-word-problems",
+          "title": "word problems",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Relations and Functions",
+      "slug": "relations-and-functions",
+      "topics": [
+        {
+          "id": "ch13-ordered-pairs",
+          "title": "ordered pairs",
+          "extra": false
+        },
+        {
+          "id": "ch13-cartesian-products",
+          "title": "Cartesian products",
+          "extra": false
+        },
+        {
+          "id": "ch13-relations",
+          "title": "relations",
+          "extra": false
+        },
+        {
+          "id": "ch13-domain-codomain-range",
+          "title": "domain, codomain, range",
+          "extra": false
+        },
+        {
+          "id": "ch13-reflexive",
+          "title": "reflexive",
+          "extra": false
+        },
+        {
+          "id": "ch13-symmetric",
+          "title": "symmetric",
+          "extra": false
+        },
+        {
+          "id": "ch13-transitive",
+          "title": "transitive",
+          "extra": false
+        },
+        {
+          "id": "ch13-equivalence",
+          "title": "equivalence",
+          "extra": false
+        },
+        {
+          "id": "ch13-functions",
+          "title": "functions",
+          "extra": false
+        },
+        {
+          "id": "ch13-representations",
+          "title": "representations",
+          "extra": false
+        },
+        {
+          "id": "ch13-one-one",
+          "title": "one-one",
+          "extra": false
+        },
+        {
+          "id": "ch13-many-one",
+          "title": "many-one",
+          "extra": false
+        },
+        {
+          "id": "ch13-onto",
+          "title": "onto",
+          "extra": false
+        },
+        {
+          "id": "ch13-not-onto",
+          "title": "not onto",
+          "extra": false
+        },
+        {
+          "id": "ch13-bijective",
+          "title": "bijective",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Sequences and Series",
+      "slug": "sequences-and-series",
+      "topics": [
+        {
+          "id": "ch14-patterns",
+          "title": "patterns",
+          "extra": false
+        },
+        {
+          "id": "ch14-ap",
+          "title": "AP",
+          "extra": false
+        },
+        {
+          "id": "ch14-common-difference",
+          "title": "common difference",
+          "extra": false
+        },
+        {
+          "id": "ch14-nth-term-of-ap",
+          "title": "nth term of AP",
+          "extra": false
+        },
+        {
+          "id": "ch14-sum-of-ap",
+          "title": "sum of AP",
+          "extra": false
+        },
+        {
+          "id": "ch14-gp",
+          "title": "GP",
+          "extra": false
+        },
+        {
+          "id": "ch14-common-ratio",
+          "title": "common ratio",
+          "extra": false
+        },
+        {
+          "id": "ch14-nth-term-of-gp",
+          "title": "nth term of GP",
+          "extra": false
+        },
+        {
+          "id": "ch14-sum-of-gp",
+          "title": "sum of GP",
+          "extra": false
+        },
+        {
+          "id": "ch14-applications",
+          "title": "applications",
+          "extra": false
+        },
+        {
+          "id": "ch14-sigma-notation",
+          "title": "sigma notation",
+          "extra": false
+        },
+        {
+          "id": "ch14-double-summations",
+          "title": "double summations",
+          "extra": false
+        },
+        {
+          "id": "ch14-telescoping",
+          "title": "telescoping",
+          "extra": false
+        },
+        {
+          "id": "ch14-cancellation",
+          "title": "cancellation",
+          "extra": false
+        }
+      ]
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Transformations of Functions",
+      "slug": "transformations-of-functions",
+      "topics": [
+        {
+          "id": "ch15-parent-graphs",
+          "title": "parent graphs",
+          "extra": false
+        },
+        {
+          "id": "ch15-input-transformations",
+          "title": "input transformations",
+          "extra": false
+        },
+        {
+          "id": "ch15-output-transformations",
+          "title": "output transformations",
+          "extra": false
+        },
+        {
+          "id": "ch15-horizontal-shifts",
+          "title": "horizontal shifts",
+          "extra": false
+        },
+        {
+          "id": "ch15-vertical-shifts",
+          "title": "vertical shifts",
+          "extra": false
+        },
+        {
+          "id": "ch15-reflections",
+          "title": "reflections",
+          "extra": false
+        },
+        {
+          "id": "ch15-scaling",
+          "title": "scaling",
+          "extra": false
+        },
+        {
+          "id": "ch15-combined",
+          "title": "combined",
+          "extra": false
+        },
+        {
+          "id": "ch15-absolute-value",
+          "title": "absolute value",
+          "extra": false
+        },
+        {
+          "id": "ch15-symmetry",
+          "title": "symmetry",
+          "extra": false
+        },
+        {
+          "id": "ch15-domain-range-changes",
+          "title": "domain/range changes",
+          "extra": false
+        },
+        {
+          "id": "ch15-graph-verification",
+          "title": "graph verification",
+          "extra": false
+        }
+      ]
+    }
+  ]
+}

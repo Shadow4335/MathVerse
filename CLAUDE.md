@@ -21,7 +21,7 @@ Priorities: accuracy > content > solutions > tutor > voice > practice/exams > pr
 - Motion (`motion/react`) and rough-notation for animation.
 - No server database. Progress, attempts, bookmarks, tests, chat history and uploads live in IndexedDB via Dexie (`lib/store/`), with JSON export/import in Settings.
 - AI goes through `lib/ai/provider.ts`, the only place that knows about providers. It uses the Vercel AI SDK (`ai`, `@ai-sdk/google`, `@ai-sdk/groq`).
-  - **Primary: Gemini** (`GEMINI_API_KEY`, `GEMINI_MODEL`). **Fallback: Groq** (`GROQ_API_KEY`, `GROQ_MODEL`).
+  - **Primary: Groq** (`GROQ_API_KEY`, `GROQ_MODEL`). **Fallback: Gemini** (`GEMINI_API_KEY`, `GEMINI_MODEL`). Order is set by `AI_PRIMARY` (`groq` | `gemini`); user chose Groq as primary.
   - Fall back on 429, 5xx, timeout, quota or safety-block errors. Never fall back on a 4xx caused by our own bad request.
   - Every response records which provider answered. The UI shows a small "via Gemini" / "via Groq (fallback)" tag.
   - If both providers are unavailable, the UI says so honestly.
