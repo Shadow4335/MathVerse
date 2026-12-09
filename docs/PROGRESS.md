@@ -14,5 +14,10 @@ Code complete and merged on `main` (S1 to S6 code). Content: only chapter 12 (pi
 - Tutor samples: Groq set incomplete, doubt 8 not run (`docs/tutor-samples.md`).
 - Not deployed to Vercel (no CLI login here). Worktrees `../mv-lab`, `../mv-tutor` still exist (merged).
 
+## State when work stopped (2026-12-09)
+- Pushed to https://github.com/Shadow4335/MathVerse (main). Chapter 12 approved. Cloud workflow `.github/workflows/gen-content.yml` runs daily 14:00 IST (secrets set; first run failed on missing .env.local, fixed; second run result not checked).
+- Local, committed but NOT pushed and untested end to end: Groq "small portions" mode (`scripts/gen/small.mts`, `--small`, `GROQ_MODEL_POOL`). A test on ch15 hit the Groq daily token cap on gpt-oss-120b; the retest with gpt-oss-20b did not finish.
+- Content: chapter 12 plus ~10 lessons from chapter 1; 60 lessons planned.
+
 ## Next
 Review chapter 12 and approve `gen:all`; run the voice checklist; deploy (env vars: GEMINI_API_KEY, GEMINI_MODEL, GEMINI_MODEL_POOL, GROQ_API_KEY, GROQ_MODEL, GROQ_WHISPER_MODEL, AI_PRIMARY, APP_PASSWORD, DAILY_REQUEST_LIMIT).

@@ -97,11 +97,11 @@ export function parseJson<T = unknown>(text: string): T {
 const exhausted = new Set<string>(); // "provider:model" whose daily quota is gone for this process
 export interface ObjResult<T> { object: T; provider: ProviderName; model: string; fallback: boolean; usage: { input: number; output: number; cached: number } }
 export interface ObjOptions<T> { schema: ZodType<T>; system: string; prompt: string; provider?: ProviderName; /** try this provider first, but fall back to the others */ prefer?: ProviderName; timeoutMs?: number }
-const dailyQuota = (e: unknown) => /free_tier|per.?day|daily|exceeded your current quota/i.test(String((e as Error)?.message ?? "") + String((e as { lastError?: Error })?.lastError?.message ?? ""));
+const dailyQuota = (e: unknown) => /free_tier|per.?day|\bTPD\b|daily|exceeded your current quota/i.test(String((e as Error)?.message ?? "") + String((e as { lastError?: Error })?.lastError?.message ?? ""));
 /** GEMINI_MODEL_POOL (comma list) lets a run move to the next Gemini model when one model's free daily quota is used up (quotas are per model). */
 const candidates = (p: ProviderName): string[] => {
   const c = aiConfig();
-  if (p === "groq") return [c.groq.model];
+  if (p === "groq") return [...new Set([c.groq.model, ...(process.env.GROQ_MODEL_POOL ?? "").split(",").map((x) => x.trim()).filter(Boolean)])];
   const pool = (process.env.GEMINI_MODEL_POOL ?? "").split(",").map((x) => x.trim()).filter(Boolean);
   return [...new Set([c.gemini.model, ...pool])];
 };
@@ -116,7 +116,18 @@ export async function aiObject<T>(o: ObjOptions<T>): Promise<ObjResult<T>> {
   for (let i = 0; i < order.length; i++) {
     const { p, m } = order[i];
     try {
-      const r = await generateObject({ model: modelFor(p, m), schema: o.schema, system: o.system, prompt: o.prompt, abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000), maxRetries: 2 });
+      // Groq: JSON mode (the prompt carries the schema) because its strict mode rejects optional fields; the SDK still validates with zod.
+      const providerOptions = p === "groq" ? { groq: { structuredOutputs: false } } : undefined;
+      let r: Awaited<ReturnType<typeof generateObject>> | undefined;
+      for (let wait = 0; !r; wait++) {
+        try { r = await generateObject({ model: modelFor(p, m), schema: o.schema, system: o.system, prompt: o.prompt, providerOptions, abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000), maxRetries: 2 }); }
+        catch (e) {
+          // Per-minute token limit (not daily): wait the time the API asks for, then retry the same model.
+          const msg = String((e as Error)?.message ?? "") + String((e as { lastError?: Error })?.lastError?.message ?? "");
+          if (wait < 4 && !dailyQuota(e) && /per minute|\bTPM\b|try again in/i.test(msg)) { const sec = Number(msg.match(/try again in ([\d.]+)s/i)?.[1] ?? 30); await new Promise((res) => setTimeout(res, Math.min(70, sec + 3) * 1000)); continue; }
+          throw e;
+        }
+      }
       const u = r.usage as { inputTokens?: number; outputTokens?: number; cachedInputTokens?: number };
       return { object: r.object as T, provider: p, model: m, fallback: i > 0, usage: { input: u.inputTokens ?? 0, output: u.outputTokens ?? 0, cached: u.cachedInputTokens ?? 0 } };
     } catch (err) {
