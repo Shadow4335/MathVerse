@@ -7,6 +7,7 @@ const provider = process.argv[2] as "gemini" | "groq"; const pi = process.argv.i
 const headers: Record<string, string> = { "content-type": "application/json" };
 if (process.env.APP_PASSWORD) headers.cookie = `${AUTH_COOKIE}=${await authToken(process.env.APP_PASSWORD)}`;
 type Turn = { role: "user" | "assistant"; content: string };
+const ONLY = (process.env.ONLY ?? "").split(",").filter(Boolean).map(Number);
 const DOUBTS: { n: number; turns: string[]; mode?: string; skip?: string }[] = [
   { n: 1, turns: ["I don't understand quadratic equations."], mode: "beginner" },
   { n: 2, turns: ["Why do we reverse the inequality sign when multiplying by a negative number?"] },
@@ -18,7 +19,7 @@ const DOUBTS: { n: number; turns: string[]; mode?: string; skip?: string }[] = [
   { n: 8, turns: ["Why is this perpendicular?"], skip: "Circles › Tangents lesson not generated yet (only the chapter 12 pilot exists); context resolution is covered by the panel test instead." },
 ];
 let out = `\n## Provider: ${provider}\n\nModel config: ${provider === "gemini" ? process.env.GEMINI_MODEL : process.env.GROQ_MODEL}. Date: ${new Date().toISOString().slice(0, 10)}.\n`;
-for (const d of DOUBTS) {
+for (const d of DOUBTS.filter((x) => !ONLY.length || ONLY.includes(x.n))) {
   out += `\n### Doubt ${d.n}${d.mode ? ` (mode: ${d.mode})` : ""}\n`;
   if (d.skip) { out += `\n_Skipped: ${d.skip}_\n`; continue; }
   const hist: Turn[] = [];
