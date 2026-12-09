@@ -4,12 +4,12 @@ import MiniSearch from "minisearch";
 const syl = JSON.parse(fs.readFileSync("content/syllabus.json", "utf8"));
 const docs: { id: string; title: string; kind: string; href: string; text: string }[] = [];
 for (const c of syl.chapters) {
-  docs.push({ id: c.id, title: `${String(c.number).padStart(2, "0")} ${c.title}`, kind: "Chapter", href: `/chapters/${c.slug}`, text: c.topics.map((t: any) => t.title).join(" ") });
-  for (const t of c.topics) docs.push({ id: t.id, title: t.title, kind: "Topic", href: `/chapters/${c.slug}`, text: c.title });
+  docs.push({ id: `chapter:${c.id}`, title: `${String(c.number).padStart(2, "0")} ${c.title}`, kind: "Chapter", href: `/chapters/${c.slug}`, text: c.topics.map((t: any) => t.title).join(" ") });
+  for (const t of c.topics) docs.push({ id: `topic:${t.id}`, title: t.title, kind: "Topic", href: `/chapters/${c.slug}`, text: c.title });
 }
 for (const [dir, kind, href] of [["content/formulas", "Formula", "/formulas"]] as const) {
   if (!fs.existsSync(dir)) continue;
-  for (const f of fs.readdirSync(dir)) for (const r of JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"))) docs.push({ id: r.id, title: r.name, kind, href, text: r.explanation ?? "" });
+  for (const f of fs.readdirSync(dir)) for (const r of JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"))) docs.push({ id: `formula:${r.id}`, title: r.name, kind, href, text: r.explanation ?? "" });
 }
 const ms = new MiniSearch({ fields: ["title", "text"], storeFields: ["title", "kind", "href"] });
 ms.addAll(docs);
