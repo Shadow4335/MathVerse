@@ -8,3 +8,4 @@ scripts/gen/usage.log
 .vercel
 __pycache__/
 *.pyc
+tsconfig.tsbuildinfo
