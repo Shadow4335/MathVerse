@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env*.local
+.env
+resources/raw/*
+!resources/raw/.gitkeep
+scripts/gen/usage.log
+.vercel
