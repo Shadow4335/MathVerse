@@ -20,9 +20,9 @@ export function configuredProviders(): ProviderName[] {
   return process.env.AI_PRIMARY === "groq" ? all.sort((a) => (a === "groq" ? -1 : 1)) : all;
 }
 
-function modelFor(p: ProviderName) {
+function modelFor(p: ProviderName, modelId?: string) {
   const c = aiConfig();
-  if (p === "gemini") return createGoogleGenerativeAI({ apiKey: c.gemini.key })(c.gemini.model);
+  if (p === "gemini") return createGoogleGenerativeAI({ apiKey: c.gemini.key })(modelId ?? c.gemini.model);
   return createGroq({ apiKey: c.groq.key })(c.groq.model);
 }
 
@@ -94,26 +94,36 @@ export function parseJson<T = unknown>(text: string): T {
 }
 
 // ---- Structured output (content generation) ----
-const exhausted = new Set<ProviderName>(); // providers whose daily quota is gone for this process
+const exhausted = new Set<string>(); // "provider:model" whose daily quota is gone for this process
 export interface ObjResult<T> { object: T; provider: ProviderName; model: string; fallback: boolean; usage: { input: number; output: number; cached: number } }
-export interface ObjOptions<T> { schema: ZodType<T>; system: string; prompt: string; provider?: ProviderName; timeoutMs?: number }
+export interface ObjOptions<T> { schema: ZodType<T>; system: string; prompt: string; provider?: ProviderName; /** try this provider first, but fall back to the others */ prefer?: ProviderName; timeoutMs?: number }
 const dailyQuota = (e: unknown) => /free_tier|per.?day|daily|exceeded your current quota/i.test(String((e as Error)?.message ?? "") + String((e as { lastError?: Error })?.lastError?.message ?? ""));
+/** GEMINI_MODEL_POOL (comma list) lets a run move to the next Gemini model when one model's free daily quota is used up (quotas are per model). */
+const candidates = (p: ProviderName): string[] => {
+  const c = aiConfig();
+  if (p === "groq") return [c.groq.model];
+  const pool = (process.env.GEMINI_MODEL_POOL ?? "").split(",").map((x) => x.trim()).filter(Boolean);
+  return [...new Set([c.gemini.model, ...pool])];
+};
 
-/** generateObject with Gemini->Groq (or forced) fallback. `system` should be a stable shared prefix (implicit caching); put variable content in `prompt`. */
+/** generateObject with provider/model fallback. `system` should be a stable shared prefix (implicit caching); put variable content in `prompt`. */
 export async function aiObject<T>(o: ObjOptions<T>): Promise<ObjResult<T>> {
-  const order = o.provider ? [o.provider] : configuredProviders().filter((p) => !exhausted.has(p));
+  const provs = configuredProviders();
+  const ordered = o.provider ? [o.provider] : o.prefer ? [...provs.filter((p) => p === o.prefer), ...provs.filter((p) => p !== o.prefer)] : provs;
+  const order = ordered.flatMap((p) => candidates(p).filter((m) => !exhausted.has(`${p}:${m}`)).map((m) => ({ p, m })));
   if (!order.length) throw new Error("All AI providers unavailable or out of quota. Rerun later (the run is resumable).");
   let lastErr: unknown;
   for (let i = 0; i < order.length; i++) {
-    const p = order[i];
+    const { p, m } = order[i];
     try {
-      const r = await generateObject({ model: modelFor(p), schema: o.schema, system: o.system, prompt: o.prompt, abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000), maxRetries: 2 });
+      const r = await generateObject({ model: modelFor(p, m), schema: o.schema, system: o.system, prompt: o.prompt, abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000), maxRetries: 2 });
       const u = r.usage as { inputTokens?: number; outputTokens?: number; cachedInputTokens?: number };
-      return { object: r.object as T, provider: p, model: aiConfig()[p].model, fallback: i > 0, usage: { input: u.inputTokens ?? 0, output: u.outputTokens ?? 0, cached: u.cachedInputTokens ?? 0 } };
+      return { object: r.object as T, provider: p, model: m, fallback: i > 0, usage: { input: u.inputTokens ?? 0, output: u.outputTokens ?? 0, cached: u.cachedInputTokens ?? 0 } };
     } catch (err) {
       lastErr = err;
-      if (dailyQuota(err)) exhausted.add(p);
-      if (!shouldFallback(err) && !dailyQuota(err)) { if (/schema|validation|parse|No object generated/i.test(String((err as Error).message))) { if (i < order.length - 1) continue; } throw err; }
+      if (dailyQuota(err)) { exhausted.add(`${p}:${m}`); continue; }
+      if (shouldFallback(err) || /schema|validation|parse|No object generated/i.test(String((err as Error).message))) continue;
+      throw err;
     }
   }
   throw new Error("All AI providers failed: " + String((lastErr as Error)?.message ?? "unknown").slice(0, 300));

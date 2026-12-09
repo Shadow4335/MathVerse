@@ -6,3 +6,5 @@ resources/raw/*
 !resources/raw/.gitkeep
 scripts/gen/usage.log
 .vercel
+__pycache__/
+*.pyc

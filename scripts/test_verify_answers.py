@@ -16,7 +16,7 @@ class V(unittest.TestCase):
     def test_07_tuple(self): self.ok(Q("tuple", "(1, -2)", "(1, -2)"))
     def test_08_mcq(self): self.ok(Q("mcq", "b", "'b'"))
     def test_09_true_false(self): self.ok(Q("true_false", "true", "7 % 3 == 1"))
-    def test_10_official_key(self): self.ok(Q("numeric", "6", "factorial(3)", kind="official"), "official_key")
+    def test_10_official_without_key_doc_is_auto_verified(self): self.ok(Q("numeric", "6", "factorial(3)", kind="official"), "auto_verified")
     def test_11_wrong_answer_rejected(self): self.ok(Q("numeric", "13", "3*4"), "unverified")
     def test_12_malicious_rejected(self):
         self.ok(Q("numeric", "1", "__import__('os').system('echo hi')"), "unverified")

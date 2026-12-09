@@ -40,9 +40,10 @@ export async function call<T>(file: string, schema: ZodType<T>, system: string, 
   for (let attempt = 0; ; attempt++) {
     await slot();
     try {
-      let forced = opts.provider ?? FORCED_PROVIDER;
-      if (!forced && opts.avoid) { const other = configuredProviders().filter((p: ProviderName) => p !== opts.avoid); if (other.length) forced = other[0]; }
-      const r = await provider.aiObject({ schema, system, prompt, provider: forced });
+      const forced = opts.provider ?? FORCED_PROVIDER;
+      // "avoid" = prefer the other model for a second opinion, but fall back (e.g. Groq rejects some JSON schemas).
+      const prefer = !forced && opts.avoid ? configuredProviders().find((p: ProviderName) => p !== opts.avoid) : undefined;
+      const r = await provider.aiObject({ schema, system, prompt, provider: forced, prefer });
       const t = (totals[r.provider] ??= { calls: 0, input: 0, output: 0, cached: 0 }); t.calls++; t.input += r.usage.input; t.output += r.usage.output; t.cached += r.usage.cached;
       fs.appendFileSync("scripts/gen/usage.log", JSON.stringify({ file, provider: r.provider, model: r.model, input_tokens: r.usage.input, output_tokens: r.usage.output, cached_tokens: r.usage.cached, at: new Date().toISOString() }) + "\n");
       return r;
@@ -80,6 +81,6 @@ export const STYLE = `You write study material for a first-year BTech student (I
 - Use the college's notation and wording when the supplied source excerpts show it; mark parts taken from college material in "official".
 - Maths is Markdown with $...$ and $$...$$ LaTeX. No hand-waving; show intermediate steps.
 - NEVER invent college attributions, exam years or "previous-year" labels.
-- "verify" fields are SymPy (Python) expressions, no imports: for a question, an expression recomputing the answer FROM THE PROMPT (e.g. solve(x**2-5*x+6, x)); for a worked example or formula example, an expression that evaluates to True or to 0 (e.g. check by substitution or lhs - rhs). Use ** for powers, Rational(a,b) for fractions, oo for infinity.
+- "verify" fields are SymPy (Python) expressions, no imports: for a question, an expression recomputing the answer FROM THE PROMPT (e.g. solve(x**2-5*x+6, x)); for a QUESTION the expression must evaluate to the ANSWER ITSELF (never "answer minus expected" and never "== answer"); for a worked example or formula example, an expression that evaluates to True or to 0 (check by substitution; you may join checks with the word and, and use ==). Use ** for powers, Rational(a,b) for fractions, oo for infinity.
 - canonical answer formats: numeric "12" | "-3/4" | "2*sqrt(3)"; expression in x; set "{2, 3}"; interval SymPy syntax like "Union(Interval.open(-oo, 2), Interval(3, oo))"; tuple "(1, -2)"; mcq = the correct option id; true_false "true"/"false"; explain = free text.
 - Return only the requested JSON object.`;

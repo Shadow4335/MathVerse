@@ -19,6 +19,9 @@ def _alarm(*_): raise Timeout()
 
 def evaluate(expr: str, seconds: int = 5):
     if FORBIDDEN.search(expr): raise ValueError("forbidden token in verify expression")
+    # Models often write Symbol('x', real=True) / symbols('x y'); quotes break SymPy's auto-symbol tokenizer, so use bare names.
+    expr = re.sub(r"Symbol\(\s*['\"](\w+)['\"][^)]*\)", r"\1", expr)
+    expr = re.sub(r"symbols\(\s*['\"]([\w ,]+)['\"][^)]*\)", lambda m: "(" + ", ".join(m.group(1).replace(",", " ").split()) + ",)", expr)
     signal.signal(signal.SIGALRM, _alarm); signal.alarm(seconds)
     try:
         return parse_expr(expr, local_dict=dict(NS), global_dict={"__builtins__": {}}, transformations=TRANSFORMS)
@@ -55,6 +58,14 @@ def compare(qtype: str, canonical: str, got, tol=None) -> bool:
         return str(got).strip().lower() == canonical.strip().lower()
     return False
 
+def has_official_key(q: dict) -> bool:
+    """official_key only when the question comes from a college document that ingest flagged as containing answers.
+    (Otherwise the stored answer is model-written, and SymPy agreement makes it auto_verified, nothing more.)"""
+    src = q.get("source", {})
+    if src.get("kind") != "official" or not src.get("resourceId"): return False
+    try: return bool(json.load(open(f"resources/extracted/{src['resourceId']}.json")).get("hasAnswers"))
+    except Exception: return False
+
 def check_question(q: dict) -> tuple[str, str]:
     """-> (new_status, detail). Unverifiable items keep their status."""
     if q.get("type") == "explain" or not q.get("verify"): return q.get("status", "unverified"), "no verify"
@@ -64,14 +75,34 @@ def check_question(q: dict) -> tuple[str, str]:
     except Timeout: return "unverified", "timeout"
     except Exception as e: return "unverified", f"error: {type(e).__name__}: {str(e)[:80]}"
     if not ok: return "unverified", f"mismatch: verify gave {str(got)[:60]!s}, canonical {q['answer']['canonical']}"
-    return ("official_key" if q.get("source", {}).get("kind") == "official" else "auto_verified"), "ok"
+    return ("official_key" if has_official_key(q) else "auto_verified"), "ok"
+
+def split_top(expr: str, sep: str) -> list[str]:
+    """Split on `sep` outside brackets (so `and` / `==` inside calls are untouched)."""
+    out, depth, cur, i = [], 0, "", 0
+    while i < len(expr):
+        ch = expr[i]
+        if ch in "([{": depth += 1
+        elif ch in ")]}": depth -= 1
+        if depth == 0 and expr.startswith(sep, i): out.append(cur); cur = ""; i += len(sep); continue
+        cur += ch; i += 1
+    out.append(cur); return [x.strip() for x in out]
+
+def _truthy_one(part: str) -> tuple[bool, str]:
+    eq = split_top(part, "==")
+    if len(eq) == 2:  # lhs == rhs: compare symbolically, not structurally
+        d = sympy.simplify(evaluate(eq[0]) - evaluate(eq[1])); return d == 0, "ok" if d == 0 else f"not equal: difference {str(d)[:50]}"
+    v = evaluate(part)
+    if v is True or v == sympy.true: return True, "ok"
+    z = sympy.simplify(v) == 0; return z, "ok" if z else f"nonzero/false: {str(v)[:60]}"
 
 def check_identity(expr: str) -> tuple[bool, str]:
-    """Example/formula verify: True, or an expression equal to 0 (e.g. lhs - rhs)."""
+    """Example/formula verify: True, an expression equal to 0, or conjunctions (`and`) / equalities (`==`) of these."""
     try:
-        v = evaluate(expr)
-        if v is True or v == sympy.true: return True, "ok"
-        return (sympy.simplify(v) == 0), "ok" if sympy.simplify(v) == 0 else f"nonzero: {str(v)[:60]}"
+        for part in split_top(expr, " and "):
+            ok, d = _truthy_one(part)
+            if not ok: return False, d
+        return True, "ok"
     except Timeout: return False, "timeout"
     except Exception as e: return False, f"error: {type(e).__name__}: {str(e)[:80]}"
 
