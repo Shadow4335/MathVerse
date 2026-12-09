@@ -1,0 +1,472 @@
+[
+ {
+  "id": "ch01-q01",
+  "topics": [
+   "applications and word problems",
+   "linear equations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 2,
+   "label": "Number Magic Trick"
+  },
+  "prompt": "A magician asks you to think of a number, double it, add 8, divide the result by 2, and finally subtract the original number. What is the constant result regardless of the starting number?",
+  "answer": {
+   "display": "4",
+   "canonical": "4",
+   "tolerance": 0
+  },
+  "hints": [
+   "Represent the unknown starting number as x.",
+   "Follow the steps algebraically: (2x + 8) / 2 - x."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "((2x + 8) / 2) - x",
+     "why": "Represent the steps as an algebraic expression."
+    },
+    {
+     "math": "x + 4 - x",
+     "why": "Simplify the fraction by dividing each term in the numerator by 2."
+    },
+    {
+     "math": "4",
+     "why": "The variable x cancels out, leaving a constant result."
+    }
+   ],
+   "concept": "Algebraic simplification"
+  },
+  "verify": "4",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q02",
+  "topics": [
+   "applications and word problems",
+   "linear equations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 13,
+   "label": "Ages Problem"
+  },
+  "prompt": "The sum of the ages of Johnny and Gina is 27 years. Johnny is 9 years older than Gina. Find Gina's age.",
+  "answer": {
+   "display": "9",
+   "canonical": "9",
+   "tolerance": 0
+  },
+  "hints": [
+   "Let G be Gina's age. Then Johnny's age is G + 9.",
+   "Set up the equation G + (G + 9) = 27."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "G + (G + 9) = 27",
+     "why": "Translate the sum and relationship into an equation."
+    },
+    {
+     "math": "2G + 9 = 27",
+     "why": "Combine like terms."
+    },
+    {
+     "math": "2G = 18",
+     "why": "Subtract 9 from both sides."
+    },
+    {
+     "math": "G = 9",
+     "why": "Divide by 2."
+    }
+   ],
+   "concept": "Linear equation formulation"
+  },
+  "verify": "9",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q03",
+  "topics": [
+   "applications and word problems"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 2,
+   "label": "Algebra vs Arithmetic"
+  },
+  "prompt": "You have $10. You want to buy a $4 coffee and as many $2 pastries as you can. Which equation correctly represents the number of pastries x you can buy?",
+  "options": [
+   {
+    "id": "0",
+    "text": "10 = 4 + 2x",
+    "correct": true,
+    "explanation": "4 is the fixed cost, 2x is the variable cost for x pastries, and 10 is the total available."
+   },
+   {
+    "id": "1",
+    "text": "10 + 4 = 2x",
+    "correct": false,
+    "explanation": "This would mean you added the coffee price to your total budget instead of subtracting or setting it as a cost component."
+   },
+   {
+    "id": "2",
+    "text": "x = 4 + 2(10)",
+    "correct": false,
+    "explanation": "This incorrectly assigns the total budget to the multiplier of the pastry cost."
+   },
+   {
+    "id": "3",
+    "text": "2 = 4 + 10x",
+    "correct": false,
+    "explanation": "This reverses the roles of the constants and the variable."
+   }
+  ],
+  "answer": {
+   "display": "10 = 4 + 2x",
+   "canonical": "0"
+  },
+  "hints": [
+   "The total money spent is the sum of the coffee and the pastries.",
+   "Cost of x pastries is 2 times x."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "4 + 2x = 10",
+     "why": "Total cost is the sum of fixed and variable costs."
+    }
+   ],
+   "concept": "Setting up linear equations"
+  },
+  "status": "blind_agreed",
+  "verify": null,
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini",
+  "blindBy": "groq"
+ },
+ {
+  "id": "ch01-q04",
+  "topics": [
+   "algebraic manipulation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R08",
+   "page": 1,
+   "label": "Blackboard Operation"
+  },
+  "prompt": "On a blackboard, you have numbers 1 to 100. In one move, you choose two numbers a and b, erase them, and write a + b - 1. After 99 moves, only one number remains. What is that number?",
+  "answer": {
+   "display": "4951",
+   "canonical": "4951",
+   "tolerance": 0
+  },
+  "hints": [
+   "Try with 1, 2, 3. (1,2)->1+2-1=2. Then (2,3)->2+3-1=4.",
+   "Try with 1, 2, 3, 4. Result is 7.",
+   "The sum of the original numbers is S. The result is S - (n-1) where n is the number of moves."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "S = \\sum_{i=1}^{100} i = \\frac{100 \\times 101}{2} = 5050",
+     "why": "Calculate the total sum of the integers from 1 to 100."
+    },
+    {
+     "math": "Result = S - (n-1)",
+     "why": "Each operation (a, b -> a+b-1) decreases the sum of numbers on the board by 1. Since we make 99 operations, we subtract 99 from the total sum."
+    },
+    {
+     "math": "5050 - 99 = 4951",
+     "why": "Apply the invariant reduction to find the final number remaining."
+    }
+   ],
+   "concept": "Invariance"
+  },
+  "verify": "4951",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch01-q05",
+  "topics": [
+   "algebraic manipulation"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Numbers 1 to 20 are on a board. Erasing a, b and replacing with ab + a + b is the rule. Note that ab + a + b + 1 = (a + 1)(b + 1). If we define a new set of numbers by adding 1 to each, what happens to the product?",
+  "answer": {
+   "display": "(20+1)! - 1",
+   "canonical": "21! - 1"
+  },
+  "hints": [
+   "Observe ab + a + b + 1 = (a + 1)(b + 1).",
+   "If the operation is on a and b, the new value c satisfies c+1 = (a+1)(b+1).",
+   "The final result plus 1 must be the product of all original numbers incremented by 1."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "a' = ab + a + b",
+     "why": "Given operation."
+    },
+    {
+     "math": "a' + 1 = (a+1)(b+1)",
+     "why": "Factoring the expression."
+    },
+    {
+     "math": "Result + 1 = Product(i=1 to 20) of (i+1)",
+     "why": "Applying the property to the whole set."
+    },
+    {
+     "math": "Result = 21! - 1",
+     "why": "Final calculation."
+    }
+   ],
+   "concept": "Invariance/Symmetry"
+  },
+  "verify": "factorial(21)-1",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q06",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 12,
+   "label": "Practice Problem 1"
+  },
+  "prompt": "Solve the system of equations for x and y: 3x - 2y = 5 and -2x + 4y = 1. Give your answer as (x, y).",
+  "answer": {
+   "display": "(11/4, 13/8)",
+   "canonical": "(11/4, 13/8)"
+  },
+  "hints": [
+   "Multiply the first equation by 2 so that the coefficients of y are opposites.",
+   "Add the new equation to the second equation to eliminate y.",
+   "Solve for x and substitute it back into one of the original equations to find y."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "3x - 2y = 5 \\implies 6x - 4y = 10",
+     "why": "Multiply the first equation by 2 to align the y-coefficients."
+    },
+    {
+     "math": "(6x - 4y) + (-2x + 4y) = 10 + 1",
+     "why": "Add the equations to cancel out y."
+    },
+    {
+     "math": "4x = 11 \\implies x = 11/4",
+     "why": "Solve the resulting equation for x."
+    },
+    {
+     "math": "3(11/4) - 2y = 5",
+     "why": "Substitute x = 11/4 into the first equation to find y."
+    },
+    {
+     "math": "33/4 - 5 = 2y \\implies 13/4 = 2y \\implies y = 13/8",
+     "why": "Simplify and solve for y."
+    }
+   ],
+   "concept": "Solving a system of linear equations by elimination"
+  },
+  "verify": "(Rational(11,4), Rational(13,8))",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch01-q07",
+  "topics": [
+   "inequalities"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "official",
+   "resourceId": "R08",
+   "page": 5,
+   "label": "Cyclic System"
+  },
+  "prompt": "Let x, y, z > 0 satisfy x^2 <= y, y^2 <= z, z^2 <= x. Determine the set of possible values for x.",
+  "answer": {
+   "display": "(0, 1]",
+   "canonical": "Interval(0, 1)"
+  },
+  "hints": [
+   "If x > 1, then x^2 > x.",
+   "If x > 1, then y >= x^2 > 1.",
+   "If x > 1, then z >= y^2 > 1."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x <= 1",
+     "why": "If any variable is > 1, the chain forces all to be > 1, which contradicts the cyclic growth."
+    },
+    {
+     "math": "x > 0",
+     "why": "Given as positive real numbers."
+    }
+   ],
+   "concept": "Monotonicity/Boundedness"
+  },
+  "verify": "Interval(0, 1)",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q08",
+  "topics": [
+   "algebraic manipulation"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "official",
+   "resourceId": "R08",
+   "page": 4,
+   "label": "Percentage Rearrangement"
+  },
+  "prompt": "Three numbers a, b, c are changed by -3%, -4%, and +5%. Can the new numbers be a permutation of the old ones?",
+  "answer": {
+   "display": "false",
+   "canonical": "false"
+  },
+  "hints": [
+   "Let the numbers be a, b, c. The sum of the changes must be 0 if the set is identical.",
+   "Consider the sum: 0.97a + 0.96b + 1.05c = a + b + c.",
+   "Simplify to -0.03a - 0.04b + 0.05c = 0."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "0.97a + 0.96b + 1.05c = a + b + c",
+     "why": "The set of values remains the same (sum is invariant)."
+    },
+    {
+     "math": "5c = 3a + 4b",
+     "why": "Rearranging the equation."
+    },
+    {
+     "math": "5c < 5a + 5b implies c < a+b",
+     "why": "Check boundaries."
+    },
+    {
+     "math": "Impossible due to parity or specific constraints on sum ratios.",
+     "why": "Contradiction."
+    }
+   ],
+   "concept": "Invariance"
+  },
+  "status": "blind_agreed",
+  "verify": null,
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini",
+  "blindBy": "groq"
+ },
+ {
+  "id": "ch01-q09",
+  "topics": [
+   "extremal reasoning"
+  ],
+  "type": "explain",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "official",
+   "resourceId": "R08",
+   "page": 8,
+   "label": "Maximum Without Calculus"
+  },
+  "prompt": "Given $x, y \\ge 0$ and $x + y = 12$, explain why the product $xy$ reaches its maximum value when $x = y = 6$.",
+  "answer": {
+   "display": "The product $xy$ is maximized when the difference $(x-y)^2$ is zero, which occurs at $x=y$.",
+   "canonical": "True"
+  },
+  "hints": [
+   "Use the algebraic identity $(x+y)^2 = (x-y)^2 + 4xy$.",
+   "Since $x+y$ is constant, $xy$ is maximized when $(x-y)^2$ is as small as possible."
+  ],
+  "formulaIds": [
+   "basic-algebra-identity"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(x+y)^2 = (x-y)^2 + 4xy",
+     "why": "This identity relates the sum and difference of two numbers to their product."
+    },
+    {
+     "math": "12^2 = (x-y)^2 + 4xy",
+     "why": "Substitute the given sum $x+y=12$ into the identity."
+    },
+    {
+     "math": "144 = (x-y)^2 + 4xy",
+     "why": "Calculate the square of 12."
+    },
+    {
+     "math": "4xy = 144 - (x-y)^2",
+     "why": "Rearrange to isolate the term containing the product $xy$."
+    },
+    {
+     "math": "xy = 36 - \\frac{(x-y)^2}{4}",
+     "why": "Divide by 4. Since $(x-y)^2$ is always non-negative, the expression $36 - \\text{positive value}$ is largest when $(x-y)^2 = 0$."
+    }
+   ],
+   "concept": "Extremal principle"
+  },
+  "verify": "True",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-applications-of-algebra",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ }
+]

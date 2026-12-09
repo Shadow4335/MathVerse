@@ -1,12 +1,595 @@
 {
  "chapters": [
   {
+   "chapter": 1,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch01-introduction-to-algebraic-foundations",
+     "title": "Introduction to Algebraic Foundations",
+     "topics": [
+      "variables and constants",
+      "algebraic expressions",
+      "terms, coefficients and factors"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch01-simplification-and-operations",
+     "title": "Simplification and Operations",
+     "topics": [
+      "like and unlike terms",
+      "simplification",
+      "algebraic identities"
+     ],
+     "prerequisites": [
+      "Introduction to Algebraic Foundations"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch01-solving-linear-equations",
+     "title": "Solving Linear Equations",
+     "topics": [
+      "linear equations",
+      "solving equations"
+     ],
+     "prerequisites": [
+      "Simplification and Operations"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch01-applications-of-algebra",
+     "title": "Applications of Algebra",
+     "topics": [
+      "applications and word problems"
+     ],
+     "prerequisites": [
+      "Solving Linear Equations"
+     ],
+     "minutes": 75
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch02-introduction-to-the-cartesian-plane",
+     "title": "Introduction to the Cartesian Plane",
+     "topics": [
+      "Cartesian system",
+      "coordinates and quadrants"
+     ],
+     "prerequisites": [],
+     "minutes": 30
+    },
+    {
+     "id": "ch02-basic-geometric-relations",
+     "title": "Basic Geometric Relations",
+     "topics": [
+      "distance",
+      "midpoint"
+     ],
+     "prerequisites": [
+      "Introduction to the Cartesian Plane"
+     ],
+     "minutes": 45
+    },
+    {
+     "id": "ch02-understanding-line-slopes",
+     "title": "Understanding Line Slopes",
+     "topics": [
+      "slope",
+      "rise over run"
+     ],
+     "prerequisites": [
+      "Basic Geometric Relations"
+     ],
+     "minutes": 40
+    },
+    {
+     "id": "ch02-equations-of-lines",
+     "title": "Equations of Lines",
+     "topics": [
+      "equation of a line",
+      "slope-intercept",
+      "point-slope",
+      "two-point",
+      "intercept form",
+      "general form"
+     ],
+     "prerequisites": [
+      "Understanding Line Slopes"
+     ],
+     "minutes": 90
+    },
+    {
+     "id": "ch02-relationships-between-lines",
+     "title": "Relationships Between Lines",
+     "topics": [
+      "parallel",
+      "perpendicular",
+      "intersecting lines"
+     ],
+     "prerequisites": [
+      "Equations of Lines"
+     ],
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch03-basics-of-circle-equations",
+     "title": "Basics of Circle Equations",
+     "topics": [
+      "standard equation",
+      "general equation",
+      "centre and radius",
+      "completing the square"
+     ],
+     "prerequisites": [],
+     "minutes": 60
+    },
+    {
+     "id": "ch03-geometry-of-points-and-lines",
+     "title": "Geometry of Points and Lines",
+     "topics": [
+      "position of a point",
+      "line–circle intersection"
+     ],
+     "prerequisites": [
+      "Basics of Circle Equations"
+     ],
+     "minutes": 45
+    },
+    {
+     "id": "ch03-tangents-to-circles",
+     "title": "Tangents to Circles",
+     "topics": [
+      "tangents",
+      "radius–tangent relationship",
+      "tangent equations"
+     ],
+     "prerequisites": [
+      "Basics of Circle Equations",
+      "Geometry of Points and Lines"
+     ],
+     "minutes": 75
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch04-introduction-to-counting-principles",
+     "title": "Introduction to Counting Principles",
+     "topics": [
+      "addition principle",
+      "multiplication principle"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch04-permutations-and-factorials",
+     "title": "Permutations and Factorials",
+     "topics": [
+      "factorials",
+      "permutations"
+     ],
+     "prerequisites": [
+      "Introduction to Counting Principles"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch04-combinations-and-repeated-objects",
+     "title": "Combinations and Repeated Objects",
+     "topics": [
+      "combinations",
+      "repeated objects"
+     ],
+     "prerequisites": [
+      "Permutations and Factorials"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch04-advanced-techniques-in-counting",
+     "title": "Advanced Techniques in Counting",
+     "topics": [
+      "complementary counting",
+      "restricted arrangements"
+     ],
+     "prerequisites": [
+      "Combinations and Repeated Objects"
+     ],
+     "minutes": 75
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch05-introduction-to-counting-principles",
+     "title": "Introduction to Counting Principles",
+     "topics": [
+      "inclusion–exclusion",
+      "double counting"
+     ],
+     "prerequisites": [],
+     "minutes": 60
+    },
+    {
+     "id": "ch05-the-pigeonhole-principle",
+     "title": "The Pigeonhole Principle",
+     "topics": [
+      "pigeonhole",
+      "generalised pigeonhole"
+     ],
+     "prerequisites": [
+      "Introduction to Counting Principles"
+     ],
+     "minutes": 45
+    },
+    {
+     "id": "ch05-distribution-problems",
+     "title": "Distribution Problems",
+     "topics": [
+      "stars and bars",
+      "distributing identical objects",
+      "restricted distributions"
+     ],
+     "prerequisites": [
+      "The Pigeonhole Principle"
+     ],
+     "minutes": 90
+    },
+    {
+     "id": "ch05-recurrence-relations-in-counting",
+     "title": "Recurrence Relations in Counting",
+     "topics": [
+      "recurrence relations"
+     ],
+     "prerequisites": [
+      "Distribution Problems"
+     ],
+     "minutes": 75
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch06-basics-of-divisibility-and-factors",
+     "title": "Basics of Divisibility and Factors",
+     "topics": [
+      "divisibility",
+      "multiples and factors",
+      "primes and composites",
+      "coprime numbers"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch06-fundamental-theorem-of-arithmetic",
+     "title": "Fundamental Theorem of Arithmetic",
+     "topics": [
+      "prime factorisation",
+      "Fundamental Theorem of Arithmetic"
+     ],
+     "prerequisites": [
+      "Basics of Divisibility and Factors"
+     ],
+     "minutes": 45
+    },
+    {
+     "id": "ch06-calculating-gcd-and-lcm",
+     "title": "Calculating GCD and LCM",
+     "topics": [
+      "GCD/HCF",
+      "LCM",
+      "prime factorisation method",
+      "GCD–LCM relationship"
+     ],
+     "prerequisites": [
+      "Fundamental Theorem of Arithmetic"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch06-division-and-euclidean-algorithm",
+     "title": "Division and Euclidean Algorithm",
+     "topics": [
+      "division algorithm",
+      "Euclidean algorithm"
+     ],
+     "prerequisites": [
+      "GCD/HCF"
+     ],
+     "minutes": 50
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch07-foundations-of-graphing",
+     "title": "Foundations of Graphing",
+     "topics": [
+      "plotting points",
+      "tables and graphs",
+      "functions through graphs"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch07-interpreting-graph-features",
+     "title": "Interpreting Graph Features",
+     "topics": [
+      "reading values",
+      "intercepts",
+      "increasing/decreasing"
+     ],
+     "prerequisites": [
+      "Foundations of Graphing"
+     ],
+     "minutes": 50
+    },
+    {
+     "id": "ch07-advanced-curve-analysis",
+     "title": "Advanced Curve Analysis",
+     "topics": [
+      "maxima and minima",
+      "asymptotes",
+      "parent graphs",
+      "interpretation"
+     ],
+     "prerequisites": [
+      "Interpreting Graph Features"
+     ],
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch08-basics-of-inequalities",
+     "title": "Basics of Inequalities",
+     "topics": [
+      "notation",
+      "properties",
+      "number line",
+      "interval notation"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch08-solving-linear-inequalities",
+     "title": "Solving Linear Inequalities",
+     "topics": [
+      "linear inequalities",
+      "solving",
+      "reversing the sign",
+      "compound inequalities"
+     ],
+     "prerequisites": [
+      "Basics of Inequalities"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch08-quadratic-inequalities",
+     "title": "Quadratic Inequalities",
+     "topics": [
+      "quadratic inequalities",
+      "critical points",
+      "sign charts",
+      "interval testing"
+     ],
+     "prerequisites": [
+      "Solving Linear Inequalities"
+     ],
+     "minutes": 75
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch09-introduction-and-fundamentals-of-limits",
+     "title": "Introduction and Fundamentals of Limits",
+     "topics": [
+      "introduction",
+      "numerical patterns",
+      "tables and graphs",
+      "notation"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch09-analytical-methods-for-evaluating-limits",
+     "title": "Analytical Methods for Evaluating Limits",
+     "topics": [
+      "direct substitution",
+      "factorisation",
+      "rationalisation"
+     ],
+     "prerequisites": [
+      "Introduction and Fundamentals of Limits"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch09-one-sided-limits-and-behaviour",
+     "title": "One-Sided Limits and Behaviour",
+     "topics": [
+      "left-hand limits",
+      "right-hand limits",
+      "one-sided behaviour"
+     ],
+     "prerequisites": [
+      "Introduction and Fundamentals of Limits"
+     ],
+     "minutes": 45
+    },
+    {
+     "id": "ch09-understanding-continuity-and-discontinuities",
+     "title": "Understanding Continuity and Discontinuities",
+     "topics": [
+      "continuity",
+      "conditions",
+      "discontinuities"
+     ],
+     "prerequisites": [
+      "Analytical Methods for Evaluating Limits",
+      "One-Sided Limits and Behaviour"
+     ],
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch10-patterns-and-foundations-of-exponents",
+     "title": "Patterns and Foundations of Exponents",
+     "topics": [
+      "additive patterns",
+      "multiplicative patterns",
+      "repeated multiplication",
+      "exponents"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch10-mastering-exponent-laws",
+     "title": "Mastering Exponent Laws",
+     "topics": [
+      "exponent laws",
+      "negative and fractional exponents"
+     ],
+     "prerequisites": [
+      "Patterns and Foundations of Exponents"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch10-understanding-logarithms",
+     "title": "Understanding Logarithms",
+     "topics": [
+      "logs as hidden exponents",
+      "log laws"
+     ],
+     "prerequisites": [
+      "Mastering Exponent Laws"
+     ],
+     "minutes": 75
+    },
+    {
+     "id": "ch10-advanced-logarithms-and-practical-applications",
+     "title": "Advanced Logarithms and Practical Applications",
+     "topics": [
+      "change of base",
+      "logarithmic scales",
+      "binary search"
+     ],
+     "prerequisites": [
+      "Understanding Logarithms"
+     ],
+     "minutes": 90
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch11-division-and-remainders",
+     "title": "Division and Remainders",
+     "topics": [
+      "quotient and remainder",
+      "division with remainder"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch11-understanding-modulo",
+     "title": "Understanding Modulo",
+     "topics": [
+      "modulo",
+      "standard remainders",
+      "negative representatives"
+     ],
+     "prerequisites": [
+      "Division and Remainders"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch11-introduction-to-congruence",
+     "title": "Introduction to Congruence",
+     "topics": [
+      "congruence mod n",
+      "remainder families",
+      "properties"
+     ],
+     "prerequisites": [
+      "Understanding Modulo"
+     ],
+     "minutes": 75
+    },
+    {
+     "id": "ch11-patterns-and-advanced-calculations",
+     "title": "Patterns and Advanced Calculations",
+     "topics": [
+      "cyclic patterns",
+      "large calculations"
+     ],
+     "prerequisites": [
+      "Introduction to Congruence"
+     ],
+     "minutes": 90
+    }
+   ]
+  },
+  {
    "chapter": 12,
    "generatedBy": "gemini",
    "lessons": [
     {
-     "id": "ch12-introduction-to-quadratic-equations-and-factoris",
-     "title": "Introduction to Quadratic Equations and Factorisation",
+     "id": "ch12-introduction-to-quadratics",
+     "title": "Introduction to Quadratics",
      "topics": [
       "standard form",
       "roots",
@@ -16,66 +599,238 @@
      "minutes": 45
     },
     {
-     "id": "ch12-completing-the-square-and-the-quadratic-formula",
-     "title": "Completing the Square and the Quadratic Formula",
+     "id": "ch12-advanced-solving-techniques",
+     "title": "Advanced Solving Techniques",
      "topics": [
       "completing the square",
       "quadratic formula"
      ],
      "prerequisites": [
-      "Introduction to Quadratic Equations and Factorisation"
+      "Introduction to Quadratics"
      ],
-     "minutes": 50
+     "minutes": 60
     },
     {
-     "id": "ch12-discriminant-and-nature-of-roots",
-     "title": "Discriminant and Nature of Roots",
+     "id": "ch12-nature-and-properties-of-roots",
+     "title": "Nature and Properties of Roots",
      "topics": [
       "discriminant",
-      "nature of roots"
-     ],
-     "prerequisites": [
-      "Completing the Square and the Quadratic Formula"
-     ],
-     "minutes": 40
-    },
-    {
-     "id": "ch12-relationships-between-roots-and-coefficients",
-     "title": "Relationships Between Roots and Coefficients",
-     "topics": [
+      "nature of roots",
       "sum and product of roots",
       "roots–coefficients"
      ],
      "prerequisites": [
-      "Introduction to Quadratic Equations and Factorisation"
+      "Advanced Solving Techniques"
      ],
-     "minutes": 40
+     "minutes": 50
     },
     {
-     "id": "ch12-graphing-quadratic-functions-parabola-vertex-and",
-     "title": "Graphing Quadratic Functions: Parabola, Vertex, and Symmetry",
+     "id": "ch12-visualizing-quadratics",
+     "title": "Visualizing Quadratics",
      "topics": [
       "graphs",
       "vertex",
       "axis of symmetry"
      ],
      "prerequisites": [
-      "Introduction to Quadratic Equations and Factorisation",
-      "Completing the Square and the Quadratic Formula"
+      "Advanced Solving Techniques"
      ],
      "minutes": 45
     },
     {
-     "id": "ch12-applications-and-quadratic-word-problems",
-     "title": "Applications and Quadratic Word Problems",
+     "id": "ch12-applications-and-problem-solving",
+     "title": "Applications and Problem Solving",
      "topics": [
       "word problems"
      ],
      "prerequisites": [
-      "Introduction to Quadratic Equations and Factorisation",
-      "Completing the Square and the Quadratic Formula"
+      "Nature and Properties of Roots",
+      "Visualizing Quadratics"
+     ],
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch13-foundations-of-relations",
+     "title": "Foundations of Relations",
+     "topics": [
+      "ordered pairs",
+      "Cartesian products",
+      "relations",
+      "domain, codomain, range"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch13-properties-of-relations",
+     "title": "Properties of Relations",
+     "topics": [
+      "reflexive",
+      "symmetric",
+      "transitive",
+      "equivalence"
+     ],
+     "prerequisites": [
+      "Foundations of Relations"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch13-introduction-to-functions",
+     "title": "Introduction to Functions",
+     "topics": [
+      "functions",
+      "representations"
+     ],
+     "prerequisites": [
+      "Foundations of Relations"
      ],
      "minutes": 45
+    },
+    {
+     "id": "ch13-classification-of-functions",
+     "title": "Classification of Functions",
+     "topics": [
+      "one-one",
+      "many-one",
+      "onto",
+      "not onto",
+      "bijective"
+     ],
+     "prerequisites": [
+      "Introduction to Functions"
+     ],
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch14-introduction-to-patterns-and-sequences",
+     "title": "Introduction to Patterns and Sequences",
+     "topics": [
+      "patterns"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch14-arithmetic-progressions-basics-and-formulas",
+     "title": "Arithmetic Progressions: Basics and Formulas",
+     "topics": [
+      "AP",
+      "common difference",
+      "nth term of AP",
+      "sum of AP"
+     ],
+     "prerequisites": [
+      "Introduction to Patterns and Sequences"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch14-geometric-progressions-basics-and-formulas",
+     "title": "Geometric Progressions: Basics and Formulas",
+     "topics": [
+      "GP",
+      "common ratio",
+      "nth term of GP",
+      "sum of GP"
+     ],
+     "prerequisites": [
+      "Arithmetic Progressions: Basics and Formulas"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch14-summation-techniques",
+     "title": "Summation Techniques",
+     "topics": [
+      "sigma notation",
+      "double summations"
+     ],
+     "prerequisites": [
+      "Geometric Progressions: Basics and Formulas"
+     ],
+     "minutes": 50
+    },
+    {
+     "id": "ch14-advanced-summation-telescoping-and-applications",
+     "title": "Advanced Summation: Telescoping and Applications",
+     "topics": [
+      "telescoping",
+      "cancellation",
+      "applications"
+     ],
+     "prerequisites": [
+      "Summation Techniques"
+     ],
+     "minutes": 70
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "generatedBy": "gemini",
+   "lessons": [
+    {
+     "id": "ch15-foundations-of-parent-graphs",
+     "title": "Foundations of Parent Graphs",
+     "topics": [
+      "parent graphs",
+      "domain/range changes",
+      "graph verification"
+     ],
+     "prerequisites": [],
+     "minutes": 45
+    },
+    {
+     "id": "ch15-basic-rigid-transformations",
+     "title": "Basic Rigid Transformations",
+     "topics": [
+      "input transformations",
+      "output transformations",
+      "horizontal shifts",
+      "vertical shifts"
+     ],
+     "prerequisites": [
+      "Foundations of Parent Graphs"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch15-scaling-and-reflections",
+     "title": "Scaling and Reflections",
+     "topics": [
+      "reflections",
+      "scaling"
+     ],
+     "prerequisites": [
+      "Basic Rigid Transformations"
+     ],
+     "minutes": 60
+    },
+    {
+     "id": "ch15-advanced-transformations-and-symmetry",
+     "title": "Advanced Transformations and Symmetry",
+     "topics": [
+      "combined",
+      "absolute value",
+      "symmetry"
+     ],
+     "prerequisites": [
+      "Scaling and Reflections"
+     ],
+     "minutes": 75
     }
    ]
   }

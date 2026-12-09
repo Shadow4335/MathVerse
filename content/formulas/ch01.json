@@ -1,0 +1,223 @@
+[
+ {
+  "id": "ch01-linear-equation-formulation",
+  "name": "Linear Equation Formulation",
+  "latex": "ax + b = c",
+  "explanation": "A linear equation represents a straight line relationship where the variable has a power of 1. It equates an algebraic expression to a constant value.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "Coefficient of the variable x"
+   },
+   {
+    "symbol": "x",
+    "meaning": "The unknown variable"
+   },
+   {
+    "symbol": "b",
+    "meaning": "Constant added to the product"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Resulting constant"
+   }
+  ],
+  "conditions": [
+   "a is not equal to 0"
+  ],
+  "whenToUse": "Use when you need to model a real-world problem where a value changes at a constant rate.",
+  "example": {
+   "problem": "A taxi charges 50 as a base fee and 10 per km. If the total bill is 150, find the distance traveled.",
+   "steps": [
+    "Set up the equation: 10x + 50 = 150 (why: 10 per km is 10x, 50 is the fixed fee)",
+    "Subtract 50 from both sides: 10x = 100 (why: isolating the term with x)",
+    "Divide by 10: x = 10 (why: to find the value of one x)"
+   ],
+   "answer": "10",
+   "verify": "(10*10 + 50) == 150"
+  },
+  "mistakes": [
+   "Forgetting to isolate the variable correctly",
+   "Mixing up the base fee and the rate multiplier"
+  ],
+  "chapter": 1,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-linear-combination",
+  "name": "Linear Combination of Variables",
+  "latex": "ax + by = c",
+  "explanation": "This represents a relationship between two variables. It is the sum of two terms, each being a variable multiplied by a constant coefficient.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "Coefficients of x and y"
+   },
+   {
+    "symbol": "x, y",
+    "meaning": "Unknown variables"
+   },
+   {
+    "symbol": "c",
+    "meaning": "Total value"
+   }
+  ],
+  "conditions": [
+   "a and b cannot both be 0"
+  ],
+  "whenToUse": "Use when you have two unknowns contributing to a total sum.",
+  "example": {
+   "problem": "A basket has x apples and y oranges. If each apple costs 5 and orange 10, total cost for 2 apples and 3 oranges.",
+   "steps": [
+    "Plug values into expression: 5(2) + 10(3) (why: multiplying cost by quantity)",
+    "Calculate: 10 + 30 (why: performing simple addition)"
+   ],
+   "answer": "40",
+   "verify": "(5*2 + 10*3) == 40"
+  },
+  "mistakes": [
+   "Multiplying the wrong coefficient with the wrong variable",
+   "Failing to include units in final answers"
+  ],
+  "chapter": 1,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-identity-square-sum",
+  "name": "Square of a Sum Identity",
+  "latex": "(a + b)^2 = a^2 + 2ab + b^2",
+  "explanation": "This is a shortcut to expand the product of two binomials when added. It ensures you do not miss the middle term.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "Terms being summed"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "Use to simplify expressions involving the square of a sum.",
+  "example": {
+   "problem": "Expand (x + 3)^2",
+   "steps": [
+    "Identify a=x, b=3 (why: matching terms to the formula)",
+    "Substitute: x^2 + 2(x)(3) + 3^2 (why: applying the formula structure)",
+    "Simplify: x^2 + 6x + 9 (why: multiplying numbers)"
+   ],
+   "answer": "x^2 + 6x + 9",
+   "verify": "(x + 3)**2 == x**2 + 6*x + 9"
+  },
+  "mistakes": [
+   "Forgetting the middle 2ab term",
+   "Squaring only a and b as a^2 + b^2"
+  ],
+  "chapter": 1,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-identity-square-diff",
+  "name": "Square of a Difference Identity",
+  "latex": "(a - b)^2 = a^2 - 2ab + b^2",
+  "explanation": "Similar to the sum identity, this handles subtraction inside the parentheses. Note the minus sign only appears in the middle term.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "Terms being subtracted"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "Use when simplifying squares of subtractions.",
+  "example": {
+   "problem": "Expand (x - 2)^2",
+   "steps": [
+    "Identify a=x, b=2 (why: matching terms)",
+    "Substitute: x^2 - 2(x)(2) + 2^2 (why: formula application)",
+    "Simplify: x^2 - 4x + 4 (why: calculating constants)"
+   ],
+   "answer": "x^2 - 4x + 4",
+   "verify": "(x - 2)**2 == x**2 - 4*x + 4"
+  },
+  "mistakes": [
+   "Putting a minus sign before the b^2 term",
+   "Miscalculating the middle term product"
+  ],
+  "chapter": 1,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-linear-substitution",
+  "name": "Substitution Method",
+  "latex": "y = f(x)",
+  "explanation": "A method to solve systems of equations by expressing one variable in terms of another and 'substituting' it into the second equation.",
+  "variables": [
+   {
+    "symbol": "y",
+    "meaning": "Dependent variable"
+   },
+   {
+    "symbol": "x",
+    "meaning": "Independent variable"
+   }
+  ],
+  "conditions": [
+   "One equation must be expressible as x or y equals something"
+  ],
+  "whenToUse": "Use when one variable is already easy to isolate or has a coefficient of 1.",
+  "example": {
+   "problem": "Solve: y = 2x, x + y = 6",
+   "steps": [
+    "Substitute y: x + (2x) = 6 (why: replace y with 2x)",
+    "Combine like terms: 3x = 6 (why: simplified sum)",
+    "Divide: x = 2 (why: solving for x)",
+    "Find y: y = 2(2) = 4 (why: back-substitution)"
+   ],
+   "answer": "(2, 4)",
+   "verify": "(2 + 4 == 6) and (4 == 2*2)"
+  },
+  "mistakes": [
+   "Substituting the variable into the same equation it came from",
+   "Sign errors when moving terms across the equals sign"
+  ],
+  "chapter": 1,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-linear-elimination",
+  "name": "Elimination Method",
+  "latex": "a_1x + b_1y = c_1; a_2x + b_2y = c_2",
+  "explanation": "Add or subtract equations to eliminate one variable entirely, making it easier to solve for the remaining one.",
+  "variables": [
+   {
+    "symbol": "x, y",
+    "meaning": "Variables to solve"
+   },
+   {
+    "symbol": "a, b, c",
+    "meaning": "Constants"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "Use when coefficients of one variable are the same or multiples of each other.",
+  "example": {
+   "problem": "Solve: x + y = 5, x - y = 1",
+   "steps": [
+    "Add the two equations: (x+x) + (y-y) = 5+1 (why: y cancels out)",
+    "Result: 2x = 6 (why: simplified equation)",
+    "Divide: x = 3 (why: isolated x)",
+    "Solve for y: 3 + y = 5 -> y = 2 (why: substitution)"
+   ],
+   "answer": "(3, 2)",
+   "verify": "(3 + 2 == 5) and (3 - 2 == 1)"
+  },
+  "mistakes": [
+   "Adding equations when coefficients have different signs",
+   "Failing to add or subtract the constant term correctly"
+  ],
+  "chapter": 1,
+  "status": "auto_verified",
+  "generatedBy": "gemini"
+ }
+]

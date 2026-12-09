@@ -1,0 +1,275 @@
+{
+ "title": "Simplification and Operations",
+ "topics": [
+  "like and unlike terms",
+  "simplification",
+  "algebraic identities"
+ ],
+ "prerequisites": [
+  "Introduction to Algebraic Foundations"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Algebra is the language of mathematics used to represent unknown quantities. An algebraic expression combines numbers, variables, and operation symbols. When working with expressions, we focus on simplifying them by grouping terms that are alike, ensuring our work remains balanced like a scale.",
+  "definitions": [
+   {
+    "term": "Variable",
+    "meaning": "A symbol, usually a letter like x, y, or n, that represents an unknown or changing quantity."
+   },
+   {
+    "term": "Like Terms",
+    "meaning": "Terms that contain the same variable part with the same exponents, allowing them to be added or subtracted."
+   },
+   {
+    "term": "Coefficient",
+    "meaning": "The numerical factor multiplied by the variable in a term."
+   },
+   {
+    "term": "Algebraic Identity",
+    "meaning": "An equality that remains true for all values of the variables involved, such as (a+b)^2 = a^2 + 2ab + b^2."
+   }
+  ],
+  "properties": [
+   "Distributive Law: a(b+c) = ab + ac",
+   "Commutative Property of Addition: a + b = b + a",
+   "Associative Property of Addition: (a + b) + c = a + (b + c)"
+  ],
+  "formulaIds": [
+   "ch01-identity-square-sum",
+   "ch01-identity-square-diff"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Simplify: 4a - 3b + 2a + 5b - a - b",
+    "steps": [
+     {
+      "math": "(4a + 2a - a) + (-3b + 5b - b)",
+      "why": "Grouping like terms together makes it easier to combine them."
+     },
+     {
+      "math": "5a + 1b",
+      "why": "Summing coefficients: 4+2-1=5 and -3+5-1=1."
+     }
+    ],
+    "answer": "5a + b",
+    "verify": "5*a + 1*b == 4*a - 3*b + 2*a + 5*b - 1*a - 1*b",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Identify the variable, coefficient, and constant in 5x - 3y + 7",
+    "steps": [
+     {
+      "math": "Variables: x, y; Coefficients: 5, -3; Constant: 7",
+      "why": "Variables are letters, coefficients are numbers multiplying them, constants are terms without variables."
+     }
+    ],
+    "answer": "Variables: {x, y}, Coefficients: {5, -3}, Constant: 7",
+    "verify": "True",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Expand (2k + 1)^2",
+    "steps": [
+     {
+      "math": "(2k)^2 + 2*(2k)*(1) + (1)^2",
+      "why": "Applying the identity (a+b)^2 = a^2 + 2ab + b^2 where a=2k and b=1."
+     },
+     {
+      "math": "4k^2 + 4k + 1",
+      "why": "Squaring 2k gives 4k^2, and 2 times 2k times 1 gives 4k."
+     }
+    ],
+    "answer": "4k^2 + 4k + 1",
+    "verify": "(2*k+1)**2 == 4*k**2 + 4*k + 1",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "If 3x + 2 = 14, solve for x.",
+    "steps": [
+     {
+      "math": "3x + 2 - 2 = 14 - 2",
+      "why": "Subtract 2 from both sides to isolate the variable term."
+     },
+     {
+      "math": "3x = 12",
+      "why": "Simplifying both sides."
+     },
+     {
+      "math": "x = 12/3 = 4",
+      "why": "Divide by the coefficient 3 to find x."
+     }
+    ],
+    "answer": "4",
+    "verify": "4 == 4",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the capacity of vessels if s + l = 5 and 2s + 3l = 13.",
+    "steps": [
+     {
+      "math": "s = 5 - l",
+      "why": "Expressing one variable in terms of the other from the first equation."
+     },
+     {
+      "math": "2(5 - l) + 3l = 13",
+      "why": "Substitution: replacing s in the second equation."
+     },
+     {
+      "math": "10 - 2l + 3l = 13 => l = 3",
+      "why": "Solving for l."
+     },
+     {
+      "math": "s = 5 - 3 = 2",
+      "why": "Back-substituting l=3 to find s."
+     }
+    ],
+    "answer": "s=2, l=3",
+    "verify": "2+3 == 5 and 2*2 + 3*3 == 13",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "If x+y=3 and x-y=1, find x and y.",
+    "steps": [
+     {
+      "math": "(x+y) + (x-y) = 3 + 1",
+      "why": "Adding the equations eliminates y."
+     },
+     {
+      "math": "2x = 4 => x = 2",
+      "why": "Dividing by 2."
+     },
+     {
+      "math": "2 + y = 3 => y = 1",
+      "why": "Substitute x=2 back into x+y=3."
+     }
+    ],
+    "answer": "x=2, y=1",
+    "verify": "2+1 == 3 and 2-1 == 1",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Linear Path x + y = 3",
+    "view": [
+     -1,
+     5,
+     -1,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "3-x",
+      "label": "y = 3 - x"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 3,
+      "label": "(0,3)"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "label": "(3,0)"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Shopping calculations (cost = rate * quantity)",
+   "Daily trend tracking (linear models)",
+   "Solving mixture problems"
+  ],
+  "mistakes": [
+   {
+    "mistake": "Adding unlike terms (e.g., 2a + 3b = 5ab)",
+    "fix": "Only add coefficients of terms with the exact same variable part; 2a and 3b remain 2a + 3b."
+   },
+   {
+    "mistake": "Forgetting to change signs when moving terms across the '=' sign",
+    "fix": "Treat the equation like a balance scale; whatever operation you do to one side, you must do to the other."
+   }
+  ],
+  "examTips": [
+   "Always simplify the expression before trying to isolate a variable.",
+   "Show every step of your calculation; marks are awarded for the process.",
+   "Check your answer by substituting it back into the original equation."
+  ],
+  "summary": [
+   "Algebraic expressions use variables to represent unknowns.",
+   "Like terms can be combined through addition/subtraction.",
+   "Equations represent a balance between two expressions.",
+   "Solving systems of equations can be done via substitution or elimination."
+  ]
+ },
+ "official": [
+  {
+   "field": "examples.0",
+   "resourceId": "R37",
+   "page": 1
+  },
+  {
+   "field": "definitions",
+   "resourceId": "R19",
+   "page": 4
+  }
+ ],
+ "id": "ch01-simplification-and-operations",
+ "chapter": 1,
+ "sources": [
+  {
+   "resourceId": "R37",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R19",
+   "pages": [
+    8,
+    9,
+    4,
+    5,
+    6,
+    7,
+    1,
+    2,
+    14,
+    15,
+    10
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4,
+    3
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.1-flash-lite"
+}

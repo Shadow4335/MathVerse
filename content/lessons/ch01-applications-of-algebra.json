@@ -1,0 +1,282 @@
+{
+ "title": "Applications of Algebra",
+ "topics": [
+  "applications and word problems"
+ ],
+ "prerequisites": [
+  "Solving Linear Equations"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Algebra is the language of problem-solving. By translating real-world scenarios into mathematical equations, we can find answers that would be impossible to guess. The process follows two main steps: first, define your unknowns as variables (like x or y), and second, translate the descriptive story into a mathematical equation.",
+  "definitions": [
+   {
+    "term": "Variable",
+    "meaning": "A symbol, usually a letter like x or y, used to represent an unknown quantity that can change or be determined."
+   },
+   {
+    "term": "Equation",
+    "meaning": "A mathematical statement showing that two expressions are equal, usually containing an equals sign (=)."
+   }
+  ],
+  "properties": [
+   "The goal is to move all terms with the variable to one side of the equation and constants to the other.",
+   "Always check your answer in the context of the problem: if you calculate the number of people, it must be a positive integer."
+  ],
+  "formulaIds": [
+   "ch01-linear-equation-formulation"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A pen costs 5 rupees more than a pencil. If a pencil costs x rupees, write an expression for the total cost of one pen and one pencil, and solve if the total is 25 rupees.",
+    "steps": [
+     {
+      "math": "x + (x + 5) = 25",
+      "why": "The pencil is x, the pen is x+5, and their total is 25."
+     },
+     {
+      "math": "2x + 5 = 25",
+      "why": "Combine like terms (x+x=2x)."
+     },
+     {
+      "math": "2x = 20",
+      "why": "Subtract 5 from both sides to isolate the variable term."
+     },
+     {
+      "math": "x = 10",
+      "why": "Divide by 2 to find the cost of the pencil."
+     }
+    ],
+    "answer": "10",
+    "verify": "10+15==25",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "You have 100 rupees. Apples cost 10 rupees each. If you buy x apples, how many rupees do you have left?",
+    "steps": [
+     {
+      "math": "100 - 10x",
+      "why": "Total money minus the cost per apple times the number of apples."
+     }
+    ],
+    "answer": "100-10*x",
+    "verify": "100-10*5==50",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "The sum of ages of A and B is 27. A is 9 years older than B. Find B's age (y).",
+    "steps": [
+     {
+      "math": "(y + 9) + y = 27",
+      "why": "A is y+9, B is y, sum is 27."
+     },
+     {
+      "math": "2y + 9 = 27",
+      "why": "Combine terms."
+     },
+     {
+      "math": "2y = 18",
+      "why": "Subtract 9."
+     },
+     {
+      "math": "y = 9",
+      "why": "Divide by 2."
+     }
+    ],
+    "answer": "9",
+    "verify": "9+18==27",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A shop sells notebooks. A premium notebook costs 15 more than a plain one. 2 plain and 3 premium cost 165. Find the cost of a plain notebook (x).",
+    "steps": [
+     {
+      "math": "2(x) + 3(x + 15) = 165",
+      "why": "Cost of 2 plain notebooks plus 3 premium (x+15) equals 165."
+     },
+     {
+      "math": "2x + 3x + 45 = 165",
+      "why": "Distribute the 3."
+     },
+     {
+      "math": "5x = 120",
+      "why": "Combine 2x+3x=5x and subtract 45."
+     },
+     {
+      "math": "x = 24",
+      "why": "Divide 120 by 5."
+     }
+    ],
+    "answer": "24",
+    "verify": "2*24 + 3*(24+15)==165",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Three numbers, when taken two at a time, have sums of 29, 46, and 53. Find the smallest number.",
+    "steps": [
+     {
+      "math": "a+b=29, b+c=46, a+c=53",
+      "why": "Define three variables based on the problem statement."
+     },
+     {
+      "math": "(a+b) + (b+c) + (a+c) = 29 + 46 + 53 = 128",
+      "why": "Sum all three equations to get 2(a+b+c) = 128."
+     },
+     {
+      "math": "a+b+c = 64",
+      "why": "Divide by 2."
+     },
+     {
+      "math": "c = 64 - 29 = 35; a = 64 - 46 = 18; b = 64 - 53 = 11",
+      "why": "Subtract pair sums from the total."
+     }
+    ],
+    "answer": "11",
+    "verify": "11+18==29 and 11+35==46 and 18+35==53",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Pipe A fills a tank in 5 hours, Pipe B in 4 hours. Opened together, but B closes after 1 hour. How long total to fill?",
+    "steps": [
+     {
+      "math": "R_A = 1/5, R_B = 1/4",
+      "why": "Calculate rates per hour."
+     },
+     {
+      "math": "(1/5 + 1/4) * 1 + (1/5) * t = 1",
+      "why": "Pipe A runs for time t, Pipe B runs for 1 hour to reach capacity 1."
+     },
+     {
+      "math": "9/20 + t/5 = 1",
+      "why": "Simplify rates."
+     },
+     {
+      "math": "t/5 = 11/20 => t = 55/20 = 2.75",
+      "why": "Solve for t."
+     }
+    ],
+    "answer": "2.75",
+    "verify": "((1/5+1/4)*1 + (1/5)*2.75)==1",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Cost of Notebooks",
+    "view": [
+     -5,
+     -5,
+     30,
+     180
+    ],
+    "functions": [
+     {
+      "expr": "2*x + 3*(x + 15)",
+      "label": "Total Cost"
+     }
+    ],
+    "points": [
+     {
+      "x": 24,
+      "y": 165,
+      "label": "Solution (24, 165)"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Cost estimation for business models",
+   "Time and work distribution in engineering projects",
+   "Age-related probability problems"
+  ],
+  "mistakes": [
+   {
+    "mistake": "Forgetting to distribute numbers across parentheses.",
+    "fix": "Always multiply the constant outside the bracket by every term inside."
+   },
+   {
+    "mistake": "Confusing the total with a part of the equation.",
+    "fix": "Always verify that the sum of parts equals the total given in the problem."
+   }
+  ],
+  "examTips": [
+   "Always define your variables clearly at the start of your answer.",
+   "Check your result against the original word problem requirements—does it make physical sense?",
+   "If you are stuck, draw a small table to organize your knowns and unknowns."
+  ],
+  "summary": [
+   "Algebraic word problems are solved by translating language into equations.",
+   "Follow a systematic approach: assign variables, translate to equations, solve, and verify.",
+   "Check constraints, such as the answer being a positive integer, to ensure validity."
+  ]
+ },
+ "official": [
+  {
+   "field": "intro",
+   "resourceId": "R19",
+   "page": 7
+  },
+  {
+   "field": "examples.0",
+   "resourceId": "R19",
+   "page": 13
+  }
+ ],
+ "id": "ch01-applications-of-algebra",
+ "chapter": 1,
+ "sources": [
+  {
+   "resourceId": "R19",
+   "pages": [
+    7,
+    8,
+    6,
+    12,
+    13,
+    14,
+    15,
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    10,
+    8,
+    9,
+    1,
+    2,
+    5,
+    6,
+    7,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R24",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,462 @@
+[
+ {
+  "id": "ch01-q01",
+  "topics": [
+   "linear equations",
+   "variables"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve for x in the linear equation: 3x + 5 = 20.",
+  "answer": {
+   "display": "5",
+   "canonical": "5",
+   "tolerance": 0
+  },
+  "hints": [
+   "Subtract 5 from both sides of the equation.",
+   "Divide the result by 3."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "3x + 5 - 5 = 20 - 5",
+     "why": "We subtract 5 from both sides to isolate the term with x."
+    },
+    {
+     "math": "3x = 15",
+     "why": "Simplified the subtraction."
+    },
+    {
+     "math": "x = 15 / 3",
+     "why": "We divide both sides by 3 to isolate x."
+    },
+    {
+     "math": "x = 5",
+     "why": "Final calculation."
+    }
+   ],
+   "concept": "Isolation of variables"
+  },
+  "verify": "solve(3*x + 5 - 20, x)[0]",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q02",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or False: The equation 2x + 3y = 7 has infinitely many solutions.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "In a single linear equation with two variables, for every value chosen for x, you can find a corresponding y.",
+   "An equation with two unknowns does not result in a single point unless restricted by another equation."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "y = (7 - 2x) / 3",
+     "why": "Express y in terms of x."
+    },
+    {
+     "math": "For any x in the real numbers, there exists a y.",
+     "why": "Since we can pick any x, there are infinitely many pairs (x, y)."
+    }
+   ],
+   "concept": "Nature of linear equations in two variables"
+  },
+  "status": "blind_agreed",
+  "verify": null,
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini",
+  "blindBy": "groq"
+ },
+ {
+  "id": "ch01-q03",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If 2x = 10, what is the value of x + 5?",
+  "options": [
+   {
+    "id": "a",
+    "text": "5",
+    "correct": false,
+    "explanation": "This is the value of x, not x+5."
+   },
+   {
+    "id": "b",
+    "text": "10",
+    "correct": true,
+    "explanation": "Since x=5, x+5 = 5+5 = 10."
+   },
+   {
+    "id": "c",
+    "text": "15",
+    "correct": false,
+    "explanation": "Incorrect addition."
+   }
+  ],
+  "answer": {
+   "display": "10",
+   "canonical": "10"
+  },
+  "hints": [
+   "Find x first.",
+   "Add 5 to your result for x."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "2x = 10 \\Rightarrow x = 5",
+     "why": "Divide by 2 to solve for x."
+    },
+    {
+     "math": "x + 5 = 5 + 5 = 10",
+     "why": "Substitute x back into the expression."
+    }
+   ],
+   "concept": "Solving and substitution"
+  },
+  "verify": "5+5",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q04",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R19",
+   "page": 10,
+   "label": "Solving a Pair of Linear Equations"
+  },
+  "prompt": "Solve the system: x + y = 5 and x - y = 1 for the pair (x, y).",
+  "answer": {
+   "display": "(3, 2)",
+   "canonical": "(3, 2)",
+   "tolerance": 0
+  },
+  "hints": [
+   "Add the two equations together to eliminate y.",
+   "Substitute the value of x into the first equation to find y."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "(x + y) + (x - y) = 5 + 1",
+     "why": "Adding equations eliminates the y variable."
+    },
+    {
+     "math": "2x = 6 \\Rightarrow x = 3",
+     "why": "Solve for x by dividing both sides by 2."
+    },
+    {
+     "math": "3 + y = 5 \\Rightarrow y = 2",
+     "why": "Substitute x=3 back into the first equation to find y."
+    }
+   ],
+   "concept": "Elimination method"
+  },
+  "verify": "solve([x + y - 5, x - y - 1], (x, y)) == {x: 3, y: 2}",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch01-q05",
+  "topics": [
+   "linear equations",
+   "word problems"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R37",
+   "page": 2,
+   "label": "Problem 11"
+  },
+  "prompt": "A farmer has rabbits and chickens. There are 35 heads and 94 legs altogether. How many rabbits are there? (Rabbits have 4 legs, chickens have 2).",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "Let r be rabbits and c be chickens. r + c = 35.",
+   "4r + 2c = 94.",
+   "Use substitution: c = 35 - r."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "c = 35 - r",
+     "why": "Represent chickens in terms of rabbits."
+    },
+    {
+     "math": "4r + 2(35 - r) = 94",
+     "why": "Substitute into the legs equation."
+    },
+    {
+     "math": "4r + 70 - 2r = 94",
+     "why": "Expand the brackets."
+    },
+    {
+     "math": "2r = 24 \\Rightarrow r = 12",
+     "why": "Solve for r."
+    }
+   ],
+   "concept": "Systems of equations for word problems"
+  },
+  "verify": "solve([r+c-35, 4*r+2*c-94], [r, c])[r]",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q06",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "explain",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "IntroToAlgebra",
+   "page": 12,
+   "label": "Linear Relationships"
+  },
+  "prompt": "Why are equations of the form $ax + by = c$ (where $a, b, c$ are constants and $b \neq 0$) called 'linear' equations?",
+  "answer": {
+   "display": "The equation represents a straight line when plotted on a Cartesian coordinate system.",
+   "canonical": "The equation represents a straight line when plotted on a Cartesian coordinate system."
+  },
+  "hints": [
+   "Try rearranging the equation to solve for $y$.",
+   "Recall the slope-intercept form $y = mx + k$.",
+   "Does a constant rate of change always form a curved or straight shape?"
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "ax + by = c \\implies by = -ax + c",
+     "why": "Subtract $ax$ from both sides to begin isolating the $y$ term."
+    },
+    {
+     "math": "y = (-a/b)x + (c/b)",
+     "why": "Divide by $b$ to reach the slope-intercept form $y = mx + k$, where $m = -a/b$ and $k = c/b$."
+    },
+    {
+     "math": "y = mx + k",
+     "why": "Since the relationship between $x$ and $y$ is defined by a constant slope $m$, the path traced by all solution pairs $(x, y)$ is a straight line."
+    }
+   ],
+   "concept": "Linearity and the Straight Line Equation"
+  },
+  "verify": "True",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch01-q07",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "tuple",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R37",
+   "page": 2,
+   "label": "Problem 13"
+  },
+  "prompt": "Solve the system of linear equations for x, y, and z: x + y + z = 0, x - y = 12, y - z = 3.",
+  "answer": {
+   "display": "(x, y, z) = (9, -3, -6)",
+   "canonical": "(9, -3, -6)",
+   "tolerance": 0
+  },
+  "hints": [
+   "Express x and z in terms of y.",
+   "From x - y = 12, we get x = y + 12.",
+   "From y - z = 3, we get z = y - 3."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x = y + 12",
+     "why": "Rearranging the equation x - y = 12 to isolate x."
+    },
+    {
+     "math": "z = y - 3",
+     "why": "Rearranging the equation y - z = 3 to isolate z."
+    },
+    {
+     "math": "(y + 12) + y + (y - 3) = 0",
+     "why": "Substitute expressions for x and z into the first equation x + y + z = 0."
+    },
+    {
+     "math": "3y + 9 = 0 \\Rightarrow 3y = -9 \\Rightarrow y = -3",
+     "why": "Simplify and solve for y."
+    },
+    {
+     "math": "x = -3 + 12 = 9",
+     "why": "Substitute y = -3 back into the expression for x."
+    },
+    {
+     "math": "z = -3 - 3 = -6",
+     "why": "Substitute y = -3 back into the expression for z."
+    }
+   ],
+   "concept": "Solving a system of linear equations by substitution"
+  },
+  "verify": "from sympy import solve, symbols; x, y, z = symbols('x y z'); sol = solve([x+y+z, x-y-12, y-z-3], [x, y, z]); sol == (9, -3, -6)",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ },
+ {
+  "id": "ch01-q08",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Determine the set of values for k such that the system x + y = 2 and x + y = k has no solutions.",
+  "answer": {
+   "display": "{k | k ≠ 2}",
+   "canonical": "{k | k != 2}"
+  },
+  "hints": [
+   "Two lines have no solutions if they are parallel and distinct.",
+   "Lines are parallel if they have the same slope."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x + y = 2 \\Rightarrow y = -x + 2",
+     "why": "Convert to slope-intercept form."
+    },
+    {
+     "math": "x + y = k \\Rightarrow y = -x + k",
+     "why": "Convert to slope-intercept form."
+    },
+    {
+     "math": "The lines are parallel since they share the same slope (-1).",
+     "why": "If k is not equal to 2, the y-intercepts are different, meaning they never intersect."
+    }
+   ],
+   "concept": "Conditions for parallel lines in systems of equations"
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q09",
+  "topics": [
+   "linear equations"
+  ],
+  "type": "interval",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "ch01-solving-linear-equations",
+   "page": 1,
+   "label": "Basic Linear Inequalities"
+  },
+  "prompt": "For the equation $2x + a = 10$, find the range of 'a' such that $x > 0$.",
+  "answer": {
+   "display": "(-oo, 10)",
+   "canonical": "Interval.open(-oo, 10)"
+  },
+  "hints": [
+   "Start by isolating x in terms of a: 2x = 10 - a.",
+   "Divide by 2 to get x = (10 - a) / 2.",
+   "Apply the condition x > 0 by setting (10 - a) / 2 > 0."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "2x + a = 10",
+     "why": "Given equation."
+    },
+    {
+     "math": "2x = 10 - a",
+     "why": "Subtract a from both sides to begin isolating x."
+    },
+    {
+     "math": "x = (10 - a) / 2",
+     "why": "Divide by 2 to solve for x."
+    },
+    {
+     "math": "(10 - a) / 2 > 0",
+     "why": "Apply the condition that x must be greater than 0."
+    },
+    {
+     "math": "10 - a > 0",
+     "why": "Multiply both sides by 2 (positive number does not change inequality sign)."
+    },
+    {
+     "math": "10 > a",
+     "why": "Add a to both sides to find the range of a."
+    }
+   ],
+   "concept": "Solving linear inequalities"
+  },
+  "verify": "Interval.open(-oo, 10) == Interval.open(-oo, 10)",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-solving-linear-equations",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ }
+]

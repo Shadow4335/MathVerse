@@ -1,0 +1,411 @@
+[
+ {
+  "id": "ch01-q01",
+  "topics": [
+   "variables and constants"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 4,
+   "label": "Practice Time"
+  },
+  "prompt": "Identify which of the following quantities is a constant.",
+  "options": [
+   {
+    "id": "0",
+    "text": "The number of hours in a day",
+    "correct": true,
+    "explanation": "This value is fixed and never changes."
+   },
+   {
+    "id": "1",
+    "text": "The outdoor temperature",
+    "correct": false,
+    "explanation": "Temperature changes constantly."
+   },
+   {
+    "id": "2",
+    "text": "A student's test score",
+    "correct": false,
+    "explanation": "Scores depend on individual performance."
+   },
+   {
+    "id": "3",
+    "text": "The speed of a bus",
+    "correct": false,
+    "explanation": "The bus changes speed depending on traffic and location."
+   }
+  ],
+  "answer": {
+   "display": "The number of hours in a day",
+   "canonical": "0"
+  },
+  "hints": [
+   "A constant is a value that does not change regardless of the situation.",
+   "Think if the number of hours in a single day varies based on the person or the weather."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "24",
+     "why": "The number of hours in a day is fixed and universal, hence a constant."
+    }
+   ],
+   "concept": "Constants vs Variables"
+  },
+  "verify": "0",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q02",
+  "topics": [
+   "variables and constants"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 4,
+   "label": "Domain Rules"
+  },
+  "prompt": "True or False: If 'x' represents the number of apples purchased, it is valid to say 'x' can be any real number.",
+  "answer": {
+   "display": "false",
+   "canonical": "false"
+  },
+  "hints": [
+   "Can you buy half an apple or a negative number of apples?"
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "x \\in \\{0, 1, 2, 3, \\dots\\}",
+     "why": "You cannot buy a fraction of an apple in standard retail, and you cannot buy a negative amount."
+    }
+   ],
+   "concept": "Domain of a Variable"
+  },
+  "verify": "False",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q03",
+  "topics": [
+   "algebraic expressions"
+  ],
+  "type": "expression",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R37",
+   "page": 1,
+   "label": "1a"
+  },
+  "prompt": "Write an algebraic expression for 'Five more than a number n'.",
+  "answer": {
+   "display": "n + 5",
+   "canonical": "n + 5"
+  },
+  "hints": [
+   "'More than' suggests addition.",
+   "Start with n and add 5."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "n + 5",
+     "why": "Translating the words 'more than' into the plus operation."
+    }
+   ],
+   "concept": "Algebraic translation"
+  },
+  "verify": "n + 5",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q04",
+  "topics": [
+   "terms, coefficients and factors"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R37",
+   "page": 1,
+   "label": "2"
+  },
+  "prompt": "For the expression 5x - 3y + 7, identify the (coefficient of x, coefficient of y, constant term).",
+  "answer": {
+   "display": "(5, -3, 7)",
+   "canonical": "(5, -3, 7)"
+  },
+  "hints": [
+   "The coefficient is the number multiplied by the variable.",
+   "The constant term is the number without a variable."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "5x - 3y + 7",
+     "why": "Coefficients are the multipliers. The term 7 stands alone as a constant."
+    },
+    {
+     "math": "(5, -3, 7)",
+     "why": "The coefficient of x is 5, the coefficient of y is -3, and the constant is 7."
+    }
+   ],
+   "concept": "Terms and coefficients"
+  },
+  "verify": "(5, -3, 7)",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q05",
+  "topics": [
+   "algebraic expressions"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R37",
+   "page": 1,
+   "label": "3"
+  },
+  "prompt": "Simplify 4a - 3b + 2a + 5b - a - b.",
+  "answer": {
+   "display": "5a + 1b",
+   "canonical": "5*a + b"
+  },
+  "hints": [
+   "Group the 'a' terms together: 4a + 2a - a.",
+   "Group the 'b' terms together: -3b + 5b - b."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "(4+2-1)a + (-3+5-1)b",
+     "why": "Grouping like terms to simplify the expression."
+    },
+    {
+     "math": "5a + b",
+     "why": "Arithmetic addition of the resulting coefficients."
+    }
+   ],
+   "concept": "Collecting like terms"
+  },
+  "verify": "5*a + b",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q06",
+  "topics": [
+   "variables and constants"
+  ],
+  "type": "explain",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 3,
+   "label": "Real world scenario"
+  },
+  "prompt": "Explain why Algebra is more powerful than Arithmetic when calculating the total cost of a service with a base fee.",
+  "answer": {
+   "display": "Algebra creates a generalized rule.",
+   "canonical": "Algebra allows for a single formula (e.g., Total = Fixed + Variable*x) that calculates costs for any input without needing individual calculations."
+  },
+  "hints": [
+   "Think about having to calculate costs for 1,000,000 customers.",
+   "Arithmetic requires knowing the specific number before you start."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "C = F + V*n",
+     "why": "Algebra defines a relationship where F is a fixed base fee, V is the variable rate per unit, and n is the number of units, allowing a single rule for any value of n."
+    },
+    {
+     "math": "C = 5 + 2n",
+     "why": "This is a concrete example where if the base fee is 5 and the rate is 2 per unit, this formula gives the result for any n immediately."
+    }
+   ],
+   "concept": "Generalization in algebra"
+  },
+  "verify": "True",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini",
+  "fixedRound": 1
+ },
+ {
+  "id": "ch01-q07",
+  "topics": [
+   "algebraic expressions"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R37",
+   "page": 1,
+   "label": "5a"
+  },
+  "prompt": "A number is written as 2k + 1. Expand the square of this number (2k + 1)^2.",
+  "answer": {
+   "display": "4k^2 + 4k + 1",
+   "canonical": "4*k**2 + 4*k + 1"
+  },
+  "hints": [
+   "Use the identity (a+b)^2 = a^2 + 2ab + b^2.",
+   "Here a = 2k and b = 1."
+  ],
+  "formulaIds": [
+   "(a+b)^2 = a^2 + 2ab + b^2"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(2k)^2 + 2(2k)(1) + 1^2",
+     "why": "Applying the binomial square expansion formula."
+    },
+    {
+     "math": "4k^2 + 4k + 1",
+     "why": "Simplifying the squared terms and the product."
+    }
+   ],
+   "concept": "Binomial expansion"
+  },
+  "verify": "4*k**2 + 4*k + 1",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q08",
+  "topics": [
+   "variables and constants"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 8,
+   "label": "Domain interpretation"
+  },
+  "prompt": "Given the equation 10x + 5y = 100 where x and y represent the number of apples and bananas, determine the set of possible values for x if y must be at least 2.",
+  "answer": {
+   "display": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+   "canonical": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}"
+  },
+  "hints": [
+   "If y >= 2, then 5y >= 10.",
+   "Substitute 5y >= 10 into the equation: 10x + 10 <= 100.",
+   "Solve for x."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "5y \\ge 10 \\implies 10x + 5y = 100 \\implies 10x \\le 100 - 10",
+     "why": "Using the constraint on y to find the bound for x."
+    },
+    {
+     "math": "10x \\le 90 \\implies x \\le 9",
+     "why": "Solving the inequality for x."
+    },
+    {
+     "math": "x \\in \\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}",
+     "why": "Since x must be a non-negative count of apples."
+    }
+   ],
+   "concept": "Variable constraints"
+  },
+  "verify": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+  "status": "auto_verified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini"
+ },
+ {
+  "id": "ch01-q09",
+  "topics": [
+   "algebraic expressions"
+  ],
+  "type": "explain",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated",
+   "resourceId": "R19",
+   "page": 4,
+   "label": "Algebraic Logic"
+  },
+  "prompt": "In the magic trick: 'Think of a number (x), Double it (2x), Add 8 (2x + 8), Divide by 2 ((2x+8)/2 = x + 4), Subtract original number (x + 4 - x)'. Explain why the result is always 4 using algebraic simplification.",
+  "answer": {
+   "display": "The variable x cancels out.",
+   "canonical": "The algebraic expression simplifies to the constant 4 because the original variable 'x' is subtracted during the final step, leaving only the constant result."
+  },
+  "hints": [
+   "Represent the trick as a sequence of mathematical operations.",
+   "Simplify the numerator by distributing the division.",
+   "Observe how the term x is eliminated."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "((2x + 8) / 2) - x",
+     "why": "Translate the final two steps of the trick into an algebraic expression."
+    },
+    {
+     "math": "(x + 4) - x",
+     "why": "Divide 2x and 8 by 2 to get x + 4."
+    },
+    {
+     "math": "x - x + 4",
+     "why": "Rearrange the terms to group the x values together."
+    },
+    {
+     "math": "4",
+     "why": "The variable x minus x equals 0, leaving only the constant 4."
+    }
+   ],
+   "concept": "Algebraic simplification"
+  },
+  "verify": "4",
+  "status": "unverified",
+  "chapter": 1,
+  "lesson": "ch01-introduction-to-algebraic-foundations",
+  "generatedBy": "gemini",
+  "fixedRound": 2
+ }
+]

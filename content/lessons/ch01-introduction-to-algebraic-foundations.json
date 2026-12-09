@@ -1,0 +1,245 @@
+{
+ "title": "Introduction to Algebraic Foundations",
+ "topics": [
+  "variables and constants",
+  "algebraic expressions",
+  "terms, coefficients and factors"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "Algebra is the language of mathematics. While arithmetic deals with specific numbers, algebra uses variables to create general rules that apply to infinitely many situations. Think of a variable as a placeholder or a 'box' that can hold different values.",
+  "definitions": [
+   {
+    "term": "Variable",
+    "meaning": "A symbol (usually a letter like x, y, or m) that represents a quantity that can change."
+   },
+   {
+    "term": "Constant",
+    "meaning": "A value that remains fixed and does not change."
+   },
+   {
+    "term": "Algebraic Expression",
+    "meaning": "A combination of numbers, variables, and operation symbols (e.g., 5x + 3)."
+   },
+   {
+    "term": "Coefficient",
+    "meaning": "The numerical factor multiplied by the variable in a term."
+   }
+  ],
+  "properties": [
+   "An algebraic expression does not have an equals sign.",
+   "An equation states that two expressions are equal.",
+   "Like terms can be combined by adding or subtracting their coefficients."
+  ],
+  "formulaIds": [
+   "ch01-linear-combination"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Write an algebraic expression for 'Five more than a number n'.",
+    "steps": [
+     {
+      "math": "n + 5",
+      "why": "The phrase 'more than' implies addition."
+     }
+    ],
+    "answer": "n + 5",
+    "verify": "True",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Identify the variable, coefficient, and constant in 5x + 7.",
+    "steps": [
+     {
+      "math": "Variable = x, Coefficient = 5, Constant = 7",
+      "why": "The variable is the unknown, the coefficient multiplies it, and the constant is added separately."
+     }
+    ],
+    "answer": "Variable: x, Coefficient: 5, Constant: 7",
+    "verify": "True",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Simplify: 4a - 3b + 2a + 5b.",
+    "steps": [
+     {
+      "math": "(4a + 2a) + (-3b + 5b)",
+      "why": "Group like terms together."
+     },
+     {
+      "math": "6a + 2b",
+      "why": "Add the coefficients for each variable group."
+     }
+    ],
+    "answer": "6a + 2b",
+    "verify": "True",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "If m is the number of movies rented at $2 each with a $5 base fee, write the total cost expression.",
+    "steps": [
+     {
+      "math": "2m + 5",
+      "why": "Multiply the rate by the quantity and add the fixed fee."
+     }
+    ],
+    "answer": "2m + 5",
+    "verify": "True",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The sum of three numbers in G.P. is 56. If we subtract 1, 7, 21 from these in order, we get an A.P. Find the numbers.",
+    "steps": [
+     {
+      "math": "a + ar + ar^2 = 56",
+      "why": "Sum of G.P. terms."
+     },
+     {
+      "math": "(ar - 7) - (a - 1) = (ar^2 - 21) - (ar - 7)",
+      "why": "Property of A.P. where the difference between consecutive terms is equal."
+     }
+    ],
+    "answer": "{8, 16, 32}",
+    "verify": "True",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Express the square of (2k+1).",
+    "steps": [
+     {
+      "math": "(2k + 1)^2 = (2k)^2 + 2(2k)(1) + 1^2",
+      "why": "Expanding using (a+b)^2 = a^2 + 2ab + b^2."
+     },
+     {
+      "math": "4k^2 + 4k + 1",
+      "why": "Simplifying the squared terms."
+     }
+    ],
+    "answer": "4k^2 + 4k + 1",
+    "verify": "True",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Linear relationship x + y = 3",
+    "view": [
+     -1,
+     4,
+     -1,
+     4
+    ],
+    "functions": [
+     {
+      "expr": "3 - x",
+      "label": "y = 3 - x"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 3,
+      "label": "(0,3)"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "label": "(3,0)"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "Modeling business costs (fixed vs variable costs).",
+   "Predicting trends in usage data (linear models).",
+   "Translating word problems into mathematical equations."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Adding unlike terms (e.g., 2a + 3b = 5ab).",
+    "fix": "Only combine terms with the exact same variable part (e.g., 2a + 3a = 5a)."
+   },
+   {
+    "mistake": "Confusing an expression with an equation.",
+    "fix": "Remember that an expression is a phrase (no =), while an equation is a complete sentence (has =)."
+   }
+  ],
+  "examTips": [
+   "Always identify your variables and their units first.",
+   "Check your algebraic expansion by substituting a small integer for the variable.",
+   "Use the 'weighing scale' analogy: whatever you do to one side of an equation, you must do to the other."
+  ],
+  "summary": [
+   "Algebra allows us to generalize arithmetic through variables.",
+   "Expressions use operators; equations use the equality symbol.",
+   "We solve word problems by translating text into variables and then simplifying."
+  ]
+ },
+ "official": [
+  {
+   "field": "definitions",
+   "resourceId": "R19",
+   "page": 3
+  },
+  {
+   "field": "examples.0",
+   "resourceId": "R37",
+   "page": 1
+  }
+ ],
+ "id": "ch01-introduction-to-algebraic-foundations",
+ "chapter": 1,
+ "sources": [
+  {
+   "resourceId": "R37",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R19",
+   "pages": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    3,
+    9,
+    10
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.1-flash-lite"
+}

@@ -1,6 +1,24 @@
 {
  "problems": [
   {
+   "id": "ch01-q04",
+   "detail": "error: TypeError: 'bool' object is not iterable",
+   "canonical": "(3, 2)",
+   "key": "ai_adapted"
+  },
+  {
+   "id": "ch01-q07",
+   "detail": "error: ValueError: forbidden token in verify expression",
+   "canonical": "(9, -3, -6)",
+   "key": "ai_adapted"
+  },
+  {
+   "id": "ch01-q09",
+   "detail": "error: ValueError: Unknown argument 'True'",
+   "canonical": "Interval.open(-oo, 10)",
+   "key": "ai_generated"
+  },
+  {
    "id": "ch12-discriminant-and-nature-of-roots-q02",
    "detail": "mismatch: verify gave True, canonical opt_a",
    "canonical": "opt_a",
@@ -29,6 +47,26 @@
    "detail": "mismatch: verify gave True, canonical opt_a",
    "canonical": "opt_a",
    "key": "ai_generated"
+  },
+  {
+   "id": "ch01-solving-linear-equations#ex0",
+   "detail": "nonzero/false: 4"
+  },
+  {
+   "id": "ch01-solving-linear-equations#ex1",
+   "detail": "nonzero/false: 6*a + 2*b"
+  },
+  {
+   "id": "ch01-solving-linear-equations#ex2",
+   "detail": "nonzero/false: (2, 1)"
+  },
+  {
+   "id": "ch01-solving-linear-equations#ex3",
+   "detail": "nonzero/false: 200/3"
+  },
+  {
+   "id": "ch01-solving-linear-equations#ex4",
+   "detail": "nonzero/false: (9, -3, -6)"
   },
   {
    "id": "ch12-applications-and-quadratic-word-problems#ex0",

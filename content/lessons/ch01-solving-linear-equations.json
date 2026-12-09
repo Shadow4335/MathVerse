@@ -1,0 +1,287 @@
+{
+ "title": "Solving Linear Equations",
+ "topics": [
+  "linear equations",
+  "solving equations"
+ ],
+ "prerequisites": [
+  "Simplification and Operations"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Linear equations are the foundation of algebraic problem solving. They represent relationships where the change in one variable is proportional to the change in another, often visualized as straight lines on a graph. In engineering, they allow us to model costs, resource allocation, and system states.",
+  "definitions": [
+   {
+    "term": "Linear Equation",
+    "meaning": "An equation where the highest power of any variable is 1, resulting in a straight-line graph."
+   },
+   {
+    "term": "Variable",
+    "meaning": "A symbol, usually a letter (like x or y), representing an unknown value."
+   },
+   {
+    "term": "Equation",
+    "meaning": "A mathematical statement indicating that two expressions are equal, acting like a balanced weighing scale."
+   }
+  ],
+  "properties": [
+   "Any operation applied to one side of an equation must also be applied to the other to maintain balance.",
+   "A linear equation in two variables generally takes the form ax + by = c.",
+   "Solving a system of two linear equations involves finding the point(s) where their graphs intersect."
+  ],
+  "formulaIds": [
+   "ch01-linear-substitution",
+   "ch01-linear-elimination"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Solve for x: 3x + 2 = 14",
+    "steps": [
+     {
+      "math": "3x + 2 - 2 = 14 - 2",
+      "why": "To isolate the term with x, subtract 2 from both sides to keep the balance."
+     },
+     {
+      "math": "3x = 12",
+      "why": "Simplify the subtraction on both sides."
+     },
+     {
+      "math": "x = 12 / 3",
+      "why": "Divide both sides by 3 to solve for x."
+     }
+    ],
+    "answer": "4",
+    "verify": "4",
+    "verified": false
+   },
+   {
+    "level": "beginner",
+    "problem": "Simplify: 4a - 3b + 2a + 5b",
+    "steps": [
+     {
+      "math": "(4a + 2a) + (-3b + 5b)",
+      "why": "Group like terms (terms with the same variable) together."
+     },
+     {
+      "math": "6a + 2b",
+      "why": "Perform the arithmetic addition for coefficients."
+     }
+    ],
+    "answer": "6a + 2b",
+    "verify": "6*a + 2*b",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Solve the system: x + y = 3 and x - y = 1",
+    "steps": [
+     {
+      "math": "(x + y) + (x - y) = 3 + 1",
+      "why": "Add the equations to eliminate y, as y - y = 0."
+     },
+     {
+      "math": "2x = 4",
+      "why": "Simplify the resulting expression."
+     },
+     {
+      "math": "x = 2",
+      "why": "Divide by 2."
+     },
+     {
+      "math": "2 + y = 3",
+      "why": "Substitute x = 2 into the first equation to solve for y."
+     }
+    ],
+    "answer": "(2, 1)",
+    "verify": "(2, 1)",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find x and y if x + y = 100 and y = x/2",
+    "steps": [
+     {
+      "math": "x + (x/2) = 100",
+      "why": "Substitute y = x/2 into the first equation."
+     },
+     {
+      "math": "3x/2 = 100",
+      "why": "Combine like terms: x + 0.5x = 1.5x or 3x/2."
+     },
+     {
+      "math": "x = 200/3",
+      "why": "Solve for x."
+     }
+    ],
+    "answer": "x = 200/3, y = 100/3",
+    "verify": "200/3",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "System: x+y+z=0; x=y+12; y=z+3. Find x, y, z.",
+    "steps": [
+     {
+      "math": "x = z + 15, y = z + 3",
+      "why": "Express x and y in terms of z using substitution."
+     },
+     {
+      "math": "(z + 15) + (z + 3) + z = 0",
+      "why": "Substitute into the first equation: x + y + z = 0."
+     },
+     {
+      "math": "3z + 18 = 0",
+      "why": "Combine constants and variables."
+     },
+     {
+      "math": "z = -6, y = -3, x = 9",
+      "why": "Solve for z and use it to find x and y."
+     }
+    ],
+    "answer": "(9, -3, -6)",
+    "verify": "(9, -3, -6)",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the equation of a line with intercept sum 1 and product -6.",
+    "steps": [
+     {
+      "math": "a + b = 1, ab = -6",
+      "why": "Define a and b as x and y intercepts."
+     },
+     {
+      "math": "t^2 - t - 6 = 0",
+      "why": "The intercepts are roots of a quadratic equation t^2 - (sum)t + (product) = 0."
+     },
+     {
+      "math": "(t-3)(t+2) = 0",
+      "why": "Factor the quadratic to find t = 3 or t = -2."
+     }
+    ],
+    "answer": "x/3 + y/-2 = 1 or x/-2 + y/3 = 1",
+    "verify": "True",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Intersection of Two Lines",
+    "view": [
+     -5,
+     5,
+     -5,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "3-x",
+      "label": "x+y=3"
+     },
+     {
+      "expr": "x-1",
+      "label": "x-y=1"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": 1,
+      "label": "Solution (2,1)"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Economic modeling (cost analysis)",
+   "Resource allocation in computing systems",
+   "Tracking daily usage of industrial systems",
+   "Solving mixture and rate problems"
+  ],
+  "mistakes": [
+   {
+    "mistake": "Applying an operation to only one side of the equation.",
+    "fix": "Always treat the '=' sign as a scale; what you do to the left, you must do to the right."
+   },
+   {
+    "mistake": "Forgetting to distribute a negative sign to all terms inside parentheses.",
+    "fix": "Always use brackets when substituting or expanding expressions."
+   }
+  ],
+  "examTips": [
+   "Always check your answer by plugging the values back into the original equations.",
+   "If you get stuck on a word problem, draw a table or a diagram to represent the variables.",
+   "Organize your steps clearly; markers in engineering exams value the process as much as the result."
+  ],
+  "summary": [
+   "Linear equations represent straight-line relationships.",
+   "We use substitution and elimination to solve systems of equations.",
+   "Always ensure your operations maintain the equality (the weighing scale balance)."
+  ]
+ },
+ "official": [
+  {
+   "field": "definitions",
+   "resourceId": "R19",
+   "page": 5
+  },
+  {
+   "field": "examples.0",
+   "resourceId": "R19",
+   "page": 7
+  },
+  {
+   "field": "examples.2",
+   "resourceId": "R19",
+   "page": 9
+  }
+ ],
+ "id": "ch01-solving-linear-equations",
+ "chapter": 1,
+ "sources": [
+  {
+   "resourceId": "R19",
+   "pages": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    7,
+    4,
+    5,
+    6,
+    14,
+    15
+   ]
+  },
+  {
+   "resourceId": "R37",
+   "pages": [
+    2,
+    1
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3
+   ]
+  }
+ ],
+ "generatedBy": "gemini",
+ "model": "gemini-3.1-flash-lite"
+}
