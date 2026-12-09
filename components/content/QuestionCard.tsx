@@ -5,57 +5,50 @@ import Link from "next/link";
 import type { Question } from "@/lib/content/schema";
 import { grade } from "@/lib/grading";
 import { Md } from "./Md";
+import { AnswerField } from "./AnswerField";
 import { OffsetCard, chapterFill } from "@/components/ui/OffsetCard";
 import { OffsetButton } from "@/components/ui/OffsetButton";
 import { Badge } from "@/components/ui/Badge";
 import { Lightbulb, Medal } from "@/components/doodles";
 import { db } from "@/lib/store/db";
 import { addXp } from "@/lib/store/hooks";
+import { xpFor } from "@/lib/stats";
 import { celebrate, foldOpen, shake, stepWrite, useIsFull } from "@/lib/motion";
 
 const isVerified = (s: Question["status"]) => s !== "unverified";
-const XP = { beginner: 5, intermediate: 10, advanced: 20 } as const;
 
-export function QuestionCard({ q, mode = "practice", testId }: { q: Question; mode?: "practice" | "learning"; testId?: string }) {
+export function QuestionCard({ q, mode = "practice", testId, docName, extra }: { q: Question; mode?: "practice" | "learning"; testId?: string; docName?: string; extra?: React.ReactNode }) {
   const full = useIsFull();
   const box = useRef<HTMLDivElement>(null);
-  const [answer, setAnswer] = useState("");
-  const [picked, setPicked] = useState<string[]>([]);
+  const [value, setValue] = useState("");
   const [hints, setHints] = useState(0);
   const [result, setResult] = useState<null | boolean | "ungraded">(null);
   const [show, setShow] = useState(mode === "learning");
   const t0 = useRef(Date.now());
-  const opts = q.options ?? [];
-  const current = q.type === "mcq" ? picked[0] ?? "" : q.type === "multi_select" ? picked.join(",") : answer;
+  const current = value;
 
   async function submit() {
     const ok = grade({ type: q.type, canonical: q.answer.canonical, tolerance: q.answer.tolerance }, current);
     const res = ok === null ? "ungraded" : ok; setResult(res);
     if (ok === null) return;
     await db.attempts.add({ questionId: q.id, chapter: q.chapter, correct: ok, answer: current, hintsUsed: hints, ms: Date.now() - t0.current, at: Date.now(), testId });
-    if (ok) { if (isVerified(q.status)) await addXp(Math.max(1, XP[q.difficulty] - hints * 2), `correct:${q.id}`); celebrate("stars"); } else shake(box.current, full);
+    if (ok) { if (isVerified(q.status)) await addXp(xpFor(q.difficulty, hints), `correct:${q.id}`); celebrate("stars"); } else shake(box.current, full);
   }
-  const retry = () => { setResult(null); setAnswer(""); setPicked([]); };
-  const toggle = (id: string) => setPicked((p) => q.type === "mcq" ? [id] : p.includes(id) ? p.filter((x) => x !== id) : [...p, id]);
+  const retry = () => { setResult(null); setValue(""); };
 
   return (
     <OffsetCard fill={chapterFill(q.chapter)} className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
         <span className="font-label capitalize">{q.difficulty}</span>
-        <Badge kind={q.source.kind === "official" ? "official" : "supplementary"}>{q.source.kind === "official" ? `Official${q.source.label ? ` · ${q.source.label}` : ""}` : q.source.kind === "ai_adapted" ? "AI-adapted" : "AI-generated"}</Badge>
+        <Badge kind={q.source.kind === "official" ? "official" : "supplementary"}>{q.source.kind === "official" ? `From college material: ${docName ?? q.source.resourceId ?? "unknown"}${q.source.label ? ` · ${q.source.label}` : ""}` : "MathVerse practice question"}</Badge>
         <Badge kind={isVerified(q.status) ? "verified" : "unverified"} />
+        {extra}
       </div>
       <Md>{q.prompt}</Md>
 
       {mode === "practice" && (
         <div ref={box} className="space-y-3">
-          {(q.type === "mcq" || q.type === "multi_select") && <ul className="space-y-2">{opts.map((o) => (
-            <li key={o.id}><label className={"flex cursor-pointer items-start gap-3 rounded-xl border-2 border-indigo/50 px-3 py-2 " + (picked.includes(o.id) ? "bg-butter/60" : "")}>
-              <input type={q.type === "mcq" ? "radio" : "checkbox"} name={q.id} checked={picked.includes(o.id)} disabled={result !== null} onChange={() => toggle(o.id)} /><Md inline>{o.text}</Md></label>
-              {result !== null && result !== "ungraded" && picked.includes(o.id) && <div className="ml-8 mt-1 text-sm"><Md>{o.explanation}</Md></div>}</li>))}</ul>}
-          {q.type === "true_false" && <div className="flex gap-3">{["true", "false"].map((v) => <OffsetButton key={v} variant={picked[0] === v ? "primary" : "ghost"} onClick={() => setPicked([v])} disabled={result !== null}>{v === "true" ? "True" : "False"}</OffsetButton>)}</div>}
-          {!["mcq", "multi_select", "true_false"].includes(q.type) && <input value={answer} disabled={result !== null} onChange={(e) => setAnswer(e.target.value)} onKeyDown={(e) => e.key === "Enter" && answer && result === null && submit()}
-            placeholder={q.type === "explain" ? "Write your reasoning…" : q.type === "interval" ? "e.g. (-inf, 2) U [3, inf)" : q.type === "set" ? "e.g. {2, 3}" : q.type === "tuple" ? "e.g. (1, -2)" : "Your answer"} aria-label="Your answer" className="paper-lines w-full py-1 text-lg text-ink" />}
+          <AnswerField q={q} value={value} onChange={setValue} disabled={result !== null} onEnter={submit} explain={result !== null && result !== "ungraded"} />
 
           <div className="flex flex-wrap items-center gap-3">
             {result === null && <OffsetButton onClick={submit} disabled={!current}>Submit</OffsetButton>}

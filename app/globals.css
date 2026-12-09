@@ -49,3 +49,10 @@ a { color: var(--ink-indigo); }
 @media (prefers-reduced-motion: reduce) { [data-motion="auto"] * { animation: none !important; } }
 @keyframes twinkle { 0%,100% { transform: scale(1) rotate(0) } 50% { transform: scale(1.15) rotate(12deg) } }
 .twinkle { animation: twinkle 4s ease-in-out infinite; transform-origin: center; }
+
+@media print {
+  aside, nav, header, .no-print, [role="dialog"] { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  .offset { box-shadow: none !important; border-width: 1.5px; break-inside: avoid; }
+  main { max-width: none !important; padding: 0 !important; }
+}

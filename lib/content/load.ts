@@ -13,3 +13,11 @@ export const getLessons = (chapter: number): Lesson[] => dir("lessons").map((f) 
 export const getLesson = (id: string): Lesson | null => readJson<Lesson | null>(path.join(C, "lessons", `${id}.json`), null);
 export const getQuestions = (lessonId: string): Question[] => readJson<Question[]>(path.join(C, "questions", `${lessonId}.json`), []);
 export const getFormulas = (chapter?: number): Formula[] => dir("formulas").flatMap((f) => readJson<Formula[]>(path.join(C, "formulas", f), [])).filter((x) => !chapter || x.chapter === chapter);
+export const getAllQuestions = (): Question[] => dir("questions").flatMap((f) => readJson<Question[]>(path.join(C, "questions", f), []));
+export const getAllLessons = (): Lesson[] => dir("lessons").map((f) => readJson<Lesson | null>(path.join(C, "lessons", f), null)).filter((l): l is Lesson => !!l);
+/** resourceId -> human title, from resources/extracted (ingest output). */
+export function getResourceNames(): Record<string, string> {
+  const d = path.join(process.cwd(), "resources", "extracted"); const out: Record<string, string> = {};
+  try { for (const f of fs.readdirSync(d)) { const j = readJson<{ id?: string; title?: string; name?: string }>(path.join(d, f), {}); if (j.id) out[j.id] = j.title || j.name || j.id; } } catch { /* none yet */ }
+  return out;
+}

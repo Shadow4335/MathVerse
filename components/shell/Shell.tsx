@@ -4,6 +4,7 @@ import { MobileNav } from "./MobileNav";
 import { CommandPalette } from "./CommandPalette";
 import { PageTransition } from "./PageTransition";
 import { TopBar } from "./TopBar";
+import { AchievementWatcher } from "./AchievementWatcher";
 export function Shell({ children, warn }: { children: ReactNode; warn?: boolean }) {
   return (
     <div className="flex">
@@ -13,7 +14,7 @@ export function Shell({ children, warn }: { children: ReactNode; warn?: boolean 
         <TopBar />
         <main className="mx-auto max-w-6xl px-4 md:px-8"><PageTransition>{children}</PageTransition></main>
       </div>
-      <MobileNav /><CommandPalette />
+      <MobileNav /><CommandPalette /><AchievementWatcher />
     </div>
   );
 }
