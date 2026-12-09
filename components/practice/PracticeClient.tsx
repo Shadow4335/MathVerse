@@ -12,7 +12,7 @@ import { needsRevisionIds, currentlyIncorrect } from "@/lib/stats";
 
 type Lesson = { id: string; title: string; chapter: number };
 const Sel = ({ label, value, onChange, children }: { label: string; value: string; onChange: (v: string) => void; children: React.ReactNode }) => (
-  <label className="flex flex-col font-label text-sm">{label}<select value={value} onChange={(e) => onChange(e.target.value)} className="rounded-lg border-2 border-indigo bg-card px-2 py-1 font-sans text-base text-ink">{children}</select></label>);
+  <label className="flex min-w-0 flex-col font-label text-sm">{label}<select value={value} onChange={(e) => onChange(e.target.value)} className="w-full min-w-0 max-w-full truncate rounded-lg border-2 border-indigo bg-card px-2 py-1 font-sans text-base text-ink">{children}</select></label>);
 
 export function PracticeClient({ questions, lessons, docs }: { questions: Question[]; lessons: Lesson[]; docs: Record<string, string> }) {
   const sp = useSearchParams();

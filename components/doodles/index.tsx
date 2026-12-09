@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 interface DP { className?: string; size?: number; animate?: "draw" | "none" }
 const S = { fill: "none", stroke: "var(--ink-indigo)", strokeWidth: 3, strokeLinecap: "round", strokeLinejoin: "round" } as const;
-const K = { fill: "none", stroke: "#111", strokeWidth: 3.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+const K = { fill: "none", stroke: "var(--ink)", strokeWidth: 3.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
 
 function Doodle({ children, fills, size = 160, className, animate = "draw", vb = "0 0 120 120" }:
   DP & { children: ReactNode; fills?: ReactNode; vb?: string }) {

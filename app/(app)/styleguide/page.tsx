@@ -6,7 +6,7 @@ import { Blob } from "@/components/ui/Blob";
 import { HandTitle } from "@/components/ui/HandTitle";
 import { StickyNote } from "@/components/ui/StickyNote";
 import { Badge } from "@/components/ui/Badge";
-import { DoodleIcon, CHAPTER_ICONS } from "@/components/ui/DoodleIcon";
+import { DoodleIcon } from "@/components/ui/DoodleIcon";
 import { HERO_DOODLES, Starburst } from "@/components/doodles";
 import { celebrate, shake } from "@/lib/motion";
 import { chapterFill } from "@/components/ui/OffsetCard";
@@ -40,7 +40,7 @@ export default function Styleguide() {
       <section className="space-y-3"><h2 className="font-label text-2xl">Hero doodles (draw on view)</h2>
         <div className="flex flex-wrap items-end gap-6">{Object.entries(HERO_DOODLES).map(([n, D]) => <figure key={n} className="text-center"><D size={110} /><figcaption className="font-mono text-xs">{n}</figcaption></figure>)}<Starburst size={100} /></div></section>
       <section className="space-y-3"><h2 className="font-label text-2xl">Chapter icons</h2>
-        <div className="flex flex-wrap gap-4">{CHAPTER_ICONS.map((I, i) => <div key={i} className="text-center"><DoodleIcon icon={I} fill={chapterFill(i + 1)} /><div className="font-display text-xl">{String(i + 1).padStart(2, "0")}</div></div>)}</div></section>
+        <div className="flex flex-wrap gap-4">{Array.from({ length: 15 }, (_, i) => <div key={i} className="text-center"><DoodleIcon chapter={i + 1} fill={chapterFill(i + 1)} /><div className="font-display text-xl">{String(i + 1).padStart(2, "0")}</div></div>)}</div></section>
     </div>
   );
 }

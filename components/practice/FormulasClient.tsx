@@ -37,7 +37,7 @@ export function FormulasClient({ formulas, chapters }: { formulas: Formula[]; ch
       : <div className="space-y-10">{chapters.map((c) => { const fs = list.filter((f) => f.chapter === c.number); return fs.length ? (
         <section key={c.number} className="space-y-4 [break-before:page] first:[break-before:auto]"><h2 className="font-display text-3xl">{String(c.number).padStart(2, "0")} {c.title}</h2>
           <div className="grid gap-6 lg:grid-cols-2 print:grid-cols-1">{fs.map((f) => (
-            <div key={f.id} className="space-y-1 [break-inside:avoid]"><div className="flex justify-end gap-3 print:hidden">
+            <div key={f.id} className="min-w-0 space-y-1 overflow-x-auto [break-inside:avoid]"><div className="flex justify-end gap-3 print:hidden">
               <button onClick={() => copy(f)} className="font-label flex items-center gap-1 text-indigo"><Copy size={16} />{copied === f.id ? "Copied" : "Copy LaTeX"}</button>
               <button onClick={() => toggleBookmark("formula", f.id)} aria-pressed={marked.has(f.id)} className="font-label flex items-center gap-1 text-indigo"><Bookmark size={16} fill={marked.has(f.id) ? "var(--butter)" : "none"} />{marked.has(f.id) ? "Bookmarked" : "Bookmark"}</button></div>
               <FormulaCard f={f} /></div>))}</div></section>) : null; })}</div>}

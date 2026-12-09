@@ -2,12 +2,12 @@
 @import "katex/dist/katex.min.css";
 
 :root {
-  --paper: #FBFEFF; --grid: #E6ECEF; --ink: #111111; --ink-indigo: #2A3588;
+  --paper: #FBFEFF; --ghost: #9AA0A6; --grid: #E6ECEF; --ink: #111111; --ink-indigo: #2A3588;
   --peach: #F7CCBB; --peach-soft: #F4D1B9; --butter: #FBEB84; --gold: #F4D57E;
   --sage: #C3DADC; --sage-deep: #A5C6CE; --blush: #F1DDDD; --white: #FFFFFF;
 }
 [data-theme="dark"] {
-  --paper: #1F2B2E; --grid: #2C3A3E; --ink: #F4F1E8; --ink-indigo: #9AA6F0;
+  --paper: #1F2B2E; --ghost: #6F7A7E; --grid: #2C3A3E; --ink: #F4F1E8; --ink-indigo: #9AA6F0;
   --peach: #C99A8A; --peach-soft: #A87F70; --butter: #D9C966; --gold: #C9AE5E;
   --sage: #7FA0A4; --sage-deep: #5F858C; --blush: #9C7C7C; --white: #263437;
 }
@@ -45,6 +45,7 @@ a { color: var(--ink-indigo); }
 .paper-lines { border-bottom: 2.5px solid var(--ink-indigo); border-radius: 2px 6px 3px 8px / 3px 2px 5px 2px; background: transparent; outline: none; }
 .paper-lines:focus { background: linear-gradient(transparent 60%, color-mix(in srgb, var(--butter) 70%, transparent) 60%); }
 
+[data-motion="reduced"] .twinkle { animation: none; }
 [data-motion="off"] *, [data-motion="off"] *::before, [data-motion="off"] *::after { animation: none !important; transition: none !important; }
 @media (prefers-reduced-motion: reduce) { [data-motion="auto"] * { animation: none !important; } }
 @keyframes twinkle { 0%,100% { transform: scale(1) rotate(0) } 50% { transform: scale(1.15) rotate(12deg) } }

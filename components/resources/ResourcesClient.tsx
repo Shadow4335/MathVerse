@@ -119,7 +119,7 @@ export function ResourcesClient() {
 
       <section><h2 className="font-display mb-2 text-2xl">College material ({shown.length})</h2>
         {!docs.length && <p className="opacity-70">No ingested documents found. Run <code>npm run ingest</code>.</p>}
-        <ul className="grid gap-3 md:grid-cols-2">{shown.map((d) => (
+        <ul className="grid grid-cols-1 gap-3 break-words md:grid-cols-2 [&>li]:min-w-0">{shown.map((d) => (
           <li key={d.id}><OffsetCard className="h-full space-y-1 p-3">
             <div className="flex items-start gap-2"><strong className="flex-1">{d.title}</strong><Badge kind="official">{`College ${d.docType}`}</Badge></div>
             <p className="text-sm opacity-70">{d.id} · {d.pages} pages · {d.chapters.length ? `Ch ${d.chapters.join(", ")}` : "no chapter"} · {d.hasAnswers ? "has answer key" : "no answer key"}</p>
