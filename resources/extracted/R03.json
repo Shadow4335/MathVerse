@@ -1,0 +1,105 @@
+{
+ "id": "R03",
+ "name": "Relations _ Functions.pdf",
+ "pages": 26,
+ "needs_ocr": [],
+ "sha256": "4de0ef86c949497db658f4feeb674365da50ff47ac78dce1e2775907ceee7c9b",
+ "title": "Relations and Functions",
+ "docType": "notes",
+ "chapters": [
+  13
+ ],
+ "topics": [
+  "Cartesian Product",
+  "Ordered Pairs",
+  "Relations",
+  "Domain and Range of a Relation",
+  "Properties of Relations (Reflexive, Symmetric, Transitive, Equivalence)",
+  "Functions (definition, existence, uniqueness)",
+  "Function representations (ordered pairs, arrow diagrams, graphs)",
+  "Domain, Codomain and Range of Functions",
+  "One‑one (Injective), Many‑one, Onto (Surjective), Not‑onto, Bijective functions",
+  "Vertical Line Test"
+ ],
+ "extraTopics": [
+  "Greatest Integer Function",
+  "Signum Function",
+  "Constant Function",
+  "Vertical Line Test (as a separate topic)",
+  "Domain of Rational Functions",
+  "Range of Quadratic Functions"
+ ],
+ "hasAnswers": true,
+ "officialQuestions": [
+  {
+   "page": 2,
+   "label": "Warm‑up Problem (students joining events)"
+  },
+  {
+   "page": 5,
+   "label": "Does R contain every ordered pair in A×B?"
+  },
+  {
+   "page": 5,
+   "label": "Complete relation subset statement (⊆, ⊂, =, ∈)"
+  },
+  {
+   "page": 7,
+   "label": "Relation diagram questions (self‑loops, reverse arrows, chain completion)"
+  },
+  {
+   "page": 8,
+   "label": "Property table for a given relation (reflexive, symmetric, transitive)"
+  },
+  {
+   "page": 9,
+   "label": "Hostel‑block relation property analysis"
+  },
+  {
+   "page": 12,
+   "label": "Is the empty relation a function from ∅ to {p,q,r}?"
+  },
+  {
+   "page": 13,
+   "label": "Solve g(x)=13 and h(x)=11; discuss whether a relation is always a function"
+  },
+  {
+   "page": 14,
+   "label": "Identify functions from arrow diagrams"
+  },
+  {
+   "page": 15,
+   "label": "Roller‑coaster safety scenario (function domain)"
+  },
+  {
+   "page": 16,
+   "label": "Domain safety questions for the roller‑coaster function"
+  },
+  {
+   "page": 17,
+   "label": "Find domain of given functions"
+  },
+  {
+   "page": 19,
+   "label": "Find range of several functions"
+  },
+  {
+   "page": 22,
+   "label": "Show that f(x)=1/x is one‑one and onto; consider domain change"
+  },
+  {
+   "page": 23,
+   "label": "Prove greatest integer function is neither one‑one nor onto; analyze another function"
+  },
+  {
+   "page": 25,
+   "label": "Classify functions (domain, range, one‑one/many‑one, onto, bijective) for given piecewise/graphical definitions"
+  },
+  {
+   "page": 26,
+   "label": "Classify constant and signum functions (domain, range, injectivity, surjectivity)"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

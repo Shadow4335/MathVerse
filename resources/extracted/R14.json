@@ -1,0 +1,20 @@
+{
+ "id": "R14",
+ "name": "Graphsketching1.pdf",
+ "pages": 16,
+ "needs_ocr": [],
+ "sha256": "3155dcc204e844f721d3404fa11023ad4599f639bcc9abae77697423e0f1bd0a",
+ "title": "Graphs of Functions",
+ "docType": "slides",
+ "chapters": [
+  7
+ ],
+ "topics": [
+  "Graphs of Functions"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

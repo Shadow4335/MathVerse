@@ -1,0 +1,60 @@
+{
+ "id": "R31",
+ "name": "Lab sequences.pdf",
+ "pages": 3,
+ "needs_ocr": [],
+ "sha256": "616b341069724be310e6b89b89d4f21338ba3643fbc84c5b976a040234a85759",
+ "title": "Newton School of Technology Mathematics for Problem-Solving Sequence and Series LAB",
+ "docType": "problem_set",
+ "chapters": [
+  14
+ ],
+ "topics": [
+  "Sequences and Series"
+ ],
+ "extraTopics": [
+  "Compound Interest",
+  "Financial Mathematics"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "1"
+  },
+  {
+   "page": 1,
+   "label": "2"
+  },
+  {
+   "page": 1,
+   "label": "3"
+  },
+  {
+   "page": 2,
+   "label": "1"
+  },
+  {
+   "page": 2,
+   "label": "2"
+  },
+  {
+   "page": 2,
+   "label": "10"
+  },
+  {
+   "page": 2,
+   "label": "11"
+  },
+  {
+   "page": 3,
+   "label": "22"
+  },
+  {
+   "page": 3,
+   "label": "23"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "R37",
+ "name": "Algebraic_Expressions.pdf",
+ "pages": 3,
+ "needs_ocr": [],
+ "sha256": "3399ccc715802140f2ea739ffc453b2df27a26c3a5cb28782df6772e668b97e7",
+ "title": "Algebraic_Expressions.pdf",
+ "docType": "assignment",
+ "chapters": [
+  1
+ ],
+ "topics": [
+  "Algebraic expressions",
+  "Variables, coefficients and constants",
+  "Simplifying and collecting like terms",
+  "Linear expressions and models",
+  "Solving linear equations",
+  "Systems of linear equations",
+  "Word problems involving mixtures, rates, and time",
+  "Absolute value and difference of quantities",
+  "Expansion of quadratic forms",
+  "Basic number theory (odd numbers, integer representations)"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "Q1"
+  },
+  {
+   "page": 1,
+   "label": "Q2"
+  },
+  {
+   "page": 1,
+   "label": "Q3"
+  },
+  {
+   "page": 1,
+   "label": "Q4"
+  },
+  {
+   "page": 1,
+   "label": "Q5"
+  },
+  {
+   "page": 1,
+   "label": "Q6"
+  },
+  {
+   "page": 1,
+   "label": "Q7"
+  },
+  {
+   "page": 1,
+   "label": "Q8"
+  },
+  {
+   "page": 2,
+   "label": "Q9"
+  },
+  {
+   "page": 2,
+   "label": "Q10"
+  },
+  {
+   "page": 2,
+   "label": "Q11"
+  },
+  {
+   "page": 2,
+   "label": "Q12"
+  },
+  {
+   "page": 2,
+   "label": "Q13"
+  },
+  {
+   "page": 2,
+   "label": "Q14"
+  },
+  {
+   "page": 3,
+   "label": "Q15"
+  },
+  {
+   "page": 3,
+   "label": "Q16"
+  },
+  {
+   "page": 3,
+   "label": "Q17"
+  },
+  {
+   "page": 3,
+   "label": "Q18"
+  },
+  {
+   "page": 3,
+   "label": "Q19"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

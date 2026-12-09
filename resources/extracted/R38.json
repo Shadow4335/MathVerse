@@ -1,0 +1,41 @@
+{
+ "id": "R38",
+ "name": "Mathematics 1 Mid Sem Paper.pdf",
+ "pages": 4,
+ "needs_ocr": [],
+ "sha256": "afb658becce198a548997f7412c5e47fe8d2c8263d4085990037712758f9ab68",
+ "title": "Mathematics 1 Mid Sem Paper",
+ "docType": "problem_set",
+ "chapters": [
+  1,
+  4,
+  5,
+  6,
+  12,
+  14
+ ],
+ "topics": [
+  "Algebraic Expressions and Equations",
+  "Divisibility, GCD/HCF, LCM, Euclidean Algorithm",
+  "Counting – Foundations",
+  "Counting – Advanced",
+  "Quadratic Equations",
+  "Sequences and Series"
+ ],
+ "extraTopics": [
+  "Happy numbers"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 2,
+   "label": "Q.1"
+  },
+  {
+   "page": 4,
+   "label": "Q.4"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

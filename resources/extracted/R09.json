@@ -1,0 +1,57 @@
+{
+ "id": "R09",
+ "name": "Modulo Arithmetic.pdf",
+ "pages": 14,
+ "needs_ocr": [],
+ "sha256": "8b0e99dba2e06931d74d76a51d6283ec00335f2406367f744794197ac2ae1d1d",
+ "title": "Congruence and Modular Arithmetic Worksheet",
+ "docType": "problem_set",
+ "chapters": [
+  11
+ ],
+ "topics": [
+  "Congruence",
+  "Modular Arithmetic",
+  "Quotient, Remainder and Meaning of Modulo",
+  "Standard and Negative Representatives",
+  "Cyclic Patterns in Modular Arithmetic",
+  "Remainder Families",
+  "Properties of Congruence (addition, subtraction, multiplication)",
+  "Reduction of Large Calculations using Modulo",
+  "Exponentiation in Congruences",
+  "Cancellation in Congruences",
+  "Applications of Modular Arithmetic"
+ ],
+ "extraTopics": [
+  "Chinese Remainder Theorem",
+  "Clock/Time Modulo Problems",
+  "Day‑of‑Week Modulo Problems",
+  "Chessboard Parity Problems",
+  "Cryptography Overview"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 11,
+   "label": "Find the remainder of 46100 when divided by 5"
+  },
+  {
+   "page": 12,
+   "label": "Mary's 76‑hour timer on a 12‑hour clock"
+  },
+  {
+   "page": 12,
+   "label": "Sam's 200‑day eating schedule – day of the week"
+  },
+  {
+   "page": 12,
+   "label": "Chessboard opposite‑corner colour problem"
+  },
+  {
+   "page": 13,
+   "label": "Ghost counting problem (CRT with mod 3, 5, 19)"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

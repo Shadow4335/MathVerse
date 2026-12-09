@@ -1,0 +1,74 @@
+{
+ "id": "R30",
+ "name": "Lab Sets.pdf",
+ "pages": 5,
+ "needs_ocr": [],
+ "sha256": "9456ea159581b5e0d04cc217ffd9c0ca02727aaeb37a21203aff2ce3d09e6806",
+ "title": "Lab Sets",
+ "docType": "problem_set",
+ "chapters": [
+  4,
+  5,
+  6,
+  8
+ ],
+ "topics": [
+  "Set notation and definition",
+  "Element vs. subset",
+  "Empty set identification",
+  "Set operations (difference, union, intersection)",
+  "Venn diagram and counting principles",
+  "Membership list permutations",
+  "Coprime numbers and GCD",
+  "Divisibility and multiples",
+  "Inequalities involving quadratic expressions"
+ ],
+ "extraTopics": [
+  "Barber paradox / Russell's paradox (self‑referential set definition)"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "1"
+  },
+  {
+   "page": 1,
+   "label": "2"
+  },
+  {
+   "page": 1,
+   "label": "3"
+  },
+  {
+   "page": 2,
+   "label": "6"
+  },
+  {
+   "page": 2,
+   "label": "7"
+  },
+  {
+   "page": 4,
+   "label": "14"
+  },
+  {
+   "page": 4,
+   "label": "15"
+  },
+  {
+   "page": 4,
+   "label": "16"
+  },
+  {
+   "page": 4,
+   "label": "17"
+  },
+  {
+   "page": 5,
+   "label": "20"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

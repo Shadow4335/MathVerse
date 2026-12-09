@@ -1,0 +1,80 @@
+{
+ "id": "R06",
+ "name": "Prob solving-3.pdf",
+ "pages": 9,
+ "needs_ocr": [],
+ "sha256": "1f007819dd03a8584a906ed0fd07902abdeb2422e874e5a6c2990b7b2b9520ba",
+ "title": "Mathematical Problem Solving Sheet 3 – Geometry: Lines, Circles and Area",
+ "docType": "problem_set",
+ "chapters": [
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "topics": [
+  "Coordinate Geometry — Lines",
+  "Coordinate Geometry — Circles",
+  "Counting — Foundations",
+  "Counting — Advanced",
+  "Divisibility, GCD/HCF, LCM, Euclidean Algorithm"
+ ],
+ "extraTopics": [
+  "Plane‑coloring (Ramsey‑type) problem",
+  "Non‑intersecting matching of red and blue points in the plane",
+  "Gear‑chain rotation feasibility",
+  "Area of regions bounded by semicircular arcs on a square",
+  "Parity/number‑theoretic reasoning for grasshopper jumps",
+  "Gender‑arrangement combinatorics in a circle"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 3,
+   "label": "Problem 2: Triangle Inscribed within a circle"
+  },
+  {
+   "page": 4,
+   "label": "Problem 4: Every point on the plane is colored either red or blue. Prove that, no matter how the coloring is done, there must exist two points exactly one mile apart that have the same color."
+  },
+  {
+   "page": 5,
+   "label": "Problem 5: Given n red points and n blue points in the plane, with no three points collinear, is it always possible to connect each red point to a distinct blue point using n pairwise non‑intersecting line segments?"
+  },
+  {
+   "page": 5,
+   "label": "Problem 6: A tree trunk has a circular cross section of radius n, where n is an integer. A second circular tree trunk has radius m, where m is also an integer. Both tree trunks rest on horizontal ground..."
+  },
+  {
+   "page": 6,
+   "label": "Problem 7: Can we draw a closed path made up of 9 line segments, each of which intersects exactly one of the other segment?"
+  },
+  {
+   "page": 6,
+   "label": "Problem 8: Equidistant from the Coordinate Axes – A point P (x, y) lies on the line 3x + 5y = 15 and is equidistant from the x‑axis and the y‑axis. Find all such points and identify the quadrant containing each point."
+  },
+  {
+   "page": 7,
+   "label": "Problem 9: A grasshopper jumps along a straight line. Its first jump is 1 cm, its second jump is 2 cm, its third jump is 3 cm, and so on. For every jump, it may choose either the right or the left direction. Determine whether the grasshopper can return to its starting point after 1985 jumps?"
+  },
+  {
+   "page": 7,
+   "label": "Problem 10: A region is bounded by semicircular arcs constructed on the side of a square whose sides measure 2 π, as shown. What is …"
+  },
+  {
+   "page": 8,
+   "label": "Problem 11: Gears are placed on a plane arranged in a chain as shown in the figure. Can all gears rotate simultaneously?"
+  },
+  {
+   "page": 8,
+   "label": "Problem 12: A circle of radius 1 is tangent to a circle of radius 2. The sides of △ABC are tangent to the circles as shown, and the sides AB and AC are congruent. What is the area of △ABC?"
+  },
+  {
+   "page": 9,
+   "label": "Problem 13: Kavya and her friends stand in a circle. It turns out that both neighbors of each child are of same gender. If there are five boys in a circle then how many girls are there?"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "R28",
+ "name": "Limit lab.pdf",
+ "pages": 3,
+ "needs_ocr": [],
+ "sha256": "ae2ef29ac04876faa9678584e1fbcd763ed4bbe60997e3d93f95ae7297ca9ae1",
+ "title": "Limit and Continuity Lab Sheet",
+ "docType": "problem_set",
+ "chapters": [
+  9,
+  13
+ ],
+ "topics": [
+  "Evaluating limits",
+  "One‑sided limits",
+  "Limits of piecewise functions",
+  "Graphical limits",
+  "Limits involving radicals",
+  "Limits involving absolute values",
+  "Physical interpretation of limits (instantaneous speed)"
+ ],
+ "extraTopics": [
+  "Physical interpretation of limits in a real‑world (speed) context"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "1. Find \\(\\lim_{x\\to0} x^2\\) if it exists."
+  },
+  {
+   "page": 1,
+   "label": "2. Evaluate \\(\\displaystyle\\lim_{x\\to5}\\frac{x^2-25}{x-5}\\) and interpret as the car’s instantaneous speed at \\(t=5\\) s."
+  },
+  {
+   "page": 1,
+   "label": "3. Evaluate \\(\\displaystyle\\lim_{x\\to3}\\frac{2x^3-10x-8}{\\;?\\; }\\)."
+  },
+  {
+   "page": 2,
+   "label": "7. Find \\(\\displaystyle\\lim_{t\\to0}\\frac{\\sqrt{t^2+9}-3}{t^2}\\)."
+  },
+  {
+   "page": 2,
+   "label": "9. Evaluate \\(\\displaystyle\\lim_{h\\to0}\\frac{(3+h)^2-9}{h}\\)."
+  },
+  {
+   "page": 2,
+   "label": "Graph‑based limits for \\(g(x)\\) at \\(x=2\\) and \\(x=5\\): left‑hand, right‑hand and two‑sided limits."
+  },
+  {
+   "page": 2,
+   "label": "10a. Find \\(\\displaystyle\\lim_{x\\to2^-} f(x)\\) and \\(\\displaystyle\\lim_{x\\to2^+} f(x)\\) for the piecewise function \\(f(x)\\)."
+  },
+  {
+   "page": 2,
+   "label": "10b. Determine whether \\(\\displaystyle\\lim_{x\\to2} f(x)\\) exists."
+  },
+  {
+   "page": 2,
+   "label": "10c. Sketch the graph of \\(f(x)\\)."
+  },
+  {
+   "page": 3,
+   "label": "14. Find \\(\\displaystyle\\lim_{t\\to20^-} v(t)\\) for \\(v(t)=20-t\\) and explain why the left‑hand limit is the only physically meaningful one."
+  },
+  {
+   "page": 3,
+   "label": "15. Evaluate \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{\\sqrt{1+x}-1}-x}{x}\\)."
+  },
+  {
+   "page": 3,
+   "label": "16. Find all real \\(a\\) for which \\(\\displaystyle\\lim_{x\\to2}\\frac{|x-2|}{x-a}\\) exists, and evaluate the limit for those \\(a\\)."
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

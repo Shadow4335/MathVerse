@@ -1,0 +1,144 @@
+{
+ "id": "R12",
+ "name": "Limit lecture.pdf",
+ "pages": 17,
+ "needs_ocr": [],
+ "sha256": "1322ce0af27f707425fa6e14b1fb828c752a0c9529814cab6baec563bdba925b",
+ "title": "Limits and Continuity Lecture",
+ "docType": "notes",
+ "chapters": [
+  9
+ ],
+ "topics": [
+  "Limits",
+  "One‑sided Limits",
+  "Continuity",
+  "Continuity of Piecewise Functions",
+  "Evaluating Limits by Direct Substitution",
+  "Factorisation Method for Limits",
+  "Rationalisation Method for Limits",
+  "Graphical Interpretation of Limits",
+  "Limits of Functions from Tables and Sequences"
+ ],
+ "extraTopics": [
+  "Graph Transformations",
+  "Sequences Approaching a Limit"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 2,
+   "label": "Describe transformations from y = x^2 to y = -2(x‑3)^2 + 5"
+  },
+  {
+   "page": 2,
+   "label": "Find corresponding point on y = 2f(3(x+1)) - 4 for P = (4, -3)"
+  },
+  {
+   "page": 2,
+   "label": "Sketch graph of y = |2|x‑1| - 4| and mark intercepts"
+  },
+  {
+   "page": 3,
+   "label": "Complete the step‑by‑step table for the “Impossible Walk” and predict whether the wall is reached after 5, 20, 100 steps"
+  },
+  {
+   "page": 4,
+   "label": "Map the remaining distance sequence to natural‑number inputs (1→?, 2→?, 3→?, 4→?)"
+  },
+  {
+   "page": 5,
+   "label": "Complete decimal table for a_n = 1/n and observe its behaviour"
+  },
+  {
+   "page": 5,
+   "label": "Write the first ten terms of c_n = (‑1)^n and describe the alternating pattern"
+  },
+  {
+   "page": 6,
+   "label": "Complete the table of f(x)=x^2 for x values approaching 2 from both sides"
+  },
+  {
+   "page": 7,
+   "label": "Evaluate lim_{x→3} (2x+5) without using a theorem and compare with substitution"
+  },
+  {
+   "page": 7,
+   "label": "Check direct substitution for lim_{x→4} (3x‑7) and lim_{x→‑2} (x^2+3x)"
+  },
+  {
+   "page": 7,
+   "label": "Investigate limit of (x^2‑4)/(x‑2) as x→2 and decide if substitution works"
+  },
+  {
+   "page": 8,
+   "label": "Evaluate lim_{x→5} (x^2‑25)/(x‑5)"
+  },
+  {
+   "page": 8,
+   "label": "Evaluate lim_{x→2} (x^2 + x ‑ 6)/(x‑2)"
+  },
+  {
+   "page": 9,
+   "label": "Rationalise and evaluate lim_{x→9} √(x‑3)/(x‑9)"
+  },
+  {
+   "page": 10,
+   "label": "Determine left‑hand and right‑hand limits at x = 3 and state whether f(3) is defined"
+  },
+  {
+   "page": 11,
+   "label": "Compute left‑hand and right‑hand limits for a piecewise function with a jump at x = 2"
+  },
+  {
+   "page": 11,
+   "label": "Design a piecewise function with lim_{x→1‑} f(x)=3 and lim_{x→1+} f(x)=5"
+  },
+  {
+   "page": 12,
+   "label": "Identify which of Graphs A, B, C is continuous at x = 2 and complete the continuity table"
+  },
+  {
+   "page": 13,
+   "label": "For given situations, state which continuity condition (1,2,3) fails"
+  },
+  {
+   "page": 13,
+   "label": "Find k that makes a piecewise function continuous at x = 2"
+  },
+  {
+   "page": 13,
+   "label": "Determine if any k can make another piecewise function continuous at x = 0"
+  },
+  {
+   "page": 15,
+   "label": "Evaluate lim_{x→3} (x^2‑9)/(x‑3)"
+  },
+  {
+   "page": 15,
+   "label": "Select limit‑evaluation strategy (DS, F, R) for several limits"
+  },
+  {
+   "page": 15,
+   "label": "Analyse a piecewise function at x = 1: existence of f(1), limit, and equality"
+  },
+  {
+   "page": 16,
+   "label": "Read a graph and fill in left‑hand and right‑hand limits at x = 3; decide continuity"
+  },
+  {
+   "page": 16,
+   "label": "Construct a function satisfying lim_{x→2‑}=5, lim_{x→2+}=5, but f(2)=10"
+  },
+  {
+   "page": 17,
+   "label": "Choose g(2) to make g(x)= (x^2‑4)/(x‑2) continuous at x = 2"
+  },
+  {
+   "page": 17,
+   "label": "Answer exit‑check short questions about existence of limits and continuity at specified points"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

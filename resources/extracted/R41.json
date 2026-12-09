@@ -1,0 +1,160 @@
+{
+ "id": "R41",
+ "name": "ASSIGNMENT M1.pdf",
+ "pages": 4,
+ "needs_ocr": [],
+ "sha256": "7280b1023d46cb20824a5413d74bca921c48b9368849a6021d8fa73d5039b420",
+ "title": "ASSIGNMENT M1",
+ "docType": "assignment",
+ "chapters": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  10,
+  11,
+  14
+ ],
+ "topics": [
+  "Algebraic Expressions and Equations",
+  "Coordinate Geometry — Lines",
+  "Counting — Foundations",
+  "Counting — Advanced",
+  "Divisibility, GCD/HCF, LCM, Euclidean Algorithm",
+  "Logarithms and Exponents",
+  "Congruence and Modular Arithmetic",
+  "Sequences and Series"
+ ],
+ "extraTopics": [
+  "Irrational Numbers (proof of √2+√5)",
+  "Time‑zone and clock arithmetic problems",
+  "Basic geometry of quadrilaterals (rhombus properties)",
+  "General word‑problem reasoning not tied to a specific syllabus chapter"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "Q1"
+  },
+  {
+   "page": 1,
+   "label": "Q2"
+  },
+  {
+   "page": 1,
+   "label": "Q3"
+  },
+  {
+   "page": 1,
+   "label": "Q4"
+  },
+  {
+   "page": 1,
+   "label": "Q5"
+  },
+  {
+   "page": 1,
+   "label": "Q6"
+  },
+  {
+   "page": 1,
+   "label": "Q7"
+  },
+  {
+   "page": 1,
+   "label": "Q8"
+  },
+  {
+   "page": 1,
+   "label": "Q9"
+  },
+  {
+   "page": 2,
+   "label": "Q10"
+  },
+  {
+   "page": 2,
+   "label": "Q11"
+  },
+  {
+   "page": 2,
+   "label": "Q12"
+  },
+  {
+   "page": 2,
+   "label": "Q13"
+  },
+  {
+   "page": 2,
+   "label": "Q14"
+  },
+  {
+   "page": 2,
+   "label": "Q15"
+  },
+  {
+   "page": 2,
+   "label": "Q16"
+  },
+  {
+   "page": 2,
+   "label": "Q17"
+  },
+  {
+   "page": 2,
+   "label": "Q18"
+  },
+  {
+   "page": 2,
+   "label": "Q19"
+  },
+  {
+   "page": 2,
+   "label": "Q20"
+  },
+  {
+   "page": 2,
+   "label": "Q21"
+  },
+  {
+   "page": 3,
+   "label": "Q22"
+  },
+  {
+   "page": 3,
+   "label": "Q23"
+  },
+  {
+   "page": 3,
+   "label": "Q24"
+  },
+  {
+   "page": 3,
+   "label": "Q25"
+  },
+  {
+   "page": 3,
+   "label": "Q26"
+  },
+  {
+   "page": 4,
+   "label": "Q27"
+  },
+  {
+   "page": 4,
+   "label": "Q28"
+  },
+  {
+   "page": 4,
+   "label": "Q29"
+  },
+  {
+   "page": 4,
+   "label": "Q30"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

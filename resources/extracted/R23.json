@@ -1,0 +1,46 @@
+{
+ "id": "R23",
+ "name": "PS2.pdf",
+ "pages": 6,
+ "needs_ocr": [],
+ "sha256": "b174548f89d4a0fbb366741786101ec2b4a15434d735a2d11d1fcda30e8932d1",
+ "title": "Problem Solving Session 2",
+ "docType": "problem_set",
+ "chapters": [
+  4,
+  11
+ ],
+ "topics": [
+  "Counting – Foundations",
+  "Congruence and Modular Arithmetic"
+ ],
+ "extraTopics": [
+  "Geometric transversal (line intersecting multiple segments)",
+  "Invariant methods in combinatorial games"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 2,
+   "label": "QUESTION 1"
+  },
+  {
+   "page": 3,
+   "label": "QUESTION 2"
+  },
+  {
+   "page": 4,
+   "label": "QUESTION 3"
+  },
+  {
+   "page": 5,
+   "label": "QUESTION 4"
+  },
+  {
+   "page": 6,
+   "label": "QUESTION 5"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

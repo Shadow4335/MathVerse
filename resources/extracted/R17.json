@@ -1,0 +1,28 @@
+{
+ "id": "R17",
+ "name": "Counting 1.pdf",
+ "pages": 15,
+ "needs_ocr": [],
+ "sha256": "fb3ae5e0e76c9248cc0a3d64b6e5681b3902d19b3da6b076162eaa0aa9caf9d6",
+ "title": "Mathematics–1 Counting: Lecture 1",
+ "docType": "notes",
+ "chapters": [
+  4
+ ],
+ "topics": [
+  "Addition Principle",
+  "Multiplication Principle",
+  "Permutations",
+  "Combinations",
+  "Arrangements with Repeated Objects",
+  "Complementary Counting",
+  "Restricted Arrangements"
+ ],
+ "extraTopics": [
+  "Sequences and Series"
+ ],
+ "hasAnswers": true,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

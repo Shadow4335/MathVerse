@@ -1,0 +1,54 @@
+{
+ "id": "R29",
+ "name": "LCM_GCD_Final _1_.pdf",
+ "pages": 4,
+ "needs_ocr": [],
+ "sha256": "97a491da20e32042ac9c649e307a536f715253e8fa1c5b63763a17a24eb7aa53",
+ "title": "LCM_GCD_Final",
+ "docType": "problem_set",
+ "chapters": [
+  6
+ ],
+ "topics": [
+  "Divisibility",
+  "GCD/HCF",
+  "LCM",
+  "Euclidean Algorithm",
+  "Prime factorization"
+ ],
+ "extraTopics": [
+  "Linear Diophantine equations",
+  "Bézout's identity",
+  "Water jug problem",
+  "Gear ratio / mechanical gear problem"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "Prime factorization of given integers"
+  },
+  {
+   "page": 1,
+   "label": "Greatest number of cookies per package (GCD of 252, 105, 168)"
+  },
+  {
+   "page": 2,
+   "label": "Euclidean Algorithm for gcd(270,504) and Bézout coefficients"
+  },
+  {
+   "page": 2,
+   "label": "Least possible number of square stones for rectangular courtyard"
+  },
+  {
+   "page": 3,
+   "label": "Gear teeth meeting problem (LCM of teeth counts)"
+  },
+  {
+   "page": 4,
+   "label": "Water bucket problem (Diophantine feasibility)"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

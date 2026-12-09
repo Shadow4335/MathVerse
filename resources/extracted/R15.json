@@ -1,0 +1,124 @@
+{
+ "id": "R15",
+ "name": "GCD LCM.pdf",
+ "pages": 13,
+ "needs_ocr": [],
+ "sha256": "417e2e2cf7654da6e1663e5201962b5b35748d4fbbedddcd49b842adb104c2c1",
+ "title": "GCD LCM.pdf",
+ "docType": "notes",
+ "chapters": [
+  6
+ ],
+ "topics": [
+  "Divisibility",
+  "Greatest Common Divisor (GCD) / Highest Common Factor (HCF)",
+  "Least Common Multiple (LCM)",
+  "Euclidean Algorithm",
+  "Prime numbers",
+  "Prime factorisation",
+  "Fundamental Theorem of Arithmetic",
+  "Relatively prime / coprime numbers",
+  "Division Algorithm"
+ ],
+ "extraTopics": [
+  "Logarithms",
+  "Exponents"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 2,
+   "label": "Warm‑up Problem 1: Solve for x : 32ˣ⁻¹ = 27ˣ⁻²"
+  },
+  {
+   "page": 2,
+   "label": "Warm‑up Problem 2: Solve log₂(x − 1) + log₂(x − 3) = 3"
+  },
+  {
+   "page": 2,
+   "label": "Warm‑up Problem 3: Solve log₂x + log₄x + log₈x = 11"
+  },
+  {
+   "page": 3,
+   "label": "Bell–Clap Counting Game 1: First bell–clap number"
+  },
+  {
+   "page": 3,
+   "label": "Bell–Clap Counting Game 2: Bell–clap for the 10th time"
+  },
+  {
+   "page": 3,
+   "label": "Bell–Clap Counting Game 3: Number of bells from 1 to 90"
+  },
+  {
+   "page": 3,
+   "label": "Bell–Clap Counting Game 4: Number of claps from 1 to 90"
+  },
+  {
+   "page": 3,
+   "label": "Bell–Clap Counting Game 5: Number of bell–claps from 1 to 90"
+  },
+  {
+   "page": 4,
+   "label": "Jumping on a Number Line 1: Does a jump size of 5 land exactly on 24?"
+  },
+  {
+   "page": 4,
+   "label": "Jumping on a Number Line 2: Does a jump size of 6 land exactly on 24?"
+  },
+  {
+   "page": 4,
+   "label": "Jumping on a Number Line 3: List all jump sizes that land exactly on 24"
+  },
+  {
+   "page": 4,
+   "label": "Jumping on a Number Line 4: Jump sizes that land exactly on both 18 and 30"
+  },
+  {
+   "page": 5,
+   "label": "Method 1 – Listing: Find gcd(24, 90)"
+  },
+  {
+   "page": 5,
+   "label": "Method 1 – Listing: Find lcm(6, 8)"
+  },
+  {
+   "page": 8,
+   "label": "Right Tool 1: Two bells ring every 12 min and 18 min; when will they next ring together?"
+  },
+  {
+   "page": 8,
+   "label": "Right Tool 2: Florist has 60 roses and 84 lilies; greatest number of identical bouquets?"
+  },
+  {
+   "page": 9,
+   "label": "Challenge: Are a and b uniquely determined by gcd = 6, lcm = 180?"
+  },
+  {
+   "page": 9,
+   "label": "Challenge: Find two different unordered pairs {a, b} satisfying the above conditions"
+  },
+  {
+   "page": 10,
+   "label": "Level Up: Which gaps make a thread visit every peg on a 24‑peg board?"
+  },
+  {
+   "page": 11,
+   "label": "Division Algorithm: Complete the divisions 43 = 6( ) + …, 95 = 12( ) + …, 31 = 7( ) + …"
+  },
+  {
+   "page": 13,
+   "label": "Challenge 1: Missing Numbers – Given gcd = 12, lcm = 420, one number = 60; find the other"
+  },
+  {
+   "page": 13,
+   "label": "Challenge 2: Euclid in Reverse – Determine gcd(38, 15) from the given steps"
+  },
+  {
+   "page": 13,
+   "label": "Challenge 3: Thread‑Art Designer – Circular board with 30 pegs (incomplete statement)"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

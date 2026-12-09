@@ -1,0 +1,77 @@
+{
+ "id": "R21",
+ "name": "Relations_Functions.pdf",
+ "pages": 5,
+ "needs_ocr": [],
+ "sha256": "25cef3ba51bc9680f1c1a931e95a4ee2d84e50074fad6b2a2ed8f700b9962913",
+ "title": "Relations and Functions",
+ "docType": "problem_set",
+ "chapters": [
+  13
+ ],
+ "topics": [
+  "Relations",
+  "Domain and Range of Relations",
+  "Function Definition and Verification",
+  "GCD in Relations",
+  "Quadratic Functions"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "1"
+  },
+  {
+   "page": 1,
+   "label": "2"
+  },
+  {
+   "page": 1,
+   "label": "3"
+  },
+  {
+   "page": 1,
+   "label": "4"
+  },
+  {
+   "page": 2,
+   "label": "(a) Function?"
+  },
+  {
+   "page": 2,
+   "label": "(b) Function?"
+  },
+  {
+   "page": 2,
+   "label": "(c) Function?"
+  },
+  {
+   "page": 2,
+   "label": "(d) Function?"
+  },
+  {
+   "page": 2,
+   "label": "7"
+  },
+  {
+   "page": 3,
+   "label": "9"
+  },
+  {
+   "page": 4,
+   "label": "11"
+  },
+  {
+   "page": 5,
+   "label": "(a) The hidden connection"
+  },
+  {
+   "page": 5,
+   "label": "(b) The repair rule"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "R35",
+ "name": "Counting Lab sheet.pdf",
+ "pages": 6,
+ "needs_ocr": [],
+ "sha256": "20385d1345625fad8e27a4bbc763602e0a890614eb7e257b817d2a25f4999659",
+ "title": "Counting Lab sheet.pdf",
+ "docType": "assignment",
+ "chapters": [
+  4,
+  5
+ ],
+ "topics": [
+  "Counting Principle (Addition & Multiplication)",
+  "Permutations",
+  "Combinations",
+  "Pigeonhole Principle",
+  "Inclusion‑Exclusion Principle",
+  "Arrangements with restrictions (seating, routes)",
+  "Recurrence relations for counting",
+  "Stars and Bars (distribution of identical objects)"
+ ],
+ "extraTopics": [
+  "Recurrence relations for counting sequences",
+  "Stars and Bars (distribution of identical items)",
+  "Graph‑theoretic route counting"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "Choose the Counting Principle"
+  },
+  {
+   "page": 2,
+   "label": "Spot the Mistake"
+  },
+  {
+   "page": 2,
+   "label": "Drone Delivery Route"
+  },
+  {
+   "page": 3,
+   "label": "College Election Seating"
+  },
+  {
+   "page": 3,
+   "label": "Museum Security Patrol"
+  },
+  {
+   "page": 3,
+   "label": "Treasure Hunt"
+  },
+  {
+   "page": 4,
+   "label": "Identify the Pigeons and Holes"
+  },
+  {
+   "page": 4,
+   "label": "Campus Birthdays"
+  },
+  {
+   "page": 5,
+   "label": "Exam Scores"
+  },
+  {
+   "page": 5,
+   "label": "Climbing Stairs"
+  },
+  {
+   "page": 5,
+   "label": "Project Credits"
+  },
+  {
+   "page": 6,
+   "label": "Three‑Set Inclusion–Exclusion"
+  },
+  {
+   "page": 6,
+   "label": "Points Inside a Square"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

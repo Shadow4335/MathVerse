@@ -1,0 +1,89 @@
+{
+ "id": "R19",
+ "name": "Algebraic expressions.pdf",
+ "pages": 15,
+ "needs_ocr": [],
+ "sha256": "e1cbf312f3b62055726983f601bdb8407e359cbd68df4979fd6c6e5aba53a552",
+ "title": "Algebraic expressions",
+ "docType": "notes",
+ "chapters": [
+  1
+ ],
+ "topics": [
+  "Variables and Constants",
+  "Algebraic Expressions",
+  "Linear Equations",
+  "Expression vs Equation",
+  "Formulating equations from word problems",
+  "Solving linear equations",
+  "Graph of linear equations",
+  "Systems of linear equations",
+  "Investigation of line relationships (intersecting, parallel, coincident)"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 2,
+   "label": "Magic trick number puzzle"
+  },
+  {
+   "page": 4,
+   "label": "Identify constant vs variable scenarios"
+  },
+  {
+   "page": 5,
+   "label": "Evaluate expression 3x+2 and discuss equation information"
+  },
+  {
+   "page": 6,
+   "label": "Form an equation from word problem about birds"
+  },
+  {
+   "page": 7,
+   "label": "Form and solve equation =100 for x"
+  },
+  {
+   "page": 8,
+   "label": "Shopping problem with apples and bananas (linear equation)"
+  },
+  {
+   "page": 9,
+   "label": "Complete table and identify graph type for x + y = 3"
+  },
+  {
+   "page": 10,
+   "label": "Solve the pair of linear equations x+y=3, x−y=1"
+  },
+  {
+   "page": 11,
+   "label": "Investigation 1: Find intersection point of y=2x+1 and y=−x+4"
+  },
+  {
+   "page": 11,
+   "label": "Investigation 2: Determine if lines y=2x+1 and y=2x−3 intersect"
+  },
+  {
+   "page": 12,
+   "label": "Solve system: 3x = 5 + 2y, 4y − 2x = 1"
+  },
+  {
+   "page": 13,
+   "label": "Age problem: Johnny and Gina"
+  },
+  {
+   "page": 14,
+   "label": "Pipe filling problem"
+  },
+  {
+   "page": 14,
+   "label": "Consecutive odd integers problem"
+  },
+  {
+   "page": 14,
+   "label": "Three numbers from pairwise sums problem"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

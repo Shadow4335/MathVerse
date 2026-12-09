@@ -1,0 +1,27 @@
+{
+ "id": "R18",
+ "name": "Circles.pdf",
+ "pages": 24,
+ "needs_ocr": [],
+ "sha256": "908770df499141782f0cd78f74e19befb928bbbd15f6504ead8d175478c02def",
+ "title": "Coordinate Geometry Sheet 8",
+ "docType": "notes",
+ "chapters": [
+  3
+ ],
+ "topics": [
+  "standard and general equations of a circle",
+  "centre and radius of a circle",
+  "position of a point relative to a circle (inside, on, outside)",
+  "line–circle intersections",
+  "tangents and radius–tangent relationship",
+  "diameter and midpoint of a diameter",
+  "converting between standard and general form of a circle",
+  "tangency condition using distance from a line"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

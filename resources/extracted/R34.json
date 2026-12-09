@@ -1,0 +1,40 @@
+{
+ "id": "R34",
+ "name": "Extra Lab Questions for Counting.pdf",
+ "pages": 1,
+ "needs_ocr": [],
+ "sha256": "0469bf06b22ee6c9478569ac00b03c6f3d6e2344c9885e37c5ac5693dac21cfa",
+ "title": "Extra Lab Questions for Counting",
+ "docType": "problem_set",
+ "chapters": [
+  4,
+  5
+ ],
+ "topics": [],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "Question 1"
+  },
+  {
+   "page": 1,
+   "label": "Question 2"
+  },
+  {
+   "page": 1,
+   "label": "Question 3"
+  },
+  {
+   "page": 1,
+   "label": "Question 4"
+  },
+  {
+   "page": 1,
+   "label": "Question 5"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

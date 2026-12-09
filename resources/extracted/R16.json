@@ -1,0 +1,25 @@
+{
+ "id": "R16",
+ "name": "Counting 2.pdf",
+ "pages": 14,
+ "needs_ocr": [],
+ "sha256": "fbbc576657bdc730a9c9c34528c1419bb7ca7952af73c31f0e8e7bc280ccd9a5",
+ "title": "Counting Lecture 2",
+ "docType": "notes",
+ "chapters": [
+  5
+ ],
+ "topics": [
+  "Inclusion–Exclusion Principle",
+  "Pigeonhole Principle",
+  "Generalised Pigeonhole Principle",
+  "Recurrence Relations",
+  "Double Counting",
+  "Stars and Bars"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

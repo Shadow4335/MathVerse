@@ -1,0 +1,61 @@
+{
+ "id": "R04",
+ "name": "Quadratic equations.pdf",
+ "pages": 15,
+ "needs_ocr": [],
+ "sha256": "9f4f9168161db2d7019784bc67304f92bf125f73a11a730b631eb51e5163e864",
+ "title": "Quadratic Equations",
+ "docType": "notes",
+ "chapters": [
+  12
+ ],
+ "topics": [
+  "Quadratic Equations",
+  "Factorization of Quadratics",
+  "Completing the Square",
+  "Quadratic Formula",
+  "Applications of Quadratics (Word Problems)",
+  "Solving Quadratic Equations"
+ ],
+ "extraTopics": [
+  "Counting – Foundations",
+  "Counting – Advanced"
+ ],
+ "hasAnswers": true,
+ "officialQuestions": [
+  {
+   "page": 9,
+   "label": "Factorise: x^2 + 7x + 10 = 0"
+  },
+  {
+   "page": 9,
+   "label": "Solve: (x − 4)^2 = 5"
+  },
+  {
+   "page": 9,
+   "label": "Garden problem: Width = x, Length = x + 6, Area = 40m^2 – Form equation and solve dimensions"
+  },
+  {
+   "page": 13,
+   "label": "Complete the square to find the roots of this equation: x^2 + 8x − 9 = 0"
+  },
+  {
+   "page": 13,
+   "label": "Solve x^2 + 5x + 6 = 0"
+  },
+  {
+   "page": 13,
+   "label": "Phone battery usage problem: B(x)=x^2+4x, find brightness level when usage = 45"
+  },
+  {
+   "page": 14,
+   "label": "Drone Landing Pad Challenge – write quadratic equation for expanded area 20 m^2"
+  },
+  {
+   "page": 15,
+   "label": "Find when the ball hits the ground for h = 2 + 20t − 5t^2"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

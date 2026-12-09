@@ -1,0 +1,51 @@
+{
+ "id": "R36",
+ "name": "Circles lab.pdf",
+ "pages": 4,
+ "needs_ocr": [],
+ "sha256": "060b417b46eee07ea2a7d3279ceb715bb0c6d9acfd9bdd87519b6ff676878e5d",
+ "title": "Circles Lab",
+ "docType": "problem_set",
+ "chapters": [
+  2,
+  3
+ ],
+ "topics": [
+  "Equation of a circle",
+  "Center and radius of a circle",
+  "Point position relative to a circle (inside/on/outside)",
+  "Constructing circle equations from centre and radius",
+  "Distance from centre to a line",
+  "Classification of line‑circle intersection (secant, tangent, external)",
+  "Number of intersection points of a line and a circle",
+  "Slope of radius",
+  "Slope and equation of tangent line",
+  "Equation of tangent line to a circle"
+ ],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "Question 1"
+  },
+  {
+   "page": 2,
+   "label": "Question 4"
+  },
+  {
+   "page": 2,
+   "label": "Question 5"
+  },
+  {
+   "page": 3,
+   "label": "Question 9"
+  },
+  {
+   "page": 4,
+   "label": "Challenge Question 12"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

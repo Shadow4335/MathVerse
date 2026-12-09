@@ -1,0 +1,18 @@
+{
+ "id": "R39",
+ "name": "M1 Contest 2 - Set 2.pdf",
+ "pages": 2,
+ "needs_ocr": [
+  2
+ ],
+ "sha256": "a24308b10c0c5286fe6526197214b25ee0664e1dc88cc13e3d1709ed2db046a6",
+ "title": "M1 Contest 2 - Set 2",
+ "docType": "problem_set",
+ "chapters": [],
+ "topics": [],
+ "extraTopics": [],
+ "hasAnswers": false,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

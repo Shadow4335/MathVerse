@@ -1,0 +1,116 @@
+{
+ "id": "R22",
+ "name": "Quadratic_Equations.pdf",
+ "pages": 3,
+ "needs_ocr": [],
+ "sha256": "c6e93910caacf29455b5fcb139b473aaaab5b03f94086f4eb8d37829f8a910af",
+ "title": "Quadratic Equations",
+ "docType": "problem_set",
+ "chapters": [
+  12
+ ],
+ "topics": [
+  "Solving quadratic equations",
+  "Completing the square",
+  "Quadratic formula",
+  "Discriminant and nature of roots",
+  "Sum and product of roots",
+  "Parameter determination in quadratic equations",
+  "Quadratics reducible from higher‑degree equations",
+  "Applications of quadratic equations"
+ ],
+ "extraTopics": [
+  "Absolute value equations",
+  "Complex numbers (quadratic equations over ℂ)",
+  "Physics and real‑world applications of quadratics (projectile motion, optics, population models, well depth)"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "1"
+  },
+  {
+   "page": 1,
+   "label": "2"
+  },
+  {
+   "page": 1,
+   "label": "3"
+  },
+  {
+   "page": 1,
+   "label": "4"
+  },
+  {
+   "page": 1,
+   "label": "5"
+  },
+  {
+   "page": 1,
+   "label": "6"
+  },
+  {
+   "page": 1,
+   "label": "7"
+  },
+  {
+   "page": 1,
+   "label": "8"
+  },
+  {
+   "page": 2,
+   "label": "9"
+  },
+  {
+   "page": 2,
+   "label": "10"
+  },
+  {
+   "page": 2,
+   "label": "11"
+  },
+  {
+   "page": 2,
+   "label": "12"
+  },
+  {
+   "page": 2,
+   "label": "13"
+  },
+  {
+   "page": 2,
+   "label": "14"
+  },
+  {
+   "page": 2,
+   "label": "15"
+  },
+  {
+   "page": 2,
+   "label": "16"
+  },
+  {
+   "page": 3,
+   "label": "17"
+  },
+  {
+   "page": 3,
+   "label": "18"
+  },
+  {
+   "page": 3,
+   "label": "19"
+  },
+  {
+   "page": 3,
+   "label": "20"
+  },
+  {
+   "page": 3,
+   "label": "21"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

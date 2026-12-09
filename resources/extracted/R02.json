@@ -1,0 +1,30 @@
+{
+ "id": "R02",
+ "name": "Sequence and Series.pdf",
+ "pages": 26,
+ "needs_ocr": [],
+ "sha256": "71ec17461d12a8854b0a816ac4da1d6e8d53c38903e4819c7463eb2adc0d88bf",
+ "title": "Sequences and Series",
+ "docType": "notes",
+ "chapters": [
+  14
+ ],
+ "topics": [
+  "Arithmetic Progressions",
+  "Geometric Progressions",
+  "Sigma Notation",
+  "Double Summations",
+  "Telescoping Sums"
+ ],
+ "extraTopics": [
+  "Infinite Geometric Series and Convergence",
+  "Partial Fraction Decomposition",
+  "Computational Thinking (Algorithmic Summation)",
+  "Nested Loops and Programming Representation of Sums",
+  "Partial Sums"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

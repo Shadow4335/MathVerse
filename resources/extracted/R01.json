@@ -1,0 +1,38 @@
+{
+ "id": "R01",
+ "name": "Transformations Final.pdf",
+ "pages": 17,
+ "needs_ocr": [],
+ "sha256": "7c79130219bd99282026c6fca4fdd91dd70d1a7359759dab5f87cdb3d4852d10",
+ "title": "Transformations Final",
+ "docType": "notes",
+ "chapters": [
+  15
+ ],
+ "topics": [
+  "Vertical shifts",
+  "Horizontal shifts",
+  "Reflections across axes",
+  "Vertical scaling (stretching/shrinking)",
+  "Horizontal scaling (compression/expansion)",
+  "Combining transformations (pipeline)",
+  "Absolute‑value transformations (magnitude and symmetry)"
+ ],
+ "extraTopics": [
+  "Absolute‑value modeling",
+  "Processing pipeline of transformations"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 16,
+   "label": "Problem 1: Choose the transformation"
+  },
+  {
+   "page": 17,
+   "label": "Problem 3: Build a transformation pipeline"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

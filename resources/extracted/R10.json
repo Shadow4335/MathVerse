@@ -1,0 +1,29 @@
+{
+ "id": "R10",
+ "name": "Logarithm and Exponent.pdf",
+ "pages": 14,
+ "needs_ocr": [],
+ "sha256": "fe047e171e2029f24ffb59b2f618f9313f3c3dd42b0e923b3d60ceeb00d57698",
+ "title": "Logarithm and Exponent",
+ "docType": "notes",
+ "chapters": [
+  10
+ ],
+ "topics": [
+  "Logarithms and Exponents",
+  "Exponent Laws (product, quotient, power)",
+  "Zero, Negative and Fractional Exponents",
+  "Domain Restrictions for Logarithms",
+  "Logarithmic Inequalities",
+  "Logarithmic Scales and Binary Search"
+ ],
+ "extraTopics": [
+  "Binary Search (algorithmic application)",
+  "Information Theory (bits) related to logarithms",
+  "Continuous Compound Interest and the number e"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

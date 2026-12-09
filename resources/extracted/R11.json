@@ -1,0 +1,22 @@
+{
+ "id": "R11",
+ "name": "Lines.pdf",
+ "pages": 17,
+ "needs_ocr": [],
+ "sha256": "a518915b8ef41986dab6d09345058f36e8b28bb1511ebffc9cc93fd155db1878",
+ "title": "Coordinate Geometry – Lines",
+ "docType": "slides",
+ "chapters": [
+  2
+ ],
+ "topics": [
+  "Coordinate Geometry — Lines"
+ ],
+ "extraTopics": [
+  "Modular Arithmetic"
+ ],
+ "hasAnswers": true,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}

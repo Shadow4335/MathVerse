@@ -1,0 +1,64 @@
+{
+ "id": "R26",
+ "name": "Modular_Arithmetic_LAB_Sheet_Final.pdf",
+ "pages": 4,
+ "needs_ocr": [],
+ "sha256": "3e0905779a54666b8707fee58030fd75f24f8d23fbbac42f11d2ea5794f415f4",
+ "title": "Modular Arithmetic LAB Sheet",
+ "docType": "problem_set",
+ "chapters": [
+  11
+ ],
+ "topics": [
+  "Division algorithm and remainders",
+  "Basic congruences and operations",
+  "Applications of modular arithmetic (circular arrangements, day‑of‑week calculations)",
+  "Cycles of powers modulo n",
+  "Modular arithmetic puzzles"
+ ],
+ "extraTopics": [
+  "Luhn checksum algorithm",
+  "Digital lock remainder cycles"
+ ],
+ "hasAnswers": false,
+ "officialQuestions": [
+  {
+   "page": 1,
+   "label": "1"
+  },
+  {
+   "page": 1,
+   "label": "2"
+  },
+  {
+   "page": 1,
+   "label": "3"
+  },
+  {
+   "page": 1,
+   "label": "4"
+  },
+  {
+   "page": 2,
+   "label": "10"
+  },
+  {
+   "page": 2,
+   "label": "11"
+  },
+  {
+   "page": 2,
+   "label": "12"
+  },
+  {
+   "page": 3,
+   "label": "24"
+  },
+  {
+   "page": 4,
+   "label": "32"
+  }
+ ],
+ "status": "classified",
+ "provider": "groq"
+}

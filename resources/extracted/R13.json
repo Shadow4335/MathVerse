@@ -1,0 +1,25 @@
+{
+ "id": "R13",
+ "name": "Inequalities.pdf",
+ "pages": 15,
+ "needs_ocr": [],
+ "sha256": "4afbb05d5088210eef48f1ff2e73d94b7fca5a21e3da1721c31373120e5c08be",
+ "title": "Inequalities",
+ "docType": "slides",
+ "chapters": [
+  8
+ ],
+ "topics": [
+  "Linear inequalities in one variable",
+  "Quadratic inequalities",
+  "Inequalities with two variables",
+  "Boundary identification and interval notation",
+  "Sign‑chart / wavy‑curve method",
+  "Application problems (elevator capacity, data plan, budgeting, bus planning, cab fare, test average)"
+ ],
+ "extraTopics": [],
+ "hasAnswers": true,
+ "officialQuestions": [],
+ "status": "classified",
+ "provider": "groq"
+}
