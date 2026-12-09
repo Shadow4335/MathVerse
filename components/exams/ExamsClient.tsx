@@ -56,7 +56,7 @@ export function ExamsClient({ questions, chapters, docs }: { questions: Question
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{MODES.map((m) => (
           <button key={m.v} onClick={() => pickMode(m.v)} aria-pressed={cfg.mode === m.v} className={"rounded-2xl border-[2.5px] border-indigo p-3 text-left " + (cfg.mode === m.v ? "bg-butter" : "bg-card")}><div className="font-label text-lg">{m.label}</div><div className="text-sm text-ink">{m.note}</div></button>))}</div>
         {(cfg.mode === "chapter" || cfg.mode === "mixed") && <fieldset className="flex flex-wrap gap-2"><legend className="font-label">Chapters {cfg.mode === "mixed" && "(none selected = all)"}</legend>{chapters.map((c) => (
-          <label key={c.number} className={"cursor-pointer rounded-full border-2 border-indigo px-3 py-0.5 " + (cfg.chapters.includes(c.number) ? "bg-butter" : "")}><input type="checkbox" hidden checked={cfg.chapters.includes(c.number)} onChange={() => set({ chapters: cfg.chapters.includes(c.number) ? cfg.chapters.filter((x) => x !== c.number) : [...cfg.chapters, c.number] })} />{c.number}</label>))}</fieldset>}
+          <label key={c.number} className={"cursor-pointer rounded-full border-2 border-indigo px-3 py-2 min-h-11 inline-flex items-center " + (cfg.chapters.includes(c.number) ? "bg-butter" : "")}><input type="checkbox" hidden checked={cfg.chapters.includes(c.number)} onChange={() => set({ chapters: cfg.chapters.includes(c.number) ? cfg.chapters.filter((x) => x !== c.number) : [...cfg.chapters, c.number] })} />{c.number}</label>))}</fieldset>}
         {cfg.mode === "topic" && <select multiple value={cfg.topics} onChange={(e) => set({ topics: [...e.target.selectedOptions].map((o) => o.value) })} aria-label="Topics" className="h-40 w-full max-w-xl rounded-lg border-2 border-indigo bg-card p-1">{allTopics.map((x) => <option key={x}>{x}</option>)}</select>}
         <div className="flex flex-wrap items-end gap-5">
           <label className="font-label">Questions<input type="number" min={1} max={100} value={cfg.count} onChange={(e) => set({ count: Number(e.target.value) })} className="paper-lines ml-2 w-20 text-center" /></label>
@@ -102,7 +102,7 @@ function Runner({ t, byId, onDone }: { t: TestRec; byId: Map<string, Question>; 
             <OffsetButton variant={marked.includes(q.id) ? "primary" : "ghost"} onClick={toggleMark} aria-pressed={marked.includes(q.id)}>Mark for review</OffsetButton></div></OffsetCard>
         <nav aria-label="Question palette" className="grid h-fit grid-cols-5 gap-2 lg:grid-cols-4">{qs.map((x, k) => (
           <button key={x.id} onClick={() => setI(k)} aria-label={`Question ${k + 1}${marked.includes(x.id) ? ", marked" : ""}${t.answers[x.id] ? ", answered" : ""}`} aria-current={k === i}
-            className={"rounded-lg border-2 border-indigo py-1 font-label " + (marked.includes(x.id) ? "bg-gold " : t.answers[x.id] ? "bg-butter " : "bg-card ") + (k === i ? "ring-2 ring-ink" : "")}>{k + 1}</button>))}</nav>
+            className={"min-h-11 rounded-lg border-2 border-indigo py-1 font-label " + (marked.includes(x.id) ? "bg-gold " : t.answers[x.id] ? "bg-butter " : "bg-card ") + (k === i ? "ring-2 ring-ink" : "")}>{k + 1}</button>))}</nav>
       </div>
     </div>
   );

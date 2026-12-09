@@ -32,7 +32,7 @@ export function Sidebar() {
         {NAV.map(({ href, label, icon: Icon }) => {
           const active = href === "/" ? path === "/" : path.startsWith(href);
           return (
-            <Link key={href} href={href} title={label} className={cn("font-label relative flex items-center gap-3 rounded-xl px-3 py-2 text-lg text-ink", collapsed && "justify-center px-0")}>
+            <Link key={href} href={href} title={label} className={cn("font-label relative flex items-center gap-3 rounded-xl px-3 py-2 text-lg text-ink", active && "on-pastel", collapsed && "justify-center px-0")}>
               {active && (
                 <motion.svg layoutId="nav-blob" transition={spring} viewBox="0 0 200 200" preserveAspectRatio="none" className="absolute inset-0 h-full w-full" aria-hidden>
                   <path d={BLOBS.soft} fill="var(--peach)" />
@@ -40,7 +40,7 @@ export function Sidebar() {
               )}
               <Icon size={22} strokeWidth={2.25} className="relative text-indigo" />
               {!collapsed && <span className="relative">{label}</span>}
-              {active && !collapsed && <span aria-hidden className="relative ml-auto text-indigo">→</span>}
+              {active && !collapsed && <span aria-hidden style={{ color: "var(--ink-indigo)" }} className="relative ml-auto">→</span>}
             </Link>
           );
         })}

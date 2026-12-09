@@ -15,8 +15,9 @@ export function EuclidViz({ a, b }: { a: number; b: number }) {
     cs.forEach((c, step) => { for (let i = 0; i < c.count; i++) { out.push({ x, y, s: c.side, step }); if (horizontal) x += c.side; else y += c.side; } if (horizontal) w -= c.count * c.side; else h -= c.count * c.side; horizontal = !horizontal; void w; void h; });
     return { squares: out, steps: cs };
   }, [W, H]);
-  const [step, setStep] = useState(0); const [playing, setPlaying] = useState(false); const total = plan.steps.length;
+  const [step, setStep] = useState(plan.steps.length); const [playing, setPlaying] = useState(false); const total = plan.steps.length;
   useEffect(() => { if (!playing) return; if (step >= total) { setPlaying(false); return; } const t = setTimeout(() => setStep((s) => s + 1), full ? 1100 : 500); return () => clearTimeout(t); }, [playing, step, total, full]);
+  useEffect(() => { setPlaying(false); setStep(plan.steps.length); }, [plan]);
   const scale = 360 / W; const shown = plan.squares.filter((q) => q.step < step);
   return (
     <div className="space-y-3 rounded-2xl border-2 border-indigo/60 bg-card p-4">

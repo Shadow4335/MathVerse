@@ -14,7 +14,7 @@
    "page": 13,
    "label": "Solve x^2 + 5x + 6 = 0"
   },
-  "prompt": "Official exercise: Solve the quadratic equation by factorisation:\n$$x^2 + 5x + 6 = 0$$",
+  "prompt": "Solve the quadratic equation by factorisation:\n$$x^2 + 5x + 6 = 0$$",
   "answer": {
    "display": "{-3, -2}",
    "canonical": "{-3, -2}"
@@ -67,7 +67,7 @@
    "page": 9,
    "label": "Factorise: x^2 + 7x + 10 = 0"
   },
-  "prompt": "Official exercise: Factorise the quadratic equation to find its roots:\n$$x^2 + 7x + 10 = 0$$",
+  "prompt": "Factorise the quadratic equation to find its roots:\n$$x^2 + 7x + 10 = 0$$",
   "answer": {
    "display": "{-5, -2}",
    "canonical": "{-5, -2}"
@@ -184,9 +184,9 @@
    "kind": "official",
    "resourceId": "R04",
    "page": 9,
-   "label": "Solve: (x − 4)^2 = 5"
+   "label": "Solve: (x \u2212 4)^2 = 5"
   },
-  "prompt": "Official exercise: Solve the quadratic equation:\n$$(x - 4)^2 = 5$$",
+  "prompt": "Solve the quadratic equation:\n$$(x - 4)^2 = 5$$",
   "answer": {
    "display": "{4 - sqrt(5), 4 + sqrt(5)}",
    "canonical": "{4 - sqrt(5), 4 + sqrt(5)}"
@@ -235,7 +235,7 @@
    "page": 9,
    "label": "Garden problem: Width = x, Length = x + 6, Area = 40m^2"
   },
-  "prompt": "Official exercise: Garden problem: Width = $x$, Length = $x + 6$, Area = $40\\text{ m}^2$. Form the equation and solve for the physical dimensions as a tuple (width, length).",
+  "prompt": "Garden problem: Width = $x$, Length = $x + 6$, Area = $40\\text{ m}^2$. Form the equation and solve for the physical dimensions as a tuple (width, length).",
   "answer": {
    "display": "(4, 10)",
    "canonical": "(4, 10)"
@@ -286,9 +286,9 @@
    "kind": "official",
    "resourceId": "R04",
    "page": 13,
-   "label": "Complete the square to find the roots of this equation: x^2 + 8x − 9 = 0"
+   "label": "Complete the square to find the roots of this equation: x^2 + 8x \u2212 9 = 0"
   },
-  "prompt": "Official exercise: Complete the square to find the roots of this equation:\n$$x^2 + 8x - 9 = 0$$",
+  "prompt": "Complete the square to find the roots of this equation:\n$$x^2 + 8x - 9 = 0$$",
   "answer": {
    "display": "{-9, 1}",
    "canonical": "{-9, 1}"
@@ -339,7 +339,7 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Official exercise: Two students attempted to solve a quadratic equation of the form $x^2 + bx + c = 0$. Although both students worked correctly, the first student miscopied the middle term coefficient $b$ and obtained the solution set $\\{-6, 1\\}$. The second student miscopied the constant term $c$ and obtained the solution set $\\{2, 3\\}$. What are the correct solutions to the original equation?",
+  "prompt": "Two students attempted to solve a quadratic equation of the form $x^2 + bx + c = 0$. Although both students worked correctly, the first student miscopied the middle term coefficient $b$ and obtained the solution set $\\{-6, 1\\}$. The second student miscopied the constant term $c$ and obtained the solution set $\\{2, 3\\}$. What are the correct solutions to the original equation?",
   "answer": {
    "display": "{-1, 6}",
    "canonical": "{-1, 6}"

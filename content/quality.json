@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-09T15:12:58.255Z",
+ "generatedAt": "2026-12-09T16:39:48.178Z",
  "totals": {
-  "lessons": 6,
-  "questions": 54,
-  "formulas": 22,
-  "chaptersWithContent": 1,
+  "lessons": 10,
+  "questions": 90,
+  "formulas": 28,
+  "chaptersWithContent": 2,
   "chapters": 15
  },
  "chapters": [
   {
    "number": 1,
    "title": "Algebraic Expressions and Equations",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 36,
+   "auto_verified": 22,
    "official_key": 0,
-   "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "blind_agreed": 5,
+   "unverified": 9,
+   "formulas": 6,
+   "formulasVerified": 6,
+   "examples": 24,
+   "examplesVerified": 19
   },
   {
    "number": 2,
@@ -220,6 +220,51 @@
   }
  ],
  "unverified": [
+  {
+   "id": "ch01-applications-of-algebra-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q06",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-simplification-and-operations-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-solving-linear-equations-q04",
+   "type": "tuple",
+   "reason": "error: TypeError: 'bool' object is not iterable"
+  },
+  {
+   "id": "ch01-solving-linear-equations-q06",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-solving-linear-equations-q07",
+   "type": "tuple",
+   "reason": "error: ValueError: forbidden token in verify expression"
+  },
+  {
+   "id": "ch01-solving-linear-equations-q08",
+   "type": "set",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch01-solving-linear-equations-q09",
+   "type": "interval",
+   "reason": "error: ValueError: Unknown argument 'True'"
+  },
   {
    "id": "ch12-applications-and-quadratic-word-problems-q07",
    "type": "explain",

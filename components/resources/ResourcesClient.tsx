@@ -87,7 +87,7 @@ export function ResourcesClient() {
             <UploadIcon size={18} />{replaceId ? "Choose replacement" : "Upload PDF / image"}
             <input type="file" hidden accept="application/pdf,image/*" onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) ingest(f, f.name, undefined, replaceId); }} />
           </label>
-          <input value={drive} onChange={(e) => setDrive(e.target.value)} placeholder="https://drive.google.com/file/d/…" aria-label="Public Drive link" className="min-w-64 flex-1 rounded-xl border-2 border-indigo bg-white/70 px-3 py-2" />
+          <input value={drive} onChange={(e) => setDrive(e.target.value)} placeholder="https://drive.google.com/file/d/…" aria-label="Public Drive link" className="min-w-64 flex-1 rounded-xl border-2 border-indigo bg-card text-ink placeholder:text-ink/50 px-3 py-2" />
           <OffsetButton variant="secondary" disabled={!drive || !!busy} onClick={fromDrive}>Add from Drive</OffsetButton>
         </div>
         {busy && <p role="status" className="font-label">{busy}</p>}
@@ -95,7 +95,7 @@ export function ResourcesClient() {
       </OffsetCard>
 
       <div className="flex flex-wrap items-center gap-2">
-        <label className="relative flex-1"><Search size={16} className="absolute left-3 top-3" /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search documents and topics" aria-label="Search resources" className="w-full rounded-xl border-2 border-indigo bg-white/70 py-2 pl-9 pr-3" /></label>
+        <label className="relative flex-1"><Search size={16} className="absolute left-3 top-3" /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search documents and topics" aria-label="Search resources" className="w-full rounded-xl border-2 border-indigo bg-card text-ink placeholder:text-ink/50 py-2 pl-9 pr-3" /></label>
         <select value={type} onChange={(e) => setType(e.target.value)} aria-label="Type" className="rounded-xl border-2 border-indigo bg-transparent px-2 py-2">{TYPES.map((t) => <option key={t}>{t}</option>)}</select>
         <select value={chapter} onChange={(e) => setChapter(e.target.value)} aria-label="Chapter" className="rounded-xl border-2 border-indigo bg-transparent px-2 py-2"><option value="all">all chapters</option>{Array.from({ length: 15 }, (_, i) => <option key={i} value={i + 1}>Chapter {i + 1}</option>)}</select>
       </div>

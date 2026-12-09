@@ -50,7 +50,7 @@ export function LessonView({ lesson, questions, formulas }: { lesson: Lesson; qu
     <section id={id} className="scroll-mt-6 space-y-4"><div className="flex flex-wrap items-center gap-3"><h2 className="font-display text-3xl"><Annotate type="underline" color="var(--ink-indigo)">{label}</Annotate></h2>{id !== "practice" && <Source lesson={lesson} section={id === "tips" ? "examTips" : id} />}</div>{children}</section>);
   return (
     <div className="grid gap-8 lg:grid-cols-[220px_1fr]">
-      <aside className="lg:sticky lg:top-4 lg:h-fit"><nav aria-label="Lesson contents" className="space-y-1 rounded-2xl border-2 border-indigo/50 bg-card p-3">
+      <aside className="lg:sticky lg:top-4 lg:h-fit"><details className="rounded-2xl border-2 border-indigo/50 bg-card p-3 lg:hidden"><summary className="font-label cursor-pointer text-lg">On this page</summary><nav aria-label="Lesson contents (phone)" className="mt-2 space-y-1">{SECTIONS.filter(([k]) => present(k)).map(([k, l]) => <a key={k} href={`#${k}`} className="block rounded-lg px-2 py-1 font-label text-ink hover:bg-peach/60">{l}</a>)}</nav></details><nav aria-label="Lesson contents" className="hidden space-y-1 rounded-2xl border-2 border-indigo/50 bg-card p-3 lg:block">
         {SECTIONS.filter(([k]) => present(k)).map(([k, l]) => <a key={k} href={`#${k}`} className="block rounded-lg px-2 py-1 font-label text-ink hover:bg-peach/60">{l}</a>)}</nav></aside>
       <article className="min-w-0 space-y-10">
         <header className="space-y-3">

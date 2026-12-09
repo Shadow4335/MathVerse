@@ -16,4 +16,13 @@ const each = (dir: string, schema: any, arr = false) => {
   }
 };
 each("content/lessons", LessonSchema); each("content/questions", QuestionSchema, true); each("content/formulas", FormulaSchema, true);
-console.log(`content:check ${n} items, ${bad} invalid`); process.exit(bad ? 1 : 0);
+console.log(`content:check ${n} items, ${bad} invalid`); if (bad) process.exit(1);
+
+// Duplicate ids break progress tracking: fail loudly.
+{ const seen = new Map<string, string>(); let dup = 0;
+  for (const [dir, arr] of [["content/lessons", false], ["content/questions", true], ["content/formulas", true]] as const) {
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) { const j = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8")); for (const it of arr ? j : [j]) { const k = `${dir}:${it.id}`; if (seen.has(k)) { dup++; console.error(`DUPLICATE id ${it.id} in ${f} and ${seen.get(k)}`); } else seen.set(k, f); } }
+  }
+  if (dup) { console.error(`${dup} duplicate id(s)`); process.exit(1); } else console.log("no duplicate ids"); }
+process.exit(0);

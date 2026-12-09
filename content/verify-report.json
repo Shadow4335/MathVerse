@@ -1,19 +1,19 @@
 {
  "problems": [
   {
-   "id": "ch01-q04",
+   "id": "ch01-solving-linear-equations-q04",
    "detail": "error: TypeError: 'bool' object is not iterable",
    "canonical": "(3, 2)",
    "key": "ai_adapted"
   },
   {
-   "id": "ch01-q07",
+   "id": "ch01-solving-linear-equations-q07",
    "detail": "error: ValueError: forbidden token in verify expression",
    "canonical": "(9, -3, -6)",
    "key": "ai_adapted"
   },
   {
-   "id": "ch01-q09",
+   "id": "ch01-solving-linear-equations-q09",
    "detail": "error: ValueError: Unknown argument 'True'",
    "canonical": "Interval.open(-oo, 10)",
    "key": "ai_generated"

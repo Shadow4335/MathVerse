@@ -3,6 +3,7 @@ import path from "node:path";
 import { HandTitle } from "@/components/ui/HandTitle";
 import { OffsetCard } from "@/components/ui/OffsetCard";
 import { Badge } from "@/components/ui/Badge";
+import { contentStats } from "@/lib/content/stats";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 export const dynamic = "force-dynamic";
@@ -10,17 +11,18 @@ const load = (): any => { try { return JSON.parse(fs.readFileSync(path.join(proc
 
 export default function Quality() {
   const q = load();
-  if (!q) return (<div><HandTitle>Quality</HandTitle><p className="mt-4">No report yet. Run <code>npm run quality</code>.</p></div>);
+  if (q) Object.assign(q, contentStats()); // content counts are always live; tests/config/manual come from the last `npm run quality`
+  if (!q) return (<div><HandTitle className="text-5xl">Quality</HandTitle><p className="mt-4">No report yet. Run <code>npm run quality</code>.</p></div>);
   const th = "border-b-2 border-indigo px-2 py-1 text-left font-label";
   const td = "border-b border-indigo/30 px-2 py-1";
   return (
     <div className="space-y-8">
-      <HandTitle>Quality</HandTitle>
+      <HandTitle className="text-5xl">Quality</HandTitle>
       <p className="text-sm opacity-70">Generated {q.generatedAt.slice(0, 10)} by <code>npm run quality</code> from real data. Nothing is listed as working unless a check ran.</p>
 
       <section className="space-y-2"><h2 className="font-display text-3xl">Content: {q.totals.chaptersWithContent} of {q.totals.chapters} chapters</h2>
         <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm"><thead><tr>{["Chapter", "Lessons", "Questions", "Verified a/o/b", "Unverified", "Formulas ✓", "Examples ✓"].map((h) => <th key={h} className={th}>{h}</th>)}</tr></thead>
-          <tbody>{q.chapters.map((c: any) => (<tr key={c.number} className={c.lessons ? "" : "opacity-50"}><td className={td}>{String(c.number).padStart(2, "0")} {c.title}</td><td className={td}>{c.lessons}</td><td className={td}>{c.questions}</td><td className={td}>{c.auto_verified}/{c.official_key}/{c.blind_agreed}</td><td className={td}>{c.unverified}</td><td className={td}>{c.formulasVerified}/{c.formulas}</td><td className={td}>{c.examplesVerified}/{c.examples}</td></tr>))}</tbody></table></div>
+          <tbody>{q.chapters.map((c: any) => (<tr key={c.number} className={c.lessons ? "" : "opacity-70"}><td className={td}>{String(c.number).padStart(2, "0")} {c.title}</td><td className={td}>{c.lessons}</td><td className={td}>{c.questions}</td><td className={td}>{c.auto_verified}/{c.official_key}/{c.blind_agreed}</td><td className={td}>{c.unverified}</td><td className={td}>{c.formulasVerified}/{c.formulas}</td><td className={td}>{c.examplesVerified}/{c.examples}</td></tr>))}</tbody></table></div>
         <details><summary className="font-label cursor-pointer">Unverified questions ({q.unverified.length}): badged and excluded from exams</summary>
           <ul className="ml-5 mt-2 list-disc text-sm">{q.unverified.map((u: any) => <li key={u.id}><code>{u.id}</code> ({u.type}): {u.reason}</li>)}</ul></details>
       </section>

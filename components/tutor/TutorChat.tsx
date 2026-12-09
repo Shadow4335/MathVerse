@@ -114,7 +114,7 @@ export function TutorChat({ chatId = "main", context, compact = false }: { chatI
         <div ref={endRef} />
       </div>
 
-      <div className="mt-2 flex flex-wrap gap-1">
+      <div className="mt-2 flex gap-1 overflow-x-auto pb-1 md:flex-wrap">
         {CHIPS.map((c) => <button key={c.label} disabled={streaming !== null} onClick={() => send(c.prompt)} className="font-label rounded-full border-2 border-indigo/60 px-3 py-0.5 text-sm text-ink hover:bg-peach/50 disabled:opacity-40">{c.label}</button>)}
       </div>
 
@@ -136,7 +136,7 @@ export function TutorChat({ chatId = "main", context, compact = false }: { chatI
 
       {images.length > 0 && <div className="mt-2 flex gap-2">{images.map((src, i) => (<div key={i} className="relative"><img src={src} alt="Attached" className="h-16 rounded border-2 border-indigo" /><button aria-label="Remove image" className="absolute -right-2 -top-2 rounded-full bg-white" onClick={() => setImages([])}><X size={16} /></button></div>))}</div>}
 
-      <form className="mt-2 flex items-end gap-2" onSubmit={(e) => { e.preventDefault(); send(); }}>
+      <form className="mt-2 flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); send(); }}>
         <button type="button" data-micfocus="1" disabled={micDisabled && !voiceOn} aria-label={listening ? "Stop listening" : "Start voice input"} aria-pressed={listening}
           onClick={() => { if (!voiceOn) setVoiceOn(true); if (listening) voice.stopListening(); else voice.startListening(); }}
           className="relative grid h-12 w-12 shrink-0 place-items-center" title={micDisabled ? errorMessage(voice.cap.reason) : "Voice (Space)"}>
@@ -147,7 +147,7 @@ export function TutorChat({ chatId = "main", context, compact = false }: { chatI
         <label className="grid h-10 w-10 shrink-0 cursor-pointer place-items-center rounded-full border-2 border-indigo hover:bg-sage/30" title="Attach a PDF worksheet (text is read in your browser)"><FileText size={18} /><input type="file" accept="application/pdf" hidden onChange={(e) => onPdf(e.target.files?.[0])} /></label>
         <textarea value={input} onChange={(e) => setInput(e.target.value)} rows={2} placeholder={listening ? "Listening… (edit, then press Send)" : "Ask a doubt…"} aria-label="Your question"
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }}
-          className="min-h-12 flex-1 resize-none rounded-xl border-2 border-indigo bg-white/70 p-2 text-ink" />
+          className="order-first min-h-12 basis-full resize-none rounded-xl sm:order-none sm:basis-0 sm:flex-1 rounded-xl border-2 border-indigo bg-card text-ink placeholder:text-ink/50 p-2 text-ink" />
         {voice.state.interim && <span className="sr-only">{voice.state.interim}</span>}
         {streaming !== null
           ? <button type="button" aria-label="Stop" onClick={() => abort.current?.abort()} className="grid h-10 w-10 shrink-0 place-items-center rounded-full border-2 border-indigo bg-blush"><Square size={16} /></button>

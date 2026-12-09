@@ -26,8 +26,8 @@ export function TutorPanel() {
   return (
     <>
       {!open && (
-        <button onClick={() => setOpen(true)} aria-label="Ask tutor" className="offset offset-hover offset-press font-label fixed bottom-20 right-4 z-40 flex items-center gap-2 rounded-[18px_22px_18px_24px] px-4 py-2 text-lg text-ink md:bottom-6" style={{ ["--fill" as string]: "var(--peach)" }}>
-          <Bulb size={20} />Ask tutor
+        <button onClick={() => setOpen(true)} aria-label="Ask tutor" className="offset offset-hover offset-press font-label fixed bottom-20 right-4 z-40 flex items-center gap-2 rounded-[18px_22px_18px_24px] px-3 py-2 text-lg text-ink sm:px-4 md:bottom-6" style={{ ["--fill" as string]: "var(--peach)" }}>
+          <Bulb size={22} /><span className="max-sm:hidden">Ask tutor</span>
         </button>
       )}
       {open && (

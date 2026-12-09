@@ -143,7 +143,7 @@
      "title": "Geometry of Points and Lines",
      "topics": [
       "position of a point",
-      "line–circle intersection"
+      "line\u2013circle intersection"
      ],
      "prerequisites": [
       "Basics of Circle Equations"
@@ -155,7 +155,7 @@
      "title": "Tangents to Circles",
      "topics": [
       "tangents",
-      "radius–tangent relationship",
+      "radius\u2013tangent relationship",
       "tangent equations"
      ],
      "prerequisites": [
@@ -226,7 +226,7 @@
      "id": "ch05-introduction-to-counting-principles",
      "title": "Introduction to Counting Principles",
      "topics": [
-      "inclusion–exclusion",
+      "inclusion\u2013exclusion",
       "double counting"
      ],
      "prerequisites": [],
@@ -305,7 +305,7 @@
       "GCD/HCF",
       "LCM",
       "prime factorisation method",
-      "GCD–LCM relationship"
+      "GCD\u2013LCM relationship"
      ],
      "prerequisites": [
       "Fundamental Theorem of Arithmetic"
@@ -585,11 +585,11 @@
   },
   {
    "chapter": 12,
-   "generatedBy": "gemini",
+   "generatedBy": "restored-from-lessons",
    "lessons": [
     {
-     "id": "ch12-introduction-to-quadratics",
-     "title": "Introduction to Quadratics",
+     "id": "ch12-introduction-to-quadratic-equations-and-factoris",
+     "title": "Introduction to Quadratic Equations and Factorisation",
      "topics": [
       "standard form",
       "roots",
@@ -599,55 +599,66 @@
      "minutes": 45
     },
     {
-     "id": "ch12-advanced-solving-techniques",
-     "title": "Advanced Solving Techniques",
+     "id": "ch12-completing-the-square-and-the-quadratic-formula",
+     "title": "Completing the Square and the Quadratic Formula",
      "topics": [
       "completing the square",
       "quadratic formula"
      ],
      "prerequisites": [
-      "Introduction to Quadratics"
-     ],
-     "minutes": 60
-    },
-    {
-     "id": "ch12-nature-and-properties-of-roots",
-     "title": "Nature and Properties of Roots",
-     "topics": [
-      "discriminant",
-      "nature of roots",
-      "sum and product of roots",
-      "roots–coefficients"
-     ],
-     "prerequisites": [
-      "Advanced Solving Techniques"
+      "Introduction to Quadratic Equations and Factorisation"
      ],
      "minutes": 50
     },
     {
-     "id": "ch12-visualizing-quadratics",
-     "title": "Visualizing Quadratics",
+     "id": "ch12-discriminant-and-nature-of-roots",
+     "title": "Discriminant and Nature of Roots",
+     "topics": [
+      "discriminant",
+      "nature of roots"
+     ],
+     "prerequisites": [
+      "Completing the Square and the Quadratic Formula"
+     ],
+     "minutes": 40
+    },
+    {
+     "id": "ch12-relationships-between-roots-and-coefficients",
+     "title": "Relationships Between Roots and Coefficients",
+     "topics": [
+      "sum and product of roots",
+      "roots\u2013coefficients"
+     ],
+     "prerequisites": [
+      "Introduction to Quadratic Equations and Factorisation"
+     ],
+     "minutes": 40
+    },
+    {
+     "id": "ch12-graphing-quadratic-functions-parabola-vertex-and",
+     "title": "Graphing Quadratic Functions: Parabola, Vertex, and Symmetry",
      "topics": [
       "graphs",
       "vertex",
       "axis of symmetry"
      ],
      "prerequisites": [
-      "Advanced Solving Techniques"
+      "Introduction to Quadratic Equations and Factorisation",
+      "Completing the Square and the Quadratic Formula"
      ],
      "minutes": 45
     },
     {
-     "id": "ch12-applications-and-problem-solving",
-     "title": "Applications and Problem Solving",
+     "id": "ch12-applications-and-quadratic-word-problems",
+     "title": "Applications and Quadratic Word Problems",
      "topics": [
       "word problems"
      ],
      "prerequisites": [
-      "Nature and Properties of Roots",
-      "Visualizing Quadratics"
+      "Introduction to Quadratic Equations and Factorisation",
+      "Completing the Square and the Quadratic Formula"
      ],
-     "minutes": 60
+     "minutes": 45
     }
    ]
   },

@@ -4,13 +4,17 @@
 :root {
   --paper: #FBFEFF; --ghost: #9AA0A6; --grid: #E6ECEF; --ink: #111111; --ink-indigo: #2A3588;
   --peach: #F7CCBB; --peach-soft: #F4D1B9; --butter: #FBEB84; --gold: #F4D57E;
-  --sage: #C3DADC; --sage-deep: #A5C6CE; --blush: #F1DDDD; --white: #FFFFFF;
+  --sage: #C3DADC; --sage-deep: #A5C6CE; --blush: #F1DDDD; --white: #FFFFFF; --on-pastel: #111111;
 }
 [data-theme="dark"] {
   --paper: #1F2B2E; --ghost: #6F7A7E; --grid: #2C3A3E; --ink: #F4F1E8; --ink-indigo: #9AA6F0;
   --peach: #C99A8A; --peach-soft: #A87F70; --butter: #D9C966; --gold: #C9AE5E;
-  --sage: #7FA0A4; --sage-deep: #5F858C; --blush: #9C7C7C; --white: #263437;
+  --sage: #7FA0A4; --sage-deep: #5F858C; --blush: #9C7C7C; --white: #263437; --on-pastel: #111111;
 }
+/* Dark theme: text on solid pastel fills must stay dark (chalk-white ink is unreadable on butter/peach/gold). */
+[data-theme="dark"] :is([class~="bg-butter"], [class~="bg-gold"], [class~="bg-peach"], [class~="bg-blush"], [class~="bg-sage"], .on-pastel),
+[data-theme="dark"] :is([class~="bg-butter"], [class~="bg-gold"], [class~="bg-peach"], [class~="bg-blush"], [class~="bg-sage"], .on-pastel) * { color: var(--on-pastel); }
+select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232A3588' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.6rem center; padding-right: 1.8rem !important; min-height: 2.75rem; }
 @theme inline {
   --color-paper: var(--paper); --color-grid: var(--grid); --color-ink: var(--ink);
   --color-indigo: var(--ink-indigo); --color-peach: var(--peach); --color-peach-soft: var(--peach-soft);

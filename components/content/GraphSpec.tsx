@@ -11,7 +11,7 @@ type G = z.infer<typeof GraphSchema>;
 export function GraphSpec({ graph }: { graph: G }) {
   const [x0, x1, y0, y1] = graph.view;
   const fns = (graph.functions ?? []).map((f) => { try { const c = compile(f.expr); return { ...f, fn: (x: number) => Number(c.evaluate({ x })) }; } catch { return null; } }).filter(Boolean) as { expr: string; label: string; fn: (x: number) => number }[];
-  const colors = [Theme.blue, Theme.red, Theme.green, Theme.violet];
+  const colors = [Theme.blue, Theme.indigo, Theme.green, Theme.violet];
   return (
     <figure className="my-4">
       <div className="overflow-hidden rounded-2xl border-[2.5px] border-indigo bg-card">
@@ -26,7 +26,7 @@ export function GraphSpec({ graph }: { graph: G }) {
           {(graph.points ?? []).map((p, i) => <Point key={i} x={p.x} y={p.y} color={Theme.pink} />)}
         </Mafs>
       </div>
-      <figcaption className="mt-1 font-label text-ink">{graph.title}{fns.length > 0 && <span className="ml-2 text-sm">{fns.map((f) => f.label.replace(/^ghost:/, "(parent, grey) ")).join(" · ")}</span>}</figcaption>
+      <figcaption className="mt-1 font-label text-ink">{graph.title}{fns.length > 0 && !fns.some((f) => f.label.startsWith("ghost:")) && <span className="ml-2 text-sm">{fns.map((f) => f.label.replace(/^ghost:/, "(parent, grey) ")).join(" · ")}</span>}</figcaption>
     </figure>
   );
 }

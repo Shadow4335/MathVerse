@@ -4,22 +4,8 @@ import { spawnSync } from "node:child_process";
 try { process.loadEnvFile(".env.local"); } catch {}
 const rd = (p: string, d: any = null) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return d; } };
 const ls = (d: string) => (fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith(".json")) : []);
-const syl = rd("content/syllabus.json", { chapters: [] });
-const verified = new Set(["auto_verified", "official_key", "blind_agreed"]);
-
-const lessons = ls("content/lessons").map((f) => rd(`content/lessons/${f}`));
-const questions = ls("content/questions").flatMap((f) => rd(`content/questions/${f}`, []));
-const formulas = ls("content/formulas").flatMap((f) => rd(`content/formulas/${f}`, []));
-const report = rd("content/verify-report.json", { problems: [] });
-const reason = new Map<string, string>(report.problems.map((p: any) => [p.id, p.detail]));
-
-const chapters = syl.chapters.map((c: any) => {
-  const L = lessons.filter((l: any) => l.chapter === c.number), Q = questions.filter((q: any) => q.chapter === c.number), F = formulas.filter((f: any) => f.chapter === c.number);
-  const ex = L.flatMap((l: any) => l.sections.examples);
-  const by = (s: string) => Q.filter((q: any) => q.status === s).length;
-  return { number: c.number, title: c.title, lessons: L.length, questions: Q.length, auto_verified: by("auto_verified"), official_key: by("official_key"), blind_agreed: by("blind_agreed"), unverified: Q.length - Q.filter((q: any) => verified.has(q.status)).length, formulas: F.length, formulasVerified: F.filter((f: any) => verified.has(f.status)).length, examples: ex.length, examplesVerified: ex.filter((e: any) => e.verified).length };
-});
-const unverified = questions.filter((q: any) => !verified.has(q.status)).map((q: any) => ({ id: q.id, type: q.type, reason: reason.get(q.id) ?? (q.type === "explain" ? "explain question: cannot be auto-graded" : "no verify result") }));
+import { contentStats } from "../lib/content/stats.ts";
+const { totals, chapters, unverified } = contentStats();
 
 // live unit-test run, grouped by feature
 const out = "/tmp/mv-vitest.json";
@@ -39,7 +25,7 @@ const config = [
   { feature: "Daily tutor cap", needs: "DAILY_REQUEST_LIMIT (default 300)", ok: set("DAILY_REQUEST_LIMIT") },
 ];
 const manual = rd("docs/quality-manual.json", {});
-const data = { generatedAt: new Date().toISOString(), totals: { lessons: lessons.length, questions: questions.length, formulas: formulas.length, chaptersWithContent: chapters.filter((c: any) => c.lessons).length, chapters: chapters.length }, chapters, unverified, tests, config, manual };
+const data = { generatedAt: new Date().toISOString(), totals, chapters, unverified, tests, config, manual };
 fs.writeFileSync("content/quality.json", JSON.stringify(data, null, 1));
 
 const row = (c: any) => `| ${String(c.number).padStart(2, "0")} ${c.title} | ${c.lessons} | ${c.questions} | ${c.auto_verified}/${c.official_key}/${c.blind_agreed} | ${c.unverified} | ${c.formulasVerified}/${c.formulas} | ${c.examplesVerified}/${c.examples} |`;

@@ -31,7 +31,9 @@ await pool(jobs, async ({ chapter, lesson }) => {
   if (FORCE || !valid(qf, QuestionSchema, true)) {
     const off = officialFor(chapter).slice(0, 12); const offTxt = off.map((o) => `[${o.resourceId} p${o.page} ${o.label}]\n${pageText(o.resourceId, o.page)}`).join("\n---\n");
     const qp = `Chapter ${chapter}. Lesson id: ${lesson.id}\nTitle: ${lesson.title}\nTopics: ${lesson.topics.join("; ")}\n\nOFFICIAL QUESTION LOCATIONS (resourceId, page, label) with page text:\n${offTxt || "(none: every question must be source.kind ai_generated)"}\n\nCOLLEGE SOURCE EXCERPTS:\n${excerpts.slice(0, 9000)}`;
-    const build = (r: any) => dropNulls(r.object).questions.map((q: any) => sanitizeSource({ ...q, verify: q.verify ?? null, chapter, lesson: lesson.id, status: "unverified", generatedBy: r.provider }, off)).filter((q: any) => QuestionSchema.safeParse(q).success);
+    // Force stable ids "<lessonId>-qNN" (models sometimes reuse "chNN-q01" across lessons) and remap similarId.
+    const reid = (qs: any[]) => { const m = new Map(qs.map((q, i) => [q.id, `${lesson.id}-q${String(i + 1).padStart(2, "0")}`])); return qs.map((q) => ({ ...q, id: m.get(q.id), similarId: q.similarId ? m.get(q.similarId) : undefined })); };
+    const build = (r: any) => reid(dropNulls(r.object).questions.map((q: any) => ({ ...q, prompt: String(q.prompt).replace(/^\s*Official exercise:\s*/i, "") }))).map((q: any) => sanitizeSource({ ...q, verify: q.verify ?? null, chapter, lesson: lesson.id, status: "unverified", generatedBy: r.provider }, off)).filter((q: any) => QuestionSchema.safeParse(q).success);
     let r: any; let good: any[];
     const viaSmall = async () => { const sq = await smallQuestions({ lesson, chapter, excerpts, officialText: offTxt, off, file: qf }); r = { provider: sq.provider }; good = sq.questions; };
     if (SMALL()) await viaSmall();

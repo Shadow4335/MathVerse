@@ -10,7 +10,10 @@ function tex(src: string, display: boolean) {
 export function mdToHtml(md: string): string {
   const slots: string[] = [];
   let s = md.replace(/\$\$([\s\S]+?)\$\$/g, (_m, t) => `\u0000${slots.push(`<div class="my-3 overflow-x-auto">${tex(t.trim(), true)}</div>`) - 1}\u0000`)
-            .replace(/\$([^$\n]+?)\$/g, (_m, t) => `\u0000${slots.push(tex(t.trim(), false)) - 1}\u0000`);
+            .replace(/\$(?!\s)([^$\n]+?)(?<!\s)\$(?!\d)/g, (_m, t) => `\u0000${slots.push(tex(t.trim(), false)) - 1}\u0000`);
+  const slot = (h: string) => `\u0000${slots.push(h) - 1}\u0000`;
+  // Plain-text maths the generator left unmarked: x^2, a != 0, >=, <=
+  s = s.replace(/\b([A-Za-z])\^(\d+|\{[^}]+\})/g, (_m, b, e) => slot(tex(`${b}^${e}`, false))).replace(/!=/g, () => slot(tex("\\ne", false))).replace(/>=/g, () => slot(tex("\\ge", false))).replace(/<=/g, () => slot(tex("\\le", false)));
   s = esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
   const blocks = s.split(/\n{2,}/).map((b) => {
     const lines = b.split("\n");
