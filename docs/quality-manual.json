@@ -1,0 +1,16 @@
+{
+  "e2e": { "ranAt": "2026-12-09", "projects": ["desktop-1280", "phone-390"], "flow": "pass", "crawl": "pass", "note": "Local dev server, chapter 12 pilot content. Voice and uploads are not covered by automation." },
+  "voice": { "status": "pending user check", "checklist": "docs/VOICE_CHECKLIST.md" },
+  "manual": [
+    { "feature": "Resources upload (PDF, image, Drive link)", "status": "built; not exercised in a browser" },
+    { "feature": "Tutor image questions", "status": "built; not exercised (needs a working Gemini quota)" },
+    { "feature": "Vercel deployment", "status": "not deployed" }
+  ],
+  "gaps": [
+    "Only chapter 12 has generated content (pilot). Run npm run gen:all after the pilot is approved.",
+    "In the pilot, 19 of 38 worked examples have a verify expression that did not run cleanly; they carry no verified tick.",
+    "Tutor daily limit and rate limit are in memory per server instance (best effort on Vercel).",
+    "Gemini free-tier quota was exhausted during testing; Groq is the working provider. Groq free tier cannot take lesson-sized generation calls.",
+    "Tutor sample doubts: Groq set incomplete (doubt 6 turn 3) and doubt 8 not run (no Circles lesson yet)."
+  ]
+}

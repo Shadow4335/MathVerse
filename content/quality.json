@@ -1,0 +1,385 @@
+{
+ "generatedAt": "2026-12-09T15:12:58.255Z",
+ "totals": {
+  "lessons": 6,
+  "questions": 54,
+  "formulas": 22,
+  "chaptersWithContent": 1,
+  "chapters": 15
+ },
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Algebraic Expressions and Equations",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 2,
+   "title": "Coordinate Geometry — Lines",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 3,
+   "title": "Coordinate Geometry — Circles",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 4,
+   "title": "Counting — Foundations",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 5,
+   "title": "Counting — Advanced",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 6,
+   "title": "Divisibility, GCD/HCF, LCM, Euclidean Algorithm",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 7,
+   "title": "Graphs of Functions",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 8,
+   "title": "Inequalities",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 9,
+   "title": "Limits and Continuity",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 10,
+   "title": "Logarithms and Exponents",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 11,
+   "title": "Congruence and Modular Arithmetic",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 12,
+   "title": "Quadratic Equations",
+   "lessons": 6,
+   "questions": 54,
+   "auto_verified": 26,
+   "official_key": 17,
+   "blind_agreed": 2,
+   "unverified": 9,
+   "formulas": 22,
+   "formulasVerified": 22,
+   "examples": 38,
+   "examplesVerified": 19
+  },
+  {
+   "number": 13,
+   "title": "Relations and Functions",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 14,
+   "title": "Sequences and Series",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  },
+  {
+   "number": 15,
+   "title": "Transformations of Functions",
+   "lessons": 0,
+   "questions": 0,
+   "auto_verified": 0,
+   "official_key": 0,
+   "blind_agreed": 0,
+   "unverified": 0,
+   "formulas": 0,
+   "formulasVerified": 0,
+   "examples": 0,
+   "examplesVerified": 0
+  }
+ ],
+ "unverified": [
+  {
+   "id": "ch12-applications-and-quadratic-word-problems-q07",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch12-discriminant-and-nature-of-roots-q02",
+   "type": "mcq",
+   "reason": "mismatch: verify gave True, canonical opt_a"
+  },
+  {
+   "id": "ch12-discriminant-and-nature-of-roots-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
+   "type": "mcq",
+   "reason": "mismatch: verify gave 2, canonical opt1"
+  },
+  {
+   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q07",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q03",
+   "type": "mcq",
+   "reason": "mismatch: verify gave True, canonical opt1"
+  },
+  {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q08",
+   "type": "tuple",
+   "reason": "error: TypeError: 'bool' object is not iterable"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q01",
+   "type": "mcq",
+   "reason": "mismatch: verify gave True, canonical opt_a"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q04",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  }
+ ],
+ "tests": [
+  {
+   "feature": "AI provider fallback",
+   "passed": 4,
+   "failed": 0
+  },
+  {
+   "feature": "Answer grading",
+   "passed": 5,
+   "failed": 0
+  },
+  {
+   "feature": "Lab calculators (points, lines, circles, quadratic, counting, GCD, modular, sequences, limits)",
+   "passed": 43,
+   "failed": 0
+  },
+  {
+   "feature": "Lab tools: every tool computes with defaults and rejects bad input",
+   "passed": 23,
+   "failed": 0
+  },
+  {
+   "feature": "Maths-to-speech text",
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "feature": "Voice state machine and capability detection",
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "feature": "XP, streak, mastery, exam eligibility",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "feature": "Local database (export/import)",
+   "passed": 1,
+   "failed": 0
+  },
+  {
+   "feature": "Tutor tools and rate limit",
+   "passed": 3,
+   "failed": 0
+  },
+  {
+   "feature": "SymPy answer verifier (python)",
+   "passed": 1,
+   "failed": 0
+  }
+ ],
+ "config": [
+  {
+   "feature": "AI tutor (text)",
+   "needs": "GEMINI_API_KEY or GROQ_API_KEY",
+   "ok": true
+  },
+  {
+   "feature": "Tutor image questions",
+   "needs": "GEMINI_API_KEY (or GROQ_VISION_MODEL)",
+   "ok": true
+  },
+  {
+   "feature": "Voice fallback (Whisper)",
+   "needs": "GROQ_API_KEY",
+   "ok": true
+  },
+  {
+   "feature": "Password protection",
+   "needs": "APP_PASSWORD",
+   "ok": true
+  },
+  {
+   "feature": "Daily tutor cap",
+   "needs": "DAILY_REQUEST_LIMIT (default 300)",
+   "ok": true
+  }
+ ],
+ "manual": {
+  "e2e": {
+   "ranAt": "2026-12-09",
+   "projects": [
+    "desktop-1280",
+    "phone-390"
+   ],
+   "flow": "pass",
+   "crawl": "pass",
+   "note": "Local dev server, chapter 12 pilot content. Voice and uploads are not covered by automation."
+  },
+  "voice": {
+   "status": "pending user check",
+   "checklist": "docs/VOICE_CHECKLIST.md"
+  },
+  "manual": [
+   {
+    "feature": "Resources upload (PDF, image, Drive link)",
+    "status": "built; not exercised in a browser"
+   },
+   {
+    "feature": "Tutor image questions",
+    "status": "built; not exercised (needs a working Gemini quota)"
+   },
+   {
+    "feature": "Vercel deployment",
+    "status": "not deployed"
+   }
+  ],
+  "gaps": [
+   "Only chapter 12 has generated content (pilot). Run npm run gen:all after the pilot is approved.",
+   "In the pilot, 19 of 38 worked examples have a verify expression that did not run cleanly; they carry no verified tick.",
+   "Tutor daily limit and rate limit are in memory per server instance (best effort on Vercel).",
+   "Gemini free-tier quota was exhausted during testing; Groq is the working provider. Groq free tier cannot take lesson-sized generation calls.",
+   "Tutor sample doubts: Groq set incomplete (doubt 6 turn 3) and doubt 8 not run (no Circles lesson yet)."
+  ]
+ }
+}

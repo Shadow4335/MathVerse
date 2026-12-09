@@ -21,7 +21,8 @@
     "gen:fix": "tsx scripts/gen/fix.mts",
     "gen:blind": "tsx scripts/gen/blind.mts",
     "gen:report": "tsx scripts/gen/report.mts",
-    "gen:all": "tsx scripts/gen/all.mts"
+    "gen:all": "tsx scripts/gen/all.mts",
+    "quality": "tsx scripts/quality.mts"
   },
   "dependencies": {
     "@ai-sdk/google": "^3.0.153",
