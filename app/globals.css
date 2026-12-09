@@ -56,3 +56,9 @@ a { color: var(--ink-indigo); }
   .offset { box-shadow: none !important; border-width: 1.5px; break-inside: avoid; }
   main { max-width: none !important; padding: 0 !important; }
 }
+
+/* Lab: draggable points squash slightly while grabbed */
+.lab-drag .mafs-movable-point-dragging { transform: scale(0.85); transform-box: fill-box; transform-origin: center; }
+
+/* Mafs: paper theme (it defaults to a dark canvas) */
+body .MafsView, body .MafsView * { --mafs-bg: var(--white); --mafs-fg: var(--ink); --mafs-line-color: var(--grid); --mafs-origin-color: var(--ink); }

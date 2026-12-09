@@ -17,7 +17,7 @@ export function GraphSpec({ graph }: { graph: G }) {
       <div className="overflow-hidden rounded-2xl border-[2.5px] border-indigo bg-card">
         <Mafs height={320} viewBox={{ x: [x0, x1], y: [y0, y1] }} preserveAspectRatio={false}>
           <Coordinates.Cartesian />
-          {fns.map((f, i) => <Plot.OfX key={f.expr} y={f.fn} color={colors[i % 4]} />)}
+          {fns.map((f, i) => f.label.startsWith("ghost:") ? <Plot.OfX key={f.expr + i} y={f.fn} color="#9aa0a6" style="dashed" weight={2} /> : <Plot.OfX key={f.expr + i} y={f.fn} color={colors[i % 4]} />)}
           {(graph.lines ?? []).map((l, i) => l.b !== 0
             ? <Line.ThroughPoints key={i} point1={[0, l.c / l.b]} point2={[1, (l.c - l.a) / l.b]} color={Theme.orange} />
             : <Line.ThroughPoints key={i} point1={[l.c / l.a, 0]} point2={[l.c / l.a, 1]} color={Theme.orange} />)}
@@ -26,7 +26,7 @@ export function GraphSpec({ graph }: { graph: G }) {
           {(graph.points ?? []).map((p, i) => <Point key={i} x={p.x} y={p.y} color={Theme.pink} />)}
         </Mafs>
       </div>
-      <figcaption className="mt-1 font-label text-ink">{graph.title}{fns.length > 0 && <span className="ml-2 text-sm">{fns.map((f) => f.label).join(" · ")}</span>}</figcaption>
+      <figcaption className="mt-1 font-label text-ink">{graph.title}{fns.length > 0 && <span className="ml-2 text-sm">{fns.map((f) => f.label.replace(/^ghost:/, "(parent, grey) ")).join(" · ")}</span>}</figcaption>
     </figure>
   );
 }
