@@ -1,0 +1,1 @@
+export const STREAM_ERROR_MARK = "\u0000MV_STREAM_ERROR";

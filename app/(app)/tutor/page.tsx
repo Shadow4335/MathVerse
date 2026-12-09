@@ -1,2 +1,8 @@
-import { Empty } from "@/components/ui/Empty";
-export default function Page() { return <Empty title="NOT BUiLT YET" note="Tutor is not built yet. It arrives in session S5." />; }
+import { TutorChat } from "@/components/tutor/TutorChat";
+import { HandTitle } from "@/components/ui/HandTitle";
+
+export default async function Page({ searchParams }: { searchParams: Promise<{ lesson?: string; q?: string; f?: string }> }) {
+  const s = await searchParams;
+  const ctx = s.lesson || s.q || s.f ? { lesson: s.lesson, questionId: s.q, formulaId: s.f, label: s.lesson ?? s.q ?? s.f } : undefined;
+  return (<div><HandTitle>Tutor</HandTitle><TutorChat chatId="main" context={ctx} /></div>);
+}

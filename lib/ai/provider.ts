@@ -1,5 +1,5 @@
 // The ONLY module that knows about AI providers. Server-side only.
-import { generateText, generateObject, streamText, APICallError, type ModelMessage } from "ai";
+import { generateText, generateObject, streamText, stepCountIs, APICallError, type ModelMessage, type ToolSet } from "ai";
 import type { ZodType } from "zod";
 import { createGoogleGenerativeAI } from "@ai-sdk/google";
 import { createGroq } from "@ai-sdk/groq";
@@ -23,7 +23,7 @@ export function configuredProviders(): ProviderName[] {
 function modelFor(p: ProviderName, modelId?: string) {
   const c = aiConfig();
   if (p === "gemini") return createGoogleGenerativeAI({ apiKey: c.gemini.key })(modelId ?? c.gemini.model);
-  return createGroq({ apiKey: c.groq.key })(c.groq.model);
+  return createGroq({ apiKey: c.groq.key })(modelId ?? c.groq.model);
 }
 
 /** Fall back on 429, 5xx, timeout, quota, safety. NOT on other 4xx (our own bad request). */
@@ -127,4 +127,60 @@ export async function aiObject<T>(o: ObjOptions<T>): Promise<ObjResult<T>> {
     }
   }
   throw new Error("All AI providers failed: " + String((lastErr as Error)?.message ?? "unknown").slice(0, 300));
+}
+
+// ---- Tutor chat: streaming with tools ----
+export interface ChatOptions { system: string; messages: ModelMessage[]; tools?: ToolSet; /** providers allowed, in order (default: Gemini first, then Groq) */ order?: { provider: ProviderName; model?: string }[]; timeoutMs?: number }
+export interface ChatStream { provider: ProviderName; fallback: boolean; stream: ReadableStream<Uint8Array> }
+/** Marker appended to the text stream when the connection fails after the first token (the UI shows "Connection lost — retry"). */
+import { STREAM_ERROR_MARK } from "./marks";
+export { STREAM_ERROR_MARK };
+
+/**
+ * Streams a tool-using chat reply as plain text. Gemini first; on a retryable error BEFORE the first token it retries once on Groq.
+ * A failure mid-stream never switches provider: it ends the stream with STREAM_ERROR_MARK.
+ */
+export async function aiChat(o: ChatOptions): Promise<ChatStream> {
+  const have = new Set(configuredProviders());
+  const order = (o.order ?? [{ provider: "gemini" as const }, { provider: "groq" as const }]).filter((x) => have.has(x.provider));
+  if (!order.length) throw new Error("No provider available");
+  let lastErr: unknown;
+  for (let i = 0; i < order.length; i++) {
+    const { provider, model } = order[i];
+    try {
+      const result = streamText({ model: modelFor(provider, model), system: o.system, messages: o.messages, tools: o.tools, stopWhen: stepCountIs(5), abortSignal: AbortSignal.timeout(o.timeoutMs ?? 120_000), maxRetries: 1, onError: () => {} });
+      const it = result.fullStream[Symbol.asyncIterator]();
+      let pending: string[] = [];
+      // Read until the first visible text (or an error / the end), so a failure before any token can fall back.
+      for (;;) {
+        const n = await it.next();
+        if (n.done) break;
+        const part = n.value as { type: string; text?: string; error?: unknown };
+        if (part.type === "error") throw part.error ?? new Error("stream error");
+        if (part.type === "text-delta" && part.text) { pending.push(part.text); break; }
+      }
+      const enc = new TextEncoder();
+      const stream = new ReadableStream<Uint8Array>({
+        async start(ctl) {
+          try {
+            for (const t of pending) ctl.enqueue(enc.encode(t));
+            pending = [];
+            for (;;) {
+              const n = await it.next();
+              if (n.done) break;
+              const part = n.value as { type: string; text?: string; error?: unknown };
+              if (part.type === "error") throw part.error;
+              if (part.type === "text-delta" && part.text) ctl.enqueue(enc.encode(part.text));
+            }
+          } catch { ctl.enqueue(enc.encode(STREAM_ERROR_MARK)); }
+          ctl.close();
+        },
+      });
+      return { provider, fallback: i > 0, stream };
+    } catch (err) {
+      lastErr = err;
+      if (!shouldFallback(err) && !/quota/i.test(String((err as Error)?.message))) throw err;
+    }
+  }
+  throw new Error("All AI providers unavailable: " + String((lastErr as Error)?.message ?? "unknown").slice(0, 200));
 }

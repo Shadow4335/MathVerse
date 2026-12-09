@@ -1,2 +1,6 @@
-import { Empty } from "@/components/ui/Empty";
-export default function Page() { return <Empty title="NOT BUiLT YET" note="Resources is not built yet. It arrives in session S5." />; }
+import { ResourcesClient } from "@/components/resources/ResourcesClient";
+import { HandTitle } from "@/components/ui/HandTitle";
+
+export default function Page() {
+  return (<div><HandTitle>Resources</HandTitle><ResourcesClient /></div>);
+}

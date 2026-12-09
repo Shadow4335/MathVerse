@@ -7,8 +7,9 @@ export interface Bookmark { id: string; kind: "lesson" | "question" | "formula";
 export interface TestRec { id: string; kind: string; config: unknown; questionIds: string[]; answers: Record<string, string>; startedAt: number; finishedAt?: number; score?: number }
 export interface XpEvent { id?: number; amount: number; reason: string; at: number }
 export interface Setting { key: string; value: unknown }
-export interface ChatMsg { id?: number; chatId: string; role: "user" | "assistant"; content: string; provider?: string; at: number }
-export interface Upload { id?: number; name: string; mime: string; blob: Blob; at: number }
+export interface ChatMsg { id?: number; chatId: string; role: "user" | "assistant"; content: string; provider?: string; fallback?: boolean; images?: string[]; at: number }
+export interface Upload { id?: number; name: string; mime: string; blob: Blob; at: number; hash?: string; size?: number; pages?: number; driveUrl?: string; suggestions?: string[]; note?: string }
+export interface UploadChunk { id: string; uploadId: number; resourceId: string; title: string; pages: number[]; text: string }
 
 export class MathVerseDB extends Dexie {
   attempts!: EntityTable<Attempt, "id">;
@@ -19,6 +20,7 @@ export class MathVerseDB extends Dexie {
   settings!: EntityTable<Setting, "key">;
   chats!: EntityTable<ChatMsg, "id">;
   uploads!: EntityTable<Upload, "id">;
+  uploadChunks!: EntityTable<UploadChunk, "id">;
   constructor() {
     super("mathverse");
     this.version(1).stores({
@@ -31,6 +33,7 @@ export class MathVerseDB extends Dexie {
       chats: "++id, chatId, at",
       uploads: "++id, at",
     });
+    this.version(2).stores({ uploads: "++id, at, hash", uploadChunks: "id, uploadId" });
   }
 }
 export const db = new MathVerseDB();
