@@ -8,7 +8,7 @@ import type { PageContext } from "@/lib/tutor/prompt-shared";
 /** Derive the page context from the URL: lesson, formula, question or lab tool pages. */
 export function contextFromPath(path: string, search = ""): PageContext | undefined {
   const lesson = path.match(/^\/chapters\/[^/]+\/([^/]+)$/);
-  if (lesson) return { lesson: lesson[1], label: `Lesson ${decodeURIComponent(lesson[1])}` };
+  if (lesson) return { lesson: lesson[1], label: `Lesson: ${decodeURIComponent(lesson[1]).replace(/^ch\d+-/, "").replace(/-/g, " ")}` };
   const lab = path.match(/^\/lab\/([^/]+)$/);
   if (lab) return { label: `Lab: ${lab[1]}` };
   const p = new URLSearchParams(search);

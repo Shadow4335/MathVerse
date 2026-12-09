@@ -1,4 +1,5 @@
 "use client";
+import { ContinueButton } from "@/components/content/ContinueButton";
 import { motion } from "motion/react";
 import { Blob } from "@/components/ui/Blob";
 import { HandTitle } from "@/components/ui/HandTitle";
@@ -23,7 +24,7 @@ export default function Home() {
       <Blob shape="bubble" className="relative mx-auto mt-24 h-[520px] w-[min(580px,100%)]">
         <div className="flex max-w-[340px] flex-col items-center gap-6 px-4 pb-6 text-center">
           <HandTitle className="text-4xl sm:text-5xl">Understand mathematics. One concept at a time.</HandTitle>
-          <div className="flex flex-wrap justify-center gap-3"><OffsetButton href="/chapters">Start learning</OffsetButton><OffsetButton variant="secondary" href="/practice">Practice</OffsetButton></div>
+          <div className="flex flex-wrap justify-center gap-3"><ContinueButton /><OffsetButton href="/chapters">Start learning</OffsetButton><OffsetButton variant="secondary" href="/practice">Practice</OffsetButton></div>
         </div>
       </Blob>
     </div>
