@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import MiniSearch from "minisearch";
 import { z, type ZodType } from "zod";
-process.loadEnvFile(".env.local");
+try { process.loadEnvFile(".env.local"); } catch { /* CI: keys come from the environment */ }
 const argv = process.argv.slice(2);
 export const arg = (n: string) => { const i = argv.indexOf("--" + n); return i < 0 ? undefined : argv[i + 1]?.startsWith("--") || argv[i + 1] === undefined ? "true" : argv[i + 1]; };
 export const FORCE = argv.includes("--force");

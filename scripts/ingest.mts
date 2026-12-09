@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { spawnSync } from "node:child_process";
-process.loadEnvFile(".env.local");
+try { process.loadEnvFile(".env.local"); } catch { /* CI: keys come from the environment */ }
 process.env.PATH += ":" + process.env.HOME + "/Library/Python/3.14/bin";
 const { aiGenerate, parseJson } = await import("../lib/ai/provider.ts");
 

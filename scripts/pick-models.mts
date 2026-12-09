@@ -1,6 +1,6 @@
 // Lists provider models and writes chosen ids to .env.example (never prints keys).
 import fs from "node:fs";
-process.loadEnvFile(".env.local");
+try { process.loadEnvFile(".env.local"); } catch { /* CI: keys come from the environment */ }
 const gem = await (await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key=" + process.env.GEMINI_API_KEY)).json();
 const flash = (gem.models as { name: string; supportedGenerationMethods?: string[] }[])
   .filter((m) => m.supportedGenerationMethods?.includes("generateContent"))
