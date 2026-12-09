@@ -4,7 +4,7 @@ export const negativeRep = (a: bigint | number, n: bigint | number): bigint => {
 export const congruent = (a: bigint | number, b: bigint | number, n: bigint | number) => mod(a, n) === mod(b, n);
 /** Square-and-multiply with a step table. */
 export function modPow(base: bigint | number, exp: bigint | number, n: bigint | number) {
-  const N = BigInt(n); let e = BigInt(exp); if (e < 0n) throw new Error("Exponent must be non-negative."); if (N <= 0n) throw new Error("Modulus must be positive.");
+  const N = BigInt(n); const e = BigInt(exp); if (e < 0n) throw new Error("Exponent must be non-negative."); if (N <= 0n) throw new Error("Modulus must be positive.");
   let b = mod(base, N), r = 1n % N; const rows: { bit: string; base: bigint; result: bigint }[] = [];
   const bits = e.toString(2).split("").reverse();
   for (const bit of bits) { if (bit === "1") r = (r * b) % N; rows.push({ bit, base: b, result: r }); b = (b * b) % N; }
