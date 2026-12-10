@@ -67,3 +67,6 @@ a { color: var(--ink-indigo); }
 
 /* Mafs: paper theme (it defaults to a dark canvas) */
 body .MafsView, body .MafsView * { --mafs-bg: var(--white); --mafs-fg: var(--ink); --mafs-line-color: var(--grid); --mafs-origin-color: var(--ink); }
+/* Long formulas scroll inside their own box instead of widening the page (phone). */
+.katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding-bottom: 2px; }
+select { max-width: 100%; }
