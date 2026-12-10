@@ -1,0 +1,412 @@
+[
+ {
+  "id": "ch13-introduction-to-functions-q01",
+  "topics": [
+   "functions"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $\\{(1,a),(1,b),(2,c)\\}$ is a function from $\\{1,2\\}$ to $\\{a,b,c\\}$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Count the outputs of the input 1."
+  ],
+  "formulaIds": [
+   "ch13-function-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1\\mapsto a$ and $1\\mapsto b$",
+     "why": "One input has two outputs."
+    }
+   ],
+   "concept": "Each input needs exactly one output."
+  },
+  "verify": "False",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q02",
+  "topics": [
+   "functions"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $f(x)=3x-1$, find $f(4)$.",
+  "answer": {
+   "display": "11",
+   "canonical": "11"
+  },
+  "hints": [
+   "Substitute $x=4$."
+  ],
+  "formulaIds": [
+   "ch13-function-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(4)=3(4)-1=11$",
+     "why": "Replace $x$ by 4."
+    }
+   ],
+   "concept": "Evaluating a function means substituting."
+  },
+  "verify": "3*4-1",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q03",
+  "topics": [
+   "representations"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which curve fails the Vertical Line Test?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$y=x^3$",
+    "correct": false,
+    "explanation": "One $y$ per $x$."
+   },
+   {
+    "id": "b",
+    "text": "$y=e^x$",
+    "correct": false,
+    "explanation": "One $y$ per $x$."
+   },
+   {
+    "id": "c",
+    "text": "$x^2+y^2=1$",
+    "correct": true,
+    "explanation": "For $|x|<1$ there are two $y$ values."
+   },
+   {
+    "id": "d",
+    "text": "$y=\\ln x$",
+    "correct": false,
+    "explanation": "One $y$ per $x>0$."
+   }
+  ],
+  "answer": {
+   "display": "c",
+   "canonical": "c"
+  },
+  "hints": [
+   "Which curve has two points above the same $x$?"
+  ],
+  "formulaIds": [
+   "ch13-function-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "At $x=0$, $y=\\pm1$",
+     "why": "The circle gives two outputs."
+    }
+   ],
+   "concept": "Vertical Line Test: at most one intersection per vertical line."
+  },
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q04",
+  "topics": [
+   "functions"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=x^2$ on the domain $\\{-2,-1,0,1,2\\}$. Find the range.",
+  "answer": {
+   "display": "{0, 1, 4}",
+   "canonical": "{0, 1, 4}"
+  },
+  "hints": [
+   "Square each input and remove repeats."
+  ],
+  "formulaIds": [
+   "ch13-function-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Outputs $4,1,0,1,4$",
+     "why": "Square each input."
+    },
+    {
+     "math": "Range $=\\{0,1,4\\}$",
+     "why": "A set lists each value once."
+    }
+   ],
+   "concept": "Different inputs may share an output."
+  },
+  "verify": "{0,1,4}",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q05",
+  "topics": [
+   "functions"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many functions are there from a 3-element set $A$ to a 2-element set $B$?",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Each element of $A$ independently picks an output."
+  ],
+  "formulaIds": [
+   "ch13-count-functions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2\\cdot2\\cdot2=2^3=8$",
+     "why": "Two choices for each of the three inputs."
+    }
+   ],
+   "concept": "$|B|^{|A|}$ functions."
+  },
+  "verify": "2**3",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q06",
+  "topics": [
+   "functions"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $f(x)=x^2+1$, find $f(x+1)$ as a polynomial in $x$.",
+  "answer": {
+   "display": "$x^2+2x+2$",
+   "canonical": "x**2+2*x+2"
+  },
+  "hints": [
+   "Replace every $x$ by $(x+1)$ and expand."
+  ],
+  "formulaIds": [
+   "ch13-function-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(x+1)=(x+1)^2+1$",
+     "why": "Substitute."
+    },
+    {
+     "math": "$=x^2+2x+2$",
+     "why": "Expand."
+    }
+   ],
+   "concept": "Substitute the whole expression for the input."
+  },
+  "verify": "expand((x+1)**2+1)",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q07",
+  "topics": [
+   "functions"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the domain of $f(x)=\\sqrt{x^2-4}$.",
+  "answer": {
+   "display": "$(-\\infty,-2]\\cup[2,\\infty)$",
+   "canonical": "Union(Interval(-oo, -2), Interval(2, oo))"
+  },
+  "hints": [
+   "Need $x^2-4\\ge0$."
+  ],
+  "formulaIds": [
+   "ch13-domain-rules"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(x-2)(x+2)\\ge0$",
+     "why": "Factor."
+    },
+    {
+     "math": "$x\\le-2$ or $x\\ge2$",
+     "why": "Sign analysis."
+    }
+   ],
+   "concept": "A square root needs a non-negative argument."
+  },
+  "verify": "solve_univariate_inequality(x**2-4>=0,x,relational=False)",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q08",
+  "topics": [
+   "functions"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A student says: since $A$ and $B$ have the same number of elements, every function $A\\to B$ must use every element of $B$. Is this correct? Explain.",
+  "answer": {
+   "display": "Incorrect: a function may send two inputs to the same output, leaving some element of B unused.",
+   "canonical": "incorrect"
+  },
+  "hints": [
+   "Try $A=B=\\{1,2\\}$ and send both inputs to 1."
+  ],
+  "formulaIds": [
+   "ch13-function-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$A=B=\\{1,2\\}$, $f(1)=f(2)=1$",
+     "why": "Valid function; every input has one output."
+    },
+    {
+     "math": "$2\\notin$ range",
+     "why": "So not every element of $B$ is used."
+    }
+   ],
+   "concept": "Only injective functions on equal-size finite sets are forced to be onto."
+  },
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q09",
+  "topics": [
+   "functions"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the domain of $f(x)=\\log_{7-x}(5-x)$.",
+  "answer": {
+   "display": "$(-\\infty,5)$",
+   "canonical": "Interval.open(-oo, 5)"
+  },
+  "hints": [
+   "Base must be positive and not 1; argument must be positive."
+  ],
+  "formulaIds": [
+   "ch13-domain-rules"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$7-x>0$ and $7-x\\ne1$: $x<7$, $x\\ne6$",
+     "why": "Conditions on the base."
+    },
+    {
+     "math": "$5-x>0$: $x<5$",
+     "why": "Argument positive."
+    },
+    {
+     "math": "$x<5$ already excludes $6$",
+     "why": "Intersect the conditions."
+    }
+   ],
+   "concept": "Intersect all restrictions."
+  },
+  "verify": "Interval.open(-oo, 5)",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-introduction-to-functions-q10",
+  "topics": [
+   "functions"
+  ],
+  "type": "interval",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the domain of $f(x)=\\sqrt{6-2x}$.",
+  "answer": {
+   "display": "$(-\\infty,3]$",
+   "canonical": "Interval(-oo, 3)"
+  },
+  "hints": [
+   "Need $6-2x\\ge0$."
+  ],
+  "formulaIds": [
+   "ch13-domain-rules"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$6-2x\\ge0\\Rightarrow x\\le3$",
+     "why": "Root needs non-negative argument."
+    }
+   ],
+   "concept": "Domain from a root condition."
+  },
+  "verify": "Interval(-oo, 3)",
+  "chapter": 13,
+  "lesson": "ch13-introduction-to-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

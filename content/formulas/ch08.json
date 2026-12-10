@@ -1,0 +1,192 @@
+[
+ {
+  "id": "ch08-compound-inequality",
+  "name": "Compound inequality",
+  "latex": "a<f(x)<b",
+  "explanation": "Both parts hold together. Apply every operation to all three parts.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "lower and upper bounds"
+   },
+   {
+    "symbol": "f(x)",
+    "meaning": "the middle expression"
+   }
+  ],
+  "conditions": [
+   "Flip both signs if you multiply or divide by a negative."
+  ],
+  "whenToUse": "When x is squeezed between two bounds.",
+  "example": {
+   "problem": "Solve $1<2x-3<7$.",
+   "steps": [
+    "Add 3 to all parts: $4<2x<10$.",
+    "Divide by 2: $2<x<5$."
+   ],
+   "answer": "(2, 5)",
+   "verify": "Interval.open(2, 5)"
+  },
+  "mistakes": [
+   "Changing only the middle part."
+  ],
+  "chapter": 8,
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-inequality-negative-flip",
+  "name": "Sign flip for a negative multiplier",
+  "latex": "a>b\\ \\Rightarrow\\ -a<-b",
+  "explanation": "Multiplying or dividing both sides by a negative number reverses the inequality.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "real numbers"
+   }
+  ],
+  "conditions": [
+   "Applies when multiplying or dividing by a negative number."
+  ],
+  "whenToUse": "Whenever the coefficient of x is negative.",
+  "example": {
+   "problem": "Solve $-2x+3\\ge 9$.",
+   "steps": [
+    "$-2x\\ge 6$.",
+    "Divide by $-2$ and flip: $x\\le -3$."
+   ],
+   "answer": "x <= -3",
+   "verify": "solve(-2*x+3-9,x)[0]+3"
+  },
+  "mistakes": [
+   "Forgetting to flip the sign."
+  ],
+  "chapter": 8,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-inequality-order-rules",
+  "name": "Order rules for inequalities",
+  "latex": "a<b\\Rightarrow a+c<b+c;\\quad a<b,\\ c>0\\Rightarrow ac<bc",
+  "explanation": "Adding any number, or multiplying by a positive number, keeps the order.",
+  "variables": [
+   {
+    "symbol": "a, b, c",
+    "meaning": "real numbers"
+   }
+  ],
+  "conditions": [
+   "For multiplication, c must be positive."
+  ],
+  "whenToUse": "To justify each step when simplifying an inequality.",
+  "example": {
+   "problem": "From $x-3<4$ find $x$.",
+   "steps": [
+    "Add 3 to both sides: $x<7$."
+   ],
+   "answer": "x < 7",
+   "verify": "solve(x-3-4,x)[0]-7"
+  },
+  "mistakes": [
+   "Applying the rule with a negative c."
+  ],
+  "chapter": 8,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-interval-notation",
+  "name": "Interval notation",
+  "latex": "(a,b),\\ [a,b],\\ (a,\\infty),\\ (-\\infty,b]",
+  "explanation": "Round brackets exclude an end point; square brackets include it. Infinity always gets a round bracket.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "end points of the interval"
+   }
+  ],
+  "conditions": [
+   "Use $\\infty$ only with round brackets."
+  ],
+  "whenToUse": "To write the solution set of an inequality.",
+  "example": {
+   "problem": "Write $-2\\le x<5$ as an interval.",
+   "steps": [
+    "$-2$ is included: square bracket.",
+    "5 is excluded: round bracket."
+   ],
+   "answer": "[-2, 5)",
+   "verify": "Interval.Ropen(-2, 5)==Interval(-2, 5, False, True)"
+  },
+  "mistakes": [
+   "Using a square bracket next to infinity."
+  ],
+  "chapter": 8,
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-quadratic-sign-rule",
+  "name": "Sign rule for quadratics with two roots",
+  "latex": "(x-p)(x-q)>0 \\Leftrightarrow x<p \\text{ or } x>q;\\quad (x-p)(x-q)<0 \\Leftrightarrow p<x<q",
+  "explanation": "For an upward parabola with roots $p<q$, it is positive outside the roots and negative between them.",
+  "variables": [
+   {
+    "symbol": "p, q",
+    "meaning": "roots, with $p<q$"
+   }
+  ],
+  "conditions": [
+   "Leading coefficient positive; otherwise multiply by $-1$ and flip the sign first."
+  ],
+  "whenToUse": "After factoring a quadratic inequality.",
+  "example": {
+   "problem": "Solve $x^2-9<0$.",
+   "steps": [
+    "$(x-3)(x+3)<0$.",
+    "Between the roots: $-3<x<3$."
+   ],
+   "answer": "(-3, 3)",
+   "verify": "Interval.open(-3, 3)"
+  },
+  "mistakes": [
+   "Mixing up outside and between."
+  ],
+  "chapter": 8,
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-sign-chart-method",
+  "name": "Sign chart (wavy curve) method",
+  "latex": "\\text{roots}\\to\\text{regions}\\to\\text{test signs}\\to\\text{select}",
+  "explanation": "Critical points split the line into regions where the sign of the expression is constant. Test one value per region.",
+  "variables": [
+   {
+    "symbol": "critical points",
+    "meaning": "zeros of numerator and denominator"
+   }
+  ],
+  "conditions": [
+   "Exclude zeros of the denominator."
+  ],
+  "whenToUse": "For quadratic, higher-degree and rational inequalities.",
+  "example": {
+   "problem": "Solve $(x-2)(x-5)>0$.",
+   "steps": [
+    "Critical points 2 and 5.",
+    "Test 0 (+), 3 (-), 6 (+).",
+    "Keep the positive regions."
+   ],
+   "answer": "x<2 or x>5",
+   "verify": "(0-2)*(0-5)>0"
+  },
+  "mistakes": [
+   "Giving the roots as the final answer."
+  ],
+  "chapter": 8,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

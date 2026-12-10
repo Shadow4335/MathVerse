@@ -1,0 +1,376 @@
+{
+ "title": "Introduction to Patterns and Sequences",
+ "topics": [
+  "patterns"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "Maths often asks you to **spot a pattern and use it to skip repeated work**. Think of Gauss adding $1+2+3+\\dots+100$: instead of adding one number at a time, he noticed a pattern and finished quickly. A computer loop would add the numbers one by one. A good pattern lets us do better.\n\nIn this lesson we learn the basic words (sequence, term, series, partial sum), and how to look at a list of numbers and decide *what rule is hiding behind it*. Later lessons turn these rules into fast formulas.",
+  "definitions": [
+   {
+    "term": "Sequence",
+    "meaning": "An ordered list of numbers arranged by a rule, written $a_1, a_2, a_3, \\dots, a_n, \\dots$. Position matters: $2,4,6$ is not the same as $4,2,6$."
+   },
+   {
+    "term": "Term",
+    "meaning": "One number in the list. $a_n$ is the $n$th term, so $a_1$ is the first term."
+   },
+   {
+    "term": "Series",
+    "meaning": "The sum of the terms of a sequence: $a_1+a_2+a_3+\\cdots$. The sequence $2,4,6,8,\\dots$ gives the series $2+4+6+8+\\cdots$."
+   },
+   {
+    "term": "Partial sum",
+    "meaning": "The sum of the first $n$ terms: $S_n=a_1+a_2+\\cdots+a_n$. For $2,4,6,\\dots$ we get $S_1=2$, $S_2=6$, $S_3=12$."
+   },
+   {
+    "term": "Common difference",
+    "meaning": "If every term differs from the previous one by the same amount $d$, that amount is the common difference. Such a sequence is an Arithmetic Progression (A.P.)."
+   },
+   {
+    "term": "Common ratio",
+    "meaning": "If every term is the previous term multiplied by the same number $r$, then $r$ is the common ratio. Such a sequence is a Geometric Progression (G.P.)."
+   },
+   {
+    "term": "Recurrence relation",
+    "meaning": "A rule that gives each term from the earlier ones, e.g. $a_{n+1}=2a_n+1$ together with a starting value."
+   }
+  ],
+  "properties": [
+   "A sequence can be described by a **formula** for $a_n$ (e.g. $a_n=n^2$) or by a **recurrence** (e.g. $a_1=1,\\ a_{n+1}=a_n+3$).",
+   "To test for an A.P., subtract each term from the next. If all differences are equal, it is an A.P. with that $d$.",
+   "To test for a G.P., divide each term by the previous one. If all ratios are equal, it is a G.P. with that $r$.",
+   "Partial sums link to terms: $S_n=S_{n-1}+a_n$, so $a_n=S_n-S_{n-1}$ for $n\\ge 2$, and $a_1=S_1$.",
+   "A pattern seen in a few terms is only a **guess**. To be sure, check it follows from the rule (for example by substituting into the recurrence)."
+  ],
+  "formulaIds": [
+   "ch14-partial-sum-definition",
+   "ch14-nth-term-from-partial-sums",
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Is $2, 5, 8, 11, 14,\\dots$ an arithmetic progression? Find the next two terms.",
+    "steps": [
+     {
+      "math": "5-2=3,\\ 8-5=3,\\ 11-8=3,\\ 14-11=3",
+      "why": "Find the difference between each pair of neighbours. They are all equal, so it is an A.P."
+     },
+     {
+      "math": "d=3",
+      "why": "The common difference is that constant amount."
+     },
+     {
+      "math": "14+3=17,\\quad 17+3=20",
+      "why": "To continue an A.P., keep adding $d$."
+     }
+    ],
+    "answer": "Yes, $d=3$; next terms are $17$ and $20$.",
+    "verify": "5-2==8-5 and 8-5==11-8 and 11-8==14-11 and 14+3==17 and 17+3==20",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "For $a_n=n^2$, list the first four terms, then find $S_4$.",
+    "steps": [
+     {
+      "math": "a_1=1,\\ a_2=4,\\ a_3=9,\\ a_4=16",
+      "why": "Put $n=1,2,3,4$ into the formula."
+     },
+     {
+      "math": "S_4=1+4+9+16",
+      "why": "$S_4$ means the sum of the first four terms."
+     },
+     {
+      "math": "S_4=30",
+      "why": "Add: $1+4=5$, $5+9=14$, $14+16=30$."
+     }
+    ],
+    "answer": "$S_4=30$",
+    "verify": "1+4+9+16==30",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A sequence has $a_n=3n-1$. Write the first four terms and decide whether it is an A.P. Find $S_4$.",
+    "steps": [
+     {
+      "math": "a_1=2,\\ a_2=5,\\ a_3=8,\\ a_4=11",
+      "why": "Substitute $n=1,\\dots,4$."
+     },
+     {
+      "math": "a_{n+1}-a_n=3(n+1)-1-(3n-1)=3",
+      "why": "The difference is the same number for every $n$, so it is an A.P. with $d=3$."
+     },
+     {
+      "math": "S_4=2+5+8+11=26",
+      "why": "Add the four terms."
+     }
+    ],
+    "answer": "A.P. with $d=3$; $S_4=26$.",
+    "verify": "Sum(3*k-1,(k,1,4)).doit()==26 and simplify(3*(n+1)-1-(3*n-1))==3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Is $3,6,12,24,48,\\dots$ an A.P.? What pattern does it follow?",
+    "steps": [
+     {
+      "math": "6-3=3,\\ 12-6=6,\\ 24-12=12",
+      "why": "The differences are not constant, so it is not an A.P."
+     },
+     {
+      "math": "\\tfrac{6}{3}=2,\\ \\tfrac{12}{6}=2,\\ \\tfrac{24}{12}=2,\\ \\tfrac{48}{24}=2",
+      "why": "Check ratios instead. They are all equal."
+     },
+     {
+      "math": "a_n=3\\cdot 2^{\\,n-1}",
+      "why": "Each step multiplies by 2, so term $n$ is $3$ times $2$ taken $n-1$ times."
+     }
+    ],
+    "answer": "Not an A.P.; it is a G.P. with $r=2$, $a_n=3\\cdot2^{n-1}$.",
+    "verify": "Rational(6,3)==Rational(12,6) and Rational(12,6)==Rational(24,12) and Rational(24,12)==Rational(48,24) and 3*2**(5-1)==48",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The sum of the first $n$ terms of a sequence is $S_n=n^2+n$. Find $a_n$.",
+    "steps": [
+     {
+      "math": "a_1=S_1=1+1=2",
+      "why": "The first partial sum is just the first term."
+     },
+     {
+      "math": "a_n=S_n-S_{n-1}",
+      "why": "$S_n$ has one more term ($a_n$) than $S_{n-1}$, so subtracting leaves $a_n$."
+     },
+     {
+      "math": "a_n=(n^2+n)-\\big[(n-1)^2+(n-1)\\big]=n^2+n-(n^2-n)",
+      "why": "Expand $(n-1)^2+(n-1)=n^2-2n+1+n-1=n^2-n$."
+     },
+     {
+      "math": "a_n=2n",
+      "why": "For $n=1$ this gives $2$, matching $a_1$, so the formula holds for all $n\\ge1$."
+     }
+    ],
+    "answer": "$a_n=2n$",
+    "verify": "simplify((n**2+n)-((n-1)**2+(n-1))-2*n)==0",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A sequence is defined by $a_1=1,\\ a_{n+1}=2a_n+1$. Find $a_2,\\dots,a_5$, guess a formula, and check the guess.",
+    "steps": [
+     {
+      "math": "a_2=3,\\ a_3=7,\\ a_4=15,\\ a_5=31",
+      "why": "Apply the rule repeatedly: $2\\cdot1+1=3$, $2\\cdot3+1=7$, and so on."
+     },
+     {
+      "math": "a_n=2^n-1",
+      "why": "The terms are one less than $2,4,8,16,32$, which suggests $2^n-1$."
+     },
+     {
+      "math": "2(2^n-1)+1=2^{n+1}-2+1=2^{n+1}-1",
+      "why": "If $a_n=2^n-1$, the rule gives $a_{n+1}=2^{n+1}-1$, which is the same formula at $n+1$. So the guess is consistent with the recurrence and with $a_1=1$."
+     }
+    ],
+    "answer": "$a_n=2^n-1$",
+    "verify": "simplify(2*(2**n-1)+1-(2**(n+1)-1))==0 and 2**1-1==1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A locality has $50$ patients, doubling every $3$ days. Write the number after $t$ days and find when it reaches $1000$.",
+    "steps": [
+     {
+      "math": "N(t)=50\\cdot 2^{t/3}",
+      "why": "Doubling happens $t/3$ times in $t$ days; each doubling multiplies by 2."
+     },
+     {
+      "math": "50\\cdot2^{t/3}=1000\\ \\Rightarrow\\ 2^{t/3}=20",
+      "why": "Divide both sides by 50."
+     },
+     {
+      "math": "\\tfrac t3=\\log_2 20\\ \\Rightarrow\\ t=3\\log_2 20",
+      "why": "Take $\\log_2$ of both sides to bring the exponent down."
+     },
+     {
+      "math": "t\\approx 3\\times4.32\\approx 12.97",
+      "why": "$\\log_2 20\\approx4.322$. So about 13 days."
+     }
+    ],
+    "answer": "$N(t)=50\\cdot2^{t/3}$; $t=3\\log_2 20\\approx13$ days.",
+    "verify": "simplify(50*2**(3*log(20,2)/3)-1000)==0 and abs(3*log(20)/log(2)-12.97)<0.01",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Terms of 2, 5, 8, 11, 14 (A.P.) as points",
+    "view": [
+     0,
+     6,
+     0,
+     16
+    ],
+    "functions": [
+     {
+      "expr": "3*x-1",
+      "label": "3x-1 (line through the terms)"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 2,
+      "label": "a1"
+     },
+     {
+      "x": 2,
+      "y": 5,
+      "label": "a2"
+     },
+     {
+      "x": 3,
+      "y": 8,
+      "label": "a3"
+     },
+     {
+      "x": 4,
+      "y": 11,
+      "label": "a4"
+     },
+     {
+      "x": 5,
+      "y": 14,
+      "label": "a5"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   },
+   {
+    "title": "Terms of 3, 6, 12, 24, 48 (G.P.) grow like a curve",
+    "view": [
+     0,
+     6,
+     0,
+     55
+    ],
+    "functions": [
+     {
+      "expr": "3*2^(x-1)",
+      "label": "3·2^(x-1)"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 3,
+      "label": "a1"
+     },
+     {
+      "x": 2,
+      "y": 6,
+      "label": "a2"
+     },
+     {
+      "x": 3,
+      "y": 12,
+      "label": "a3"
+     },
+     {
+      "x": 4,
+      "y": 24,
+      "label": "a4"
+     },
+     {
+      "x": 5,
+      "y": 48,
+      "label": "a5"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Computing $1+2+\\dots+n$ quickly instead of adding in a loop (Gauss's idea).",
+   "Growth models: an outbreak doubling every few days follows a G.P. type pattern.",
+   "Algorithms: loops that add terms one by one correspond to partial sums; formulas give the answer without the loop."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Calling a sequence an A.P. after checking only the first two terms.",
+    "fix": "Check every neighbouring pair, or prove the difference is constant for all $n$."
+   },
+   {
+    "mistake": "Mixing up sequence and series.",
+    "fix": "A sequence is a list (2, 4, 6); a series is its sum (2 + 4 + 6)."
+   },
+   {
+    "mistake": "Using $a_n=S_n-S_{n-1}$ for $n=1$.",
+    "fix": "For $n=1$ use $a_1=S_1$ (there is no $S_0$ term in the sum)."
+   },
+   {
+    "mistake": "Assuming a pattern from 3-4 terms is proved.",
+    "fix": "Treat it as a guess and check it against the rule."
+   }
+  ],
+  "examTips": [
+   "Write the differences and the ratios in a small table; one of them is usually constant.",
+   "Index carefully: the first term is $a_1$, and the $n$th term is $n-1$ steps after it.",
+   "If asked for a formula, test it on the first 2-3 terms before submitting."
+  ],
+  "summary": [
+   "A sequence is an ordered list; a series is the sum of its terms; $S_n$ is the sum of the first $n$ terms.",
+   "Constant difference means A.P.; constant ratio means G.P.",
+   "$a_n=S_n-S_{n-1}$ for $n\\ge2$ and $a_1=S_1$.",
+   "Always check a guessed pattern against the rule."
+  ]
+ },
+ "official": [
+  {
+   "field": "sections.definitions",
+   "resourceId": "R02",
+   "page": 3
+  },
+  {
+   "field": "sections.properties",
+   "resourceId": "R02",
+   "page": 5
+  }
+ ],
+ "id": "ch14-introduction-to-patterns-and-sequences",
+ "chapter": 14,
+ "sources": [
+  {
+   "resourceId": "R02",
+   "pages": [
+    1,
+    2,
+    3,
+    22,
+    11,
+    12,
+    4,
+    5,
+    6,
+    19
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

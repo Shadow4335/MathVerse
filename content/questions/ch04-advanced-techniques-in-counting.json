@@ -1,0 +1,472 @@
+[
+ {
+  "id": "ch04-advanced-techniques-in-counting-q01",
+  "topics": [
+   "complementary counting"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A 3-digit code uses digits 0 to 9, with repeats allowed. How many codes contain at least one 5?",
+  "answer": {
+   "display": "271",
+   "canonical": "271"
+  },
+  "hints": [
+   "Count codes with no 5, then subtract from the total."
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$10^3-9^3=1000-729=271$",
+     "why": "Total minus codes with no 5."
+    }
+   ],
+   "concept": "At least one = total - none."
+  },
+  "verify": "10**3-9**3",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q02",
+  "topics": [
+   "restricted arrangements"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the number of arrangements with A and B NOT together equals (total arrangements) minus (arrangements with A and B together).",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Every arrangement is either together or not together."
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Not together $=$ Total $-$ Together",
+     "why": "The two cases cover everything and do not overlap."
+    }
+   ],
+   "concept": "Complement."
+  },
+  "verify": null,
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q03",
+  "topics": [
+   "restricted arrangements"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "4 friends sit in a row. In how many ways can they sit if two particular friends sit together?",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "Make a block of the two friends."
+  ],
+  "formulaIds": [
+   "ch04-block-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3!\\times2!=12$",
+     "why": "3 items after gluing, 2 orders inside the block."
+    }
+   ],
+   "concept": "Block method."
+  },
+  "verify": "factorial(3)*2",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q04",
+  "topics": [
+   "complementary counting"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A coin is tossed 3 times. What is the complement of the event 'at least one head'?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Exactly one head",
+    "correct": false,
+    "explanation": "That is only one of the cases in 'at least one'."
+   },
+   {
+    "id": "b",
+    "text": "No heads",
+    "correct": true,
+    "explanation": "Everything not 'at least one head' is zero heads."
+   },
+   {
+    "id": "c",
+    "text": "All heads",
+    "correct": false,
+    "explanation": "All heads is included in 'at least one'."
+   },
+   {
+    "id": "d",
+    "text": "Two heads",
+    "correct": false,
+    "explanation": "Also included in 'at least one'."
+   }
+  ],
+  "answer": {
+   "display": "No heads",
+   "canonical": "b"
+  },
+  "hints": [
+   "What is left if you remove all outcomes with 1, 2 or 3 heads?"
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Complement $=$ no heads",
+     "why": "Only outcomes with 0 heads are missing from 'at least one'."
+    }
+   ],
+   "concept": "Complement of 'at least one'."
+  },
+  "verify": "'b'",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q05",
+  "topics": [
+   "restricted arrangements"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "7 people stand in a row. In how many ways can two particular people A and B NOT stand next to each other?",
+  "answer": {
+   "display": "3600",
+   "canonical": "3600"
+  },
+  "hints": [
+   "Total is $7!$.",
+   "Together is $6!\\times2$."
+  ],
+  "formulaIds": [
+   "ch04-block-method",
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$7!=5040$",
+     "why": "Total."
+    },
+    {
+     "math": "Together $=6!\\cdot2=1440$",
+     "why": "Block method."
+    },
+    {
+     "math": "$5040-1440=3600$",
+     "why": "Complement."
+    }
+   ],
+   "concept": "Not together."
+  },
+  "verify": "factorial(7)-2*factorial(6)",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q06",
+  "topics": [
+   "restricted arrangements"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "4 boys and 3 girls stand in a row. In how many ways can they stand if all girls stand together?",
+  "answer": {
+   "display": "720",
+   "canonical": "720"
+  },
+  "hints": [
+   "Block of 3 girls plus 4 boys is 5 items."
+  ],
+  "formulaIds": [
+   "ch04-block-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$5!\\times3!=120\\times6=720$",
+     "why": "5 items, 6 inner orders."
+    }
+   ],
+   "concept": "Block method."
+  },
+  "verify": "factorial(5)*factorial(3)",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q07",
+  "topics": [
+   "complementary counting"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many 4-digit strings from the digits 1 to 9 (repeats allowed) contain at least one even digit?",
+  "answer": {
+   "display": "5936",
+   "canonical": "5936"
+  },
+  "hints": [
+   "Even digits are 2, 4, 6, 8. Odd digits: 5."
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Total $=9^4=6561$",
+     "why": "9 choices per place."
+    },
+    {
+     "math": "All odd $=5^4=625$",
+     "why": "Odd digits 1, 3, 5, 7, 9."
+    },
+    {
+     "math": "$6561-625=5936$",
+     "why": "Complement."
+    }
+   ],
+   "concept": "At least one = total - none."
+  },
+  "verify": "9**4-5**4",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q08",
+  "topics": [
+   "complementary counting"
+  ],
+  "type": "explain",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Why is it usually easier to count 'at least one' by subtracting 'none' from the total?",
+  "answer": {
+   "display": "'At least one' splits into many cases (1, 2, 3, ...), while 'none' is a single simple case. So total minus none needs far less work.",
+   "canonical": "fewer cases via complement"
+  },
+  "hints": [
+   "Count the cases in each approach."
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Wanted $=$ Total $-$ None",
+     "why": "One easy case replaces many."
+    }
+   ],
+   "concept": "Choose the side with fewer cases."
+  },
+  "verify": null,
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q09",
+  "topics": [
+   "complementary counting"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A committee of 4 is chosen from 5 men and 4 women. How many committees contain at least one man and at least one woman?",
+  "answer": {
+   "display": "120",
+   "canonical": "120"
+  },
+  "hints": [
+   "Subtract all-men and all-women committees from the total."
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Total $=\\binom{9}{4}=126$",
+     "why": "All committees."
+    },
+    {
+     "math": "All men $=\\binom{5}{4}=5$, all women $=\\binom{4}{4}=1$",
+     "why": "The two unwanted cases."
+    },
+    {
+     "math": "$126-5-1=120$",
+     "why": "Complement."
+    }
+   ],
+   "concept": "Subtract the two extreme cases."
+  },
+  "verify": "binomial(9,4)-binomial(5,4)-binomial(4,4)",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q10",
+  "topics": [
+   "restricted arrangements"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "5 boys and 3 girls stand in a row so that no two girls are next to each other. How many arrangements are there?",
+  "answer": {
+   "display": "14400",
+   "canonical": "14400"
+  },
+  "hints": [
+   "Arrange the boys first.",
+   "The boys create 6 gaps; choose and order 3 gaps for the girls."
+  ],
+  "formulaIds": [
+   "ch04-block-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Boys: $5!=120$",
+     "why": "Arrange boys first."
+    },
+    {
+     "math": "Gaps: 6, girls placed: $^6P_3=120$",
+     "why": "Each girl takes a different gap, order matters."
+    },
+    {
+     "math": "$120\\times120=14400$",
+     "why": "Multiply."
+    }
+   ],
+   "concept": "Gap method."
+  },
+  "verify": "factorial(5)*factorial(6)/factorial(3)",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-advanced-techniques-in-counting-q11",
+  "topics": [
+   "restricted arrangements"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many odd 4-digit numbers (first digit not 0) can be formed from digits 0 to 9 with no digit repeated?",
+  "answer": {
+   "display": "2240",
+   "canonical": "2240"
+  },
+  "hints": [
+   "Fill the units digit first (5 choices).",
+   "Then the first digit, which cannot be 0 or the units digit."
+  ],
+  "formulaIds": [
+   "ch04-block-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Units: 5 choices (1, 3, 5, 7, 9)",
+     "why": "The number is odd."
+    },
+    {
+     "math": "First digit: 8 choices",
+     "why": "Not 0 and not the units digit."
+    },
+    {
+     "math": "Middle two: $8\\times7$",
+     "why": "Remaining unused digits, 0 allowed."
+    },
+    {
+     "math": "$5\\times8\\times8\\times7=2240$",
+     "why": "Multiply."
+    }
+   ],
+   "concept": "Most restricted place first."
+  },
+  "verify": "5*8*8*7",
+  "chapter": 4,
+  "lesson": "ch04-advanced-techniques-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,379 @@
+[
+ {
+  "id": "ch05-recurrence-relations-in-counting-q01",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "With steps of 1 or 2, there are $a_1=1,\\ a_2=2,\\ a_3=3,\\ a_4=5$ ways to climb. Find $a_5$.",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Add the previous two terms."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$a_5=a_4+a_3=5+3$",
+     "why": "Stairs recurrence."
+    },
+    {
+     "math": "$=8$",
+     "why": "Add."
+    }
+   ],
+   "concept": "Fibonacci-type."
+  },
+  "verify": "5 + 3",
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q02",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A culture starts with 100 bacteria and doubles every hour. Find $P_4$, the population after 4 hours.",
+  "answer": {
+   "display": "1600",
+   "canonical": "1600"
+  },
+  "hints": [
+   "$P_n=2P_{n-1}$."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-doubling"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$P_4=100\\cdot2^4$",
+     "why": "Doubling 4 times."
+    },
+    {
+     "math": "$=1600$",
+     "why": "Evaluate."
+    }
+   ],
+   "concept": "Doubling recurrence."
+  },
+  "verify": "100*2**4",
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q03",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: for stairs climbed with steps of 1 or 2, $a_n=a_{n-1}+a_{n-2}$.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Think about the last step."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Last step 1 leaves $n-1$; last step 2 leaves $n-2$",
+     "why": "Two disjoint cases to add."
+    }
+   ],
+   "concept": "Last-step method."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q04",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many binary strings of length 5 have no two consecutive 1s?",
+  "answer": {
+   "display": "13",
+   "canonical": "13"
+  },
+  "hints": [
+   "$b_n=b_{n-1}+b_{n-2}$ with $b_1=2,b_2=3$."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$b_3=5,\\ b_4=8$",
+     "why": "Apply the rule."
+    },
+    {
+     "math": "$b_5=8+5=13$",
+     "why": "Add."
+    }
+   ],
+   "concept": "Fibonacci-type recurrence."
+  },
+  "verify": "8 + 5",
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q05",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which recurrence describes a population that triples every hour, with $P_0=10$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$P_n=P_{n-1}+3$",
+    "correct": false,
+    "explanation": "This adds 3 each hour."
+   },
+   {
+    "id": "b",
+    "text": "$P_n=3P_{n-1}$",
+    "correct": true,
+    "explanation": "Multiply by 3 each hour."
+   },
+   {
+    "id": "c",
+    "text": "$P_n=3P_{n-1}+10$",
+    "correct": false,
+    "explanation": "The extra $+10$ is not in the story."
+   }
+  ],
+  "answer": {
+   "display": "$P_n=3P_{n-1}$",
+   "canonical": "b"
+  },
+  "hints": [
+   "Tripling means multiply by 3."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-doubling"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$P_n=3P_{n-1}$",
+     "why": "Each term is 3 times the last."
+    }
+   ],
+   "concept": "Growth recurrence."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q06",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In how many ways can you climb 7 stairs using steps of 1 or 2?",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "$a_5=8$, $a_6=13$."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$a_6=8+5=13$",
+     "why": "Using $a_4=5,a_5=8$."
+    },
+    {
+     "math": "$a_7=13+8=21$",
+     "why": "Add."
+    }
+   ],
+   "concept": "Stairs recurrence."
+  },
+  "similarId": "ch05-recurrence-relations-in-counting-q01",
+  "verify": "13 + 8",
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q07",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Strings of length $n$ over $\\{A,B,C\\}$ have no two adjacent A's. With $s_n=2s_{n-1}+2s_{n-2}$, $s_1=3$, $s_2=8$, find $s_4$.",
+  "answer": {
+   "display": "60",
+   "canonical": "60"
+  },
+  "hints": [
+   "First find $s_3$."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$s_3=2(8)+2(3)=22$",
+     "why": "Apply the rule."
+    },
+    {
+     "math": "$s_4=2(22)+2(8)=60$",
+     "why": "Apply again."
+    }
+   ],
+   "concept": "Second-order recurrence."
+  },
+  "verify": "2*22 + 2*8",
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q08",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In how many ways can a $2\\times6$ board be tiled with $2\\times1$ dominoes (either orientation)?",
+  "answer": {
+   "display": "13",
+   "canonical": "13"
+  },
+  "hints": [
+   "Leftmost column: one vertical domino, or two horizontal ones."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$t_n=t_{n-1}+t_{n-2}$, $t_1=1,t_2=2$",
+     "why": "A vertical domino leaves $n-1$ columns; a pair of horizontal ones leaves $n-2$."
+    },
+    {
+     "math": "$t_3=3,t_4=5,t_5=8,t_6=13$",
+     "why": "Add successive terms."
+    }
+   ],
+   "concept": "Same recurrence as stairs."
+  },
+  "verify": "8 + 5",
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-relations-in-counting-q09",
+  "topics": [
+   "recurrence relations"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the number of ways to climb $n$ stairs with 1-steps and 2-steps satisfies $a_n=a_{n-1}+a_{n-2}$.",
+  "answer": {
+   "display": "Split by the last step: if it is 1, $a_{n-1}$ ways remain; if it is 2, $a_{n-2}$ ways remain; the cases are disjoint, so add.",
+   "canonical": "explain"
+  },
+  "hints": [
+   "Look at the final step only."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Last step 1: $a_{n-1}$ ways",
+     "why": "The first $n-1$ stairs are climbed any way."
+    },
+    {
+     "math": "Last step 2: $a_{n-2}$ ways",
+     "why": "The first $n-2$ stairs are climbed any way."
+    },
+    {
+     "math": "Total $a_{n-1}+a_{n-2}$",
+     "why": "Disjoint cases add."
+    }
+   ],
+   "concept": "Case split on last step."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-recurrence-relations-in-counting",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,231 @@
+{
+ "title": "Arithmetic Progressions: Basics and Formulas",
+ "topics": [
+  "AP",
+  "common difference",
+  "nth term of AP",
+  "sum of AP"
+ ],
+ "prerequisites": [
+  "Introduction to Patterns and Sequences"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "An **arithmetic progression (AP)** is a list of numbers where you add the same amount each step. For example $4, 7, 10, 13, \\dots$ adds $3$ each time. Instead of writing every term, we can jump straight to the 20th term or add up the whole list with two short formulas. Gauss' trick of pairing the first and last terms gives the sum formula.",
+  "definitions": [
+   {
+    "term": "Arithmetic progression",
+    "meaning": "A sequence in which every term after the first is obtained by adding a fixed number to the previous term."
+   },
+   {
+    "term": "First term $a$",
+    "meaning": "The starting number of the AP."
+   },
+   {
+    "term": "Common difference $d$",
+    "meaning": "The fixed amount added each step: $d = a_{n+1} - a_n$. It can be negative (a decreasing AP) or zero."
+   },
+   {
+    "term": "nth term $a_n$",
+    "meaning": "The term in position $n$. It equals $a$ plus $(n-1)$ copies of $d$."
+   },
+   {
+    "term": "Sum $S_n$",
+    "meaning": "The total of the first $n$ terms: $S_n = a_1 + a_2 + \\dots + a_n$."
+   }
+  ],
+  "properties": [
+   "$a_n = a + (n-1)d$: to reach term $n$ from term 1 you add $d$ exactly $n-1$ times.",
+   "$S_n = \\dfrac{n}{2}(a + a_n) = \\dfrac{n}{2}\\big(2a + (n-1)d\\big)$.",
+   "Terms equally far from the two ends add to the same total, namely $a + a_n$. This is Gauss' pairing idea.",
+   "Each term (except the ends) is the average of its neighbours: $a_k = \\dfrac{a_{k-1}+a_{k+1}}{2}$.",
+   "Also $a_n = S_n - S_{n-1}$ for $n \\ge 2$."
+  ],
+  "formulaIds": [
+   "ch14-ap-nth-term",
+   "ch14-ap-sum"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the 20th term of the AP $4, 7, 10, 13, 16, \\dots$",
+    "steps": [
+     {
+      "math": "a = 4,\\; d = 7 - 4 = 3",
+      "why": "Read the first term and the step size from the list."
+     },
+     {
+      "math": "a_{20} = 4 + (20-1)\\cdot 3",
+      "why": "Use $a_n = a + (n-1)d$ with $n = 20$."
+     },
+     {
+      "math": "a_{20} = 4 + 57 = 61",
+      "why": "Multiply and add."
+     }
+    ],
+    "answer": "61",
+    "verify": "4+19*3-61",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "For the AP $13, 7, 1, -5, \\dots$ find $d$ and the $n$th term.",
+    "steps": [
+     {
+      "math": "d = 7 - 13 = -6",
+      "why": "Subtract a term from the next one\\; a negative result means the AP decreases."
+     },
+     {
+      "math": "a_n = 13 + (n-1)(-6)",
+      "why": "Substitute $a = 13$ and $d = -6$."
+     },
+     {
+      "math": "a_n = 19 - 6n",
+      "why": "Expand and simplify."
+     }
+    ],
+    "answer": "d = -6, a_n = 19 - 6n",
+    "verify": "13+(5-1)*(-6)-(19-6*5)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the sum of $5 + 8 + 11 + \\dots + 32$.",
+    "steps": [
+     {
+      "math": "32 = 5 + (n-1)\\cdot 3 \\Rightarrow n = 10",
+      "why": "First find how many terms there are using the nth term formula."
+     },
+     {
+      "math": "S_{10} = \\dfrac{10}{2}(5 + 32)",
+      "why": "Use $S_n = \\frac{n}{2}(a + a_n)$."
+     },
+     {
+      "math": "S_{10} = 5 \\cdot 37 = 185",
+      "why": "Compute."
+     }
+    ],
+    "answer": "185",
+    "verify": "Rational(10,2)*(5+32)-185",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "An amphitheater has 50 rows: 30 seats in row 1, 32 in row 2, 34 in row 3, and so on. How many seats in total?",
+    "steps": [
+     {
+      "math": "a = 30,\\; d = 2,\\; n = 50",
+      "why": "Seats rise by 2 per row, so this is an AP."
+     },
+     {
+      "math": "S_{50} = \\dfrac{50}{2}\\big(2\\cdot 30 + 49\\cdot 2\\big)",
+      "why": "Use $S_n = \\frac n2(2a + (n-1)d)$ since the last term is not given."
+     },
+     {
+      "math": "S_{50} = 25 \\cdot 158 = 3950",
+      "why": "$60 + 98 = 158$, then multiply."
+     }
+    ],
+    "answer": "3950",
+    "verify": "25*(2*30+49*2)-3950",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The sum of the first $n$ terms of an AP satisfies $S_m/S_n = m^2/n^2$ for all positive integers $m,n$. Find $a_{10}/a_5$.",
+    "steps": [
+     {
+      "math": "\\dfrac{S_n}{n^2} = \\text{constant } c \\Rightarrow S_n = c\\,n^2",
+      "why": "The ratio condition says $S_n/n^2$ is the same for every $n$."
+     },
+     {
+      "math": "a_n = S_n - S_{n-1} = c\\big(n^2 - (n-1)^2\\big) = c(2n-1)",
+      "why": "A term is the difference of consecutive sums."
+     },
+     {
+      "math": "\\dfrac{a_{10}}{a_5} = \\dfrac{19c}{9c} = \\dfrac{19}{9}",
+      "why": "The constant $c$ cancels."
+     }
+    ],
+    "answer": "19/9",
+    "verify": "Rational(19,9)-Rational(2*10-1,2*5-1)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Seating in theatres, stacked logs or bricks where each layer has a fixed number more than the last.",
+   "Simple interest: the balance after each year grows by the same amount, giving an AP.",
+   "Regular savings plans where you deposit a fixed extra amount each month."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using $a_n = a + nd$ instead of $a + (n-1)d$.",
+    "fix": "Term 1 needs zero steps, so term $n$ needs $n-1$ steps."
+   },
+   {
+    "mistake": "Applying $S_n = \\frac n2(a + a_n)$ with the wrong $n$ (e.g. using the last term's value as $n$).",
+    "fix": "Find $n$ first from $a_n = a + (n-1)d$."
+   },
+   {
+    "mistake": "Dropping the sign of a negative $d$.",
+    "fix": "Always compute $d$ as later term minus earlier term and keep the sign."
+   }
+  ],
+  "examTips": [
+   "If three numbers are in AP, write them as $a-d, a, a+d$\\; their sum is $3a$.",
+   "Use $S_n = \\frac n2(a + a_n)$ when the last term is known, and the $2a+(n-1)d$ form otherwise.",
+   "For problems about $S_m/S_n$, try writing $S_n$ as a quadratic in $n$ with no constant term."
+  ],
+  "summary": [
+   "An AP adds a fixed common difference $d$ each step.",
+   "$a_n = a + (n-1)d$.",
+   "$S_n = \\frac n2(a + a_n) = \\frac n2(2a + (n-1)d)$.",
+   "$a_n = S_n - S_{n-1}$ links terms and sums."
+  ]
+ },
+ "official": [],
+ "id": "ch14-arithmetic-progressions-basics-and-formulas",
+ "chapter": 14,
+ "sources": [
+  {
+   "resourceId": "R31",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R02",
+   "pages": [
+    6,
+    7,
+    20,
+    21,
+    11,
+    12,
+    25,
+    26,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    7,
+    8
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

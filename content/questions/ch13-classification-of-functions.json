@@ -1,0 +1,448 @@
+[
+ {
+  "id": "ch13-classification-of-functions-q01",
+  "topics": [
+   "bijective"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the identity function $f:\\mathbb R\\to\\mathbb R$, $f(x)=x$, is bijective.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Is each output reached once?"
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(a)=f(b)\\Rightarrow a=b$, and $f(y)=y$",
+     "why": "One-one and onto."
+    }
+   ],
+   "concept": "Identity is bijective."
+  },
+  "verify": "True",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q02",
+  "topics": [
+   "onto"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the constant function $f(x)=2$ from $\\mathbb R$ to $\\mathbb R$ is onto.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "What is the range?"
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Range $=\\{2\\}\\ne\\mathbb R$",
+     "why": "Only 2 is reached."
+    }
+   ],
+   "concept": "Onto needs range = codomain."
+  },
+  "verify": "False",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q03",
+  "topics": [
+   "one-one"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which function $\\mathbb R\\to\\mathbb R$ is one-one?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$x^2$",
+    "correct": false,
+    "explanation": "$f(1)=f(-1)$."
+   },
+   {
+    "id": "b",
+    "text": "$|x|$",
+    "correct": false,
+    "explanation": "$f(1)=f(-1)$."
+   },
+   {
+    "id": "c",
+    "text": "$x^3$",
+    "correct": true,
+    "explanation": "Cube roots are unique."
+   },
+   {
+    "id": "d",
+    "text": "$5$",
+    "correct": false,
+    "explanation": "Constant."
+   }
+  ],
+  "answer": {
+   "display": "c",
+   "canonical": "c"
+  },
+  "hints": [
+   "Look for two inputs with the same output."
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$a^3=b^3\\Rightarrow a=b$",
+     "why": "Real cube root is unique."
+    }
+   ],
+   "concept": "Horizontal line test."
+  },
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q04",
+  "topics": [
+   "one-one"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many one-one functions are there from a 3-element set to a 5-element set?",
+  "answer": {
+   "display": "60",
+   "canonical": "60"
+  },
+  "hints": [
+   "Choose images one input at a time without repeating."
+  ],
+  "formulaIds": [
+   "ch13-count-injective"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$5\\cdot4\\cdot3=60$",
+     "why": "Each next input has one fewer free output."
+    }
+   ],
+   "concept": "Injective count $n(n-1)\\cdots(n-m+1)$."
+  },
+  "verify": "5*4*3",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q05",
+  "topics": [
+   "bijective"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many bijections are there from a 4-element set to itself?",
+  "answer": {
+   "display": "24",
+   "canonical": "24"
+  },
+  "hints": [
+   "A bijection on a finite set is a rearrangement."
+  ],
+  "formulaIds": [
+   "ch13-count-injective"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$4!=24$",
+     "why": "Injective count with $m=n=4$."
+    }
+   ],
+   "concept": "Bijections on $n$ elements: $n!$."
+  },
+  "verify": "factorial(4)",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q06",
+  "topics": [
+   "onto"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the range of $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-4x+5$.",
+  "answer": {
+   "display": "$[1,\\infty)$",
+   "canonical": "Interval(1, oo)"
+  },
+  "hints": [
+   "Complete the square."
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(x)=(x-2)^2+1$",
+     "why": "Complete the square."
+    },
+    {
+     "math": "Minimum 1, no upper bound, so $[1,\\infty)$",
+     "why": "Square is $\\ge0$."
+    }
+   ],
+   "concept": "Range via completing the square."
+  },
+  "verify": "Interval(1, oo)",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q07",
+  "topics": [
+   "onto"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many onto functions are there from a 3-element set to a 2-element set?",
+  "answer": {
+   "display": "6",
+   "canonical": "6"
+  },
+  "hints": [
+   "Count all functions, then remove those missing an element of the codomain."
+  ],
+  "formulaIds": [
+   "ch13-count-onto"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "All functions: $2^3=8$",
+     "why": "Two choices per input."
+    },
+    {
+     "math": "Constant functions (not onto): 2, so $8-2=6$",
+     "why": "Remove those missing a codomain element."
+    }
+   ],
+   "concept": "Inclusion-exclusion for onto counts."
+  },
+  "verify": "2**3-2",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q08",
+  "topics": [
+   "bijective"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $f(x)=x^2$ from $\\mathbb R$ to $\\mathbb R$ is not bijective, and how to change domain and codomain to make it bijective.",
+  "answer": {
+   "display": "It is many-one ($f(2)=f(-2)$) and not onto (negatives unreachable). Restrict to $f:[0,\\infty)\\to[0,\\infty)$ to make it bijective.",
+   "canonical": "many-one, not onto; restrict to [0,oo)"
+  },
+  "hints": [
+   "Find two inputs with the same output and an unreachable output."
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(2)=f(-2)=4$, and $-1$ is never an output",
+     "why": "Fails one-one and onto."
+    },
+    {
+     "math": "On $[0,\\infty)\\to[0,\\infty)$, $x=\\sqrt y$ is unique",
+     "why": "Now one-one and onto."
+    }
+   ],
+   "concept": "Restrict domain and codomain to get a bijection."
+  },
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q09",
+  "topics": [
+   "onto"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many onto functions are there from a 4-element set to a 3-element set?",
+  "answer": {
+   "display": "36",
+   "canonical": "36"
+  },
+  "hints": [
+   "Total $3^4$, subtract those missing at least one output."
+  ],
+  "formulaIds": [
+   "ch13-count-onto"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3^4-\\binom31 2^4+\\binom32 1^4$",
+     "why": "Inclusion-exclusion."
+    },
+    {
+     "math": "$81-48+3=36$",
+     "why": "Evaluate."
+    }
+   ],
+   "concept": "Onto count by inclusion-exclusion."
+  },
+  "verify": "3**4-3*2**4+3",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q10",
+  "topics": [
+   "bijective"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the inverse of the bijection $f(x)=2x+1$, as an expression in $x$.",
+  "answer": {
+   "display": "$\\frac{x-1}{2}$",
+   "canonical": "(x-1)/2"
+  },
+  "hints": [
+   "Solve $y=2x+1$ for $x$, then rename."
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$y=2x+1\\Rightarrow x=\\frac{y-1}{2}$",
+     "why": "Solve for the input."
+    },
+    {
+     "math": "$f^{-1}(x)=\\frac{x-1}{2}$",
+     "why": "Rename the variable."
+    }
+   ],
+   "concept": "Inverse undoes the function."
+  },
+  "verify": "(x-1)/2",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-classification-of-functions-q11",
+  "topics": [
+   "functions"
+  ],
+  "type": "set",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=x^2-1$ on $\\{-1,0,1,2\\}$. Find the range.",
+  "answer": {
+   "display": "{-1, 0, 3}",
+   "canonical": "{-1, 0, 3}"
+  },
+  "hints": [
+   "Compute $f$ at each input; list repeats once."
+  ],
+  "formulaIds": [
+   "ch13-one-one-test"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Outputs $0,-1,0,3$",
+     "why": "Substitute each input."
+    },
+    {
+     "math": "Range $=\\{-1,0,3\\}$",
+     "why": "Remove repeats."
+    }
+   ],
+   "concept": "Range is the set of outputs."
+  },
+  "verify": "{-1,0,3}",
+  "chapter": 13,
+  "lesson": "ch13-classification-of-functions",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

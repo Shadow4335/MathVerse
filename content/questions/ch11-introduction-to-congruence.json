@@ -1,0 +1,362 @@
+[
+ {
+  "id": "ch11-introduction-to-congruence-q01",
+  "topics": [
+   "congruence mod n"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $25\\equiv 3\\pmod{11}$.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Is $25-3$ a multiple of 11?"
+  ],
+  "formulaIds": [
+   "ch11-congruence-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$25-3=22=11\\cdot2$",
+     "why": "Divisible by 11."
+    }
+   ],
+   "concept": "$n\\mid a-b$."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q02",
+  "topics": [
+   "congruence mod n"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the smallest non-negative $x$ with $x\\equiv 38 \\pmod 6$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Find $38 \\bmod 6$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$38=6(6)+2$",
+     "why": "Remainder is 2."
+    }
+   ],
+   "concept": "Reduce to the standard remainder."
+  },
+  "similarId": "ch11-introduction-to-congruence-q05",
+  "verify": "Mod(38, 6)",
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q03",
+  "topics": [
+   "remainder families"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which number is in the same family as $3$ modulo $11$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "14",
+    "correct": true,
+    "explanation": "$14-3=11$."
+   },
+   {
+    "id": "b",
+    "text": "15",
+    "correct": false,
+    "explanation": "15 leaves remainder 4."
+   },
+   {
+    "id": "c",
+    "text": "13",
+    "correct": false,
+    "explanation": "13 leaves remainder 2."
+   },
+   {
+    "id": "d",
+    "text": "12",
+    "correct": false,
+    "explanation": "12 leaves remainder 1."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Add multiples of 11 to 3."
+  ],
+  "formulaIds": [
+   "ch11-congruence-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3+11=14$",
+     "why": "Same family."
+    }
+   ],
+   "concept": "Family is $r+kn$."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q04",
+  "topics": [
+   "properties"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder of $47\\times 53$ divided by $9$.",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "$47\\equiv2$, $53\\equiv8$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2\\times 8=16\\equiv7$",
+     "why": "Multiply reduced remainders."
+    }
+   ],
+   "concept": "Congruence respects products."
+  },
+  "verify": "Mod(47*53, 9)",
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q05",
+  "topics": [
+   "properties"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $85+97$ is divided by $8$.",
+  "answer": {
+   "display": "6",
+   "canonical": "6"
+  },
+  "hints": [
+   "$85\\equiv5$, $97\\equiv1$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$5+1=6$",
+     "why": "Add reduced remainders."
+    }
+   ],
+   "concept": "Congruence respects sums."
+  },
+  "similarId": "ch11-introduction-to-congruence-q02",
+  "verify": "Mod(85+97, 8)",
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q06",
+  "topics": [
+   "remainder families"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "List all $x$ with $0\\le x<12$ and $x\\equiv 5\\pmod 4$.",
+  "answer": {
+   "display": "{1, 5, 9}",
+   "canonical": "{1, 5, 9}"
+  },
+  "hints": [
+   "$5\\equiv1\\pmod4$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x=1,5,9$",
+     "why": "These leave remainder 1 on division by 4."
+    }
+   ],
+   "concept": "Remainder family."
+  },
+  "verify": "FiniteSet(1, 5, 9)",
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q07",
+  "topics": [
+   "properties"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $123456+789\\times1001$ is divided by $7$.",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "$1001=7\\times143$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$123456\\equiv4$, $1001\\equiv0$",
+     "why": "Reduce each piece."
+    },
+    {
+     "math": "$4+0=4$",
+     "why": "Combine."
+    }
+   ],
+   "concept": "Reduce before combining."
+  },
+  "verify": "Mod(123456 + 789*1001, 7)",
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q08",
+  "topics": [
+   "properties"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $17^{3}$ is divided by $5$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "$17\\equiv2\\pmod5$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$17^3\\equiv 2^3=8$",
+     "why": "Powers respect congruence."
+    },
+    {
+     "math": "$8\\equiv3$",
+     "why": "Reduce again."
+    }
+   ],
+   "concept": "Raise the reduced base."
+  },
+  "verify": "Mod(17**3, 5)",
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-introduction-to-congruence-q09",
+  "topics": [
+   "properties"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Show that $2\\cdot3\\equiv2\\cdot0\\pmod6$ but $3\\not\\equiv0\\pmod6$. What does this tell you about cancelling?",
+  "answer": {
+   "display": "Both sides are 6 and 0, so $6\\equiv0$, yet $3\\not\\equiv0$. We cannot always cancel a common factor modulo $n$.",
+   "canonical": "cancellation fails when the factor shares a factor with n"
+  },
+  "hints": [
+   "Compute both products mod 6."
+  ],
+  "formulaIds": [
+   "ch11-congruence-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$6\\equiv0$ but $3\\not\\equiv0\\pmod 6$",
+     "why": "6 divides 6 but not 3."
+    }
+   ],
+   "concept": "Cancellation needs the factor coprime to $n$."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-introduction-to-congruence",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

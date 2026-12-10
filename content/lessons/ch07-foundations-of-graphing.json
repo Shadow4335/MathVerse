@@ -1,0 +1,214 @@
+{
+ "title": "Foundations of Graphing",
+ "topics": [
+  "plotting points",
+  "tables and graphs",
+  "functions through graphs"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "A table lists a few outputs. A graph shows the whole story at once: where the function rises, falls, or crosses the axes. To draw a graph, we pick inputs $x$, compute outputs $f(x)$, plot the pairs $(x, f(x))$ and join them smoothly. Then we test the picture against the rule. The vertical line test tells us whether a curve is the graph of a function at all.",
+  "definitions": [
+   {
+    "term": "Ordered pair",
+    "meaning": "A point $(x, y)$: move $x$ units horizontally, then $y$ units vertically from the origin."
+   },
+   {
+    "term": "Graph of a function",
+    "meaning": "The set of all points $(x, f(x))$ with $x$ in the domain."
+   },
+   {
+    "term": "Intercepts",
+    "meaning": "The $y$-intercept is $(0, f(0))$. An $x$-intercept is a point $(a, 0)$ where $f(a)=0$."
+   },
+   {
+    "term": "Vertical line test",
+    "meaning": "A curve is the graph of a function of $x$ only if every vertical line meets it at most once."
+   },
+   {
+    "term": "Point table",
+    "meaning": "A short list of chosen inputs with their computed outputs, used to sketch a graph."
+   }
+  ],
+  "properties": [
+   "A point $(a, b)$ lies on the graph of $y=f(x)$ exactly when $f(a)=b$.",
+   "To read $f(a)$ from a graph, go to $x=a$, then move vertically to the curve and read the height.",
+   "Equal steps in $x$ give equal steps in $y$ for a line $y=mx+c$; for a curve they do not.",
+   "Choose inputs on both sides of $0$ and at the points where the rule changes behaviour."
+  ],
+  "formulaIds": [
+   "ch07-point-on-graph",
+   "ch07-intercepts"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "For $f(x)=2x-3$, find $f(4)$ and write the point on the graph.",
+    "steps": [
+     {
+      "math": "$f(4)=2(4)-3$",
+      "why": "Substitute $x=4$ into the rule."
+     },
+     {
+      "math": "$f(4)=8-3=5$",
+      "why": "Simplify the arithmetic."
+     },
+     {
+      "math": "Point $(4, 5)$",
+      "why": "A graph point is (input, output)."
+     }
+    ],
+    "answer": "5",
+    "verify": "2*4-3-5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the intercepts of $y=x^2-4x+3$.",
+    "steps": [
+     {
+      "math": "$y(0)=0-0+3=3$",
+      "why": "Put $x=0$ to get the $y$-intercept $(0,3)$."
+     },
+     {
+      "math": "$x^2-4x+3=0$",
+      "why": "For $x$-intercepts set $y=0$."
+     },
+     {
+      "math": "$(x-1)(x-3)=0$",
+      "why": "Factor the quadratic."
+     },
+     {
+      "math": "$x=1$ or $x=3$",
+      "why": "A product is zero only if one factor is zero."
+     }
+    ],
+    "answer": "y-intercept (0,3); x-intercepts (1,0) and (3,0)",
+    "verify": "(1)**2-4*1+3 + (3)**2-4*3+3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The graph of $y=x^3-3x+k$ passes through $(2, 5)$. Find $k$.",
+    "steps": [
+     {
+      "math": "$5=2^3-3(2)+k$",
+      "why": "A point on the graph must satisfy the rule."
+     },
+     {
+      "math": "$5=8-6+k=2+k$",
+      "why": "Simplify the right side."
+     },
+     {
+      "math": "$k=3$",
+      "why": "Solve the linear equation for $k$."
+     }
+    ],
+    "answer": "3",
+    "verify": "2**3-3*2+3-5",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "y = x^2 - 4x + 3 with intercepts",
+    "view": [
+     -1,
+     5,
+     -2,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "x^2-4*x+3",
+      "label": "y = x^2 - 4x + 3"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": [],
+    "points": [
+     {
+      "x": 1,
+      "y": 0,
+      "label": "(1,0)"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "label": "(3,0)"
+     },
+     {
+      "x": 0,
+      "y": 3,
+      "label": "(0,3)"
+     }
+    ]
+   }
+  ],
+  "applications": [
+   "A sensor reading against time is a graph: each measurement is a point, and the shape shows the trend.",
+   "A taxi fare table of distance and cost can be plotted to check whether the fare grows at a constant rate."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing the point as $(f(a), a)$ instead of $(a, f(a))$.",
+    "fix": "Input first, output second: the horizontal coordinate is the input."
+   },
+   {
+    "mistake": "Joining plotted points with straight segments for a curved rule.",
+    "fix": "Plot enough points and check the rule's behaviour between them before drawing a smooth curve."
+   },
+   {
+    "mistake": "Thinking a circle is the graph of a function.",
+    "fix": "Draw a vertical line through it: it meets the circle twice, so it fails the vertical line test."
+   }
+  ],
+  "examTips": [
+   "For intercepts: set $x=0$ for the $y$-intercept and $y=0$ for the $x$-intercepts.",
+   "Always check a sketched point by substituting back into the rule."
+  ],
+  "summary": [
+   "A graph is the set of points $(x, f(x))$.",
+   "Intercepts come from setting one coordinate to zero.",
+   "A point is on the graph if its coordinates satisfy the rule.",
+   "The vertical line test checks whether a curve is a function."
+  ]
+ },
+ "official": [],
+ "id": "ch07-foundations-of-graphing",
+ "chapter": 7,
+ "sources": [
+  {
+   "resourceId": "R14",
+   "pages": [
+    1,
+    2,
+    6,
+    7,
+    15,
+    16,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R33",
+   "pages": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "resourceId": "R27",
+   "pages": [
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

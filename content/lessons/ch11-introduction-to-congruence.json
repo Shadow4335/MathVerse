@@ -1,0 +1,170 @@
+{
+ "title": "Introduction to Congruence",
+ "topics": [
+  "congruence mod n",
+  "remainder families",
+  "properties"
+ ],
+ "prerequisites": [
+  "Understanding Modulo"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Two numbers that leave the same remainder on division by $n$ belong to the same **remainder family**. We write $a \\equiv b \\pmod n$ and say $a$ is congruent to $b$ modulo $n$. For example $25\\equiv 3 \\pmod{11}$ because both leave remainder 3. Congruence lets us add, subtract and multiply remainders instead of big numbers, which makes large calculations small.",
+  "definitions": [
+   {
+    "term": "Congruence",
+    "meaning": "$a\\equiv b \\pmod n$ means $a$ and $b$ leave the same remainder when divided by $n$."
+   },
+   {
+    "term": "Equivalent test",
+    "meaning": "$a\\equiv b\\pmod n$ exactly when $n$ divides $a-b$."
+   },
+   {
+    "term": "Remainder family",
+    "meaning": "All integers congruent to a given $r$: $\\{\\dots, r-n, r, r+n, r+2n,\\dots\\}$."
+   },
+   {
+    "term": "Reduction",
+    "meaning": "Replacing a number by a smaller congruent one, such as its standard remainder."
+   }
+  ],
+  "properties": [
+   "If $a\\equiv b$ and $c\\equiv d \\pmod n$, then $a+c\\equiv b+d$.",
+   "Also $a-c\\equiv b-d$ and $ac\\equiv bd \\pmod n$.",
+   "Hence $a^k\\equiv b^k \\pmod n$ for any $k\\ge 0$.",
+   "Congruence is reflexive, symmetric and transitive.",
+   "Division is not always allowed: $2\\cdot 3\\equiv 2\\cdot 0 \\pmod 6$ but $3\\not\\equiv 0$."
+  ],
+  "formulaIds": [
+   "ch11-congruence-definition",
+   "ch11-congruence-properties"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Is $38\\equiv 14 \\pmod 6$?",
+    "steps": [
+     {
+      "math": "$38-14=24$",
+      "why": "Use the test: $n \\mid a-b$."
+     },
+     {
+      "math": "$6\\mid 24$",
+      "why": "24 is a multiple of 6, so they are congruent."
+     }
+    ],
+    "answer": "Yes",
+    "verify": "Mod(38 - 14, 6)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the remainder of $47\\times 53$ when divided by $9$.",
+    "steps": [
+     {
+      "math": "$47\\equiv 2,\\ 53\\equiv 8 \\pmod 9$",
+      "why": "Reduce each factor first."
+     },
+     {
+      "math": "$2\\times8=16\\equiv 7$",
+      "why": "Multiply remainders, then reduce."
+     }
+    ],
+    "answer": "$7$",
+    "verify": "Mod(47*53, 9) - 7",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find all integers $x$ with $0\\le x<12$ and $x\\equiv 5 \\pmod 4$.",
+    "steps": [
+     {
+      "math": "$5\\equiv 1 \\pmod 4$",
+      "why": "Reduce to the standard remainder."
+     },
+     {
+      "math": "$x\\in\\{1,5,9\\}$",
+      "why": "List numbers below 12 leaving remainder 1."
+     }
+    ],
+    "answer": "$\\{1,5,9\\}$",
+    "verify": "Mod(1,4) + Mod(5,4) + Mod(9,4) - 3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the remainder when $123456 + 789\\times 1001$ is divided by $7$.",
+    "steps": [
+     {
+      "math": "$123456 = 7(17636)+4$, so $\\equiv4$",
+      "why": "Reduce the first term."
+     },
+     {
+      "math": "$789 \\equiv 5$, $1001 = 7\\cdot143\\equiv0$",
+      "why": "1001 is a multiple of 7."
+     },
+     {
+      "math": "$4+5\\cdot0=4$",
+      "why": "Combine the reduced values."
+     }
+    ],
+    "answer": "$4$",
+    "verify": "Mod(123456 + 789*1001, 7) - 4",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Checking arithmetic: casting out nines tests a sum or product by working mod 9.",
+   "Calendar problems: the weekday after $N$ days depends only on $N \\bmod 7$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $a\\equiv b \\pmod n$ when $a-b$ is not a multiple of $n$.",
+    "fix": "Always test with $n \\mid a-b$ or compare remainders."
+   },
+   {
+    "mistake": "Cancelling a common factor, e.g. $2x\\equiv 2y \\Rightarrow x\\equiv y \\pmod 6$.",
+    "fix": "Cancel only when the factor shares no common factor with $n$."
+   }
+  ],
+  "examTips": [
+   "Reduce every number before multiplying.",
+   "Use $n\\mid a-b$ to prove congruence quickly."
+  ],
+  "summary": [
+   "$a\\equiv b \\pmod n$ iff same remainder iff $n\\mid a-b$.",
+   "Congruences can be added, subtracted and multiplied.",
+   "Powers: $a\\equiv b \\Rightarrow a^k\\equiv b^k$.",
+   "Reduce first to keep numbers small."
+  ]
+ },
+ "official": [],
+ "id": "ch11-introduction-to-congruence",
+ "chapter": 11,
+ "sources": [
+  {
+   "resourceId": "R09",
+   "pages": [
+    1,
+    2,
+    7,
+    11,
+    12,
+    10,
+    8,
+    3
+   ]
+  },
+  {
+   "resourceId": "R26",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

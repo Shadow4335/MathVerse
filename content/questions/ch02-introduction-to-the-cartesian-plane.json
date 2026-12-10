@@ -1,0 +1,464 @@
+[
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q01",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In which quadrant does the point $(-5,-2)$ lie?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Quadrant I",
+    "correct": false,
+    "explanation": "Quadrant I needs both coordinates positive."
+   },
+   {
+    "id": "b",
+    "text": "Quadrant II",
+    "correct": false,
+    "explanation": "Quadrant II is (-,+): x negative but y positive."
+   },
+   {
+    "id": "c",
+    "text": "Quadrant III",
+    "correct": true,
+    "explanation": "Both coordinates negative gives bottom-left."
+   },
+   {
+    "id": "d",
+    "text": "Quadrant IV",
+    "correct": false,
+    "explanation": "Quadrant IV is (+,-): x positive, y negative."
+   }
+  ],
+  "answer": {
+   "display": "Quadrant III",
+   "canonical": "c"
+  },
+  "hints": [
+   "Look at the sign of each coordinate.",
+   "Both negative means left of and below the origin."
+  ],
+  "formulaIds": [
+   "ch02-coordinate-displacement"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x=-5<0,\\ y=-2<0",
+     "why": "Read both signs."
+    },
+    {
+     "math": "(-,-) \\Rightarrow \\text{Quadrant III}",
+     "why": "Bottom-left is quadrant III."
+    }
+   ],
+   "concept": "Quadrant sign patterns: I (+,+), II (-,+), III (-,-), IV (+,-)."
+  },
+  "verify": "c",
+  "status": "unverified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q02",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "tuple",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A drone starts at $(4,-1)$. It moves $3$ units left and $6$ units up. What are its new coordinates?",
+  "answer": {
+   "display": "(1, 5)",
+   "canonical": "(1, 5)"
+  },
+  "hints": [
+   "Left changes x by a negative amount.",
+   "Up changes y by a positive amount."
+  ],
+  "formulaIds": [
+   "ch02-coordinate-displacement"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x: 4-3=1",
+     "why": "Left subtracts from x."
+    },
+    {
+     "math": "y: -1+6=5",
+     "why": "Up adds to y."
+    },
+    {
+     "math": "(1,5)",
+     "why": "Combine."
+    }
+   ],
+   "concept": "Movement adds a displacement to each coordinate."
+  },
+  "verify": "(4-3, -1+6)",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q03",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the point $(0,3)$ lies on the $x$-axis.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Points on the x-axis have y = 0."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "y=3\\neq0",
+     "why": "The x-axis is where y is zero."
+    },
+    {
+     "math": "x=0 \\Rightarrow \\text{the point is on the } y\\text{-axis}",
+     "why": "It sits 3 units above the origin."
+    }
+   ],
+   "concept": "On the x-axis y=0; on the y-axis x=0."
+  },
+  "verify": "'false'",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q04",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the distance between $A(2,1)$ and $B(6,9)$ in simplest surd form.",
+  "answer": {
+   "display": "$4\\sqrt5$",
+   "canonical": "4*sqrt(5)"
+  },
+  "hints": [
+   "Find the horizontal and vertical gaps first.",
+   "Use Pythagoras: distance = sqrt(dx^2 + dy^2)."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\Delta x=4,\\ \\Delta y=8",
+     "why": "Final minus initial."
+    },
+    {
+     "math": "d=\\sqrt{16+64}=\\sqrt{80}",
+     "why": "Add squares of the gaps."
+    },
+    {
+     "math": "\\sqrt{80}=\\sqrt{16\\cdot5}=4\\sqrt5",
+     "why": "Pull out the perfect square."
+    }
+   ],
+   "concept": "Distance formula = Pythagoras on the displacement triangle."
+  },
+  "verify": "sqrt((6-2)**2+(9-1)**2)",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q05",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_adapted",
+   "label": "Adapted from a college lab-sheet midpoint exercise"
+  },
+  "prompt": "The endpoints of a segment are $P(-6,4)$ and $Q(8,-2)$. Find its midpoint.",
+  "answer": {
+   "display": "(1, 1)",
+   "canonical": "(1, 1)"
+  },
+  "hints": [
+   "Average the x-coordinates, then average the y-coordinates."
+  ],
+  "formulaIds": [
+   "ch02-midpoint-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x_M=\\frac{-6+8}{2}=1",
+     "why": "Average of the x-values."
+    },
+    {
+     "math": "y_M=\\frac{4+(-2)}{2}=1",
+     "why": "Average of the y-values."
+    }
+   ],
+   "concept": "Midpoint = coordinate-wise average."
+  },
+  "verify": "(Rational(-6+8,2), Rational(4-2,2))",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q06",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For which real values of $k$ does the point $(k-2,\\,k-5)$ lie in Quadrant IV?",
+  "answer": {
+   "display": "$2<k<5$",
+   "canonical": "Interval.open(2, 5)"
+  },
+  "hints": [
+   "Quadrant IV needs x positive and y negative.",
+   "Write two inequalities and combine them."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "k-2>0 \\Rightarrow k>2",
+     "why": "x must be positive."
+    },
+    {
+     "math": "k-5<0 \\Rightarrow k<5",
+     "why": "y must be negative."
+    },
+    {
+     "math": "2<k<5",
+     "why": "Both must hold together."
+    }
+   ],
+   "concept": "Quadrant conditions turn into inequalities."
+  },
+  "verify": "And(k-2>0, k-5<0)",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q07",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "official",
+   "resourceId": "R06",
+   "page": 6
+  },
+  "prompt": "A point $P(x,y)$ lies on the line $3x+5y=15$ and is equidistant from the $x$-axis and the $y$-axis. Find all such points.",
+  "answer": {
+   "display": "$\\{(15/8,15/8),(-15/2,15/2)\\}$",
+   "canonical": "{(15/8, 15/8), (-15/2, 15/2)}"
+  },
+  "hints": [
+   "Equidistant means |x| = |y|, so y = x or y = -x.",
+   "Substitute each case into 3x + 5y = 15."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "y=x:\\ 8x=15 \\Rightarrow x=\\tfrac{15}{8}",
+     "why": "First case."
+    },
+    {
+     "math": "y=-x:\\ -2x=15 \\Rightarrow x=-\\tfrac{15}{2},\\ y=\\tfrac{15}{2}",
+     "why": "Second case."
+    },
+    {
+     "math": "\\left(\\tfrac{15}{8},\\tfrac{15}{8}\\right),\\ \\left(-\\tfrac{15}{2},\\tfrac{15}{2}\\right)",
+     "why": "Both satisfy the line."
+    }
+   ],
+   "concept": "Equal distances from the axes mean |x| = |y|."
+  },
+  "verify": "{(solve(8*x-15,x)[0], solve(8*x-15,x)[0]), (solve(-2*x-15,x)[0], -solve(-2*x-15,x)[0])}",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q08",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_adapted",
+   "label": "Adapted from a college lab-sheet midpoint exercise"
+  },
+  "prompt": "The midpoint of $A(2,7)$ and $B(x,-1)$ is $(5,3)$. Find $x$.",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Use the x-coordinate of the midpoint formula: (2 + x)/2 = 5."
+  ],
+  "formulaIds": [
+   "ch02-midpoint-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{2+x}{2}=5",
+     "why": "Set up the x-average."
+    },
+    {
+     "math": "2+x=10",
+     "why": "Multiply by 2."
+    },
+    {
+     "math": "x=8",
+     "why": "Subtract 2."
+    }
+   ],
+   "concept": "Midpoint equations are solved coordinate by coordinate."
+  },
+  "verify": "solve((2+x)/2-5,x)[0]",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q09",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A point $P(x,0)$ moves along the $x$-axis. Write the distance from $P$ to $A(3,4)$ as an expression in $x$.",
+  "answer": {
+   "display": "$\\sqrt{(x-3)^2+16}$",
+   "canonical": "sqrt((x-3)**2+16)"
+  },
+  "hints": [
+   "Use the distance formula between (x, 0) and (3, 4)."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\Delta x=3-x,\\ \\Delta y=4-0=4",
+     "why": "Gaps."
+    },
+    {
+     "math": "d=\\sqrt{(x-3)^2+4^2}=\\sqrt{(x-3)^2+16}",
+     "why": "Square of (3-x) equals square of (x-3)."
+    }
+   ],
+   "concept": "Distance between a variable point and a fixed point is a function of x."
+  },
+  "verify": "sqrt((x-3)**2+(0-4)**2)",
+  "status": "auto_verified",
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-introduction-to-the-cartesian-plane-q10",
+  "topics": [
+   "Cartesian system",
+   "coordinates and quadrants"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the points $(1,2)$ and $(2,1)$ are not the same point, and describe how one is obtained from the other geometrically.",
+  "answer": {
+   "display": "Order matters: the first number is horizontal, the second vertical. They are mirror images in the line y = x.",
+   "canonical": "Order matters; mirror images in y = x."
+  },
+  "hints": [
+   "Compare how far each point is to the right and up.",
+   "Swapping coordinates reflects across y = x."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "(1,2): 1\\text{ right},\\ 2\\text{ up}",
+     "why": "First point."
+    },
+    {
+     "math": "(2,1): 2\\text{ right},\\ 1\\text{ up}",
+     "why": "Second point is somewhere else."
+    },
+    {
+     "math": "(x,y)\\to(y,x)",
+     "why": "Swapping the coordinates reflects the point in the line $y=x$."
+    }
+   ],
+   "concept": "Coordinates are an ordered pair."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-introduction-to-the-cartesian-plane",
+  "generatedBy": "claude"
+ }
+]

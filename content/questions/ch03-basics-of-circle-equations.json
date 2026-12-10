@@ -1,0 +1,547 @@
+[
+ {
+  "id": "ch03-basics-of-circle-equations-q01",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What are the centre and radius of $(x-5)^2+(y+2)^2=49$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Centre $(5,-2)$, radius $7$",
+    "correct": true,
+    "explanation": "Correct. $h=5$, $k=-2$, $r=7$."
+   },
+   {
+    "id": "b",
+    "text": "Centre $(5,2)$, radius $7$",
+    "correct": false,
+    "explanation": "The $y+2$ gives $k=-2$, not $2$."
+   },
+   {
+    "id": "c",
+    "text": "Centre $(-5,2)$, radius $7$",
+    "correct": false,
+    "explanation": "Signs are reversed for both coordinates. Only the sign in the bracket is flipped."
+   },
+   {
+    "id": "d",
+    "text": "Centre $(5,-2)$, radius $49$",
+    "correct": false,
+    "explanation": "$49$ is $r^2$, not $r$."
+   }
+  ],
+  "answer": {
+   "display": "Centre $(5,-2)$, radius $7$",
+   "canonical": "a"
+  },
+  "hints": [
+   "Compare with $(x-h)^2+(y-k)^2=r^2$.",
+   "$y+2$ means $k=-2$. The right side is $r^2$."
+  ],
+  "formulaIds": [
+   "ch03-distance-formula",
+   "ch03-circle-standard-equation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "h=5,\\;k=-2,\\;r^2=49",
+     "why": "Match the pattern."
+    },
+    {
+     "math": "r=\\sqrt{49}=7",
+     "why": "Take the positive root."
+    }
+   ],
+   "concept": "Read centre and radius straight from standard form."
+  },
+  "verify": "'a'",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q02",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A circle has centre $(1,2)$ and passes through $(4,6)$. Find its radius.",
+  "answer": {
+   "display": "$5$",
+   "canonical": "5"
+  },
+  "hints": [
+   "The radius is the distance from the centre to the point.",
+   "Use $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$."
+  ],
+  "formulaIds": [
+   "ch03-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "r=\\sqrt{(4-1)^2+(6-2)^2}",
+     "why": "Distance formula."
+    },
+    {
+     "math": "=\\sqrt{9+16}=5",
+     "why": "Simplify."
+    }
+   ],
+   "concept": "Radius = distance from centre to a point on the circle."
+  },
+  "verify": "sqrt((4-1)**2+(6-2)**2)",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q03",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The equation $x^2+2y^2-4x+3y=0$ represents a circle.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Compare the coefficients of $x^2$ and $y^2$."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-equation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{coef of }x^2=1,\\quad \\text{coef of }y^2=2",
+     "why": "They are not equal."
+    },
+    {
+     "math": "\\text{so it is not a circle}",
+     "why": "A circle needs equal coefficients and no $xy$ term."
+    }
+   ],
+   "concept": "Circle equations need equal $x^2$ and $y^2$ coefficients."
+  },
+  "verify": "'false'",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q04",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the centre of the circle $x^2+y^2-10x+4y-20=0$.",
+  "answer": {
+   "display": "$(5,-2)$",
+   "canonical": "(5, -2)"
+  },
+  "hints": [
+   "Compare with $x^2+y^2+2gx+2fy+c=0$.",
+   "Centre is $(-g,-f)$."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-equation",
+   "ch03-circle-general-centre-radius"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2g=-10,\\;2f=4\\Rightarrow g=-5,\\;f=2",
+     "why": "Match coefficients."
+    },
+    {
+     "math": "(-g,-f)=(5,-2)",
+     "why": "Centre formula."
+    }
+   ],
+   "concept": "Centre from general form."
+  },
+  "verify": "(-Rational(-10,2), -Rational(4,2))",
+  "status": "unverified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q05",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Expand $(x-3)^2+(y+4)^2=36$ to the form $x^2+y^2+Dx+Ey+F=0$. Enter the left-hand side.",
+  "answer": {
+   "display": "$x^2+y^2-6x+8y-11$",
+   "canonical": "x**2+y**2-6*x+8*y-11"
+  },
+  "hints": [
+   "Expand each bracket.",
+   "Move $36$ to the left."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-equation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2-6x+9+y^2+8y+16-36",
+     "why": "Expand and move."
+    },
+    {
+     "math": "x^2+y^2-6x+8y-11",
+     "why": "Combine constants."
+    }
+   ],
+   "concept": "Standard form to general form by expanding."
+  },
+  "verify": "expand((x-3)**2+(y+4)**2-36)",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q06",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A circle has a diameter with endpoints $(-3,2)$ and $(5,8)$. Find its centre.",
+  "answer": {
+   "display": "$(1,5)$",
+   "canonical": "(1, 5)"
+  },
+  "hints": [
+   "The centre is the midpoint of a diameter."
+  ],
+  "formulaIds": [
+   "ch03-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\left(\\tfrac{-3+5}{2},\\tfrac{2+8}{2}\\right)",
+     "why": "Midpoint formula."
+    },
+    {
+     "math": "(1,5)",
+     "why": "Simplify."
+    }
+   ],
+   "concept": "Midpoint of a diameter is the centre."
+  },
+  "verify": "(Rational(-3+5,2), Rational(2+8,2))",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q07",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all $y$ such that the point $(3,y)$ lies on the circle $x^2+y^2=25$.",
+  "answer": {
+   "display": "$\\{-4,4\\}$",
+   "canonical": "{-4, 4}"
+  },
+  "hints": [
+   "Substitute $x=3$ into the equation."
+  ],
+  "formulaIds": [
+   "ch03-circle-standard-equation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "9+y^2=25",
+     "why": "Substitute."
+    },
+    {
+     "math": "y^2=16\\Rightarrow y=\\pm4",
+     "why": "Take both square roots."
+    }
+   ],
+   "concept": "A point lies on a curve if its coordinates satisfy the equation."
+  },
+  "verify": "solve(3**2+y**2-25,y)",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q08",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For what value of $k$ does $x^2+y^2-2x+4y+k=0$ represent a circle of radius $3$?",
+  "answer": {
+   "display": "$k=-4$",
+   "canonical": "-4"
+  },
+  "hints": [
+   "Here $g=-1$, $f=2$, $c=k$.",
+   "Set $g^2+f^2-c=9$."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-centre-radius"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "g=-1,\\;f=2,\\;c=k",
+     "why": "Match coefficients."
+    },
+    {
+     "math": "1+4-k=9",
+     "why": "Radius squared equals $9$."
+    },
+    {
+     "math": "k=-4",
+     "why": "Solve."
+    }
+   ],
+   "concept": "Use $r^2=g^2+f^2-c$."
+  },
+  "verify": "solve((-1)**2+2**2-k-9,k)[0]",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q09",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "mcq",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What does $x^2+y^2-4x+6y+20=0$ represent?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A circle of radius $\\sqrt7$",
+    "correct": false,
+    "explanation": "$r^2$ would be $-7$, not $7$."
+   },
+   {
+    "id": "b",
+    "text": "A single point",
+    "correct": false,
+    "explanation": "That needs $r^2=0$."
+   },
+   {
+    "id": "c",
+    "text": "No real points",
+    "correct": true,
+    "explanation": "Correct. $r^2=-7<0$."
+   },
+   {
+    "id": "d",
+    "text": "A circle of radius $7$",
+    "correct": false,
+    "explanation": "$r^2$ is $-7$."
+   }
+  ],
+  "answer": {
+   "display": "No real points",
+   "canonical": "c"
+  },
+  "hints": [
+   "Complete the squares and look at the right-hand side."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-equation",
+   "ch03-circle-general-centre-radius"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(x-2)^2+(y+3)^2=-20+4+9=-7",
+     "why": "Complete squares."
+    },
+    {
+     "math": "\\text{sum of squares}\\ge0",
+     "why": "A negative right side is impossible."
+    }
+   ],
+   "concept": "Check $g^2+f^2-c$: if negative, no real circle."
+  },
+  "verify": "'c'",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q10",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For which value of $c$ does $x^2+y^2+4x-6y+c=0$ represent a single point?",
+  "answer": {
+   "display": "$c=13$",
+   "canonical": "13"
+  },
+  "hints": [
+   "A single point means $r^2=0$.",
+   "$g=2$, $f=-3$."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-centre-radius"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "g^2+f^2-c=4+9-c",
+     "why": "Compute."
+    },
+    {
+     "math": "4+9-c=0\\Rightarrow c=13",
+     "why": "Set to zero."
+    }
+   ],
+   "concept": "Zero radius gives a point-circle."
+  },
+  "verify": "solve(2**2+(-3)**2-c,c)[0]",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q11",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all values of $k$ for which $x^2+y^2-2x+4y+k=0$ represents a real circle.",
+  "answer": {
+   "display": "$k<5$",
+   "canonical": "Interval.open(-oo, 5)"
+  },
+  "hints": [
+   "We need $g^2+f^2-c>0$."
+  ],
+  "formulaIds": [
+   "ch03-circle-general-centre-radius"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1+4-k>0",
+     "why": "$g=-1$, $f=2$, $c=k$."
+    },
+    {
+     "math": "k<5",
+     "why": "Solve the inequality."
+    }
+   ],
+   "concept": "A real circle needs positive $r^2$."
+  },
+  "verify": "solve(5-k>0,k)",
+  "status": "auto_verified",
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-basics-of-circle-equations-q12",
+  "topics": [
+   "circle equations"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the circle $(x-3)^2+(y+2)^2=25$ has centre $(3,-2)$ and not $(3,2)$.",
+  "answer": {
+   "display": "The bracket is $y-k$, so $y+2=y-(-2)$ gives $k=-2$.",
+   "canonical": "The standard form has $(y-k)$. Writing $y+2$ as $y-(-2)$ shows $k=-2$. Check: the point $(3,-2)$ makes both brackets zero, so it is at distance $0$ from the centre of its own circle."
+  },
+  "hints": [
+   "Write $y+2$ in the form $y-k$."
+  ],
+  "formulaIds": [
+   "ch03-circle-standard-equation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "y+2=y-(-2)",
+     "why": "Match the form $y-k$."
+    },
+    {
+     "math": "(3-3)^2+(-2+2)^2=0",
+     "why": "The centre makes both brackets zero."
+    }
+   ],
+   "concept": "The equation says distance from $(h,k)$ equals $r$."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-basics-of-circle-equations",
+  "generatedBy": "claude"
+ }
+]

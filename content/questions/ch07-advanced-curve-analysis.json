@@ -1,0 +1,367 @@
+[
+ {
+  "id": "ch07-advanced-curve-analysis-q01",
+  "topics": [
+   "parent graphs"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A 12 km route is driven at speed $v$ km/h, so $T(v)=\\dfrac{12}{v}$. Find $T(6)$ in hours.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Divide 12 by 6."
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$T(6)=12/6=2$",
+     "why": "Substitute $v=6$."
+    }
+   ],
+   "concept": "Reciprocal model."
+  },
+  "verify": "12/6",
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q02",
+  "topics": [
+   "asymptotes"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the graph of $y=\\frac1x$ crosses the $y$-axis.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Is $x=0$ allowed?"
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x=0$ is undefined",
+     "why": "Division by zero, so there is no point on the $y$-axis."
+    }
+   ],
+   "concept": "The $y$-axis is a vertical asymptote."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q03",
+  "topics": [
+   "asymptotes"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the vertical asymptote of $y=\\dfrac{1}{x+4}$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$x=4$",
+    "correct": false,
+    "explanation": "At $x=4$ the denominator is 8."
+   },
+   {
+    "id": "b",
+    "text": "$x=-4$",
+    "correct": true,
+    "explanation": "$x+4=0$ at $x=-4$."
+   },
+   {
+    "id": "c",
+    "text": "$y=-4$",
+    "correct": false,
+    "explanation": "This is not a vertical line."
+   },
+   {
+    "id": "d",
+    "text": "$x=0$",
+    "correct": false,
+    "explanation": "The denominator is 4 at $x=0$."
+   }
+  ],
+  "answer": {
+   "display": "x = -4",
+   "canonical": "b"
+  },
+  "hints": [
+   "Set the denominator to zero."
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x+4=0\\Rightarrow x=-4$",
+     "why": "Denominator zero."
+    }
+   ],
+   "concept": "Vertical asymptotes come from zero denominators."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q04",
+  "topics": [
+   "asymptotes"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the value $k$ such that $y=k$ is the horizontal asymptote of $f(x)=\\dfrac{1}{x-2}+3$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "What happens to $\\frac{1}{x-2}$ for huge $x$?"
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes",
+   "ch07-shift-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\frac{1}{x-2}\\to0$",
+     "why": "Large denominator."
+    },
+    {
+     "math": "$f\\to3$",
+     "why": "Only the constant remains."
+    }
+   ],
+   "concept": "The upward shift sets the horizontal asymptote."
+  },
+  "verify": "limit(1/(x-2)+3,x,oo)",
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q05",
+  "topics": [
+   "asymptotes"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the $x$-values of the vertical asymptotes of $y=\\dfrac{1}{x^2-1}$.",
+  "answer": {
+   "display": "{-1, 1}",
+   "canonical": "{-1, 1}"
+  },
+  "hints": [
+   "Solve $x^2-1=0$."
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x^2=1$",
+     "why": "Denominator zero."
+    },
+    {
+     "math": "$x=\\pm1$",
+     "why": "Numerator is 1, never zero."
+    }
+   ],
+   "concept": "Zero denominators give asymptotes."
+  },
+  "verify": "solve(x**2-1,x)",
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q06",
+  "topics": [
+   "parent graphs"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write the equation (right-hand side) of the graph of $y=x^2$ shifted 3 units right and 1 unit up.",
+  "answer": {
+   "display": "(x-3)^2+1",
+   "canonical": "(x-3)**2+1"
+  },
+  "hints": [
+   "Right by $h$ replaces $x$ with $x-h$."
+  ],
+  "formulaIds": [
+   "ch07-shift-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(x-3)^2$",
+     "why": "Right shift by 3."
+    },
+    {
+     "math": "$(x-3)^2+1$",
+     "why": "Up shift by 1."
+    }
+   ],
+   "concept": "$y=f(x-h)+k$."
+  },
+  "verify": "(x-3)**2+1",
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q07",
+  "topics": [
+   "asymptotes"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the horizontal asymptote $y=L$ of $f(x)=\\dfrac{2x+1}{x-3}$. Give $L$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Divide top and bottom by $x$."
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\frac{2+1/x}{1-3/x}\\to2$",
+     "why": "Small terms vanish."
+    }
+   ],
+   "concept": "Ratio of leading coefficients."
+  },
+  "verify": "limit((2*x+1)/(x-3),x,oo)",
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q08",
+  "topics": [
+   "interpretation"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the range of $f(x)=x^2+1$.",
+  "answer": {
+   "display": "[1, oo)",
+   "canonical": "Interval(1, oo)"
+  },
+  "hints": [
+   "The smallest value of $x^2$ is 0."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x^2\\ge0$",
+     "why": "Squares are non-negative."
+    },
+    {
+     "math": "$f\\ge1$",
+     "why": "Add 1; $1$ is reached at $x=0$ and larger values too."
+    }
+   ],
+   "concept": "Range comes from the minimum and the direction of the graph."
+  },
+  "verify": "Interval(1, oo)",
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-advanced-curve-analysis-q09",
+  "topics": [
+   "asymptotes"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the graph of $y=\\frac1x$ gets close to the $x$-axis but never touches it.",
+  "answer": {
+   "display": "For $y=0$ we would need $1/x=0$, which no $x$ satisfies. For large $|x|$ the value $1/x$ is tiny but not zero.",
+   "canonical": "1/x never equals 0; it tends to 0 for large |x|"
+  },
+  "hints": [
+   "Can a fraction with numerator 1 equal zero?"
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\frac1x=0$ has no solution",
+     "why": "A nonzero numerator never gives zero."
+    }
+   ],
+   "concept": "Horizontal asymptote: approached, not reached."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-advanced-curve-analysis",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

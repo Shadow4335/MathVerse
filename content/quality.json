@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T16:39:48.178Z",
+ "generatedAt": "2026-12-10T02:41:16.616Z",
  "totals": {
-  "lessons": 10,
-  "questions": 90,
-  "formulas": 28,
-  "chaptersWithContent": 2,
+  "lessons": 61,
+  "questions": 591,
+  "formulas": 152,
+  "chaptersWithContent": 15,
   "chapters": 15
  },
  "chapters": [
@@ -13,10 +13,10 @@
    "title": "Algebraic Expressions and Equations",
    "lessons": 4,
    "questions": 36,
-   "auto_verified": 22,
+   "auto_verified": 5,
    "official_key": 0,
    "blind_agreed": 5,
-   "unverified": 9,
+   "unverified": 26,
    "formulas": 6,
    "formulasVerified": 6,
    "examples": 24,
@@ -25,152 +25,152 @@
   {
    "number": 2,
    "title": "Coordinate Geometry — Lines",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 5,
+   "questions": 46,
+   "auto_verified": 24,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 22,
+   "formulas": 11,
+   "formulasVerified": 11,
+   "examples": 22,
+   "examplesVerified": 22
   },
   {
    "number": 3,
    "title": "Coordinate Geometry — Circles",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 3,
+   "questions": 30,
+   "auto_verified": 19,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 11,
+   "formulas": 10,
+   "formulasVerified": 10,
+   "examples": 16,
+   "examplesVerified": 16
   },
   {
    "number": 4,
    "title": "Counting — Foundations",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 45,
+   "auto_verified": 35,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 10,
+   "formulas": 9,
+   "formulasVerified": 9,
+   "examples": 15,
+   "examplesVerified": 15
   },
   {
    "number": 5,
    "title": "Counting — Advanced",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 39,
+   "auto_verified": 27,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 12,
+   "formulas": 11,
+   "formulasVerified": 11,
+   "examples": 20,
+   "examplesVerified": 20
   },
   {
    "number": 6,
    "title": "Divisibility, GCD/HCF, LCM, Euclidean Algorithm",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 40,
+   "auto_verified": 27,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 13,
+   "formulas": 11,
+   "formulasVerified": 11,
+   "examples": 18,
+   "examplesVerified": 18
   },
   {
    "number": 7,
    "title": "Graphs of Functions",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 3,
+   "questions": 27,
+   "auto_verified": 10,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 17,
+   "formulas": 5,
+   "formulasVerified": 5,
+   "examples": 9,
+   "examplesVerified": 9
   },
   {
    "number": 8,
    "title": "Inequalities",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 3,
+   "questions": 30,
+   "auto_verified": 13,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 17,
+   "formulas": 6,
+   "formulasVerified": 3,
+   "examples": 14,
+   "examplesVerified": 12
   },
   {
    "number": 9,
    "title": "Limits and Continuity",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 46,
+   "auto_verified": 32,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 14,
+   "formulas": 7,
+   "formulasVerified": 7,
+   "examples": 16,
+   "examplesVerified": 16
   },
   {
    "number": 10,
    "title": "Logarithms and Exponents",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 39,
+   "auto_verified": 21,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 18,
+   "formulas": 14,
+   "formulasVerified": 14,
+   "examples": 24,
+   "examplesVerified": 24
   },
   {
    "number": 11,
    "title": "Congruence and Modular Arithmetic",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 36,
+   "auto_verified": 24,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 12,
+   "formulas": 5,
+   "formulasVerified": 5,
+   "examples": 16,
+   "examplesVerified": 16
   },
   {
    "number": 12,
    "title": "Quadratic Equations",
    "lessons": 6,
    "questions": 54,
-   "auto_verified": 26,
-   "official_key": 17,
+   "auto_verified": 17,
+   "official_key": 12,
    "blind_agreed": 2,
-   "unverified": 9,
+   "unverified": 23,
    "formulas": 22,
    "formulasVerified": 22,
    "examples": 38,
@@ -179,51 +179,101 @@
   {
    "number": 13,
    "title": "Relations and Functions",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 40,
+   "auto_verified": 19,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 21,
+   "formulas": 11,
+   "formulasVerified": 9,
+   "examples": 15,
+   "examplesVerified": 12
   },
   {
    "number": 14,
    "title": "Sequences and Series",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 5,
+   "questions": 46,
+   "auto_verified": 28,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 18,
+   "formulas": 13,
+   "formulasVerified": 13,
+   "examples": 28,
+   "examplesVerified": 28
   },
   {
    "number": 15,
    "title": "Transformations of Functions",
-   "lessons": 0,
-   "questions": 0,
-   "auto_verified": 0,
+   "lessons": 4,
+   "questions": 37,
+   "auto_verified": 19,
    "official_key": 0,
    "blind_agreed": 0,
-   "unverified": 0,
-   "formulas": 0,
-   "formulasVerified": 0,
-   "examples": 0,
-   "examplesVerified": 0
+   "unverified": 18,
+   "formulas": 11,
+   "formulasVerified": 11,
+   "examples": 16,
+   "examplesVerified": 16
   }
  ],
  "unverified": [
   {
+   "id": "ch01-applications-of-algebra-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-applications-of-algebra-q02",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-applications-of-algebra-q04",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-applications-of-algebra-q06",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-applications-of-algebra-q07",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
    "id": "ch01-applications-of-algebra-q09",
    "type": "explain",
    "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q01",
+   "type": "mcq",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q02",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q03",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q04",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q05",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
   },
   {
    "id": "ch01-introduction-to-algebraic-foundations-q06",
@@ -231,9 +281,44 @@
    "reason": "explain question: cannot be auto-graded"
   },
   {
+   "id": "ch01-introduction-to-algebraic-foundations-q07",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-introduction-to-algebraic-foundations-q08",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
    "id": "ch01-introduction-to-algebraic-foundations-q09",
    "type": "explain",
    "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch01-simplification-and-operations-q01",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-simplification-and-operations-q04",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-simplification-and-operations-q05",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-simplification-and-operations-q07",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch01-simplification-and-operations-q08",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
   },
   {
    "id": "ch01-simplification-and-operations-q09",
@@ -266,14 +351,769 @@
    "reason": "error: ValueError: Unknown argument 'True'"
   },
   {
+   "id": "ch02-basic-geometric-relations-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-basic-geometric-relations-q05",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-basic-geometric-relations-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-basic-geometric-relations-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch02-equations-of-lines-q01",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-equations-of-lines-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-equations-of-lines-q04",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-equations-of-lines-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-equations-of-lines-q07",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-equations-of-lines-q09",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-introduction-to-the-cartesian-plane-q01",
+   "type": "mcq",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-introduction-to-the-cartesian-plane-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch02-relationships-between-lines-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-relationships-between-lines-q02",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-relationships-between-lines-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-relationships-between-lines-q04",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-relationships-between-lines-q05",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch02-relationships-between-lines-q09",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-understanding-line-slopes-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-understanding-line-slopes-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-understanding-line-slopes-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch02-understanding-line-slopes-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch03-basics-of-circle-equations-q04",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch03-basics-of-circle-equations-q12",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch03-geometry-of-points-and-lines-q01",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch03-geometry-of-points-and-lines-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch03-geometry-of-points-and-lines-q04",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch03-geometry-of-points-and-lines-q06",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch03-geometry-of-points-and-lines-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch03-tangents-to-circles-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch03-tangents-to-circles-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch03-tangents-to-circles-q04",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch03-tangents-to-circles-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch04-advanced-techniques-in-counting-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch04-advanced-techniques-in-counting-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch04-combinations-and-repeated-objects-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch04-combinations-and-repeated-objects-q08",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch04-combinations-and-repeated-objects-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch04-introduction-to-counting-principles-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch04-introduction-to-counting-principles-q11",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch04-permutations-and-factorials-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch04-permutations-and-factorials-q07",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch04-permutations-and-factorials-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch05-distribution-problems-q02",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch05-distribution-problems-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch05-distribution-problems-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch05-distribution-problems-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch05-introduction-to-counting-principles-q06",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch05-introduction-to-counting-principles-q11",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch05-recurrence-relations-in-counting-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch05-recurrence-relations-in-counting-q05",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch05-recurrence-relations-in-counting-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch05-the-pigeonhole-principle-q01",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch05-the-pigeonhole-principle-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch05-the-pigeonhole-principle-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch06-basics-of-divisibility-and-factors-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch06-calculating-gcd-and-lcm-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-calculating-gcd-and-lcm-q06",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-division-and-euclidean-algorithm-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch06-division-and-euclidean-algorithm-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-division-and-euclidean-algorithm-q06",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-division-and-euclidean-algorithm-q08",
+   "type": "numeric",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-division-and-euclidean-algorithm-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch06-fundamental-theorem-of-arithmetic-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-fundamental-theorem-of-arithmetic-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch06-fundamental-theorem-of-arithmetic-q06",
+   "type": "numeric",
+   "reason": "error: SyntaxError: invalid syntax (<string>, line 1)"
+  },
+  {
+   "id": "ch06-fundamental-theorem-of-arithmetic-q07",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch06-fundamental-theorem-of-arithmetic-q08",
+   "type": "numeric",
+   "reason": "error: SyntaxError: invalid syntax (<string>, line 1)"
+  },
+  {
+   "id": "ch07-advanced-curve-analysis-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-advanced-curve-analysis-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch07-advanced-curve-analysis-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch07-advanced-curve-analysis-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-advanced-curve-analysis-q08",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-advanced-curve-analysis-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch07-foundations-of-graphing-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch07-foundations-of-graphing-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch07-foundations-of-graphing-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-foundations-of-graphing-q07",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-foundations-of-graphing-q08",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-foundations-of-graphing-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch07-interpreting-graph-features-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch07-interpreting-graph-features-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch07-interpreting-graph-features-q05",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-interpreting-graph-features-q08",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch07-interpreting-graph-features-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch08-basics-of-inequalities-q03",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-basics-of-inequalities-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q04",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q05",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q07",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q08",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q09",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-quadratic-inequalities-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q04",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q06",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q07",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q09",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch08-solving-linear-inequalities-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch09-analytical-methods-for-evaluating-limits-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-analytical-methods-for-evaluating-limits-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-analytical-methods-for-evaluating-limits-q08",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch09-analytical-methods-for-evaluating-limits-q09",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch09-analytical-methods-for-evaluating-limits-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch09-introduction-and-fundamentals-of-limits-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch09-one-sided-limits-and-behaviour-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-one-sided-limits-and-behaviour-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-one-sided-limits-and-behaviour-q11",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch09-understanding-continuity-and-discontinuities-q01",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-understanding-continuity-and-discontinuities-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-understanding-continuity-and-discontinuities-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch09-understanding-continuity-and-discontinuities-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch09-understanding-continuity-and-discontinuities-q11",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-advanced-logarithms-and-practical-applications-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-advanced-logarithms-and-practical-applications-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-advanced-logarithms-and-practical-applications-q07",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-advanced-logarithms-and-practical-applications-q08",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-advanced-logarithms-and-practical-applications-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch10-mastering-exponent-laws-q02",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-mastering-exponent-laws-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-mastering-exponent-laws-q04",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-mastering-exponent-laws-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-mastering-exponent-laws-q08",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-mastering-exponent-laws-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch10-patterns-and-foundations-of-exponents-q05",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-patterns-and-foundations-of-exponents-q12",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch10-understanding-logarithms-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-understanding-logarithms-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch10-understanding-logarithms-q07",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-understanding-logarithms-q08",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch10-understanding-logarithms-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch11-division-and-remainders-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-division-and-remainders-q06",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-division-and-remainders-q08",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch11-division-and-remainders-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch11-introduction-to-congruence-q01",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-introduction-to-congruence-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-introduction-to-congruence-q06",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch11-introduction-to-congruence-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch11-patterns-and-advanced-calculations-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-patterns-and-advanced-calculations-q09",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-understanding-modulo-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch11-understanding-modulo-q09",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems-q03",
+   "type": "mcq",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems-q04",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-applications-and-quadratic-word-problems-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
    "id": "ch12-applications-and-quadratic-word-problems-q07",
    "type": "explain",
    "reason": "explain question: cannot be auto-graded"
   },
   {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula-q05",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-completing-the-square-and-the-quadratic-formula-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
    "id": "ch12-discriminant-and-nature-of-roots-q02",
    "type": "mcq",
-   "reason": "mismatch: verify gave True, canonical opt_a"
+   "reason": "verify only restates the answer (no independent computation)"
   },
   {
    "id": "ch12-discriminant-and-nature-of-roots-q09",
@@ -283,7 +1123,12 @@
   {
    "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
    "type": "mcq",
-   "reason": "mismatch: verify gave 2, canonical opt1"
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q04",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
   },
   {
    "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q07",
@@ -296,17 +1141,342 @@
    "reason": "mismatch: verify gave True, canonical opt1"
   },
   {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q05",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
    "id": "ch12-introduction-to-quadratic-equations-and-factoris-q08",
    "type": "tuple",
    "reason": "error: TypeError: 'bool' object is not iterable"
   },
   {
+   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q09",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
    "id": "ch12-relationships-between-roots-and-coefficients-q01",
    "type": "mcq",
-   "reason": "mismatch: verify gave True, canonical opt_a"
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q02",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
   },
   {
    "id": "ch12-relationships-between-roots-and-coefficients-q04",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q05",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q07",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q08",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch12-relationships-between-roots-and-coefficients-q09",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-classification-of-functions-q01",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-classification-of-functions-q02",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-classification-of-functions-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch13-classification-of-functions-q06",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-classification-of-functions-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch13-classification-of-functions-q10",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-classification-of-functions-q11",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-foundations-of-relations-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch13-introduction-to-functions-q01",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-introduction-to-functions-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch13-introduction-to-functions-q04",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-introduction-to-functions-q08",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch13-introduction-to-functions-q09",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-introduction-to-functions-q10",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-properties-of-relations-q01",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-properties-of-relations-q02",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-properties-of-relations-q03",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch13-properties-of-relations-q05",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-properties-of-relations-q06",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch13-properties-of-relations-q07",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch13-properties-of-relations-q09",
+   "type": "set",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch14-advanced-summation-telescoping-and-applications-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-advanced-summation-telescoping-and-applications-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-advanced-summation-telescoping-and-applications-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch14-arithmetic-progressions-basics-and-formulas-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-arithmetic-progressions-basics-and-formulas-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-arithmetic-progressions-basics-and-formulas-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch14-geometric-progressions-basics-and-formulas-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch14-geometric-progressions-basics-and-formulas-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-geometric-progressions-basics-and-formulas-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-geometric-progressions-basics-and-formulas-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch14-introduction-to-patterns-and-sequences-q02",
+   "type": "mcq",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch14-introduction-to-patterns-and-sequences-q06",
+   "type": "true_false",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch14-introduction-to-patterns-and-sequences-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch14-introduction-to-patterns-and-sequences-q10",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch14-summation-techniques-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-summation-techniques-q06",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch14-summation-techniques-q08",
+   "type": "expression",
+   "reason": "mismatch: verify gave 0, canonical n*(n+1)*(n+2)/3"
+  },
+  {
+   "id": "ch14-summation-techniques-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch15-advanced-transformations-and-symmetry-q01",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch15-advanced-transformations-and-symmetry-q02",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch15-advanced-transformations-and-symmetry-q05",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-advanced-transformations-and-symmetry-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-advanced-transformations-and-symmetry-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch15-basic-rigid-transformations-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch15-basic-rigid-transformations-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch15-basic-rigid-transformations-q05",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-basic-rigid-transformations-q06",
+   "type": "interval",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-basic-rigid-transformations-q07",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-basic-rigid-transformations-q09",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch15-foundations-of-parent-graphs-q10",
+   "type": "explain",
+   "reason": "explain question: cannot be auto-graded"
+  },
+  {
+   "id": "ch15-scaling-and-reflections-q01",
+   "type": "numeric",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-scaling-and-reflections-q02",
+   "type": "mcq",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch15-scaling-and-reflections-q03",
+   "type": "true_false",
+   "reason": "no verify result"
+  },
+  {
+   "id": "ch15-scaling-and-reflections-q05",
+   "type": "tuple",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-scaling-and-reflections-q06",
+   "type": "expression",
+   "reason": "verify only restates the answer (no independent computation)"
+  },
+  {
+   "id": "ch15-scaling-and-reflections-q09",
    "type": "explain",
    "reason": "explain question: cannot be auto-graded"
   }

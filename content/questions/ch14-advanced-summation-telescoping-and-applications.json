@@ -1,0 +1,357 @@
+[
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q01",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=1}^{4}\\left(\\dfrac1k-\\dfrac1{k+1}\\right)$.",
+  "answer": {
+   "display": "4/5",
+   "canonical": "4/5"
+  },
+  "hints": [
+   "Write all four brackets; most terms cancel."
+  ],
+  "formulaIds": [
+   "ch14-telescoping-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1-\\tfrac15=\\tfrac45",
+     "why": "Only first and last pieces survive."
+    }
+   ],
+   "concept": "$f(1)-f(n+1)$."
+  },
+  "verify": "summation(1/k-1/(k+1),(k,1,4))",
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q02",
+  "topics": [
+   "partial fractions"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which is equal to $\\dfrac{1}{k(k+1)}$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$\\dfrac1k-\\dfrac1{k+1}$",
+    "correct": true,
+    "explanation": "Recombining gives $\\frac{(k+1)-k}{k(k+1)}=\\frac1{k(k+1)}$."
+   },
+   {
+    "id": "b",
+    "text": "$\\dfrac1k+\\dfrac1{k+1}$",
+    "correct": false,
+    "explanation": "Adding gives numerator $2k+1$."
+   },
+   {
+    "id": "c",
+    "text": "$\\dfrac1{k+1}-\\dfrac1k$",
+    "correct": false,
+    "explanation": "Sign is reversed."
+   },
+   {
+    "id": "d",
+    "text": "$\\dfrac{1}{k^2+1}$",
+    "correct": false,
+    "explanation": "$k(k+1)=k^2+k$, not $k^2+1$."
+   }
+  ],
+  "answer": {
+   "display": "1/k - 1/(k+1)",
+   "canonical": "a"
+  },
+  "hints": [
+   "Put the right side over a common denominator."
+  ],
+  "formulaIds": [
+   "ch14-partial-fraction-telescoping"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac1k-\\frac1{k+1}=\\frac1{k(k+1)}",
+     "why": "Common denominator check."
+    }
+   ],
+   "concept": "Partial fractions."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q03",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $\\sum_{k=1}^{n}\\big[f(k)-f(k+1)\\big]=f(1)-f(n+1)$.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Write the first few brackets."
+  ],
+  "formulaIds": [
+   "ch14-telescoping-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "[f(1)-f(2)]+[f(2)-f(3)]+\\dots",
+     "why": "Middle terms cancel."
+    }
+   ],
+   "concept": "Telescoping identity."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q04",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=1}^{99}\\dfrac{1}{k(k+1)}$.",
+  "answer": {
+   "display": "99/100",
+   "canonical": "99/100"
+  },
+  "hints": [
+   "Use $\\frac1k-\\frac1{k+1}$."
+  ],
+  "formulaIds": [
+   "ch14-partial-fraction-telescoping"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1-\\tfrac1{100}=\\tfrac{99}{100}",
+     "why": "Telescoping."
+    }
+   ],
+   "concept": "$T_n=n/(n+1)$."
+  },
+  "verify": "summation(Rational(1,1)/(k*(k+1)),(k,1,99))",
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q05",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\sum_{k=1}^{\\infty}\\dfrac{1}{k(k+1)}$.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "Partial sum is $1-\\frac1{n+1}$."
+  ],
+  "formulaIds": [
+   "ch14-partial-fraction-telescoping"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S_n=1-\\tfrac1{n+1}\\to1",
+     "why": "The tail term tends to 0."
+    }
+   ],
+   "concept": "Infinite telescoping sum."
+  },
+  "verify": "limit(1-1/(n+1),n,oo)",
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q06",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=1}^{10}\\dfrac{1}{(2k-1)(2k+1)}$.",
+  "answer": {
+   "display": "10/21",
+   "canonical": "10/21"
+  },
+  "hints": [
+   "Use $\\frac12\\left(\\frac1{2k-1}-\\frac1{2k+1}\\right)$."
+  ],
+  "formulaIds": [
+   "ch14-partial-fraction-telescoping"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\tfrac12\\left(1-\\tfrac1{21}\\right)=\\tfrac{10}{21}",
+     "why": "Telescoping."
+    }
+   ],
+   "concept": "$U_n=n/(2n+1)$."
+  },
+  "verify": "summation(Rational(1,1)/((2*k-1)*(2*k+1)),(k,1,10))",
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q07",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\sum_{k=1}^{\\infty}\\dfrac{1}{k(k+2)}$.",
+  "answer": {
+   "display": "3/4",
+   "canonical": "3/4"
+  },
+  "hints": [
+   "$\\frac1{k(k+2)}=\\frac12\\left(\\frac1k-\\frac1{k+2}\\right)$.",
+   "Two terms survive at the front."
+  ],
+  "formulaIds": [
+   "ch14-partial-fraction-telescoping"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S=\\tfrac12\\left(1+\\tfrac12\\right)=\\tfrac34",
+     "why": "Tail terms vanish as $n\\to\\infty$."
+    }
+   ],
+   "concept": "Shift of 2 leaves two surviving terms."
+  },
+  "verify": "Rational(1,2)*(1+Rational(1,2))",
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q08",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=1}^{24}\\dfrac{1}{\\sqrt{k}+\\sqrt{k+1}}$.",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Rationalise each term."
+  ],
+  "formulaIds": [
+   "ch14-telescoping-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac1{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k",
+     "why": "Multiply by the conjugate."
+    },
+    {
+     "math": "\\sqrt{25}-\\sqrt1=4",
+     "why": "Telescoping."
+    }
+   ],
+   "concept": "Rationalise to create a difference."
+  },
+  "verify": "5-1",
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-advanced-summation-telescoping-and-applications-q09",
+  "topics": [
+   "telescoping"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $\\sum_{k=1}^{n}\\dfrac{1}{k(k+3)}$ leaves three fractions at each end after cancellation, not one.",
+  "answer": {
+   "display": "Each term is $\\frac13(\\frac1k-\\frac1{k+3})$, so $\\frac1{k+3}$ cancels with the $\\frac1k$ three terms later; the first three $\\frac1k$ and last three $\\frac1{k+3}$ stay.",
+   "canonical": "Each term is (1/3)(1/k - 1/(k+3)), so 1/(k+3) cancels with the 1/k three terms later; the first three 1/k and last three 1/(k+3) stay."
+  },
+  "hints": [
+   "Write out the first 5 terms."
+  ],
+  "formulaIds": [
+   "ch14-partial-fraction-telescoping"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-\\tfrac1{k+3}\\ \\text{cancels}\\ +\\tfrac1{(k+3)}\\ \\text{from term }k+3",
+     "why": "The cancelling partner is three positions away."
+    }
+   ],
+   "concept": "A shift of $d$ leaves $d$ survivors at each end."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-advanced-summation-telescoping-and-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

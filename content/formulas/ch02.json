@@ -1,0 +1,387 @@
+[
+ {
+  "id": "ch02-coordinate-displacement",
+  "name": "Coordinate displacement",
+  "latex": "\\Delta x=x_2-x_1,\\ \\Delta y=y_2-y_1",
+  "explanation": "Horizontal and vertical change from the first point to the second.",
+  "variables": [
+   {
+    "symbol": "\\Delta x",
+    "meaning": "horizontal change"
+   },
+   {
+    "symbol": "\\Delta y",
+    "meaning": "vertical change"
+   }
+  ],
+  "conditions": [
+   "Same order of subtraction for both."
+  ],
+  "whenToUse": "Start of distance, midpoint and slope problems.",
+  "example": {
+   "problem": "Find $\\Delta x,\\Delta y$ from $(1,2)$ to $(4,6)$.",
+   "steps": [
+    "$\\Delta x=4-1=3$",
+    "$\\Delta y=6-2=4$"
+   ],
+   "answer": "3, 4",
+   "verify": "(4-1)+(6-2)-7"
+  },
+  "mistakes": [
+   "Subtracting in opposite orders for x and y."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-distance-formula",
+  "name": "Distance formula",
+  "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}",
+  "explanation": "Length of the segment joining two points, from the Pythagorean theorem.",
+  "variables": [
+   {
+    "symbol": "d",
+    "meaning": "distance"
+   },
+   {
+    "symbol": "x_1,y_1",
+    "meaning": "first point"
+   },
+   {
+    "symbol": "x_2,y_2",
+    "meaning": "second point"
+   }
+  ],
+  "conditions": [
+   "Always non-negative."
+  ],
+  "whenToUse": "Whenever you need the straight-line length between points.",
+  "example": {
+   "problem": "Distance between $(2,3)$ and $(6,6)$.",
+   "steps": [
+    "$\\Delta x=4,\\Delta y=3$",
+    "$d=\\sqrt{16+9}=5$"
+   ],
+   "answer": "5",
+   "verify": "sqrt(4**2+3**2)-5"
+  },
+  "mistakes": [
+   "Forgetting to square or to take the root."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-midpoint-formula",
+  "name": "Midpoint formula",
+  "latex": "M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)",
+  "explanation": "The midpoint averages the endpoint coordinates.",
+  "variables": [
+   {
+    "symbol": "M",
+    "meaning": "midpoint"
+   },
+   {
+    "symbol": "x_1,y_1",
+    "meaning": "first endpoint"
+   },
+   {
+    "symbol": "x_2,y_2",
+    "meaning": "second endpoint"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "Finding the centre of a segment or a missing endpoint.",
+  "example": {
+   "problem": "Midpoint of $(-6,4)$ and $(8,-2)$.",
+   "steps": [
+    "$x=(-6+8)/2=1$",
+    "$y=(4-2)/2=1$"
+   ],
+   "answer": "(1, 1)",
+   "verify": "Rational(-6+8,2)+Rational(4-2,2)-2"
+  },
+  "mistakes": [
+   "Subtracting instead of adding."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-slope-formula",
+  "name": "Slope formula",
+  "latex": "m=\\frac{y_2-y_1}{x_2-x_1}",
+  "explanation": "Rise over run between two points.",
+  "variables": [
+   {
+    "symbol": "m",
+    "meaning": "slope"
+   },
+   {
+    "symbol": "x_1,y_1",
+    "meaning": "coordinates of a known point"
+   },
+   {
+    "symbol": "x_2,y_2",
+    "meaning": "coordinates of a second point"
+   }
+  ],
+  "conditions": [
+   "$x_1\\ne x_2$; vertical lines have undefined slope."
+  ],
+  "whenToUse": "Measuring steepness or testing collinearity.",
+  "example": {
+   "problem": "Slope through $(1,2)$ and $(5,10)$.",
+   "steps": [
+    "rise $=8$, run $=4$",
+    "$m=2$"
+   ],
+   "answer": "2",
+   "verify": "Rational(10-2,5-1)-2"
+  },
+  "mistakes": [
+   "Inverting to run over rise."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-slope-intercept-form",
+  "name": "Slope-intercept form",
+  "latex": "y=mx+c",
+  "explanation": "Line with slope $m$ and y-intercept $c$.",
+  "variables": [
+   {
+    "symbol": "m",
+    "meaning": "slope"
+   },
+   {
+    "symbol": "c",
+    "meaning": "y-intercept"
+   }
+  ],
+  "conditions": [
+   "Not for vertical lines."
+  ],
+  "whenToUse": "When a rate and a starting value are given.",
+  "example": {
+   "problem": "Line with slope 3 and y-intercept $-2$ at $x=2$: find $y$.",
+   "steps": [
+    "$y=3(2)-2$",
+    "$y=4$"
+   ],
+   "answer": "4",
+   "verify": "3*2-2-4"
+  },
+  "mistakes": [
+   "Confusing $m$ and $c$."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-point-slope-form",
+  "name": "Point-slope form",
+  "latex": "y-y_1=m(x-x_1)",
+  "explanation": "Line through $(x_1,y_1)$ with slope $m$.",
+  "variables": [
+   {
+    "symbol": "m",
+    "meaning": "slope"
+   },
+   {
+    "symbol": "x_1,y_1",
+    "meaning": "known point"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "When a point and slope are known.",
+  "example": {
+   "problem": "Slope $-2$ through $(1,5)$.",
+   "steps": [
+    "$y-5=-2(x-1)$",
+    "$y=-2x+7$"
+   ],
+   "answer": "y = -2x + 7",
+   "verify": "(-2*1+7)-5"
+  },
+  "mistakes": [
+   "Writing $x+x_1$."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-two-point-form",
+  "name": "Two-point form",
+  "latex": "y-y_1=\\frac{y_2-y_1}{x_2-x_1}(x-x_1)",
+  "explanation": "Line through two given points.",
+  "variables": [
+   {
+    "symbol": "m",
+    "meaning": "slope"
+   },
+   {
+    "symbol": "x_1,y_1",
+    "meaning": "coordinates of a known point"
+   },
+   {
+    "symbol": "x_2,y_2",
+    "meaning": "coordinates of a second point"
+   }
+  ],
+  "conditions": [
+   "$x_1\\ne x_2$."
+  ],
+  "whenToUse": "When two points are given.",
+  "example": {
+   "problem": "Line through $(-2,7)$ and $(4,-5)$.",
+   "steps": [
+    "$m=-2$",
+    "$y-7=-2(x+2)$, so $y=-2x+3$"
+   ],
+   "answer": "y = -2x + 3",
+   "verify": "(-2*(-2)+3)-7"
+  },
+  "mistakes": [
+   "Mixing up point order in the slope."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-intercept-form",
+  "name": "Intercept form",
+  "latex": "\\frac xa+\\frac yb=1",
+  "explanation": "Line with x-intercept $a$ and y-intercept $b$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "x-intercept"
+   },
+   {
+    "symbol": "b",
+    "meaning": "y-intercept"
+   }
+  ],
+  "conditions": [
+   "$a,b\\ne0$."
+  ],
+  "whenToUse": "When both intercepts are given.",
+  "example": {
+   "problem": "Intercepts $-4$ and $6$: write the general form.",
+   "steps": [
+    "$-x/4+y/6=1$",
+    "$3x-2y+12=0$"
+   ],
+   "answer": "3x - 2y + 12 = 0",
+   "verify": "3*(-4)-2*0+12"
+  },
+  "mistakes": [
+   "Swapping $a$ and $b$."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-general-form-line",
+  "name": "General form of a line",
+  "latex": "ax+by+c=0",
+  "explanation": "Standard form; slope $-a/b$.",
+  "variables": [
+   {
+    "symbol": "a,b,c",
+    "meaning": "constants, $a,b$ not both 0"
+   }
+  ],
+  "conditions": [
+   "Slope defined only if $b\\ne0$."
+  ],
+  "whenToUse": "Handling any line, including vertical, and comparing lines.",
+  "example": {
+   "problem": "Slope of $2x+y-3=0$.",
+   "steps": [
+    "$y=-2x+3$",
+    "slope $-2$"
+   ],
+   "answer": "-2",
+   "verify": "-Rational(2,1)+2"
+  },
+  "mistakes": [
+   "Using $a/b$ as the slope."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-parallel-lines-slope",
+  "name": "Parallel lines",
+  "latex": "m_1=m_2",
+  "explanation": "Parallel lines have equal slopes.",
+  "variables": [
+   {
+    "symbol": "m_1,m_2",
+    "meaning": "slopes of the two lines"
+   }
+  ],
+  "conditions": [
+   "Intercepts differ, or lines coincide."
+  ],
+  "whenToUse": "Building or testing parallel lines.",
+  "example": {
+   "problem": "Slope of a line parallel to $y=3x-4$.",
+   "steps": [
+    "Equal slope",
+    "$m=3$"
+   ],
+   "answer": "3",
+   "verify": "3-3"
+  },
+  "mistakes": [
+   "Comparing intercepts instead of slopes."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-perpendicular-lines-slope",
+  "name": "Perpendicular lines",
+  "latex": "m_1m_2=-1",
+  "explanation": "Slopes are negative reciprocals.",
+  "variables": [
+   {
+    "symbol": "m_1,m_2",
+    "meaning": "slopes of the two lines"
+   }
+  ],
+  "conditions": [
+   "Neither line vertical (vertical is perpendicular to horizontal)."
+  ],
+  "whenToUse": "Building or testing perpendicular lines.",
+  "example": {
+   "problem": "Perpendicular slope to $\\tfrac23$.",
+   "steps": [
+    "$m_2=-1/m_1$",
+    "$m_2=-\\tfrac32$"
+   ],
+   "answer": "-3/2",
+   "verify": "-1/Rational(2,3)+Rational(3,2)"
+  },
+  "mistakes": [
+   "Forgetting the sign change."
+  ],
+  "chapter": 2,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,318 @@
+{
+ "title": "Patterns and Foundations of Exponents",
+ "topics": [
+  "additive patterns",
+  "multiplicative patterns",
+  "repeated multiplication",
+  "exponents"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "Numbers in real life often change in a pattern. A bus ticket costs Rs. 5 more every stage: that is **adding** the same amount again and again. A bacterium splits into two every minute: that is **multiplying** by the same factor again and again.\n\nThis lesson starts from scratch. We first see the difference between an *additive* pattern and a *multiplicative* pattern. Then we meet the short way of writing repeated multiplication: the **exponent**. By the end you will read $2^5$ as a small machine: start with 1, multiply by 2 five times, and you get $32$.\n\nWhy does this matter? Multiplication is just repeated addition made short. Exponents are repeated multiplication made short. Logarithms (later in this chapter) answer the reverse question: *how many steps?*",
+  "definitions": [
+   {
+    "term": "Additive pattern",
+    "meaning": "A list where the **same number is added** every step, e.g. $3, 7, 11, 15,\\dots$ (add $4$). The difference between neighbours is constant."
+   },
+   {
+    "term": "Multiplicative pattern",
+    "meaning": "A list where **every term is multiplied by the same number**, e.g. $2, 6, 18, 54,\\dots$ (multiply by $3$). The ratio between neighbours is constant."
+   },
+   {
+    "term": "Power / exponent notation",
+    "meaning": "$b^n$ means $b$ multiplied by itself $n$ times: $b^n = \\underbrace{b\\times b\\times\\cdots\\times b}_{n\\text{ copies}}$. We call $b$ the **base** and $n$ the **exponent** (or power)."
+   },
+   {
+    "term": "Growth factor",
+    "meaning": "The number we multiply by in each step. A factor of $2$ means the amount becomes $2$ times as big (a $100\\%$ increase). A factor of $1.10$ means a $10\\%$ increase. A factor is not the same as a rate."
+   },
+   {
+    "term": "Growth machine",
+    "meaning": "With initial amount $P_0$, growth factor $b$ and $t$ steps, the amount after $t$ steps is $P(t)=P_0\\,b^{t}$."
+   }
+  ],
+  "properties": [
+   "$b^1=b$: one copy of $b$ needs no multiplication.",
+   "$b^n$ is **not** $b\\times n$. For example $2^5=32$, but $2\\times5=10$.",
+   "Powers of 10 are easy: $10^n$ is $1$ followed by $n$ zeros, so $10^3=1000$.",
+   "Multiplying powers with the same base adds the exponents: $b^m\\cdot b^n=b^{m+n}$, because we simply count how many copies of $b$ are multiplied in total.",
+   "Last digits of powers repeat in a cycle, so a huge power like $7^{77}$ can be handled by finding the cycle."
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication",
+   "ch10-product-rule",
+   "ch10-growth-model"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Is $3,\\,7,\\,11,\\,15$ an additive or a multiplicative pattern? Find the next two terms.",
+    "steps": [
+     {
+      "math": "$7-3=4,\\ 11-7=4,\\ 15-11=4$",
+      "why": "The gaps between neighbours are all equal, so the pattern is additive."
+     },
+     {
+      "math": "$15+4=19,\\ 19+4=23$",
+      "why": "Keep adding the same amount, $4$, to continue the pattern."
+     }
+    ],
+    "answer": "Additive (add 4); next terms are 19 and 23.",
+    "verify": "3+4*4==19 and 3+4*5==23",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Evaluate $2^5$ and $3^4$.",
+    "steps": [
+     {
+      "math": "$2^5=2\\times2\\times2\\times2\\times2$",
+      "why": "The exponent 5 says: write five copies of the base 2 and multiply."
+     },
+     {
+      "math": "$2\\times2=4,\\ 4\\times2=8,\\ 8\\times2=16,\\ 16\\times2=32$",
+      "why": "Multiply one step at a time so no mistake slips in."
+     },
+     {
+      "math": "$3^4=3\\times3\\times3\\times3=9\\times3\\times3=27\\times3=81$",
+      "why": "Same idea: four copies of 3."
+     }
+    ],
+    "answer": "$2^5=32$ and $3^4=81$.",
+    "verify": "2**5==32 and 3**4==81",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Write $1000\\times100000$ as a power of $10$.",
+    "steps": [
+     {
+      "math": "$1000=10^3$ and $100000=10^5$",
+      "why": "1000 has 3 zeros and 100000 has 5 zeros, so these are $10^3$ and $10^5$."
+     },
+     {
+      "math": "$10^3\\times10^5=(10\\cdot10\\cdot10)(10\\cdot10\\cdot10\\cdot10\\cdot10)=10^{8}$",
+      "why": "Count the copies of 10 in total: 3 + 5 = 8. The multiplication became the easy addition 3 + 5."
+     }
+    ],
+    "answer": "$10^8$",
+    "verify": "1000*100000==10**8",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A culture starts with $5$ bacteria and the number triples every minute. How many are there after $4$ minutes?",
+    "steps": [
+     {
+      "math": "$P(t)=P_0\\,b^t$ with $P_0=5,\\ b=3,\\ t=4$",
+      "why": "Starting amount times (growth factor) to the power (number of steps)."
+     },
+     {
+      "math": "$3^4=81$",
+      "why": "Four triplings multiply the starting amount by 81."
+     },
+     {
+      "math": "$5\\times81=405$",
+      "why": "Multiply by the initial amount of 5."
+     }
+    ],
+    "answer": "405 bacteria",
+    "verify": "5*3**4==405",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A lily patch doubles its area every day and covers the whole pond on day $30$. On which day was the pond half covered?",
+    "steps": [
+     {
+      "math": "Area on day $30=2\\times$ (area on day $29$)",
+      "why": "Doubling each day means one day earlier the area was half as big."
+     },
+     {
+      "math": "Half covered on day $29$",
+      "why": "Half of the full pond is exactly the day before it doubled to full. No need to list 30 days."
+     }
+    ],
+    "answer": "Day 29",
+    "verify": "2*2**29==2**30",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the last digit of $7^{77}$.",
+    "steps": [
+     {
+      "math": "$7^1\\to7,\\ 7^2=49\\to9,\\ 7^3=343\\to3,\\ 7^4=2401\\to1,\\ 7^5\\to7$",
+      "why": "Compute the last digits of the first few powers until the pattern repeats. Here it repeats every 4 steps: 7, 9, 3, 1."
+     },
+     {
+      "math": "$77=4\\times19+1$",
+      "why": "The position in the cycle depends on the remainder when 77 is divided by 4."
+     },
+     {
+      "math": "Remainder $1\\Rightarrow$ same last digit as $7^1$",
+      "why": "Remainder 1 is the first place in the cycle, which is 7."
+     }
+    ],
+    "answer": "7",
+    "verify": "Mod(7**77,10)==7 and Mod(77,4)==1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A population of $1000$ doubles every hour. After how many whole hours does it first exceed $1{,}000{,}000$?",
+    "steps": [
+     {
+      "math": "$1000\\cdot2^t>10^6\\iff2^t>1000$",
+      "why": "Divide both sides by 1000 to isolate the power."
+     },
+     {
+      "math": "$2^9=512<1000,\\quad2^{10}=1024>1000$",
+      "why": "Try successive powers of 2; the first to pass 1000 is $2^{10}$."
+     },
+     {
+      "math": "$t=10$",
+      "why": "At $t=9$ the population is 512000, still below 1,000,000."
+     }
+    ],
+    "answer": "10 hours",
+    "verify": "1000*2**10>10**6 and 1000*2**9<10**6",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Show with counting that $2^5\\cdot2^3=2^8$, and find the value.",
+    "steps": [
+     {
+      "math": "$2^5=2\\cdot2\\cdot2\\cdot2\\cdot2$ and $2^3=2\\cdot2\\cdot2$",
+      "why": "Write each power as copies of the base."
+     },
+     {
+      "math": "Total copies of 2: $5+3=8$",
+      "why": "Multiplying joins the two lists of copies into one list of 8 copies."
+     },
+     {
+      "math": "$2^8=256$",
+      "why": "Check: $32\times8=256$."
+     }
+    ],
+    "answer": "$2^8=256$",
+    "verify": "2**5*2**3==2**8 and 32*8==256",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Adding versus multiplying: a straight line and an exponential curve",
+    "view": [
+     -1,
+     6,
+     -2,
+     40
+    ],
+    "functions": [
+     {
+      "expr": "2*x+1",
+      "label": "additive: add 2 each step"
+     },
+     {
+      "expr": "2^x",
+      "label": "multiplicative: double each step"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 1,
+      "label": "start"
+     },
+     {
+      "x": 5,
+      "y": 32,
+      "label": "2^5 = 32"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Population growth of bacteria, or money growing by a fixed factor each year.",
+   "Computer memory sizes: $2^{10}=1024$, and doubling appears everywhere in computing.",
+   "Estimating last digits of huge numbers using cycles (useful in number theory and cryptography).",
+   "Scientific notation such as $3\\times10^8$ m/s uses powers of 10."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Reading $2^5$ as $2\\times5=10$.",
+    "fix": "The exponent counts the copies of the base: $2^5=2\\cdot2\\cdot2\\cdot2\\cdot2=32$."
+   },
+   {
+    "mistake": "Thinking $3^4$ means $3\\times4$ or $4^3$.",
+    "fix": "The base is the number that gets multiplied (3), and the exponent (4) says how many copies."
+   },
+   {
+    "mistake": "Calling a growth factor of $2$ a growth rate of $2\\%$.",
+    "fix": "A factor $2$ means a $100\\%$ increase per step. A $10\\%$ rate means factor $1.10$."
+   },
+   {
+    "mistake": "Adding bases when multiplying: $2^3\\cdot2^5=4^8$.",
+    "fix": "Keep the base and add exponents: $2^3\\cdot2^5=2^8$."
+   }
+  ],
+  "examTips": [
+   "When a power is huge, look for a repeating cycle in small cases first.",
+   "Write the pattern out for 4 or 5 terms before guessing a rule: check differences (additive) and ratios (multiplicative).",
+   "For doubling problems, going backwards is halving, which often gives a one-line answer."
+  ],
+  "summary": [
+   "Additive pattern: add the same number; multiplicative pattern: multiply by the same number.",
+   "$b^n$ = $n$ copies of $b$ multiplied together.",
+   "$P(t)=P_0b^t$ describes growth by a fixed factor per step.",
+   "$b^m b^n=b^{m+n}$: multiplication of powers adds exponents.",
+   "Last digits of powers cycle, which makes huge powers manageable."
+  ]
+ },
+ "official": [
+  {
+   "field": "sections.definitions",
+   "resourceId": "R10",
+   "page": 3
+  },
+  {
+   "field": "sections.examples",
+   "resourceId": "R10",
+   "page": 2
+  }
+ ],
+ "id": "ch10-patterns-and-foundations-of-exponents",
+ "chapter": 10,
+ "sources": [
+  {
+   "resourceId": "R10",
+   "pages": [
+    1,
+    2,
+    4,
+    5,
+    3,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

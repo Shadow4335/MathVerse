@@ -1,0 +1,377 @@
+[
+ {
+  "id": "ch03-geometry-of-points-and-lines-q01",
+  "topics": [
+   "position of a point"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Where does the point $(6,8)$ lie with respect to $x^2+y^2=100$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Inside the circle",
+    "correct": false,
+    "explanation": "Inside needs $x^2+y^2<100$."
+   },
+   {
+    "id": "b",
+    "text": "On the circle",
+    "correct": true,
+    "explanation": "$36+64=100$."
+   },
+   {
+    "id": "c",
+    "text": "Outside the circle",
+    "correct": false,
+    "explanation": "Outside needs $x^2+y^2>100$."
+   }
+  ],
+  "answer": {
+   "display": "On the circle",
+   "canonical": "b"
+  },
+  "hints": [
+   "Substitute the point into $x^2+y^2$."
+  ],
+  "formulaIds": [
+   "ch03-point-position"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$6^2+8^2=100$",
+     "why": "Equals $r^2$, so on the circle."
+    }
+   ],
+   "concept": "Point on circle when distance equals radius."
+  },
+  "similarId": "ch03-geometry-of-points-and-lines-q02",
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q02",
+  "topics": [
+   "position of a point"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the point $(1,2)$ lies inside the circle $x^2+y^2=4$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Compute $1^2+2^2$ and compare with 4."
+  ],
+  "formulaIds": [
+   "ch03-point-position"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1+4=5>4$",
+     "why": "Squared distance exceeds $r^2$, so the point is outside."
+    }
+   ],
+   "concept": "Compare $x_1^2+y_1^2$ with $r^2$."
+  },
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q03",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the distance from the origin to the line $3x+4y-10=0$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Use $|ax_0+by_0+c|/\\sqrt{a^2+b^2}$."
+  ],
+  "formulaIds": [
+   "ch03-line-circle-distance"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$d=\\dfrac{|-10|}{\\sqrt{9+16}}=\\dfrac{10}{5}=2$",
+     "why": "Plug $(0,0)$ into the formula."
+    }
+   ],
+   "concept": "Perpendicular distance from a point to a line."
+  },
+  "verify": "Abs(-10)/sqrt(9+16)",
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q04",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many points do the line $x+y=5$ and the circle $x^2+y^2=9$ have in common?",
+  "answer": {
+   "display": "0",
+   "canonical": "0"
+  },
+  "hints": [
+   "Find $d$ from the origin to the line.",
+   "Compare $d$ with 3."
+  ],
+  "formulaIds": [
+   "ch03-line-circle-distance"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$d=\\dfrac{5}{\\sqrt2}\\approx3.54$",
+     "why": "Distance from the centre to $x+y-5=0$."
+    },
+    {
+     "math": "$3.54>3$",
+     "why": "$d>r$, so the line misses the circle."
+    }
+   ],
+   "concept": "$d>r$ means no intersection."
+  },
+  "verify": "0",
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q05",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all values of $c$ for which the line $y=x+c$ is tangent to $x^2+y^2=8$.",
+  "answer": {
+   "display": "{-4, 4}",
+   "canonical": "{-4, 4}"
+  },
+  "hints": [
+   "Tangent means $d=r$.",
+   "Line is $x-y+c=0$."
+  ],
+  "formulaIds": [
+   "ch03-line-circle-distance"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\dfrac{|c|}{\\sqrt2}=\\sqrt8=2\\sqrt2$",
+     "why": "Set $d=r$."
+    },
+    {
+     "math": "$|c|=4$",
+     "why": "Multiply by $\\sqrt2$."
+    }
+   ],
+   "concept": "Tangency condition $d=r$."
+  },
+  "similarId": "ch03-geometry-of-points-and-lines-q06",
+  "verify": "solve(c**2-16,c)",
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q06",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For which values of $c$ is the line $y=2x+c$ a secant of $x^2+y^2=5$? Give an interval.",
+  "answer": {
+   "display": "(-5, 5)",
+   "canonical": "Interval.open(-5, 5)"
+  },
+  "hints": [
+   "Need $d<r$.",
+   "Line: $2x-y+c=0$, so $d=|c|/\\sqrt5$."
+  ],
+  "formulaIds": [
+   "ch03-line-circle-distance"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\dfrac{|c|}{\\sqrt5}<\\sqrt5$",
+     "why": "Secant requires $d<r$."
+    },
+    {
+     "math": "$|c|<5$",
+     "why": "Multiply by $\\sqrt5$."
+    }
+   ],
+   "concept": "Secant when $d<r$."
+  },
+  "verify": "Interval.open(-5, 5)",
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q07",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the length of the chord cut from $x^2+y^2=10$ by the line $x+y=2$.",
+  "answer": {
+   "display": "$4\\sqrt2$",
+   "canonical": "4*sqrt(2)"
+  },
+  "hints": [
+   "Find $d$ first.",
+   "Chord $=2\\sqrt{r^2-d^2}$."
+  ],
+  "formulaIds": [
+   "ch03-chord-length"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$d=\\dfrac{2}{\\sqrt2}=\\sqrt2$",
+     "why": "Distance from origin to the line."
+    },
+    {
+     "math": "Chord $=2\\sqrt{10-2}=2\\sqrt8=4\\sqrt2$",
+     "why": "Apply the chord formula."
+    }
+   ],
+   "concept": "Chord length from $r$ and $d$."
+  },
+  "verify": "2*sqrt(10-2)",
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q08",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The line $y=x+1$ meets $x^2+y^2=25$ at two points. Give the one with positive $x$-coordinate.",
+  "answer": {
+   "display": "(3, 4)",
+   "canonical": "(3, 4)"
+  },
+  "hints": [
+   "Substitute $y=x+1$.",
+   "You get $x^2+x-12=0$."
+  ],
+  "formulaIds": [
+   "ch03-line-circle-distance"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x^2+(x+1)^2=25\\Rightarrow x^2+x-12=0$",
+     "why": "Substitute the line into the circle."
+    },
+    {
+     "math": "$(x+4)(x-3)=0$, positive root $x=3$, $y=4$",
+     "why": "Factor and pick the positive $x$."
+    }
+   ],
+   "concept": "Solve line and circle together by substitution."
+  },
+  "verify": "(max(solve(x**2+x-12,x)), max(solve(x**2+x-12,x))+1)",
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-geometry-of-points-and-lines-q09",
+  "topics": [
+   "line–circle intersection"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why a line at distance exactly $r$ from the centre of a circle touches it at exactly one point.",
+  "answer": {
+   "display": "The closest point of the line to the centre is the foot of the perpendicular, at distance $r$, so it is on the circle. Every other point of the line is farther than $r$, so outside.",
+   "canonical": "free text"
+  },
+  "hints": [
+   "Which point of the line is closest to the centre?"
+  ],
+  "formulaIds": [
+   "ch03-line-circle-distance"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Foot of perpendicular is at distance $r$",
+     "why": "It is on the circle."
+    },
+    {
+     "math": "All other points are farther than $r$",
+     "why": "The perpendicular is the shortest distance, so they are outside."
+    }
+   ],
+   "concept": "Tangent means the nearest point of the line lies on the circle."
+  },
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-geometry-of-points-and-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

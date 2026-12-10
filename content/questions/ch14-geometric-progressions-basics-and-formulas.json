@@ -1,0 +1,363 @@
+[
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q01",
+  "topics": [
+   "common ratio"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the common ratio of the GP $3, 12, 48, 192, \\dots$",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Divide a term by the previous term."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "r=12/3=4",
+     "why": "Ratio of consecutive terms."
+    }
+   ],
+   "concept": "A GP has a constant ratio."
+  },
+  "verify": "12/3",
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q02",
+  "topics": [
+   "nth term of GP"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the 6th term of the GP $5, 10, 20, \\dots$",
+  "answer": {
+   "display": "160",
+   "canonical": "160"
+  },
+  "hints": [
+   "Here $a=5$, $r=2$.",
+   "Use $a_n=ar^{n-1}$."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a_6=5\\cdot2^5=160",
+     "why": "Apply the nth term formula."
+    }
+   ],
+   "concept": "Multiply by $r$ exactly $n-1$ times."
+  },
+  "similarId": "ch14-geometric-progressions-basics-and-formulas-q04",
+  "verify": "5*2**5",
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q03",
+  "topics": [
+   "GP"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $1, -2, 4, -8, \\dots$ is a geometric progression.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Check the ratio of consecutive terms, including the sign."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-2/1=-2,\\ 4/(-2)=-2,\\ -8/4=-2",
+     "why": "The ratio is constant, $r=-2$."
+    }
+   ],
+   "concept": "A negative ratio gives alternating signs but is still a GP."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q04",
+  "topics": [
+   "nth term of GP"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A GP has first term $3$ and ratio $-2$. Find its 7th term.",
+  "answer": {
+   "display": "192",
+   "canonical": "192"
+  },
+  "hints": [
+   "$(-2)^6$ is positive."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a_7=3(-2)^6=3\\cdot64=192",
+     "why": "Even power of a negative number is positive."
+    }
+   ],
+   "concept": "Watch signs when $r<0$."
+  },
+  "verify": "3*(-2)**6",
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q05",
+  "topics": [
+   "sum of GP"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the sum of the first 6 terms of the GP $3, 6, 12, \\dots$",
+  "answer": {
+   "display": "189",
+   "canonical": "189"
+  },
+  "hints": [
+   "$a=3$, $r=2$, $n=6$."
+  ],
+  "formulaIds": [
+   "ch14-gp-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S_6=3\\dfrac{2^6-1}{2-1}=3\\cdot63=189",
+     "why": "Apply the GP sum formula."
+    }
+   ],
+   "concept": "Use $a(r^n-1)/(r-1)$ for $r>1$."
+  },
+  "verify": "3*(2**6-1)/(2-1)",
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q06",
+  "topics": [
+   "sum of GP"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For which common ratio does $a + ar + ar^2 + \\dots$ have a finite sum?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$r=2$",
+    "correct": false,
+    "explanation": "Terms grow, so the sum diverges."
+   },
+   {
+    "id": "b",
+    "text": "$r=-1$",
+    "correct": false,
+    "explanation": "Terms do not shrink to 0; $|r|=1$ is not allowed."
+   },
+   {
+    "id": "c",
+    "text": "$r=\\tfrac13$",
+    "correct": true,
+    "explanation": "$|r|<1$, so $S_\\infty=a/(1-r)$ exists."
+   },
+   {
+    "id": "d",
+    "text": "$r=1$",
+    "correct": false,
+    "explanation": "Every term equals $a$, so the sum grows without bound."
+   }
+  ],
+  "answer": {
+   "display": "r = 1/3",
+   "canonical": "c"
+  },
+  "hints": [
+   "Need $|r|<1$."
+  ],
+  "formulaIds": [
+   "ch14-gp-infinite-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "|r|<1",
+     "why": "The infinite sum exists only then."
+    }
+   ],
+   "concept": "Terms must shrink to zero."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q07",
+  "topics": [
+   "sum of GP"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the sum to infinity of $6 - 2 + \\tfrac23 - \\tfrac29 + \\dots$",
+  "answer": {
+   "display": "9/2",
+   "canonical": "9/2"
+  },
+  "hints": [
+   "Find $r$ first; it is negative."
+  ],
+  "formulaIds": [
+   "ch14-gp-infinite-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a=6,\\ r=-\\tfrac13",
+     "why": "$-2/6=-1/3$."
+    },
+    {
+     "math": "S_\\infty=\\dfrac{6}{1+\\frac13}=\\dfrac92",
+     "why": "$a/(1-r)$ with $1-r=4/3$."
+    }
+   ],
+   "concept": "Negative ratios with $|r|<1$ still converge."
+  },
+  "verify": "Rational(6)/(1+Rational(1,3))",
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q08",
+  "topics": [
+   "GP"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The first term of a GP is 1. The sum of its 3rd and 5th terms is 90. Find all real values of the common ratio $r$.",
+  "answer": {
+   "display": "{-3, 3}",
+   "canonical": "{-3, 3}"
+  },
+  "hints": [
+   "Write $r^2+r^4=90$.",
+   "Let $u=r^2$."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "u^2+u-90=0\\Rightarrow u=9",
+     "why": "Reject $u=-10$ as $u=r^2\\ge0$."
+    },
+    {
+     "math": "r=\\pm3",
+     "why": "Take square roots."
+    }
+   ],
+   "concept": "Substitute $u=r^2$ for even powers."
+  },
+  "verify": "solveset(x**4+x**2-90,x,Reals)",
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-geometric-progressions-basics-and-formulas-q09",
+  "topics": [
+   "GP"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why three non-zero numbers $x, y, z$ are in GP exactly when $y^2 = xz$.",
+  "answer": {
+   "display": "In a GP, $y/x = z/y$; cross-multiplying gives $y^2=xz$.",
+   "canonical": "In a GP y/x = z/y; cross-multiplying gives y^2 = xz."
+  },
+  "hints": [
+   "Both $y/x$ and $z/y$ equal the common ratio."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\dfrac yx=\\dfrac zy\\iff y^2=xz",
+     "why": "Equal ratios; cross-multiply."
+    }
+   ],
+   "concept": "Middle term is the geometric mean of its neighbours."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-geometric-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

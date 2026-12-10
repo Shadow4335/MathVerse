@@ -1,0 +1,190 @@
+{
+ "title": "Basic Geometric Relations",
+ "topics": [
+  "distance",
+  "midpoint"
+ ],
+ "prerequisites": [
+  "Introduction to the Cartesian Plane"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "Every point in the plane is a pair $(x,y)$. Two basic questions: how far apart are two points, and which point sits exactly halfway between them? The distance formula comes from the Pythagorean theorem. The midpoint formula just averages coordinates. Almost every later topic in coordinate geometry (slope, lines, circles) builds on these two tools.",
+  "definitions": [
+   {
+    "term": "Distance between points",
+    "meaning": "For $A(x_1,y_1)$ and $B(x_2,y_2)$, the straight-line length $AB=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$."
+   },
+   {
+    "term": "Horizontal and vertical change",
+    "meaning": "$\\Delta x=x_2-x_1$ and $\\Delta y=y_2-y_1$. These are the two legs of a right triangle whose hypotenuse is $AB$."
+   },
+   {
+    "term": "Midpoint",
+    "meaning": "The point on segment $AB$ equally far from $A$ and $B$: $M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$."
+   },
+   {
+    "term": "Collinear points",
+    "meaning": "Points lying on one straight line."
+   }
+  ],
+  "properties": [
+   "Distance is never negative, and $AB=BA$.",
+   "$AB=0$ only when $A$ and $B$ are the same point.",
+   "Squaring removes signs, so the order of subtraction does not matter.",
+   "The midpoint's coordinates are the averages of the endpoints' coordinates.",
+   "If $M$ is the midpoint of $AB$, then $AM=MB=\\tfrac12 AB$."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula",
+   "ch02-midpoint-formula"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the distance between $A(2,3)$ and $B(6,6)$.",
+    "steps": [
+     {
+      "math": "\\Delta x=6-2=4,\\ \\Delta y=6-3=3",
+      "why": "Find the horizontal and vertical changes."
+     },
+     {
+      "math": "AB=\\sqrt{4^2+3^2}=\\sqrt{25}",
+      "why": "Apply the distance formula."
+     },
+     {
+      "math": "AB=5",
+      "why": "Take the square root."
+     }
+    ],
+    "answer": "5",
+    "verify": "sqrt((6-2)**2+(6-3)**2)-5",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Find the midpoint of $P(-6,4)$ and $Q(8,-2)$.",
+    "steps": [
+     {
+      "math": "x_M=\\frac{-6+8}{2}=1",
+      "why": "Average the x-coordinates."
+     },
+     {
+      "math": "y_M=\\frac{4+(-2)}{2}=1",
+      "why": "Average the y-coordinates."
+     }
+    ],
+    "answer": "(1, 1)",
+    "verify": "Rational(-6+8,2)+Rational(4-2,2)-2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A baseball diamond is a square of side 90 ft with home plate at the origin, first base $A(90,0)$ and third base $B(0,90)$. Find the throw length from third base to first base.",
+    "steps": [
+     {
+      "math": "\\Delta x=90-0=90,\\ \\Delta y=0-90=-90",
+      "why": "Find the coordinate changes."
+     },
+     {
+      "math": "AB=\\sqrt{90^2+(-90)^2}=\\sqrt{2\\cdot 90^2}",
+      "why": "Squaring kills the minus sign."
+     },
+     {
+      "math": "AB=90\\sqrt2\\approx127.3\\text{ ft}",
+      "why": "Simplify; this is the diagonal of the square."
+     }
+    ],
+    "answer": "90*sqrt(2)",
+    "verify": "sqrt(90**2+90**2)-90*sqrt(2)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The midpoint of $AB$ is $M(3,-1)$ and $A=(7,2)$. Find $B$.",
+    "steps": [
+     {
+      "math": "\\frac{7+x}{2}=3\\Rightarrow x=-1",
+      "why": "Midpoint x-coordinate is the average; solve for B's x."
+     },
+     {
+      "math": "\\frac{2+y}{2}=-1\\Rightarrow y=-4",
+      "why": "Same for the y-coordinate."
+     }
+    ],
+    "answer": "B = (-1, -4)",
+    "verify": "solve((7+x)/2-3,x)[0]+solve((2+y)/2+1,y)[0]+5",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Game and map software uses distance to test whether an object is inside a spell range or search radius.",
+   "The midpoint gives the centre of a segment, for example the centre of a diagonal of a rectangle."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $\\sqrt{x_2^2-x_1^2+\\dots}$ or forgetting to square the differences.",
+    "fix": "Subtract first, then square each difference, then add."
+   },
+   {
+    "mistake": "Using the midpoint formula with a minus sign, $\\frac{x_1-x_2}{2}$.",
+    "fix": "The midpoint adds the coordinates and divides by 2."
+   },
+   {
+    "mistake": "Dropping the square root at the end.",
+    "fix": "The answer is $\\sqrt{\\Delta x^2+\\Delta y^2}$, not the sum under no root."
+   }
+  ],
+  "examTips": [
+   "Sketch the two points. A rough picture lets you sanity-check the distance and midpoint.",
+   "Look for Pythagorean triples such as 3-4-5 and 5-12-13 to skip the root."
+  ],
+  "summary": [
+   "$AB=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
+   "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$.",
+   "Distance is always non-negative.",
+   "To find a missing endpoint, use midpoint = average and solve."
+  ]
+ },
+ "official": [],
+ "id": "ch02-basic-geometric-relations",
+ "chapter": 2,
+ "sources": [
+  {
+   "resourceId": "R27",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R11",
+   "pages": [
+    16,
+    17,
+    1,
+    2,
+    6,
+    7,
+    5,
+    15,
+    4
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "resourceId": "R36",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

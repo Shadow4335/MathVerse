@@ -1,0 +1,372 @@
+[
+ {
+  "id": "ch10-mastering-exponent-laws-q01",
+  "topics": [
+   "exponent laws"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $3^2\\cdot3^3$.",
+  "answer": {
+   "display": "243",
+   "canonical": "243"
+  },
+  "hints": [
+   "Same base: add the exponents."
+  ],
+  "formulaIds": [
+   "ch10-product-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3^{2+3}=3^5=243$",
+     "why": "Add exponents, then compute."
+    }
+   ],
+   "concept": "Product rule."
+  },
+  "similarId": "ch10-mastering-exponent-laws-q04",
+  "verify": "3**2*3**3",
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q02",
+  "topics": [
+   "negative and fractional exponents"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $5^{-2}$.",
+  "answer": {
+   "display": "1/25",
+   "canonical": "1/25"
+  },
+  "hints": [
+   "Negative exponent means reciprocal."
+  ],
+  "formulaIds": [
+   "ch10-zero-negative"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$5^{-2}=1/5^2=1/25$",
+     "why": "Reciprocal of $5^2$."
+    }
+   ],
+   "concept": "Negative exponent."
+  },
+  "verify": "Rational(1,25)",
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q03",
+  "topics": [
+   "exponent laws"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $(a+b)^2=a^2+b^2$ for all real $a,b$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Try $a=b=1$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(1+1)^2=4\\neq1^2+1^2=2$",
+     "why": "One counterexample is enough."
+    }
+   ],
+   "concept": "Powers do not distribute over addition."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q04",
+  "topics": [
+   "exponent laws"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Simplify $\\dfrac{(x^2)^5}{x^3}$.",
+  "answer": {
+   "display": "x^7",
+   "canonical": "x**7"
+  },
+  "hints": [
+   "Power of a power first.",
+   "Then subtract exponents."
+  ],
+  "formulaIds": [
+   "ch10-power-of-power",
+   "ch10-quotient-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(x^2)^5=x^{10}$",
+     "why": "Multiply exponents."
+    },
+    {
+     "math": "$x^{10}/x^3=x^7$",
+     "why": "Subtract exponents."
+    }
+   ],
+   "concept": "Combine power and quotient rules."
+  },
+  "verify": "x**7",
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q05",
+  "topics": [
+   "negative and fractional exponents"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $16^{3/4}$.",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Fourth root of 16 first."
+  ],
+  "formulaIds": [
+   "ch10-fractional-exponent"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$16^{1/4}=2$",
+     "why": "$2^4=16$."
+    },
+    {
+     "math": "$2^3=8$",
+     "why": "Apply the power 3."
+    }
+   ],
+   "concept": "Fractional exponent."
+  },
+  "verify": "16**Rational(3,4)",
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q06",
+  "topics": [
+   "exponent laws"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which equals $2^3\\cdot 4^2$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$2^7$",
+    "correct": true,
+    "explanation": "$4^2=2^4$, so $2^{3+4}=2^7$."
+   },
+   {
+    "id": "b",
+    "text": "$8^5$",
+    "correct": false,
+    "explanation": "You cannot add exponents of different bases."
+   },
+   {
+    "id": "c",
+    "text": "$2^{12}$",
+    "correct": false,
+    "explanation": "That multiplies exponents wrongly."
+   },
+   {
+    "id": "d",
+    "text": "$2^6$",
+    "correct": false,
+    "explanation": "$3+2\\ne6$ and $4^2\\ne2^2$."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Write 4 as a power of 2."
+  ],
+  "formulaIds": [
+   "ch10-product-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^3\\cdot2^4=2^7$",
+     "why": "Same base now, add exponents."
+    }
+   ],
+   "concept": "Common base."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q07",
+  "topics": [
+   "negative and fractional exponents"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\dfrac{9^{3/2}\\cdot 3^{-2}}{3^{-1}}$.",
+  "answer": {
+   "display": "9",
+   "canonical": "9"
+  },
+  "hints": [
+   "Write $9=3^2$."
+  ],
+  "formulaIds": [
+   "ch10-power-of-power",
+   "ch10-zero-negative"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$9^{3/2}=3^3$",
+     "why": "$(3^2)^{3/2}=3^3$."
+    },
+    {
+     "math": "$\\dfrac{3^3\\cdot3^{-2}}{3^{-1}}=3^{3-2+1}=3^2=9$",
+     "why": "Add on top, subtract bottom."
+    }
+   ],
+   "concept": "Common base."
+  },
+  "verify": "9**Rational(3,2)*3**(-2)/3**(-1)",
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q08",
+  "topics": [
+   "exponent laws"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Simplify $\\left(\\dfrac{x^{-2}y^3}{x^{4}y}\\right)^{-1}$ as a single expression with positive exponent on $x$ in the form $x^a y^b$.",
+  "answer": {
+   "display": "x^6 y^(-2)",
+   "canonical": "x**6*y**(-2)"
+  },
+  "hints": [
+   "Simplify inside first.",
+   "Then invert."
+  ],
+  "formulaIds": [
+   "ch10-quotient-rule",
+   "ch10-power-of-power"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "inside $=x^{-6}y^{2}$",
+     "why": "Subtract exponents: $-2-4=-6$, $3-1=2$."
+    },
+    {
+     "math": "$(x^{-6}y^2)^{-1}=x^6y^{-2}$",
+     "why": "Multiply exponents by $-1$."
+    }
+   ],
+   "concept": "Power of a power."
+  },
+  "verify": "x**6*y**(-2)",
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-mastering-exponent-laws-q09",
+  "topics": [
+   "exponent laws"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain in words why $a^0=1$ for $a\\neq0$, using the pattern $8,4,2,\\dots$ for $2^3,2^2,2^1,\\dots$.",
+  "answer": {
+   "display": "Each step down divides by 2, so $2^1=2$ divided by 2 gives $2^0=1$; zero multiplications leave the starting 1.",
+   "canonical": "explain"
+  },
+  "hints": [
+   "What do you do to go from $2^2$ to $2^1$?"
+  ],
+  "formulaIds": [
+   "ch10-zero-negative"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$8,4,2,1,\\tfrac12$",
+     "why": "Each lower exponent halves the value."
+    }
+   ],
+   "concept": "Pattern extension."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-mastering-exponent-laws",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

@@ -184,7 +184,7 @@
    "kind": "official",
    "resourceId": "R04",
    "page": 9,
-   "label": "Solve: (x \u2212 4)^2 = 5"
+   "label": "Solve: (x − 4)^2 = 5"
   },
   "prompt": "Solve the quadratic equation:\n$$(x - 4)^2 = 5$$",
   "answer": {
@@ -268,7 +268,7 @@
    "concept": "Formulating real-world physical constraints into quadratic equations."
   },
   "verify": "(4, 10)",
-  "status": "official_key",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
   "generatedBy": "gemini",
@@ -286,7 +286,7 @@
    "kind": "official",
    "resourceId": "R04",
    "page": 13,
-   "label": "Complete the square to find the roots of this equation: x^2 + 8x \u2212 9 = 0"
+   "label": "Complete the square to find the roots of this equation: x^2 + 8x − 9 = 0"
   },
   "prompt": "Complete the square to find the roots of this equation:\n$$x^2 + 8x - 9 = 0$$",
   "answer": {
@@ -479,7 +479,7 @@
    "concept": "Limitations of factorisation over integers"
   },
   "verify": "False",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
   "generatedBy": "gemini",

@@ -1,0 +1,450 @@
+[
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q01",
+  "topics": [
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the next term of $7, 11, 15, 19, \\dots$?",
+  "answer": {
+   "display": "23",
+   "canonical": "23"
+  },
+  "hints": [
+   "Subtract neighbouring terms to find the difference."
+  ],
+  "formulaIds": [
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "11-7=4",
+     "why": "The gap between neighbours is constant, so it is an A.P. with $d=4$."
+    },
+    {
+     "math": "19+4=23",
+     "why": "Add $d$ to the last term."
+    }
+   ],
+   "concept": "Continue an A.P. by adding the common difference."
+  },
+  "verify": "19+(11-7)",
+  "status": "auto_verified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q02",
+  "topics": [
+   "patterns"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which of these sequences is a G.P. (constant ratio)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$2,5,8,11$",
+    "correct": false,
+    "explanation": "Differences are all 3, so this is an A.P., not a G.P."
+   },
+   {
+    "id": "B",
+    "text": "$3,6,12,24$",
+    "correct": true,
+    "explanation": "Every ratio is 2."
+   },
+   {
+    "id": "C",
+    "text": "$1,4,9,16$",
+    "correct": false,
+    "explanation": "Ratios 4, 9/4, 16/9 are not equal (these are squares)."
+   },
+   {
+    "id": "D",
+    "text": "$5,7,9,11$",
+    "correct": false,
+    "explanation": "Differences are all 2: an A.P."
+   }
+  ],
+  "answer": {
+   "display": "B",
+   "canonical": "B"
+  },
+  "hints": [
+   "Divide each term by the one before it."
+  ],
+  "formulaIds": [
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{B: }\\tfrac63=\\tfrac{12}{6}=\\tfrac{24}{12}=2",
+     "why": "Ratios are constant."
+    },
+    {
+     "math": "\\text{A, C, D}",
+     "why": "Their differences are constant (A.P.) or neither ratio nor difference is constant."
+    }
+   ],
+   "concept": "A G.P. has a constant ratio."
+  },
+  "verify": "B",
+  "status": "unverified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q03",
+  "topics": [
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $S_4$ for the sequence $2,4,6,8,\\dots$",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "$S_4$ is the sum of the first four terms."
+  ],
+  "formulaIds": [
+   "ch14-partial-sum-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S_4=2+4+6+8",
+     "why": "Add the first four terms."
+    },
+    {
+     "math": "S_4=20",
+     "why": "$2+4=6$, $6+6=12$, $12+8=20$."
+    }
+   ],
+   "concept": "A partial sum adds the first $n$ terms."
+  },
+  "verify": "Sum(2*k,(k,1,4)).doit()",
+  "status": "auto_verified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q04",
+  "topics": [
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For $a_n=n^2+1$, find $a_6$.",
+  "answer": {
+   "display": "37",
+   "canonical": "37"
+  },
+  "hints": [
+   "Replace $n$ by 6."
+  ],
+  "formulaIds": [
+   "ch14-partial-sum-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a_6=6^2+1",
+     "why": "Substitute $n=6$."
+    },
+    {
+     "math": "a_6=37",
+     "why": "$36+1=37$."
+    }
+   ],
+   "concept": "Evaluate a term from its formula."
+  },
+  "verify": "6**2+1",
+  "status": "auto_verified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q05",
+  "topics": [
+   "patterns"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find a formula for the $n$th term of $3,7,11,15,\\dots$",
+  "answer": {
+   "display": "4n-1",
+   "canonical": "4*n-1"
+  },
+  "hints": [
+   "Find the difference $d$, then start from the first term and add $d$ for $n-1$ steps."
+  ],
+  "formulaIds": [
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "d=7-3=4",
+     "why": "Constant difference, so an A.P."
+    },
+    {
+     "math": "a_n=3+4(n-1)",
+     "why": "Term $n$ is $n-1$ steps from the first."
+    },
+    {
+     "math": "a_n=4n-1",
+     "why": "Simplify: $3+4n-4$."
+    }
+   ],
+   "concept": "Write $a_n=a_1+(n-1)d$ for an A.P."
+  },
+  "verify": "3+4*(n-1)",
+  "status": "auto_verified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q06",
+  "topics": [
+   "patterns"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The sequence $1,2,4,7,11,\\dots$ is an arithmetic progression.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Compute the differences."
+  ],
+  "formulaIds": [
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2-1=1,\\ 4-2=2,\\ 7-4=3,\\ 11-7=4",
+     "why": "The differences are $1,2,3,4$, not constant."
+    },
+    {
+     "math": "\\text{Not an A.P.}",
+     "why": "A constant difference is required."
+    }
+   ],
+   "concept": "An A.P. needs a constant difference."
+  },
+  "verify": "false",
+  "status": "unverified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q07",
+  "topics": [
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The sum of the first $n$ terms of a sequence is $S_n=n^2+2n$. Find $a_{10}$.",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "Use $a_n=S_n-S_{n-1}$."
+  ],
+  "formulaIds": [
+   "ch14-nth-term-from-partial-sums"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a_{10}=S_{10}-S_9",
+     "why": "Removing the first 9 terms from the first 10 leaves the 10th term."
+    },
+    {
+     "math": "S_{10}=100+20=120,\\quad S_9=81+18=99",
+     "why": "Substitute into $S_n$."
+    },
+    {
+     "math": "a_{10}=120-99=21",
+     "why": "Subtract."
+    }
+   ],
+   "concept": "A term is a difference of consecutive partial sums."
+  },
+  "verify": "(10**2+2*10)-(9**2+2*9)",
+  "status": "auto_verified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q08",
+  "topics": [
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A sequence has $a_1=2$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+  "answer": {
+   "display": "122",
+   "canonical": "122"
+  },
+  "hints": [
+   "Work out one term at a time."
+  ],
+  "formulaIds": [
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a_2=3(2)-1=5",
+     "why": "Apply the rule to $a_1$."
+    },
+    {
+     "math": "a_3=3(5)-1=14,\\quad a_4=3(14)-1=41",
+     "why": "Continue."
+    },
+    {
+     "math": "a_5=3(41)-1=122",
+     "why": "Final step."
+    }
+   ],
+   "concept": "A recurrence builds each term from the previous one."
+  },
+  "verify": "3*(3*(3*(3*2-1)-1)-1)-1",
+  "status": "auto_verified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q09",
+  "topics": [
+   "patterns"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $a_n=S_n-S_{n-1}$ for $n\\ge2$, and why $a_1$ must be found separately.",
+  "answer": {
+   "display": "$S_n=a_1+\\dots+a_n$ and $S_{n-1}=a_1+\\dots+a_{n-1}$ share all terms except $a_n$, so the difference is $a_n$. For $n=1$ there is no $S_0$ in the formula, so $a_1=S_1$.",
+   "canonical": "$S_n$ minus $S_{n-1}$ leaves only $a_n$; $a_1=S_1$ separately."
+  },
+  "hints": [
+   "Write out both sums and see which terms are common."
+  ],
+  "formulaIds": [
+   "ch14-nth-term-from-partial-sums"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S_n-S_{n-1}=(a_1+\\cdots+a_{n-1}+a_n)-(a_1+\\cdots+a_{n-1})",
+     "why": "Write both sums in full."
+    },
+    {
+     "math": "=a_n",
+     "why": "All earlier terms cancel."
+    },
+    {
+     "math": "a_1=S_1",
+     "why": "There is no earlier sum to subtract for the first term."
+    }
+   ],
+   "concept": "Differences of partial sums recover terms."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-introduction-to-patterns-and-sequences-q10",
+  "topics": [
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A population of $50$ doubles every $3$ days. After how many days does it reach $1000$? Give your answer to 2 decimal places.",
+  "answer": {
+   "display": "≈ 12.97",
+   "canonical": "3*log(20)/log(2)",
+   "tolerance": 0.01
+  },
+  "hints": [
+   "Write $N=50\\cdot2^{t/3}$ and set it equal to 1000.",
+   "Use $\\log_2$ to solve for the exponent."
+  ],
+  "formulaIds": [
+   "ch14-ap-gp-recognition-tests"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "50\\cdot2^{t/3}=1000\\Rightarrow 2^{t/3}=20",
+     "why": "Divide by 50."
+    },
+    {
+     "math": "t=3\\log_2 20=\\dfrac{3\\ln20}{\\ln2}",
+     "why": "Take logs."
+    },
+    {
+     "math": "t\\approx12.97",
+     "why": "Evaluate numerically."
+    }
+   ],
+   "concept": "Doubling models use powers of 2 and logs."
+  },
+  "verify": "3*log(20)/log(2)",
+  "status": "unverified",
+  "chapter": 14,
+  "lesson": "ch14-introduction-to-patterns-and-sequences",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,195 @@
+{
+ "title": "Equations of Lines",
+ "topics": [
+  "equation of a line",
+  "slope-intercept",
+  "point-slope",
+  "two-point",
+  "intercept form",
+  "general form"
+ ],
+ "prerequisites": [
+  "Understanding Line Slopes"
+ ],
+ "minutes": 90,
+ "sections": {
+  "intro": "A line is fixed by a point and a slope, or by two points. Its equation is a rule that every point on the line obeys and no other point does. The same line can be written in several forms: point-slope, slope-intercept, two-point, intercept, and general form. Pick the form that matches the data you are given, then convert as needed.",
+  "definitions": [
+   {
+    "term": "Slope-intercept form",
+    "meaning": "$y=mx+c$, with slope $m$ and $y$-intercept $c$."
+   },
+   {
+    "term": "Point-slope form",
+    "meaning": "$y-y_1=m(x-x_1)$, for slope $m$ through $(x_1,y_1)$."
+   },
+   {
+    "term": "Two-point form",
+    "meaning": "$y-y_1=\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$."
+   },
+   {
+    "term": "Intercept form",
+    "meaning": "$\\dfrac xa+\\dfrac yb=1$, with $x$-intercept $a$ and $y$-intercept $b$."
+   },
+   {
+    "term": "General form",
+    "meaning": "$ax+by+c=0$ with $a,b$ not both 0. Slope is $-a/b$ when $b\\ne0$."
+   }
+  ],
+  "properties": [
+   "A point lies on the line exactly when its coordinates satisfy the equation.",
+   "Horizontal line: $y=k$. Vertical line: $x=k$.",
+   "$x$-intercept: set $y=0$. $y$-intercept: set $x=0$.",
+   "Point-slope comes from $\\frac{y-y_1}{x-x_1}=m$, since every point on the line has the same slope from $(x_1,y_1)$.",
+   "Intercept form only works when both intercepts exist and are non-zero."
+  ],
+  "formulaIds": [
+   "ch02-slope-intercept-form",
+   "ch02-point-slope-form",
+   "ch02-two-point-form",
+   "ch02-intercept-form",
+   "ch02-general-form-line"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A tank holds 120 L and gains 18 L per minute. Write $V$ in terms of $t$, then find $V$ at $t=14$.",
+    "steps": [
+     {
+      "math": "V=18t+120",
+      "why": "Rate is the slope, 120 is the starting value (intercept)."
+     },
+     {
+      "math": "V(14)=18\\cdot14+120=372",
+      "why": "Substitute $t=14$."
+     }
+    ],
+    "answer": "372",
+    "verify": "18*14+120-372",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the equation of the line through $A(-2,7)$ and $B(4,-5)$ in slope-intercept form.",
+    "steps": [
+     {
+      "math": "m=\\frac{-5-7}{4-(-2)}=-2",
+      "why": "Find the slope first."
+     },
+     {
+      "math": "y-7=-2(x+2)",
+      "why": "Point-slope form using $A$."
+     },
+     {
+      "math": "y=-2x+3",
+      "why": "Expand and solve for $y$."
+     }
+    ],
+    "answer": "y = -2*x + 3",
+    "verify": "(-2*(-2)+3)-7",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Write $y=-2x+3$ in general form and find both intercepts.",
+    "steps": [
+     {
+      "math": "2x+y-3=0",
+      "why": "Move all terms to one side."
+     },
+     {
+      "math": "y=0\\Rightarrow x=\\tfrac32",
+      "why": "Set $y=0$ for the x-intercept."
+     },
+     {
+      "math": "x=0\\Rightarrow y=3",
+      "why": "Set $x=0$ for the y-intercept."
+     }
+    ],
+    "answer": "2x + y - 3 = 0; x-intercept 3/2, y-intercept 3",
+    "verify": "2*Rational(3,2)+0-3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A line has x-intercept $-4$ and y-intercept $6$. Find its equation in general form and its slope.",
+    "steps": [
+     {
+      "math": "\\frac{x}{-4}+\\frac y6=1",
+      "why": "Intercept form."
+     },
+     {
+      "math": "-3x+2y=12\\Rightarrow 3x-2y+12=0",
+      "why": "Multiply by 12 and rearrange."
+     },
+     {
+      "math": "m=-\\frac{a}{b}=\\frac32",
+      "why": "Slope from the general form, or $6/4$ by rise over run."
+     }
+    ],
+    "answer": "3x - 2y + 12 = 0, slope 3/2",
+    "verify": "3*(-4)-2*0+12",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Linear models: cost = fixed charge + rate times usage.",
+   "Slope-intercept form reads off a starting value and a rate of change directly."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $y-y_1=m(x+x_1)$.",
+    "fix": "Keep the minus: $y-y_1=m(x-x_1)$. For $x_1=-2$ you get $x+2$."
+   },
+   {
+    "mistake": "Mixing up which intercept is $a$ and which is $b$ in intercept form.",
+    "fix": "$a$ is on the x-axis (under $x$), $b$ is on the y-axis."
+   },
+   {
+    "mistake": "Reading the slope of $ax+by+c=0$ as $a/b$.",
+    "fix": "Solve for $y$: slope is $-a/b$."
+   }
+  ],
+  "examTips": [
+   "Check your final equation by plugging in both given points.",
+   "State the form requested; convert at the end."
+  ],
+  "summary": [
+   "Slope-intercept: $y=mx+c$.",
+   "Point-slope: $y-y_1=m(x-x_1)$.",
+   "Two points: find $m$, then use point-slope.",
+   "Intercept form: $x/a+y/b=1$.",
+   "General form: $ax+by+c=0$, slope $-a/b$."
+  ]
+ },
+ "official": [],
+ "id": "ch02-equations-of-lines",
+ "chapter": 2,
+ "sources": [
+  {
+   "resourceId": "R11",
+   "pages": [
+    16,
+    17,
+    9,
+    10,
+    11,
+    12,
+    15,
+    14
+   ]
+  },
+  {
+   "resourceId": "R27",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

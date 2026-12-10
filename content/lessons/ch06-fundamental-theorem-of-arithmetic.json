@@ -1,0 +1,191 @@
+{
+ "title": "Fundamental Theorem of Arithmetic",
+ "topics": [
+  "prime factorisation",
+  "Fundamental Theorem of Arithmetic"
+ ],
+ "prerequisites": [
+  "Basics of Divisibility and Factors"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "Primes are the building blocks of natural numbers, like cells are the building blocks of living things. Write $12 = 2\\times 2\\times 3$ and $18 = 2\\times 3\\times 3$: only primes remain, so these are prime factorisations. The big question is whether two people factorising the same number can end up with different answers. For natural numbers they cannot. This fact is called the Fundamental Theorem of Arithmetic, and it powers everything later in this chapter: GCD, LCM and counting divisors.",
+  "definitions": [
+   {
+    "term": "Prime number",
+    "meaning": "A natural number greater than 1 whose only positive factors are 1 and itself, such as 2, 3, 5, 7, 11."
+   },
+   {
+    "term": "Composite number",
+    "meaning": "A natural number greater than 1 that is not prime, so it has a factor other than 1 and itself."
+   },
+   {
+    "term": "Prime factorisation",
+    "meaning": "Writing a number as a product of primes, usually as $p_1^{a_1}p_2^{a_2}\\cdots p_k^{a_k}$ with $p_1<p_2<\\dots<p_k$."
+   },
+   {
+    "term": "Fundamental Theorem of Arithmetic",
+    "meaning": "Every natural number greater than 1 is prime or a product of primes, and this product is unique apart from the order of the factors."
+   }
+  ],
+  "properties": [
+   "The number 1 is neither prime nor composite. It is left out so that factorisations stay unique.",
+   "The only even prime is 2.",
+   "If a prime $p$ divides a product $ab$, then $p$ divides $a$ or $p$ divides $b$.",
+   "If $n=p_1^{a_1}\\cdots p_k^{a_k}$, then $n$ has exactly $(a_1+1)(a_2+1)\\cdots(a_k+1)$ positive divisors.",
+   "A number is a perfect square exactly when every exponent in its prime factorisation is even."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation",
+   "ch06-number-of-divisors"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Write 84 as a product of primes.",
+    "steps": [
+     {
+      "math": "$84 = 2\\times 42$",
+      "why": "84 is even, so divide by the smallest prime 2."
+     },
+     {
+      "math": "$42 = 2\\times 21$",
+      "why": "42 is still even, so divide by 2 again."
+     },
+     {
+      "math": "$21 = 3\\times 7$",
+      "why": "21 is odd and divisible by 3 (digit sum 3); 7 is prime."
+     },
+     {
+      "math": "$84 = 2^2\\times 3\\times 7$",
+      "why": "Collect the equal primes using exponents."
+     }
+    ],
+    "answer": "$84 = 2^2\\times 3\\times 7$",
+    "verify": "2**2*3*7-84",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "How many positive divisors does 360 have?",
+    "steps": [
+     {
+      "math": "$360 = 2^3\\times 3^2\\times 5$",
+      "why": "First get the prime factorisation: 360 = 8 x 45 = 8 x 9 x 5."
+     },
+     {
+      "math": "A divisor is $2^a3^b5^c$ with $0\\le a\\le 3,\\ 0\\le b\\le 2,\\ 0\\le c\\le 1$",
+      "why": "By uniqueness, every divisor uses only these primes with exponents no larger than in 360."
+     },
+     {
+      "math": "$(3+1)(2+1)(1+1)=24$",
+      "why": "Choices for each exponent are independent, so multiply the counts."
+     }
+    ],
+    "answer": "24",
+    "verify": "divisor_count(360)-24",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the smallest positive integer $n$ such that $360n$ is a perfect square.",
+    "steps": [
+     {
+      "math": "$360 = 2^3\\times 3^2\\times 5$",
+      "why": "A perfect square needs every exponent even, so look at the exponents."
+     },
+     {
+      "math": "Exponents 3 and 1 are odd",
+      "why": "The prime 3 already has an even exponent 2, so only 2 and 5 need fixing."
+     },
+     {
+      "math": "$n = 2\\times 5 = 10$",
+      "why": "Multiplying by one extra 2 and one extra 5 makes every exponent even, and no smaller choice does."
+     },
+     {
+      "math": "$360\\times 10 = 3600 = 2^4\\,3^2\\,5^2 = 60^2$",
+      "why": "Check: all exponents are even and the product is $60^2$."
+     }
+    ],
+    "answer": "10",
+    "verify": "sqrt(360*10)-60",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Counting divisors of a number without listing them.",
+   "Finding GCD and LCM quickly from prime exponents (next lessons).",
+   "Explaining why $10^n$ ends in zeros: each zero needs one factor 2 and one factor 5."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Treating 1 as a prime.",
+    "fix": "A prime has exactly two positive factors. 1 has only one, so it is not prime."
+   },
+   {
+    "mistake": "Stopping at a factor that is composite, like $60=6\\times 10$.",
+    "fix": "Keep splitting until every factor is prime: $60=2^2\\times3\\times5$."
+   },
+   {
+    "mistake": "Forgetting the +1 when counting divisors.",
+    "fix": "Exponent $a$ allows $a+1$ choices, namely $0,1,\\dots,a$."
+   }
+  ],
+  "examTips": [
+   "Test primes in order 2, 3, 5, 7, 11 and stop once $p^2$ exceeds what is left.",
+   "Write the answer with exponents and primes in increasing order so it is easy to compare."
+  ],
+  "summary": [
+   "Every natural number greater than 1 is a product of primes.",
+   "That factorisation is unique apart from order.",
+   "The number 1 is not prime.",
+   "Divisor count is the product of (exponent + 1).",
+   "Perfect squares have all even exponents."
+  ]
+ },
+ "official": [],
+ "id": "ch06-fundamental-theorem-of-arithmetic",
+ "chapter": 6,
+ "sources": [
+  {
+   "resourceId": "R15",
+   "pages": [
+    6,
+    7,
+    1,
+    2,
+    5,
+    13
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "resourceId": "R29",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

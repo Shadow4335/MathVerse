@@ -66,9 +66,18 @@ def has_official_key(q: dict) -> bool:
     try: return bool(json.load(open(f"resources/extracted/{src['resourceId']}.json")).get("hasAnswers"))
     except Exception: return False
 
+_LITERAL = re.compile(r"\b(Interval|open|Lopen|Ropen|FiniteSet|Union|Rational|oo|S|EmptySet|Tuple|Integer|Float|True|False|pi|E|I)\b")
+def merely_restates(expr: str, canonical: str) -> bool:
+    """True when `verify` is only a literal/constructor (e.g. "6", "Interval.open(2, 5)"): it restates the answer instead of computing it."""
+    if re.sub(r"\s+", "", expr) == re.sub(r"\s+", "", canonical): return True
+    rest = _LITERAL.sub("", expr)
+    if re.search(r"[A-Za-z_]", rest): return False       # calls a real function (solve, binomial, gcd...)
+    return not re.search(r"[*+^%<>=]|\d\s*-\s*[\d(]|\)\s*-", rest)  # arithmetic such as 4**2-4*1*(-1) is a computation
+
 def check_question(q: dict) -> tuple[str, str]:
     """-> (new_status, detail). Unverifiable items keep their status."""
     if q.get("type") == "explain" or not q.get("verify"): return q.get("status", "unverified"), "no verify"
+    if merely_restates(q["verify"], q["answer"]["canonical"]): return "unverified", "verify only restates the answer (no independent computation)"
     try:
         got = evaluate(q["verify"])
         ok = compare(q["type"], q["answer"]["canonical"], got, q["answer"].get("tolerance"))

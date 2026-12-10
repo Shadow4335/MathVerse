@@ -1,0 +1,367 @@
+[
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q01",
+  "topics": [
+   "binary search"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many binary-search decisions are enough for a sorted list of 4096 items?",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "Each decision halves the list."
+  ],
+  "formulaIds": [
+   "ch10-binary-search-steps"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\log_2 4096=12$",
+     "why": "$2^{12}=4096$."
+    }
+   ],
+   "concept": "Halving needs $\\log_2 N$ steps."
+  },
+  "similarId": "ch10-advanced-logarithms-and-practical-applications-q06",
+  "verify": "log(4096,2)",
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q02",
+  "topics": [
+   "change of base"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\log_4 8$.",
+  "answer": {
+   "display": "3/2",
+   "canonical": "3/2"
+  },
+  "hints": [
+   "Change to base 2."
+  ],
+  "formulaIds": [
+   "ch10-change-of-base"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\log_2 8/\\log_2 4=3/2$",
+     "why": "Change of base."
+    }
+   ],
+   "concept": "Change of base."
+  },
+  "verify": "log(8,4)",
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q03",
+  "topics": [
+   "change of base"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $\\log_b x>\\log_b y \\iff x>y$ holds for every valid base $b$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Think about a base between 0 and 1."
+  ],
+  "formulaIds": [
+   "ch10-log-inequality"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "For $0<b<1$ the order reverses",
+     "why": "The function is decreasing."
+    }
+   ],
+   "concept": "Base decides direction."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q04",
+  "topics": [
+   "logarithmic scales"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "With pH $=-\\log_{10}[H^+]$, find the pH when $[H^+]=10^{-5}$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "$\\log_{10}10^k=k$."
+  ],
+  "formulaIds": [
+   "ch10-change-of-base"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$-\\log_{10}10^{-5}=5$",
+     "why": "Log undoes the power."
+    }
+   ],
+   "concept": "Log scale."
+  },
+  "verify": "-log(10**(-5),10)",
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q05",
+  "topics": [
+   "change of base"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\log_2 3\\cdot\\log_3 8$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Change $\\log_3 8$ to base 2."
+  ],
+  "formulaIds": [
+   "ch10-change-of-base"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\log_3 8=\\log_2 8/\\log_2 3$",
+     "why": "Change of base."
+    },
+    {
+     "math": "Product $=\\log_2 8=3$",
+     "why": "Factors cancel."
+    }
+   ],
+   "concept": "$\\log_a b\\cdot\\log_b c=\\log_a c$."
+  },
+  "verify": "simplify(expand_log(log(3,2)*log(8,3), force=True))",
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q06",
+  "topics": [
+   "binary search"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the smallest number of binary-search decisions that always suffices for 1000 sorted items?",
+  "options": [
+   {
+    "id": "a",
+    "text": "9",
+    "correct": false,
+    "explanation": "$2^9=512<1000$."
+   },
+   {
+    "id": "b",
+    "text": "10",
+    "correct": true,
+    "explanation": "$2^{10}=1024\\ge1000$."
+   },
+   {
+    "id": "c",
+    "text": "100",
+    "correct": false,
+    "explanation": "Far more than needed."
+   },
+   {
+    "id": "d",
+    "text": "500",
+    "correct": false,
+    "explanation": "That is linear, not halving."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Find smallest $n$ with $2^n\\ge1000$."
+  ],
+  "formulaIds": [
+   "ch10-binary-search-steps"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^9=512<1000\\le1024=2^{10}$",
+     "why": "Round $\\log_2 1000$ up."
+    }
+   ],
+   "concept": "Ceiling of $\\log_2 N$."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q07",
+  "topics": [
+   "log laws"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $\\log_3(x+1)<2$, including the domain. Give an interval.",
+  "answer": {
+   "display": "(-1, 8)",
+   "canonical": "Interval.open(-1, 8)"
+  },
+  "hints": [
+   "Domain: $x+1>0$.",
+   "Base 3 keeps the direction."
+  ],
+  "formulaIds": [
+   "ch10-log-inequality"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$0<x+1<9$",
+     "why": "Domain and $3^2=9$."
+    },
+    {
+     "math": "$-1<x<8$",
+     "why": "Subtract 1."
+    }
+   ],
+   "concept": "Log inequality, base $>1$."
+  },
+  "verify": "Interval.open(-1, 8)",
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q08",
+  "topics": [
+   "log laws"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $\\log_{1/2}x>2$. Give an interval.",
+  "answer": {
+   "display": "(0, 1/4)",
+   "canonical": "Interval.open(0, Rational(1,4))"
+  },
+  "hints": [
+   "Base is below 1, so the direction flips."
+  ],
+  "formulaIds": [
+   "ch10-log-inequality"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$0<x<(1/2)^2$",
+     "why": "Domain, and reversed inequality."
+    },
+    {
+     "math": "$0<x<1/4$",
+     "why": "Simplify."
+    }
+   ],
+   "concept": "Decay base reverses order."
+  },
+  "verify": "Interval.open(0, Rational(1,4))",
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-advanced-logarithms-and-practical-applications-q09",
+  "topics": [
+   "logs as hidden exponents",
+   "binary search"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A bacterial population triples every hour from 1 bacterium and reaches 729. Write the exponential equation and interpret $\\log_3 729$.",
+  "answer": {
+   "display": "$3^t=729$; $\\log_3 729=6$ is the number of hours (tripling steps) taken.",
+   "canonical": "explain"
+  },
+  "hints": [
+   "Which power of 3 is 729?"
+  ],
+  "formulaIds": [
+   "ch10-change-of-base"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3^t=729\\Rightarrow t=\\log_3 729=6$",
+     "why": "$3^6=729$."
+    }
+   ],
+   "concept": "Log as time."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-advanced-logarithms-and-practical-applications",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

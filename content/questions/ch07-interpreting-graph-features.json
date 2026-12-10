@@ -1,0 +1,366 @@
+[
+ {
+  "id": "ch07-interpreting-graph-features-q01",
+  "topics": [
+   "reading values"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $f(x)=x^2-4$, find $f(-3)$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Square $-3$ first."
+  ],
+  "formulaIds": [
+   "ch07-intercepts"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(-3)=9-4=5$",
+     "why": "Substitute and simplify."
+    }
+   ],
+   "concept": "Reading a value is substitution."
+  },
+  "verify": "(-3)**2-4",
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q02",
+  "topics": [
+   "increasing/decreasing"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: on an increasing interval, larger inputs give larger outputs.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Think of the graph rising as you move right."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "rising left to right",
+     "why": "That is the definition of increasing."
+    }
+   ],
+   "concept": "Increasing means output grows with input."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q03",
+  "topics": [
+   "intercepts"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the $y$-intercept of $y=2x^2-5x+7$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$(0,7)$",
+    "correct": true,
+    "explanation": "At $x=0$, $y=7$."
+   },
+   {
+    "id": "b",
+    "text": "$(7,0)$",
+    "correct": false,
+    "explanation": "This swaps the coordinates."
+   },
+   {
+    "id": "c",
+    "text": "$(0,-5)$",
+    "correct": false,
+    "explanation": "$-5$ is the coefficient of $x$, not the constant."
+   },
+   {
+    "id": "d",
+    "text": "$(0,2)$",
+    "correct": false,
+    "explanation": "$2$ is the leading coefficient."
+   }
+  ],
+  "answer": {
+   "display": "(0, 7)",
+   "canonical": "a"
+  },
+  "hints": [
+   "Put $x=0$."
+  ],
+  "formulaIds": [
+   "ch07-intercepts"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$y(0)=7$",
+     "why": "Only the constant survives."
+    }
+   ],
+   "concept": "The $y$-intercept is $f(0)$."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q04",
+  "topics": [
+   "intercepts"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the $x$-values of the $x$-intercepts of $y=x^2-9$.",
+  "answer": {
+   "display": "{-3, 3}",
+   "canonical": "{-3, 3}"
+  },
+  "hints": [
+   "Set $y=0$."
+  ],
+  "formulaIds": [
+   "ch07-intercepts"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x^2=9$",
+     "why": "Set $y=0$."
+    },
+    {
+     "math": "$x=\\pm3$",
+     "why": "Take both square roots."
+    }
+   ],
+   "concept": "Intercepts are roots of $f(x)=0$."
+  },
+  "verify": "solve(x**2-9,x)",
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q05",
+  "topics": [
+   "increasing/decreasing"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "On what interval is $f(x)=x^2-6x+5$ decreasing?",
+  "answer": {
+   "display": "(-oo, 3)",
+   "canonical": "Interval.open(-oo, 3)"
+  },
+  "hints": [
+   "Find the turning point $x=-b/(2a)$.",
+   "The parabola opens upward."
+  ],
+  "formulaIds": [
+   "ch07-quadratic-turning-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x=\\frac{6}{2}=3$",
+     "why": "Turning point."
+    },
+    {
+     "math": "falls before $x=3$",
+     "why": "An upward parabola falls to its valley."
+    }
+   ],
+   "concept": "Direction changes at the turning point."
+  },
+  "verify": "Interval.open(-oo, 3)",
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q06",
+  "topics": [
+   "maxima and minima"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the minimum value of $f(x)=x^2-6x+5$.",
+  "answer": {
+   "display": "-4",
+   "canonical": "-4"
+  },
+  "hints": [
+   "The minimum occurs at $x=3$."
+  ],
+  "formulaIds": [
+   "ch07-quadratic-turning-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(3)=9-18+5=-4$",
+     "why": "Evaluate at the turning point."
+    }
+   ],
+   "concept": "The extreme value is the output at the turning point."
+  },
+  "similarId": "ch07-interpreting-graph-features-q07",
+  "verify": "(x**2-6*x+5).subs(x,3)",
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q07",
+  "topics": [
+   "maxima and minima"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A ball's height in metres after $t$ seconds is $h(t)=20t-5t^2$. Find its greatest height.",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Peak at $t=-b/(2a)$."
+  ],
+  "formulaIds": [
+   "ch07-quadratic-turning-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$t=\\frac{-20}{2(-5)}=2$",
+     "why": "Time of the peak."
+    },
+    {
+     "math": "$h(2)=40-20=20$",
+     "why": "Greatest height is the output there."
+    }
+   ],
+   "concept": "Maximum is an output."
+  },
+  "verify": "(20*x-5*x**2).subs(x,2)",
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q08",
+  "topics": [
+   "maxima and minima"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the turning point of $y=-(x+1)^2+4$ as an ordered pair.",
+  "answer": {
+   "display": "(-1, 4)",
+   "canonical": "(-1, 4)"
+  },
+  "hints": [
+   "The squared term is zero when $x=-1$."
+  ],
+  "formulaIds": [
+   "ch07-quadratic-turning-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x=-1$",
+     "why": "Makes $(x+1)^2=0$."
+    },
+    {
+     "math": "$y=4$",
+     "why": "Then $y=0+4$. It is a peak since the square is subtracted."
+    }
+   ],
+   "concept": "Vertex form shows the turning point."
+  },
+  "verify": "(-1, 4)",
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-interpreting-graph-features-q09",
+  "topics": [
+   "maxima and minima"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A graph has its highest point at $(2, 5)$. Explain the difference between the maximum value and where it occurs.",
+  "answer": {
+   "display": "The maximum value is the output 5; it occurs at the input x = 2.",
+   "canonical": "max value 5 (output) at x = 2 (input)"
+  },
+  "hints": [
+   "Which coordinate is the output?"
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(x,y)=(2,5)$",
+     "why": "$y=5$ is the value; $x=2$ is the location."
+    }
+   ],
+   "concept": "Inputs and outputs are different quantities."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-interpreting-graph-features",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,172 @@
+{
+ "title": "Understanding Modulo",
+ "topics": [
+  "modulo",
+  "standard remainders",
+  "negative representatives"
+ ],
+ "prerequisites": [
+  "Division and Remainders"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Working **modulo $n$** means keeping only the remainder after dividing by $n$. Picture a circular track with $n$ positions $0,1,\\dots,n-1$. After $n-1$ you return to $0$. Every integer, positive or negative, lands on exactly one position. The forward landing position is the **standard remainder**. The same position can also be named by a negative number, such as $-3$ instead of $2$ modulo 5.",
+  "definitions": [
+   {
+    "term": "Modulo $n$",
+    "meaning": "Working with remainders after division by $n$, i.e. on a cycle of $n$ positions."
+   },
+   {
+    "term": "Standard remainder",
+    "meaning": "The landing position $r$ with $0\\le r<n$, reached by walking forward."
+   },
+   {
+    "term": "$a \\bmod n$",
+    "meaning": "The standard remainder of $a$ when divided by $n$."
+   },
+   {
+    "term": "Negative representative",
+    "meaning": "The same position written as $r-n$, reached by walking backward. For $r=2$, $n=5$: $2$ and $-3$."
+   }
+  ],
+  "properties": [
+   "$a \\bmod n$ is always in $\\{0,1,\\dots,n-1\\}$.",
+   "Adding or subtracting a multiple of $n$ does not change the landing position.",
+   "The negative representative of $r$ (with $r\\neq0$) is $r-n$.",
+   "To reduce a negative number, add multiples of $n$ until it lies in $0,\\dots,n-1$."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find $25 \\bmod 7$.",
+    "steps": [
+     {
+      "math": "$25 = 7(3)+4$",
+      "why": "Take out 3 full rounds of 7."
+     },
+     {
+      "math": "$25 \\bmod 7 = 4$",
+      "why": "The leftover is the landing position."
+     }
+    ],
+    "answer": "$4$",
+    "verify": "Mod(25, 7) - 4",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find $-23 \\bmod 7$.",
+    "steps": [
+     {
+      "math": "$-23+28 = 5$",
+      "why": "Add $28=4\\times7$ to bring the number into $0,\\dots,6$."
+     },
+     {
+      "math": "$0\\le 5<7$",
+      "why": "This confirms 5 is the standard remainder."
+     }
+    ],
+    "answer": "$5$",
+    "verify": "Mod(-23, 7) - 5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Write the negative representative of $4$ modulo $9$.",
+    "steps": [
+     {
+      "math": "$4-9=-5$",
+      "why": "Walk 5 steps backward instead of 4 forward."
+     }
+    ],
+    "answer": "$-5$",
+    "verify": "4 - 9 + 5",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $-15 \\bmod 11$ and show that $-15$ and $18$ land on the same position modulo 11.",
+    "steps": [
+     {
+      "math": "$-15+22=7$",
+      "why": "Add $2\\times 11$."
+     },
+     {
+      "math": "$18 = 11+7$",
+      "why": "Reduce 18 the same way."
+     },
+     {
+      "math": "Both give $7$",
+      "why": "Same remainder means same position."
+     }
+    ],
+    "answer": "$7$; both land on $7$.",
+    "verify": "Mod(-15, 11) - Mod(18, 11)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "A 24-hour clock works modulo 24: 5 hours after 22:00 is $27 \\bmod 24 = 3$, i.e. 03:00.",
+   "Hash tables and cyclic buffers in computing use $a \\bmod n$ to wrap an index."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Saying $-3 \\bmod 5 = -3$.",
+    "fix": "The standard remainder must be in $0..4$. Add 5: $-3 \\bmod 5 = 2$."
+   },
+   {
+    "mistake": "Taking the remainder of $-23$ by 7 as $-2$ because $23 \\bmod 7 = 2$.",
+    "fix": "Negatives reflect: $-23+28=5$. Always add multiples of $n$."
+   }
+  ],
+  "examTips": [
+   "For a negative number, add the nearest multiple of $n$ above it.",
+   "Verify the answer lies in $0$ to $n-1$."
+  ],
+  "summary": [
+   "Modulo $n$ means a cycle of $n$ positions.",
+   "Standard remainder $r$ satisfies $0\\le r<n$.",
+   "Negative representative is $r-n$.",
+   "Reduce negatives by adding multiples of $n$."
+  ]
+ },
+ "official": [],
+ "id": "ch11-understanding-modulo",
+ "chapter": 11,
+ "sources": [
+  {
+   "resourceId": "R09",
+   "pages": [
+    1,
+    2,
+    5,
+    3,
+    8,
+    9,
+    4,
+    6
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R26",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

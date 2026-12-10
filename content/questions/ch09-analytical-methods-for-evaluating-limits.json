@@ -1,0 +1,445 @@
+[
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q01",
+  "topics": [
+   "direct substitution"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\lim_{x\\to -2}(x^2+3x)$.",
+  "answer": {
+   "display": "-2",
+   "canonical": "-2"
+  },
+  "hints": [
+   "It is a polynomial, so substitute."
+  ],
+  "formulaIds": [
+   "ch09-direct-substitution"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(-2)^2+3(-2)=4-6=-2",
+     "why": "Polynomials allow direct substitution."
+    }
+   ],
+   "concept": "Direct substitution works for polynomials."
+  },
+  "similarId": "ch09-analytical-methods-for-evaluating-limits-q05",
+  "verify": "(-2)**2+3*(-2)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q02",
+  "topics": [
+   "indeterminate form"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: if direct substitution gives $\\frac00$, the limit must be $0$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "$\\frac00$ is not a number."
+  ],
+  "formulaIds": [
+   "ch09-direct-substitution"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac00\\text{ is indeterminate}",
+     "why": "It only says substitution failed. The limit could be any value or not exist."
+    }
+   ],
+   "concept": "Simplify before concluding."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q03",
+  "topics": [
+   "factorisation"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which method is best for $\\lim_{x\\to3}\\dfrac{x^2-9}{x-3}$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Factorise the numerator and cancel",
+    "correct": true,
+    "explanation": "$x^2-9=(x-3)(x+3)$."
+   },
+   {
+    "id": "b",
+    "text": "Conclude the limit is $0$",
+    "correct": false,
+    "explanation": "$\\frac00$ is not a conclusion."
+   },
+   {
+    "id": "c",
+    "text": "Conclude the limit does not exist",
+    "correct": false,
+    "explanation": "It does exist; it equals 6."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Difference of squares."
+  ],
+  "formulaIds": [
+   "ch09-factorisation-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-3)(x+3)}{x-3}=x+3\\to6",
+     "why": "Factorise, cancel, substitute."
+    }
+   ],
+   "concept": "Factorise polynomial $\\frac00$ limits."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q04",
+  "topics": [
+   "factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to2}\\dfrac{x^2-5x+6}{x-2}$.",
+  "answer": {
+   "display": "-1",
+   "canonical": "-1"
+  },
+  "hints": [
+   "Factorise $x^2-5x+6$."
+  ],
+  "formulaIds": [
+   "ch09-factorisation-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-2)(x-3)}{x-2}=x-3",
+     "why": "Factorise and cancel."
+    },
+    {
+     "math": "2-3=-1",
+     "why": "Substitute."
+    }
+   ],
+   "concept": "Cancel the common factor."
+  },
+  "similarId": "ch09-analytical-methods-for-evaluating-limits-q06",
+  "verify": "limit((x**2-5*x+6)/(x-2),x,2)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q05",
+  "topics": [
+   "factorisation"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Simplify $\\dfrac{x^2-1}{x-1}$ for $x\\neq1$.",
+  "answer": {
+   "display": "$x+1$",
+   "canonical": "x + 1"
+  },
+  "hints": [
+   "Difference of squares."
+  ],
+  "formulaIds": [
+   "ch09-factorisation-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-1)(x+1)}{x-1}=x+1",
+     "why": "Cancel the common factor since $x\\neq1$."
+    }
+   ],
+   "concept": "Cancel factors, not terms."
+  },
+  "verify": "cancel((x**2-1)/(x-1))",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q06",
+  "topics": [
+   "factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to3}\\dfrac{x^2-x-6}{x-3}$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "$x^2-x-6=(x-3)(x+2)$."
+  ],
+  "formulaIds": [
+   "ch09-factorisation-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-3)(x+2)}{x-3}=x+2",
+     "why": "Factorise and cancel."
+    },
+    {
+     "math": "3+2=5",
+     "why": "Substitute."
+    }
+   ],
+   "concept": "Factorise then substitute."
+  },
+  "verify": "limit((x**2-x-6)/(x-3),x,3)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q07",
+  "topics": [
+   "factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to2}\\dfrac{x^3-8}{x-2}$.",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "$x^3-8=(x-2)(x^2+2x+4)$."
+  ],
+  "formulaIds": [
+   "ch09-factorisation-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-2)(x^2+2x+4)}{x-2}=x^2+2x+4",
+     "why": "Difference of cubes, then cancel."
+    },
+    {
+     "math": "4+4+4=12",
+     "why": "Substitute $x=2$."
+    }
+   ],
+   "concept": "Difference of cubes factorisation."
+  },
+  "verify": "limit((x**3-8)/(x-2),x,2)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q08",
+  "topics": [
+   "rationalisation"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to0}\\dfrac{\\sqrt{x+4}-2}{x}$.",
+  "answer": {
+   "display": "1/4",
+   "canonical": "1/4"
+  },
+  "hints": [
+   "Multiply by the conjugate $\\sqrt{x+4}+2$."
+  ],
+  "formulaIds": [
+   "ch09-conjugate-rationalisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x+4)-4}{x(\\sqrt{x+4}+2)}=\\frac{1}{\\sqrt{x+4}+2}",
+     "why": "Conjugate gives numerator $x$, which cancels."
+    },
+    {
+     "math": "\\frac1{2+2}=\\frac14",
+     "why": "Substitute $x=0$."
+    }
+   ],
+   "concept": "Rationalise square roots."
+  },
+  "similarId": "ch09-analytical-methods-for-evaluating-limits-q09",
+  "verify": "Rational(1,4)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q09",
+  "topics": [
+   "rationalisation"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to0}\\dfrac{\\sqrt{x+9}-3}{x}$.",
+  "answer": {
+   "display": "1/6",
+   "canonical": "1/6"
+  },
+  "hints": [
+   "Conjugate is $\\sqrt{x+9}+3$."
+  ],
+  "formulaIds": [
+   "ch09-conjugate-rationalisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{x}{x(\\sqrt{x+9}+3)}=\\frac1{\\sqrt{x+9}+3}",
+     "why": "Multiply by conjugate and cancel $x$."
+    },
+    {
+     "math": "\\frac1{3+3}=\\frac16",
+     "why": "Substitute."
+    }
+   ],
+   "concept": "Rationalise."
+  },
+  "verify": "Rational(1,6)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q10",
+  "topics": [
+   "indeterminate form"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why we may cancel $(x-2)$ in $\\dfrac{x^2-4}{x-2}$ when finding $\\lim_{x\\to2}$, even though $x-2=0$ at $x=2$.",
+  "answer": {
+   "display": "A limit only uses values of $x$ near 2 but not equal to 2, where $x-2\\neq0$, so cancelling is valid.",
+   "canonical": "limit ignores x = 2 itself, so x-2 is nonzero and can be cancelled"
+  },
+  "hints": [
+   "Does the limit depend on the value at $x=2$?"
+  ],
+  "formulaIds": [
+   "ch09-factorisation-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x\\to2,\\ x\\neq2",
+     "why": "The limit looks at nearby points, never at $x=2$ itself."
+    }
+   ],
+   "concept": "Limits ignore the point itself."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-analytical-methods-for-evaluating-limits-q11",
+  "topics": [
+   "rationalisation"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to1}\\dfrac{x^2-1}{\\sqrt{x}-1}$.",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Write $x-1=(\\sqrt x-1)(\\sqrt x+1)$."
+  ],
+  "formulaIds": [
+   "ch09-conjugate-rationalisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-1)(x+1)}{\\sqrt x-1}=(\\sqrt x+1)(x+1)",
+     "why": "$x-1=(\\sqrt x-1)(\\sqrt x+1)$, then cancel."
+    },
+    {
+     "math": "(1+1)(1+1)=4",
+     "why": "Substitute $x=1$."
+    }
+   ],
+   "concept": "Mix factorisation and conjugate."
+  },
+  "verify": "limit((x**2-1)/(sqrt(x)-1),x,1)",
+  "chapter": 9,
+  "lesson": "ch09-analytical-methods-for-evaluating-limits",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

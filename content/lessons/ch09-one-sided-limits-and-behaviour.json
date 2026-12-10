@@ -1,0 +1,163 @@
+{
+ "title": "One-Sided Limits and Behaviour",
+ "topics": [
+  "left-hand limits",
+  "right-hand limits",
+  "one-sided behaviour"
+ ],
+ "prerequisites": [
+  "Introduction and Fundamentals of Limits"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "You can walk towards a point $x=a$ from the left or from the right. The value you head towards from the left is the left-hand limit. The value from the right is the right-hand limit. The ordinary limit exists only when both agree. This also explains why a limit can exist even when $f(a)$ is undefined.",
+  "definitions": [
+   {
+    "term": "Left-hand limit",
+    "meaning": "$\\lim_{x\\to a^-}f(x)$: the value $f(x)$ approaches as $x$ comes from values less than $a$."
+   },
+   {
+    "term": "Right-hand limit",
+    "meaning": "$\\lim_{x\\to a^+}f(x)$: the value $f(x)$ approaches as $x$ comes from values greater than $a$."
+   },
+   {
+    "term": "Two-sided limit",
+    "meaning": "$\\lim_{x\\to a}f(x)$ exists exactly when the left-hand and right-hand limits both exist and are equal."
+   },
+   {
+    "term": "Jump",
+    "meaning": "A point where the left and right limits are different finite numbers, so the two-sided limit does not exist."
+   }
+  ],
+  "properties": [
+   "$\\lim_{x\\to a}f(x)=L$ if and only if $\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=L$.",
+   "If the one-sided limits differ, the two-sided limit does not exist.",
+   "The limit at $a$ does not depend on $f(a)$. The function may be undefined or have a different value at $a$.",
+   "For $|x|$-type expressions, split into cases on each side of the point."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Let $g(x)=x+1$ for $x<2$ and $g(x)=x+4$ for $x>2$. Find $\\lim_{x\\to2^-}g(x)$.",
+    "steps": [
+     {
+      "math": "x<2\\Rightarrow g(x)=x+1",
+      "why": "Approaching from the left uses the rule for $x<2$."
+     },
+     {
+      "math": "\\lim_{x\\to2^-}(x+1)=3",
+      "why": "It is a polynomial, so substitute $x=2$."
+     }
+    ],
+    "answer": "3",
+    "verify": "2+1-3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find $\\lim_{x\\to0^-}\\dfrac{|x|}{x}$.",
+    "steps": [
+     {
+      "math": "x<0\\Rightarrow |x|=-x",
+      "why": "On the left of $0$, $x$ is negative."
+     },
+     {
+      "math": "\\frac{-x}{x}=-1",
+      "why": "Cancel $x$, which is nonzero near $0$."
+     },
+     {
+      "math": "\\lim_{x\\to0^-}(-1)=-1",
+      "why": "A constant has itself as limit."
+     }
+    ],
+    "answer": "-1",
+    "verify": "limit(Abs(x)/x,x,0,'-')+1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $k$ so that $\\lim_{x\\to1}f(x)$ exists, where $f(x)=2x+k$ for $x<1$ and $f(x)=x^2+3$ for $x>1$.",
+    "steps": [
+     {
+      "math": "\\lim_{x\\to1^-}f=2+k",
+      "why": "Substitute $x=1$ into the left rule."
+     },
+     {
+      "math": "\\lim_{x\\to1^+}f=1+3=4",
+      "why": "Substitute $x=1$ into the right rule."
+     },
+     {
+      "math": "2+k=4",
+      "why": "The two-sided limit exists only if both sides agree."
+     },
+     {
+      "math": "k=2",
+      "why": "Solve the equation."
+     }
+    ],
+    "answer": "2",
+    "verify": "solve(2+x-4,x)[0]-2",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Tax slabs, postage rates and parking charges jump at thresholds, so their one-sided limits differ.",
+   "Checking continuity of piecewise functions at the joining point needs both one-sided limits."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using the formula for the wrong side of $a$.",
+    "fix": "For $x\\to a^-$ use the piece with $x<a$. For $x\\to a^+$ use the piece with $x>a$."
+   },
+   {
+    "mistake": "Thinking the limit equals $f(a)$ automatically.",
+    "fix": "The limit depends only on nearby values. $f(a)$ may be undefined or different."
+   },
+   {
+    "mistake": "Saying the limit exists because one side exists.",
+    "fix": "Both sides must exist and be equal."
+   }
+  ],
+  "examTips": [
+   "For piecewise functions, write LHL and RHL on separate lines, then compare.",
+   "For absolute values, rewrite $|x-a|$ as $\\pm(x-a)$ on each side."
+  ],
+  "summary": [
+   "$x\\to a^-$ means from the left; $x\\to a^+$ from the right.",
+   "The limit exists iff LHL = RHL.",
+   "Different one-sided limits mean a jump and no limit.",
+   "The limit ignores the value $f(a)$."
+  ]
+ },
+ "official": [],
+ "id": "ch09-one-sided-limits-and-behaviour",
+ "chapter": 9,
+ "sources": [
+  {
+   "resourceId": "R12",
+   "pages": [
+    10,
+    11,
+    1,
+    2,
+    12,
+    4,
+    5,
+    9
+   ]
+  },
+  {
+   "resourceId": "R28",
+   "pages": [
+    2,
+    3
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

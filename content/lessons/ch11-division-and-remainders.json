@@ -1,0 +1,171 @@
+{
+ "title": "Division and Remainders",
+ "topics": [
+  "quotient and remainder",
+  "division with remainder"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "When you divide a whole number by another, it often does not fit exactly. What is left over is the **remainder**. For example $17 = 5\\times 3 + 2$: quotient 3, remainder 2. Remainders always lie in a small fixed range, and that is the starting point of all modular arithmetic. Dividing by 5 can only leave $0,1,2,3$ or $4$, so every number sits at one of 5 positions on a cycle.",
+  "definitions": [
+   {
+    "term": "Dividend and divisor",
+    "meaning": "In $a \\div n$, $a$ is the number being divided and $n$ is the number we divide by."
+   },
+   {
+    "term": "Quotient",
+    "meaning": "The number of complete groups of size $n$ that fit into $a$."
+   },
+   {
+    "term": "Remainder",
+    "meaning": "What is left after taking out those complete groups. It satisfies $0 \\le r < n$."
+   },
+   {
+    "term": "Division form",
+    "meaning": "$a = nq + r$ with $0\\le r<n$. This is the standard way to write a division."
+   }
+  ],
+  "properties": [
+   "For divisor $n>0$, the possible remainders are exactly $0,1,2,\\dots,n-1$ (that is, $n$ values).",
+   "The quotient $q$ and remainder $r$ are unique once $a$ and $n$ are fixed.",
+   "The remainder is $0$ exactly when $n$ divides $a$.",
+   "The remainder is always smaller than the divisor.",
+   "For a negative $a$, still keep $0\\le r<n$: for example $-7 = 5(-2)+3$."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Write $36$ in the form $8q + r$ with $0\\le r<8$.",
+    "steps": [
+     {
+      "math": "$8\\times 4 = 32 \\le 36 < 40 = 8\\times 5$",
+      "why": "Find the largest multiple of 8 that does not exceed 36."
+     },
+     {
+      "math": "$r = 36-32 = 4$",
+      "why": "The remainder is what is left over."
+     }
+    ],
+    "answer": "$36 = 8(4)+4$, so $q=4$, $r=4$.",
+    "verify": "36 - (8*4 + 4)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the remainder when $129$ is divided by $7$.",
+    "steps": [
+     {
+      "math": "$7\\times 18 = 126$",
+      "why": "126 is the largest multiple of 7 not above 129."
+     },
+     {
+      "math": "$129-126=3$",
+      "why": "Subtract to get the leftover."
+     }
+    ],
+    "answer": "$3$",
+    "verify": "Mod(129, 7) - 3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the quotient and remainder when $-17$ is divided by $5$, keeping $0\\le r<5$.",
+    "steps": [
+     {
+      "math": "$5\\times(-4) = -20 \\le -17$",
+      "why": "The remainder must be non-negative, so choose the multiple of 5 at or below $-17$."
+     },
+     {
+      "math": "$r = -17-(-20)=3$",
+      "why": "Leftover from that multiple."
+     }
+    ],
+    "answer": "$-17 = 5(-4)+3$, so $q=-4$, $r=3$.",
+    "verify": "-17 - (5*(-4) + 3)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A number leaves remainder $4$ when divided by $9$ and quotient $11$. Find the number, and the remainder when it is divided by $3$.",
+    "steps": [
+     {
+      "math": "$a = 9(11)+4 = 103$",
+      "why": "Use $a = nq + r$."
+     },
+     {
+      "math": "$103 = 3(34)+1$",
+      "why": "Divide 103 by 3 directly."
+     }
+    ],
+    "answer": "The number is $103$ and the remainder mod 3 is $1$.",
+    "verify": "Mod(9*11+4, 3) - 1",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Clocks: $15$ hours after 10 o'clock is $25 = 12(2)+1$, so it shows 1 o'clock. Days of the week repeat with remainder 7."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing a remainder equal to or larger than the divisor, such as $17 = 5(2)+7$.",
+    "fix": "Keep taking out groups until $0\\le r<n$. Here $17=5(3)+2$."
+   },
+   {
+    "mistake": "Using a negative remainder for negative numbers.",
+    "fix": "Pick the multiple of $n$ at or below $a$, so $r$ stays between $0$ and $n-1$."
+   }
+  ],
+  "examTips": [
+   "Always check: $nq + r = a$ and $0 \\le r < n$.",
+   "Find the nearest multiple of the divisor below the number first."
+  ],
+  "summary": [
+   "$a = nq + r$ with $0\\le r<n$.",
+   "Dividing by $n$ gives exactly $n$ possible remainders $0,\\dots,n-1$.",
+   "Remainder $0$ means exact divisibility.",
+   "Negative numbers still use a non-negative remainder."
+  ]
+ },
+ "official": [],
+ "id": "ch11-division-and-remainders",
+ "chapter": 11,
+ "sources": [
+  {
+   "resourceId": "R09",
+   "pages": [
+    1,
+    2,
+    3,
+    5,
+    13,
+    14
+   ]
+  },
+  {
+   "resourceId": "R26",
+   "pages": [
+    3,
+    2
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    10
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

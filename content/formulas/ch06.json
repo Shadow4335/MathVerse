@@ -1,0 +1,371 @@
+[
+ {
+  "id": "ch06-coprime-definition",
+  "name": "Coprime numbers",
+  "latex": "\\gcd(a,b)=1",
+  "explanation": "Two integers are coprime when their only common positive divisor is 1.",
+  "variables": [
+   {
+    "symbol": "a,b",
+    "meaning": "integers"
+   }
+  ],
+  "conditions": [
+   "a and b not both 0"
+  ],
+  "whenToUse": "Checking if two numbers share any prime factor.",
+  "example": {
+   "problem": "Are 13 and 3 coprime?",
+   "steps": [
+    "13 is prime and not divisible by 3.",
+    "So gcd(13,3)=1."
+   ],
+   "answer": "1",
+   "verify": "gcd(13,3)-1"
+  },
+  "mistakes": [
+   "Thinking coprime numbers must be prime; 8 and 15 are coprime but neither is prime."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-divisibility-definition",
+  "name": "Divisibility",
+  "latex": "a\\mid b \\iff b=ak \\text{ for some integer } k",
+  "explanation": "a divides b when b is an integer multiple of a.",
+  "variables": [
+   {
+    "symbol": "a,b",
+    "meaning": "integers, a nonzero"
+   },
+   {
+    "symbol": "k",
+    "meaning": "an integer"
+   }
+  ],
+  "conditions": [
+   "a is not 0"
+  ],
+  "whenToUse": "Proving or testing that one number is a factor of another.",
+  "example": {
+   "problem": "Show 7 divides 91.",
+   "steps": [
+    "91 = 7 x 13.",
+    "So k = 13."
+   ],
+   "answer": "13",
+   "verify": "7*13-91"
+  },
+  "mistakes": [
+   "Mixing up a|b with the fraction a/b."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-divisibility-linear-combination",
+  "name": "Divisibility of linear combinations",
+  "latex": "d\\mid a,\\ d\\mid b \\Rightarrow d\\mid (ax+by)",
+  "explanation": "If d divides two numbers, it divides any integer combination of them.",
+  "variables": [
+   {
+    "symbol": "d",
+    "meaning": "a common divisor"
+   },
+   {
+    "symbol": "x,y",
+    "meaning": "any integers"
+   }
+  ],
+  "conditions": [
+   "d, a, b integers"
+  ],
+  "whenToUse": "Showing d divides a sum, difference or remainder.",
+  "example": {
+   "problem": "5 divides 20 and 35. Show 5 divides 3(20)-2(35).",
+   "steps": [
+    "3(20)-2(35)=60-70=-10.",
+    "-10 = 5 x (-2)."
+   ],
+   "answer": "-10",
+   "verify": "3*20-2*35+10"
+  },
+  "mistakes": [
+   "Using non-integer multipliers x, y."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-divisibility-rules",
+  "name": "Divisibility rules",
+  "latex": "3\\mid n \\iff 3\\mid(\\text{digit sum}),\\quad 9\\mid n \\iff 9\\mid(\\text{digit sum})",
+  "explanation": "Quick digit tests: 2 (last digit even), 5 (last digit 0 or 5), 3 and 9 (digit sum), 10 (last digit 0).",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "a positive integer"
+   }
+  ],
+  "conditions": [
+   "Decimal representation"
+  ],
+  "whenToUse": "Quick factor checks while factorising.",
+  "example": {
+   "problem": "Is 2178 divisible by 9?",
+   "steps": [
+    "Digit sum 2+1+7+8=18.",
+    "18 is divisible by 9."
+   ],
+   "answer": "0",
+   "verify": "2178%9"
+  },
+  "mistakes": [
+   "Using the digit-sum rule for 7 or 11."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-algorithm",
+  "name": "Division algorithm",
+  "latex": "a=bq+r,\\quad 0\\le r<b",
+  "explanation": "Dividing a by b gives a unique quotient q and remainder r smaller than b.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "dividend"
+   },
+   {
+    "symbol": "b",
+    "meaning": "positive divisor"
+   },
+   {
+    "symbol": "q",
+    "meaning": "quotient"
+   },
+   {
+    "symbol": "r",
+    "meaning": "remainder"
+   }
+  ],
+  "conditions": [
+   "b > 0"
+  ],
+  "whenToUse": "Writing a division with remainder; first step of Euclid.",
+  "example": {
+   "problem": "Divide 95 by 12.",
+   "steps": [
+    "12 x 7 = 84.",
+    "95 - 84 = 11."
+   ],
+   "answer": "95 = 12(7) + 11",
+   "verify": "12*7+11-95"
+  },
+  "mistakes": [
+   "Choosing a remainder r >= b."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-euclidean-step",
+  "name": "Euclidean step",
+  "latex": "\\gcd(a,b)=\\gcd(b,r)\\quad\\text{where } a=bq+r",
+  "explanation": "Replacing the larger number by the remainder keeps the GCD unchanged.",
+  "variables": [
+   {
+    "symbol": "a,b",
+    "meaning": "positive integers"
+   },
+   {
+    "symbol": "r",
+    "meaning": "remainder of a divided by b"
+   }
+  ],
+  "conditions": [
+   "b > 0"
+  ],
+  "whenToUse": "Finding the GCD of large numbers; repeat until remainder 0.",
+  "example": {
+   "problem": "Find gcd(30,18).",
+   "steps": [
+    "30 = 18(1)+12.",
+    "18 = 12(1)+6.",
+    "12 = 6(2)+0."
+   ],
+   "answer": "6",
+   "verify": "gcd(30,18)-6"
+  },
+  "mistakes": [
+   "Reporting 0 instead of the last nonzero remainder."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fta-prime-factorisation",
+  "name": "Prime factorisation",
+  "latex": "n=p_1^{a_1}p_2^{a_2}\\cdots p_k^{a_k}",
+  "explanation": "Every natural number greater than 1 is a product of primes, uniquely apart from order.",
+  "variables": [
+   {
+    "symbol": "p_i",
+    "meaning": "distinct primes"
+   },
+   {
+    "symbol": "a_i",
+    "meaning": "positive integer exponents"
+   }
+  ],
+  "conditions": [
+   "n > 1"
+  ],
+  "whenToUse": "Studying divisors, GCD, LCM, squares.",
+  "example": {
+   "problem": "Factorise 84.",
+   "steps": [
+    "84 = 2 x 42 = 2 x 2 x 21.",
+    "21 = 3 x 7."
+   ],
+   "answer": "2^2 x 3 x 7",
+   "verify": "2**2*3*7-84"
+  },
+  "mistakes": [
+   "Treating 1 as a prime."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-gcd-lcm-prime-method",
+  "name": "GCD and LCM by prime exponents",
+  "latex": "\\gcd=\\prod p^{\\min(a_i,b_i)},\\quad \\operatorname{lcm}=\\prod p^{\\max(a_i,b_i)}",
+  "explanation": "Compare exponents of each prime: minimum for GCD, maximum for LCM.",
+  "variables": [
+   {
+    "symbol": "a_i,b_i",
+    "meaning": "exponents of prime p in the two numbers"
+   }
+  ],
+  "conditions": [
+   "Missing prime has exponent 0"
+  ],
+  "whenToUse": "Computing GCD or LCM from factorisations.",
+  "example": {
+   "problem": "gcd(24,90)",
+   "steps": [
+    "24 = 2^3 x 3, 90 = 2 x 3^2 x 5.",
+    "Minimum exponents: 2^1 x 3^1."
+   ],
+   "answer": "6",
+   "verify": "gcd(24,90)-6"
+  },
+  "mistakes": [
+   "Swapping min and max."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-gcd-lcm-product",
+  "name": "Product of GCD and LCM",
+  "latex": "\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab",
+  "explanation": "For two positive integers, GCD times LCM equals the product.",
+  "variables": [
+   {
+    "symbol": "a,b",
+    "meaning": "positive integers"
+   }
+  ],
+  "conditions": [
+   "Two numbers only"
+  ],
+  "whenToUse": "Finding a missing number or the LCM from a known GCD.",
+  "example": {
+   "problem": "gcd 6, lcm 180, one number 30. Find the other.",
+   "steps": [
+    "ab = 6 x 180 = 1080.",
+    "b = 1080/30."
+   ],
+   "answer": "36",
+   "verify": "Rational(6*180,30)-36"
+  },
+  "mistakes": [
+   "Using it for three or more numbers."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-number-of-divisors",
+  "name": "Number of divisors",
+  "latex": "d(n)=(a_1+1)(a_2+1)\\cdots(a_k+1)",
+  "explanation": "If n has prime exponents a_i, each divisor picks an exponent from 0 to a_i for each prime.",
+  "variables": [
+   {
+    "symbol": "a_i",
+    "meaning": "exponent of the i-th prime in n"
+   }
+  ],
+  "conditions": [
+   "n = p_1^a_1 ... p_k^a_k"
+  ],
+  "whenToUse": "Counting divisors without listing.",
+  "example": {
+   "problem": "Divisors of 360 = 2^3 3^2 5.",
+   "steps": [
+    "Multiply (3+1)(2+1)(1+1)."
+   ],
+   "answer": "24",
+   "verify": "divisor_count(360)-24"
+  },
+  "mistakes": [
+   "Forgetting the +1."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-prime-composite",
+  "name": "Prime and composite",
+  "latex": "p \\text{ prime} \\iff p>1 \\text{ and its only positive divisors are } 1, p",
+  "explanation": "A prime has exactly two positive divisors; a composite has more than two.",
+  "variables": [
+   {
+    "symbol": "p",
+    "meaning": "a natural number"
+   }
+  ],
+  "conditions": [
+   "1 is neither prime nor composite"
+  ],
+  "whenToUse": "Classifying numbers before factorising.",
+  "example": {
+   "problem": "Is 17 prime?",
+   "steps": [
+    "Try 2, 3: neither divides 17.",
+    "Since 5^2 > 17, stop."
+   ],
+   "answer": "prime",
+   "verify": "isprime(17)"
+  },
+  "mistakes": [
+   "Calling 1 prime or 9 prime."
+  ],
+  "chapter": 6,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

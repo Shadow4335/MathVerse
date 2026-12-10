@@ -1,0 +1,210 @@
+{
+ "title": "Mastering Exponent Laws",
+ "topics": [
+  "exponent laws",
+  "negative and fractional exponents"
+ ],
+ "prerequisites": [
+  "Patterns and Foundations of Exponents"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "An exponent counts repeated multiplication. Once you see that, the laws are not rules to memorise: they are just counting. $2^3\\cdot 2^2$ means three 2s then two more 2s, so five 2s in all. In this lesson we collect the laws, extend them to zero, negative and fractional exponents, and learn where they stop working (for example, over addition).",
+  "definitions": [
+   {
+    "term": "Base and exponent",
+    "meaning": "In $a^n$, $a$ is the base and $n$ is the exponent. For whole $n$, $a^n$ is $a$ multiplied by itself $n$ times."
+   },
+   {
+    "term": "Zero exponent",
+    "meaning": "$a^0=1$ for $a\\neq 0$. Zero multiplication steps leave the starting 1 unchanged."
+   },
+   {
+    "term": "Negative exponent",
+    "meaning": "$a^{-n}=\\dfrac{1}{a^n}$. It means divide, not 'make negative'."
+   },
+   {
+    "term": "Fractional exponent",
+    "meaning": "$a^{1/n}$ is the $n$th root of $a$, and $a^{m/n}=(\\sqrt[n]{a})^m$ (for $a>0$)."
+   }
+  ],
+  "properties": [
+   "Product rule: $a^m a^n=a^{m+n}$ (same base).",
+   "Quotient rule: $\\dfrac{a^m}{a^n}=a^{m-n}$ for $a\\neq0$.",
+   "Power of a power: $(a^m)^n=a^{mn}$.",
+   "Power of a product or quotient: $(ab)^n=a^nb^n$ and $\\left(\\frac ab\\right)^n=\\frac{a^n}{b^n}$.",
+   "A power does not distribute over addition: $(a+b)^2\\neq a^2+b^2$."
+  ],
+  "formulaIds": [
+   "ch10-product-rule",
+   "ch10-quotient-rule",
+   "ch10-power-of-power",
+   "ch10-zero-negative",
+   "ch10-fractional-exponent"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Simplify $2^3\\cdot 2^4$ and give the number.",
+    "steps": [
+     {
+      "math": "$2^3\\cdot2^4=2^{3+4}$",
+      "why": "Same base, so add the exponents."
+     },
+     {
+      "math": "$=2^7=128$",
+      "why": "Compute the power."
+     }
+    ],
+    "answer": "128",
+    "verify": "2**3*2**4 - 128",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Evaluate $2^{-3}$.",
+    "steps": [
+     {
+      "math": "$2^{-3}=\\dfrac1{2^3}$",
+      "why": "A negative exponent means reciprocal."
+     },
+     {
+      "math": "$=\\dfrac18$",
+      "why": "$2^3=8$."
+     }
+    ],
+    "answer": "1/8",
+    "verify": "2**(-3) - Rational(1,8)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Simplify $\\dfrac{(x^3)^4}{x^5}$.",
+    "steps": [
+     {
+      "math": "$(x^3)^4=x^{12}$",
+      "why": "Power of a power: multiply exponents."
+     },
+     {
+      "math": "$\\dfrac{x^{12}}{x^5}=x^{7}$",
+      "why": "Quotient rule: subtract exponents."
+     }
+    ],
+    "answer": "x^7",
+    "verify": "simplify((x**3)**4/x**5 - x**7)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Evaluate $27^{2/3}$.",
+    "steps": [
+     {
+      "math": "$27^{1/3}=3$",
+      "why": "Take the cube root first; it keeps numbers small."
+     },
+     {
+      "math": "$27^{2/3}=3^2=9$",
+      "why": "Then apply the power 2."
+     }
+    ],
+    "answer": "9",
+    "verify": "27**Rational(2,3) - 9",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Simplify $\\dfrac{8^{2/3}\\cdot 4^{-1}}{2^{-3}}$.",
+    "steps": [
+     {
+      "math": "$8^{2/3}=(2^3)^{2/3}=2^2$",
+      "why": "Write every number as a power of 2."
+     },
+     {
+      "math": "$4^{-1}=2^{-2}$",
+      "why": "$4=2^2$, then power of a power."
+     },
+     {
+      "math": "$\\dfrac{2^2\\cdot2^{-2}}{2^{-3}}=\\dfrac{2^0}{2^{-3}}=2^{3}$",
+      "why": "Add exponents on top, then subtract the bottom exponent."
+     },
+     {
+      "math": "$=8$",
+      "why": "$2^3=8$."
+     }
+    ],
+    "answer": "8",
+    "verify": "8**Rational(2,3)*4**(-1)/2**(-3) - 8",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Scientific notation, computer memory sizes ($2^{10}=1024$) and compound growth all rely on exponent laws.",
+   "A code with 3 positions and 8 symbols per position has $8^3=512$ possible codes: repeated choices multiply."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $2^3\\cdot2^2=4^5$ or $2^6$.",
+    "fix": "Keep the base and add exponents: $2^5$. Multiplying exponents is only for a power of a power."
+   },
+   {
+    "mistake": "Thinking $(a+b)^2=a^2+b^2$.",
+    "fix": "Expand: $(a+b)^2=a^2+2ab+b^2$. The middle term is missing otherwise."
+   },
+   {
+    "mistake": "Reading $2^{-3}$ as $-8$.",
+    "fix": "A negative exponent gives a reciprocal: $2^{-3}=1/8$, still positive."
+   }
+  ],
+  "examTips": [
+   "Rewrite all bases as powers of one small prime (2, 3, 5) before combining.",
+   "For $a^{m/n}$ take the root first, then the power, to keep numbers small.",
+   "Check the answer by plugging in a small number such as $x=2$."
+  ],
+  "summary": [
+   "Same base: multiply means add exponents, divide means subtract.",
+   "$(a^m)^n=a^{mn}$.",
+   "$a^0=1$ and $a^{-n}=1/a^n$.",
+   "$a^{m/n}$ means the $n$th root raised to $m$.",
+   "Powers do not split over addition."
+  ]
+ },
+ "official": [
+  {
+   "field": "intro",
+   "resourceId": "R10",
+   "page": 4
+  }
+ ],
+ "id": "ch10-mastering-exponent-laws",
+ "chapter": 10,
+ "sources": [
+  {
+   "resourceId": "R10",
+   "pages": [
+    4,
+    5,
+    11,
+    12,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

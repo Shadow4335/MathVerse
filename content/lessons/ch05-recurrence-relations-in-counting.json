@@ -1,0 +1,193 @@
+{
+ "title": "Recurrence Relations in Counting",
+ "topics": [
+  "recurrence relations"
+ ],
+ "prerequisites": [
+  "Distribution Problems"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Some counting problems are hard to count directly but easy to describe in terms of smaller versions of themselves. A **recurrence relation** writes the answer for size $n$ using the answers for smaller sizes. The method: compute small cases, look at how a size-$n$ object is built from smaller ones, split into cases by the last choice, then add the counts. Climbing stairs with 1-steps and 2-steps is the classic example.",
+  "definitions": [
+   {
+    "term": "Recurrence relation",
+    "meaning": "A rule giving $a_n$ in terms of earlier terms such as $a_{n-1}$ and $a_{n-2}$."
+   },
+   {
+    "term": "Initial conditions",
+    "meaning": "Starting values (e.g. $a_1,a_2$) needed to begin the recurrence."
+   },
+   {
+    "term": "Last-step method",
+    "meaning": "Split the objects by their final choice; each case reduces to a smaller problem."
+   },
+   {
+    "term": "Fibonacci-type sequence",
+    "meaning": "A sequence where each term is the sum of the previous two."
+   }
+  ],
+  "properties": [
+   "Stairs with 1 or 2 steps: $a_n=a_{n-1}+a_{n-2}$, with $a_1=1$, $a_2=2$.",
+   "Doubling growth: $P_n=2P_{n-1}$ gives $P_n=P_0\\cdot 2^n$.",
+   "Add counts for disjoint cases (last step is 1, or last step is 2).",
+   "Always check the recurrence against small cases listed by hand."
+  ],
+  "formulaIds": [
+   "ch05-recurrence-stairs",
+   "ch05-recurrence-doubling"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A culture starts with 100 bacteria and doubles every hour. Write a recurrence for $P_n$ and find $P_4$.",
+    "steps": [
+     {
+      "math": "$P_n=2P_{n-1}$, $P_0=100$",
+      "why": "Each hour the population doubles."
+     },
+     {
+      "math": "$P_1=200$, $P_2=400$, $P_3=800$",
+      "why": "Apply the rule step by step."
+     },
+     {
+      "math": "$P_4=1600$",
+      "why": "Double once more."
+     }
+    ],
+    "answer": "1600",
+    "verify": "100*2**4 - 1600",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Count ways to climb 5 stairs using steps of 1 or 2.",
+    "steps": [
+     {
+      "math": "$a_1=1$, $a_2=2$",
+      "why": "Small cases: $1$; $1+1,\\,2$."
+     },
+     {
+      "math": "$a_n=a_{n-1}+a_{n-2}$",
+      "why": "Last step is 1 (leaves $n-1$) or 2 (leaves $n-2$)."
+     },
+     {
+      "math": "$a_3=3$, $a_4=5$, $a_5=8$",
+      "why": "Add the two previous terms."
+     }
+    ],
+    "answer": "8",
+    "verify": "3 + 5 - 8",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "How many binary strings of length 4 have no two consecutive 1s?",
+    "steps": [
+     {
+      "math": "$b_1=2$, $b_2=3$",
+      "why": "Length 1: 0,1. Length 2: 00,01,10."
+     },
+     {
+      "math": "$b_n=b_{n-1}+b_{n-2}$",
+      "why": "If last digit is 0, the rest is any good string of length $n-1$. If last is 1, the previous must be 0, leaving $n-2$ free."
+     },
+     {
+      "math": "$b_3=5$, $b_4=8$",
+      "why": "Add the two previous terms."
+     }
+    ],
+    "answer": "8",
+    "verify": "3 + 5 - 8",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Count strings of length 3 over $\\{A,B,C\\}$ with no two adjacent A's.",
+    "steps": [
+     {
+      "math": "$s_n=2s_{n-1}+2s_{n-2}$",
+      "why": "Last letter B or C: 2 choices times $s_{n-1}$. Last letter A: previous is B or C, then $s_{n-2}$ for the rest."
+     },
+     {
+      "math": "$s_1=3$, $s_2=8$",
+      "why": "Length 2: $9-1$ (only AA is bad)."
+     },
+     {
+      "math": "$s_3=2(8)+2(3)=22$",
+      "why": "Apply the recurrence."
+     }
+    ],
+    "answer": "22",
+    "verify": "2*8 + 2*3 - 22",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Counting staircase and tiling arrangements.",
+   "Population and growth models.",
+   "Counting strings with forbidden patterns."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Forgetting the initial conditions.",
+    "fix": "State $a_1,a_2$ (or $P_0$) before using the rule."
+   },
+   {
+    "mistake": "Overlapping cases, such as counting a string in both 'last is 0' and 'last is 1'.",
+    "fix": "Cases must be disjoint and cover everything."
+   },
+   {
+    "mistake": "Skipping a hand check of small values.",
+    "fix": "Verify $a_3$ or $b_3$ by listing."
+   }
+  ],
+  "examTips": [
+   "List $n=1,2,3$ first; the pattern often shows the recurrence.",
+   "Say clearly what $a_n$ counts before writing the relation."
+  ],
+  "summary": [
+   "A recurrence builds the count for $n$ from smaller cases.",
+   "Stairs: $a_n=a_{n-1}+a_{n-2}$ with $a_1=1,a_2=2$.",
+   "Split by the last step into disjoint cases and add.",
+   "Doubling: $P_n=2P_{n-1}$."
+  ]
+ },
+ "official": [],
+ "id": "ch05-recurrence-relations-in-counting",
+ "chapter": 5,
+ "sources": [
+  {
+   "resourceId": "R16",
+   "pages": [
+    1,
+    2,
+    6,
+    7,
+    13,
+    14,
+    8,
+    9,
+    12
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

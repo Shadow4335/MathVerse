@@ -1,0 +1,236 @@
+{
+ "title": "Understanding Logarithms",
+ "topics": [
+  "logs as hidden exponents",
+  "log laws"
+ ],
+ "prerequisites": [
+  "Mastering Exponent Laws"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Exponentiation answers: after this many growth steps, how big am I? A logarithm asks the reverse: I reached this size, how many steps did it take? So $\\log_b y$ is simply a hidden exponent: the power you put on $b$ to get $y$. Because it is an exponent, every log law is an exponent law in disguise.",
+  "definitions": [
+   {
+    "term": "Logarithm",
+    "meaning": "$\\log_b y=x \\iff b^x=y$, where $b>0$, $b\\neq1$, $y>0$."
+   },
+   {
+    "term": "Base",
+    "meaning": "The number $b$ being repeatedly multiplied. $\\log_{10}$ is the common log; $\\ln$ has base $e$."
+   },
+   {
+    "term": "Domain condition",
+    "meaning": "The input of a log must be positive: $\\log_b x$ needs $x>0$, since $b^x$ is never zero or negative."
+   },
+   {
+    "term": "Inverse pair",
+    "meaning": "$b^{\\log_b y}=y$ and $\\log_b(b^x)=x$. Each undoes the other when the bases match."
+   }
+  ],
+  "properties": [
+   "$\\log_b 1=0$ and $\\log_b b=1$.",
+   "Product: $\\log_b(MN)=\\log_b M+\\log_b N$.",
+   "Quotient: $\\log_b\\frac MN=\\log_b M-\\log_b N$.",
+   "Power: $\\log_b(M^r)=r\\log_b M$.",
+   "There is no rule for $\\log_b(M+N)$: exponent laws have no rule for $b^m+b^n$."
+  ],
+  "formulaIds": [
+   "ch10-log-definition",
+   "ch10-log-product",
+   "ch10-log-quotient",
+   "ch10-log-power"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Evaluate $\\log_2 64$.",
+    "steps": [
+     {
+      "math": "$2^x=64$",
+      "why": "Translate the log into the question 'which power of 2 gives 64?'"
+     },
+     {
+      "math": "$2^6=64\\Rightarrow x=6$",
+      "why": "Count doublings: 2, 4, 8, 16, 32, 64."
+     }
+    ],
+    "answer": "6",
+    "verify": "log(64,2) - 6",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Evaluate $\\log_{10}0.01$.",
+    "steps": [
+     {
+      "math": "$10^x=0.01=\\dfrac1{100}$",
+      "why": "Translate to exponent form."
+     },
+     {
+      "math": "$10^{-2}=\\dfrac1{100}\\Rightarrow x=-2$",
+      "why": "A negative exponent gives a reciprocal."
+     }
+    ],
+    "answer": "-2",
+    "verify": "log(Rational(1,100),10) + 2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Simplify $\\log_6 4+\\log_6 9$.",
+    "steps": [
+     {
+      "math": "$\\log_6 4+\\log_6 9=\\log_6(4\\cdot9)$",
+      "why": "Product law: sum of logs is log of product."
+     },
+     {
+      "math": "$=\\log_6 36=2$",
+      "why": "$6^2=36$."
+     }
+    ],
+    "answer": "2",
+    "verify": "log(4,6)+log(9,6) - 2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Solve $\\log_2(x-1)=3$.",
+    "steps": [
+     {
+      "math": "$x-1=2^3=8$",
+      "why": "Convert the log to exponent form."
+     },
+     {
+      "math": "$x=9$",
+      "why": "Add 1."
+     },
+     {
+      "math": "Check: $x-1=8>0$",
+      "why": "The log input must be positive."
+     }
+    ],
+    "answer": "9",
+    "verify": "log(9-1,2) - 3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Solve $\\log_2 x+\\log_2(x-2)=3$.",
+    "steps": [
+     {
+      "math": "$\\log_2[x(x-2)]=3$",
+      "why": "Combine with the product law."
+     },
+     {
+      "math": "$x(x-2)=8\\Rightarrow x^2-2x-8=0$",
+      "why": "Convert to exponent form: $2^3=8$."
+     },
+     {
+      "math": "$(x-4)(x+2)=0$",
+      "why": "Factorise."
+     },
+     {
+      "math": "$x=4$ (reject $x=-2$)",
+      "why": "Need $x>2$ so both logs are defined."
+     }
+    ],
+    "answer": "4",
+    "verify": "log(4,2)+log(4-2,2) - 3",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Exponential and its inverse log",
+    "view": [
+     -1,
+     9,
+     -3,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "log(x)/log(2)",
+      "label": "y = log2 x"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 0,
+      "label": "(1,0)"
+     },
+     {
+      "x": 8,
+      "y": 3,
+      "label": "(8,3)"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Counting growth steps: a population that triples each hour from 1 reaches 729 after $\\log_3 729=6$ hours.",
+   "Information: a symbol chosen from 8 equally likely options carries $\\log_2 8=3$ bits."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $\\log_2(8+4)=\\log_2 8+\\log_2 4=5$.",
+    "fix": "The product law needs a product. $\\log_2 12\\neq5$ because $2^5=32$."
+   },
+   {
+    "mistake": "Taking logs of zero or a negative number.",
+    "fix": "Always check that every log input is positive, especially after solving."
+   },
+   {
+    "mistake": "Mixing up which number is the base when converting.",
+    "fix": "In $\\log_b y=x$, $b$ is the base of $b^x=y$: base stays base."
+   }
+  ],
+  "examTips": [
+   "Convert a log equation to exponent form first.",
+   "After combining logs, check each original input is positive.",
+   "To estimate, sandwich between powers: $2^9=512<1000<1024=2^{10}$."
+  ],
+  "summary": [
+   "$\\log_b y=x$ means $b^x=y$.",
+   "Inputs must be positive and the base positive, not 1.",
+   "Product becomes sum, quotient becomes difference, power comes down as a multiplier.",
+   "No law splits $\\log(A+B)$.",
+   "Always check domain after solving."
+  ]
+ },
+ "official": [],
+ "id": "ch10-understanding-logarithms",
+ "chapter": 10,
+ "sources": [
+  {
+   "resourceId": "R10",
+   "pages": [
+    7,
+    8,
+    11,
+    12,
+    1,
+    2,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

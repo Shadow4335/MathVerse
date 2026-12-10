@@ -1,0 +1,472 @@
+[
+ {
+  "id": "ch15-foundations-of-parent-graphs-q01",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=x^3$. Find $f(-2)$.",
+  "answer": {
+   "display": "-8",
+   "canonical": "-8"
+  },
+  "hints": [
+   "Replace $x$ by $-2$.",
+   "$(-2)^3=(-2)(-2)(-2)$."
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(-2)=(-2)^3",
+     "why": "Substitute $x=-2$."
+    },
+    {
+     "math": "(-2)(-2)=4,\\ 4\\cdot(-2)=-8",
+     "why": "An odd power keeps the minus sign."
+    }
+   ],
+   "concept": "Odd powers keep the sign of the input."
+  },
+  "verify": "(-2)**3",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q02",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the domain of $f(x)=\\sqrt{x}$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$[0,\\infty)$",
+    "correct": true,
+    "explanation": "Correct: inputs must be 0 or more."
+   },
+   {
+    "id": "b",
+    "text": "$(-\\infty,\\infty)$",
+    "correct": false,
+    "explanation": "Negative inputs have no real square root."
+   },
+   {
+    "id": "c",
+    "text": "$(0,\\infty)$",
+    "correct": false,
+    "explanation": "0 is allowed since $\\sqrt0=0$."
+   },
+   {
+    "id": "d",
+    "text": "$(-\\infty,0]$",
+    "correct": false,
+    "explanation": "That allows only negatives, which fail."
+   }
+  ],
+  "answer": {
+   "display": "$[0,\\infty)$",
+   "canonical": "a"
+  },
+  "hints": [
+   "What numbers can you take the real square root of?"
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x\\ge0",
+     "why": "The expression under a square root must be non-negative."
+    }
+   ],
+   "concept": "Square roots need non-negative inputs."
+  },
+  "verify": "Piecewise((a,Eq(solveset(x>=0,x,Reals),Interval(0,oo))),(b,True))",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q03",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the range of $y=x^2$ is all real numbers.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Can a square be negative?"
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2\\ge0",
+     "why": "A real number squared is never negative."
+    },
+    {
+     "math": "\\text{range}=[0,\\infty)",
+     "why": "So negative outputs are not reached."
+    }
+   ],
+   "concept": "Range of $x^2$ is $[0,\\infty)$."
+  },
+  "verify": "imageset(Lambda(x,x**2),Reals)==Reals",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q04",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the domain of $g(x)=\\sqrt{x-2}$.",
+  "answer": {
+   "display": "$[2,\\infty)$",
+   "canonical": "Interval(2, oo)"
+  },
+  "hints": [
+   "The expression under the root must be $\\ge0$."
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x-2\\ge0",
+     "why": "Root needs a non-negative input."
+    },
+    {
+     "math": "x\\ge2",
+     "why": "Add 2."
+    }
+   ],
+   "concept": "Domain from the parent condition applied to the inner expression."
+  },
+  "verify": "solveset(x-2>=0,x,Reals)",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q05",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For $g(x)=\\dfrac{2}{x-3}$ (a transformed $1/x$), give the vertical and horizontal asymptotes as $(a,b)$ meaning $x=a$ and $y=b$.",
+  "answer": {
+   "display": "(3, 0)",
+   "canonical": "(3, 0)"
+  },
+  "hints": [
+   "Where is the denominator zero?",
+   "What happens to $2/(x-3)$ when $x$ is huge?"
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x-3=0\\Rightarrow x=3",
+     "why": "Denominator zero gives the vertical asymptote."
+    },
+    {
+     "math": "\\dfrac{2}{x-3}\\to0",
+     "why": "For large $|x|$ the fraction goes to 0."
+    }
+   ],
+   "concept": "Asymptotes of shifted reciprocals."
+  },
+  "verify": "(solve(Eq(x-3,0),x)[0], limit(2/(x-3),x,oo))",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q06",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all $x$ where the graphs of $y=x^2$ and $y=x^3$ meet.",
+  "answer": {
+   "display": "{0, 1}",
+   "canonical": "{0, 1}"
+  },
+  "hints": [
+   "Set $x^2=x^3$ and move everything to one side.",
+   "Factor out $x^2$."
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^3-x^2=0",
+     "why": "Equal outputs."
+    },
+    {
+     "math": "x^2(x-1)=0",
+     "why": "Factor."
+    },
+    {
+     "math": "x=0\\text{ or }x=1",
+     "why": "Each factor zero."
+    }
+   ],
+   "concept": "Intersections: set outputs equal."
+  },
+  "verify": "solve(x**2-x**3,x)",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q07",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the range of $f(x)=x^2$ for $x\\le1$, and $2x-1$ for $x>1$.",
+  "answer": {
+   "display": "$[0,\\infty)$",
+   "canonical": "Interval(0, oo)"
+  },
+  "hints": [
+   "Find the range of each piece separately.",
+   "Then take the union."
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x\\le1:\\ [0,\\infty)",
+     "why": "The left half of the parabola, including the vertex at 0 and going up forever."
+    },
+    {
+     "math": "x>1:\\ (1,\\infty)",
+     "why": "Line starting above 1."
+    },
+    {
+     "math": "\\text{Union}=[0,\\infty)",
+     "why": "Second piece sits inside the first."
+    }
+   ],
+   "concept": "Piecewise ranges: union of piece ranges."
+  },
+  "verify": "Union(imageset(Lambda(x,x**2),Interval(-oo,1)),imageset(Lambda(x,2*x-1),Interval.open(1,oo)))",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q08",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "mcq",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For $y=b^x$ with $0<b<1$ (for example $b=\\tfrac12$), which statement is true?",
+  "options": [
+   {
+    "id": "a",
+    "text": "It increases and has asymptote $x=0$",
+    "correct": false,
+    "explanation": "Not increasing, and the asymptote is horizontal."
+   },
+   {
+    "id": "b",
+    "text": "It decreases and crosses the x-axis at $x=1$",
+    "correct": false,
+    "explanation": "$b^x$ is always positive; no x-intercept."
+   },
+   {
+    "id": "c",
+    "text": "It decreases, passes through $(0,1)$ and has asymptote $y=0$",
+    "correct": true,
+    "explanation": "Correct."
+   },
+   {
+    "id": "d",
+    "text": "It increases and passes through $(1,0)$",
+    "correct": false,
+    "explanation": "It decreases and $b^1=b\\ne0$."
+   }
+  ],
+  "answer": {
+   "display": "It decreases, passes through $(0,1)$, has asymptote $y=0$",
+   "canonical": "c"
+  },
+  "hints": [
+   "Compare $(1/2)^1$ and $(1/2)^2$."
+  ],
+  "formulaIds": [
+   "ch15-parent-exponential-log"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(1/2)^1=0.5>(1/2)^2=0.25",
+     "why": "Outputs fall as $x$ increases."
+    },
+    {
+     "math": "b^0=1",
+     "why": "Always passes through $(0,1)$."
+    }
+   ],
+   "concept": "Exponential with base between 0 and 1 is decreasing."
+  },
+  "verify": "Piecewise((c,Rational(1,2)**2<Rational(1,2)),(a,True))",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q09",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The graph of $y=\\ln x$ is the mirror image of $y=e^x$ in $y=x$. Solve $x=e^y$ for $y$ to write the mirror image as a function of $x$.",
+  "answer": {
+   "display": "$\\ln x$",
+   "canonical": "log(x)"
+  },
+  "hints": [
+   "Swap $x$ and $y$ in $y=e^x$, then undo the exponential."
+  ],
+  "formulaIds": [
+   "ch15-parent-exponential-log"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x=e^y",
+     "why": "Swapping coordinates."
+    },
+    {
+     "math": "y=\\ln x",
+     "why": "Take natural log of both sides."
+    }
+   ],
+   "concept": "Inverse functions are mirror images in $y=x$."
+  },
+  "verify": "simplify(solve(Eq(exp(y),x),y)[0])",
+  "status": "auto_verified",
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-foundations-of-parent-graphs-q10",
+  "topics": [
+   "parent graphs",
+   "domain and range"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Why is the vertical line $x=0$ an asymptote of $y=\\ln x$ but the graph of $y=e^x$ has no vertical asymptote?",
+  "answer": {
+   "display": "Because $\\ln x$ is undefined at 0 and plunges to $-\\infty$ as $x\\to0^+$; $e^x$ is defined everywhere.",
+   "canonical": "Explain using domains."
+  },
+  "hints": [
+   "Think of domains: where can each function be evaluated?"
+  ],
+  "formulaIds": [
+   "ch15-parent-exponential-log"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "e^x\\text{ is defined for all }x",
+     "why": "No forbidden inputs, so no vertical asymptote."
+    },
+    {
+     "math": "\\ln x\\to-\\infty\\ \\text{as }x\\to0^+",
+     "why": "Near the forbidden input 0 the outputs drop without limit."
+    }
+   ],
+   "concept": "Vertical asymptotes sit at excluded inputs; reflection in $y=x$ turns the horizontal asymptote $y=0$ of $e^x$ into $x=0$."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-foundations-of-parent-graphs",
+  "generatedBy": "claude"
+ }
+]

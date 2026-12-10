@@ -1,0 +1,210 @@
+{
+ "title": "Advanced Summation: Telescoping and Applications",
+ "topics": [
+  "telescoping",
+  "cancellation",
+  "applications"
+ ],
+ "prerequisites": [
+  "Summation Techniques"
+ ],
+ "minutes": 70,
+ "sections": {
+  "intro": "Some sums look long but collapse almost completely. A **telescoping sum** is one where, after rewriting each term as a difference, the middle terms cancel in pairs, like a folding telescope. Only the first and last pieces survive. The key skill is spotting the rewrite, often with partial fractions. This lesson shows the pattern, the usual rewrites, and how to find infinite sums by letting $n\\to\\infty$.",
+  "definitions": [
+   {
+    "term": "Telescoping sum",
+    "meaning": "A sum whose terms have the form $f(k) - f(k+1)$, so that consecutive terms cancel."
+   },
+   {
+    "term": "Cancellation",
+    "meaning": "A term added in one step and subtracted in the next, so the two together contribute zero."
+   },
+   {
+    "term": "Partial fractions",
+    "meaning": "Rewriting a fraction such as $\\frac{1}{k(k+1)}$ as a sum of simpler fractions $\\frac1k - \\frac1{k+1}$."
+   },
+   {
+    "term": "Partial sum $S_n$",
+    "meaning": "The sum of the first $n$ terms. The infinite sum is $\\lim_{n\\to\\infty} S_n$ when this limit exists."
+   }
+  ],
+  "properties": [
+   "$\\sum_{k=1}^{n}\\big[f(k) - f(k+1)\\big] = f(1) - f(n+1)$.",
+   "$\\dfrac{1}{k(k+1)} = \\dfrac1k - \\dfrac1{k+1}$, and $\\dfrac{1}{k(k+d)} = \\dfrac1d\\left(\\dfrac1k - \\dfrac1{k+d}\\right)$.",
+   "$\\dfrac{1}{(2k-1)(2k+1)} = \\dfrac12\\left(\\dfrac1{2k-1} - \\dfrac1{2k+1}\\right)$.",
+   "If the difference is $d$ apart (e.g. $f(k) - f(k+3)$), several terms at each end survive, not just one.",
+   "If $f(n+1)\\to 0$ as $n\\to\\infty$, the infinite sum equals $f(1)$."
+  ],
+  "formulaIds": [
+   "ch14-telescoping-sum",
+   "ch14-partial-fraction-telescoping"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Evaluate $\\sum_{k=1}^{5}\\big[k^2 - (k+1)^2\\big]$.",
+    "steps": [
+     {
+      "math": "f(k)=k^2",
+      "why": "The summand has the form $f(k)-f(k+1)$."
+     },
+     {
+      "math": "f(1) - f(6) = 1 - 36",
+      "why": "Only the first and last pieces survive."
+     },
+     {
+      "math": "= -35",
+      "why": "Subtract."
+     }
+    ],
+    "answer": "-35",
+    "verify": "summation(k**2-(k+1)**2,(k,1,5))+35",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Let $T_n=\\sum_{k=1}^n \\dfrac{1}{k(k+1)}$. Find $T_n$ and $T_{100}$.",
+    "steps": [
+     {
+      "math": "\\dfrac1{k(k+1)}=\\dfrac1k-\\dfrac1{k+1}",
+      "why": "Partial fractions turn each term into a difference."
+     },
+     {
+      "math": "T_n = \\left(1-\\tfrac12\\right)+\\left(\\tfrac12-\\tfrac13\\right)+\\dots+\\left(\\tfrac1n-\\tfrac1{n+1}\\right) = 1-\\dfrac1{n+1}",
+      "why": "Middle terms cancel in pairs."
+     },
+     {
+      "math": "T_n=\\dfrac{n}{n+1},\\quad T_{100}=\\dfrac{100}{101}",
+      "why": "Combine and substitute $n=100$."
+     }
+    ],
+    "answer": "T_n = n/(n+1), T_100 = 100/101",
+    "verify": "summation(Rational(1,1)/(k*(k+1)),(k,1,100))-Rational(100,101)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find $U_n=\\sum_{k=1}^{n}\\dfrac{1}{(2k-1)(2k+1)}$.",
+    "steps": [
+     {
+      "math": "\\dfrac{1}{(2k-1)(2k+1)}=\\dfrac12\\left(\\dfrac1{2k-1}-\\dfrac1{2k+1}\\right)",
+      "why": "The two factors differ by 2, so the partial fraction constant is $1/2$."
+     },
+     {
+      "math": "U_n=\\dfrac12\\left(1-\\dfrac1{2n+1}\\right)",
+      "why": "Telescoping: first piece $1$ and last piece $\\frac1{2n+1}$ survive."
+     },
+     {
+      "math": "U_n=\\dfrac{n}{2n+1}",
+      "why": "Simplify $\\frac12\\cdot\\frac{2n}{2n+1}$."
+     }
+    ],
+    "answer": "n/(2n+1)",
+    "verify": "summation(Rational(1,1)/((2*k-1)*(2*k+1)),(k,1,10))-Rational(10,21)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $\\sum_{k=1}^{\\infty}\\dfrac{2}{k(k+3)}$.",
+    "steps": [
+     {
+      "math": "\\dfrac{2}{k(k+3)}=\\dfrac23\\left(\\dfrac1k-\\dfrac1{k+3}\\right)",
+      "why": "Partial fractions: $\\frac1k-\\frac1{k+3}=\\frac3{k(k+3)}$."
+     },
+     {
+      "math": "S_n=\\dfrac23\\left(1+\\tfrac12+\\tfrac13-\\tfrac1{n+1}-\\tfrac1{n+2}-\\tfrac1{n+3}\\right)",
+      "why": "Terms three apart cancel, so three terms survive at each end."
+     },
+     {
+      "math": "n\\to\\infty:\\ S=\\dfrac23\\cdot\\dfrac{11}{6}=\\dfrac{11}{9}",
+      "why": "The last three fractions tend to 0 and $1+\\frac12+\\frac13=\\frac{11}6$."
+     }
+    ],
+    "answer": "11/9",
+    "verify": "Rational(2,3)*Rational(11,6)-Rational(11,9)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Evaluate $\\sum_{k=1}^{99}\\dfrac{1}{\\sqrt{k}+\\sqrt{k+1}}$.",
+    "steps": [
+     {
+      "math": "\\dfrac{1}{\\sqrt k+\\sqrt{k+1}}\\cdot\\dfrac{\\sqrt{k+1}-\\sqrt k}{\\sqrt{k+1}-\\sqrt k}=\\sqrt{k+1}-\\sqrt k",
+      "why": "Rationalise the denominator: it becomes $(k+1)-k=1$."
+     },
+     {
+      "math": "\\sum_{k=1}^{99}(\\sqrt{k+1}-\\sqrt k)=\\sqrt{100}-\\sqrt1",
+      "why": "Telescoping: only the last and first pieces remain."
+     },
+     {
+      "math": "=10-1=9",
+      "why": "Evaluate."
+     }
+    ],
+    "answer": "9",
+    "verify": "10-1-9",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Evaluating long sums exactly without a computer loop, e.g. $\\sum 1/(k(k+1))$ for $k$ up to a million.",
+   "Finding infinite series values, such as $\\sum_{k=1}^\\infty \\frac1{k(k+1)}=1$.",
+   "Algorithm analysis: replacing a loop-based total by a closed form speeds up the computation.",
+   "Splitting a payment stream or a repeated process into a difference of cumulative totals."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Cancelling terms without writing enough of the sum to see which survive.",
+    "fix": "Write the first three and last three terms explicitly, especially when the shift is more than 1."
+   },
+   {
+    "mistake": "Forgetting the constant factor from partial fractions (e.g. $\\frac12$ or $\\frac23$).",
+    "fix": "Check your decomposition by recombining the fractions."
+   },
+   {
+    "mistake": "Taking $\\lim S_n$ without checking that the leftover terms tend to 0.",
+    "fix": "Evaluate the surviving tail terms as $n\\to\\infty$ before concluding."
+   }
+  ],
+  "examTips": [
+   "Look for products of factors in the denominator: that signals partial fractions and telescoping.",
+   "If the factors differ by $d$, use $\\frac1d\\left(\\frac1k-\\frac1{k+d}\\right)$.",
+   "Rationalise sums with square roots in the denominator to get a telescoping difference."
+  ],
+  "summary": [
+   "Telescoping sums collapse because consecutive terms cancel.",
+   "$\\sum_{k=1}^n[f(k)-f(k+1)]=f(1)-f(n+1)$.",
+   "Partial fractions create the needed differences.",
+   "For infinite sums take $n\\to\\infty$ in the partial sum."
+  ]
+ },
+ "official": [],
+ "id": "ch14-advanced-summation-telescoping-and-applications",
+ "chapter": 14,
+ "sources": [
+  {
+   "resourceId": "R02",
+   "pages": [
+    1,
+    2,
+    3,
+    22,
+    24,
+    25,
+    20,
+    21
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

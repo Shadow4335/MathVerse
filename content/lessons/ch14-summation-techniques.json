@@ -1,0 +1,229 @@
+{
+ "title": "Summation Techniques",
+ "topics": [
+  "sigma notation",
+  "double summations"
+ ],
+ "prerequisites": [
+  "Geometric Progressions: Basics and Formulas"
+ ],
+ "minutes": 50,
+ "sections": {
+  "intro": "The symbol $\\sum$ (sigma) is shorthand for adding many terms. $\\sum_{i=1}^{10} i$ means $1+2+\\dots+10$. It behaves just like a loop in programming: start the index at the lower limit, evaluate the expression, add it to a running total, and stop at the upper limit. In this lesson you learn to read sigma notation, split sums using linearity, use standard formulas for $\\sum k$, $\\sum k^2$, $\\sum k^3$, and handle double sums.",
+  "definitions": [
+   {
+    "term": "Sigma notation",
+    "meaning": "$\\sum_{k=m}^{n} f(k) = f(m) + f(m+1) + \\dots + f(n)$, adding $f(k)$ for every integer $k$ from $m$ to $n$."
+   },
+   {
+    "term": "Index of summation",
+    "meaning": "The counting variable (here $k$). It is a dummy name: $\\sum_{k=1}^n k = \\sum_{i=1}^n i$."
+   },
+   {
+    "term": "Limits",
+    "meaning": "The lower value $m$ and upper value $n$ of the index. The number of terms is $n - m + 1$."
+   },
+   {
+    "term": "Double summation",
+    "meaning": "A sum over two indices, $\\sum_{i}\\sum_{j} f(i,j)$: the inner sum is done first for each fixed $i$, then the results are added."
+   }
+  ],
+  "properties": [
+   "Constant multiple: $\\sum c\\,f(k) = c\\sum f(k)$.",
+   "Sum rule: $\\sum (f(k) + g(k)) = \\sum f(k) + \\sum g(k)$.",
+   "Constant sum: $\\sum_{k=1}^{n} c = nc$.",
+   "$\\sum_{k=1}^n k = \\dfrac{n(n+1)}{2}$, $\\ \\sum_{k=1}^n k^2 = \\dfrac{n(n+1)(2n+1)}{6}$, $\\ \\sum_{k=1}^n k^3 = \\left(\\dfrac{n(n+1)}{2}\\right)^2$.",
+   "For a double sum with independent limits, the order of summation can be swapped; if the summand is a product $f(i)g(j)$ it factors as $\\big(\\sum f(i)\\big)\\big(\\sum g(j)\\big)$."
+  ],
+  "formulaIds": [
+   "ch14-sigma-linearity",
+   "ch14-sum-powers",
+   "ch14-double-sum"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Evaluate $\\sum_{i=1}^{5} 2i$.",
+    "steps": [
+     {
+      "math": "2(1)+2(2)+2(3)+2(4)+2(5)",
+      "why": "Substitute each value of $i$ from 1 to 5."
+     },
+     {
+      "math": "2+4+6+8+10 = 30",
+      "why": "Add the five terms."
+     }
+    ],
+    "answer": "30",
+    "verify": "summation(2*i,(i,1,5))-30",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Evaluate $\\sum_{k=1}^{4} (k+3)$.",
+    "steps": [
+     {
+      "math": "(1+3)+(2+3)+(3+3)+(4+3)",
+      "why": "Substitute $k = 1,2,3,4$."
+     },
+     {
+      "math": "4+5+6+7 = 22",
+      "why": "Add."
+     }
+    ],
+    "answer": "22",
+    "verify": "summation(k+3,(k,1,4))-22",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Evaluate $\\sum_{k=1}^{10} k^2$.",
+    "steps": [
+     {
+      "math": "\\dfrac{n(n+1)(2n+1)}{6}",
+      "why": "Use the standard formula for the sum of squares."
+     },
+     {
+      "math": "\\dfrac{10\\cdot 11\\cdot 21}{6}",
+      "why": "Put $n = 10$."
+     },
+     {
+      "math": "= \\dfrac{2310}{6} = 385",
+      "why": "Multiply and divide."
+     }
+    ],
+    "answer": "385",
+    "verify": "Rational(10*11*21,6)-385",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find a closed form for $\\sum_{k=1}^{n} (2k+1)$.",
+    "steps": [
+     {
+      "math": "2\\sum k + \\sum 1",
+      "why": "Split with linearity and pull out the constant 2."
+     },
+     {
+      "math": "2\\cdot\\dfrac{n(n+1)}{2} + n",
+      "why": "Use $\\sum k = n(n+1)/2$ and $\\sum 1 = n$."
+     },
+     {
+      "math": "n(n+1)+n = n^2+2n",
+      "why": "Simplify."
+     }
+    ],
+    "answer": "n^2 + 2n",
+    "verify": "summation(2*k+1,(k,1,10))-(10**2+2*10)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Evaluate $\\sum_{i=1}^{3}\\sum_{j=1}^{4} (i+j)$.",
+    "steps": [
+     {
+      "math": "\\sum_{j=1}^{4}(i+j) = 4i + 10",
+      "why": "Inner sum with $i$ fixed: four copies of $i$ plus $1+2+3+4=10$."
+     },
+     {
+      "math": "\\sum_{i=1}^{3}(4i+10) = 4\\cdot 6 + 30",
+      "why": "$\\sum i = 6$ and $\\sum 10 = 30$."
+     },
+     {
+      "math": "= 54",
+      "why": "Add."
+     }
+    ],
+    "answer": "54",
+    "verify": "summation(summation(i+j,(j,1,4)),(i,1,3))-54",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Evaluate $\\sum_{k=1}^{20} (k^3 - k)$.",
+    "steps": [
+     {
+      "math": "\\sum k^3 = \\left(\\dfrac{20\\cdot21}{2}\\right)^2 = 210^2 = 44100",
+      "why": "Sum of cubes formula."
+     },
+     {
+      "math": "\\sum k = 210",
+      "why": "Sum of the first 20 integers."
+     },
+     {
+      "math": "44100 - 210 = 43890",
+      "why": "Subtract using the sum rule."
+     }
+    ],
+    "answer": "43890",
+    "verify": "summation(k**3-k,(k,1,20))-43890",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Counting loop iterations: a double loop for i in 1..n, for j in 1..i runs $\\sum i = n(n+1)/2$ times.",
+   "Total cost of running an algorithm whose step cost grows with the step number.",
+   "Statistics: totals, means and variances are written with sigma notation."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $\\sum k^2 = (\\sum k)^2$.",
+    "fix": "These differ. $\\sum_{k=1}^3 k^2 = 14$ but $(\\sum k)^2 = 36$."
+   },
+   {
+    "mistake": "Counting the terms as $n - m$ instead of $n - m + 1$.",
+    "fix": "Both end values are included, so add 1."
+   },
+   {
+    "mistake": "Forgetting that $\\sum_{k=1}^{n} c = nc$, not $c$.",
+    "fix": "The constant is added once for every value of the index."
+   }
+  ],
+  "examTips": [
+   "Split the summand into pieces whose sums you know, then use the standard formulas.",
+   "For sums not starting at 1, subtract: $\\sum_{k=m}^n = \\sum_{k=1}^n - \\sum_{k=1}^{m-1}$.",
+   "In a double sum, do the inner sum first treating the outer index as a constant."
+  ],
+  "summary": [
+   "$\\sum_{k=m}^n f(k)$ adds $f(k)$ for each integer $k$ from $m$ to $n$.",
+   "Sums are linear: constants come out and sums split over $+$.",
+   "Know $\\sum k$, $\\sum k^2$, $\\sum k^3$ and $\\sum c = nc$.",
+   "Double sums are done inner first."
+  ]
+ },
+ "official": [],
+ "id": "ch14-summation-techniques",
+ "chapter": 14,
+ "sources": [
+  {
+   "resourceId": "R02",
+   "pages": [
+    16,
+    17,
+    18,
+    1,
+    2,
+    3,
+    25,
+    26,
+    20,
+    19,
+    15,
+    9,
+    10,
+    23,
+    24
+   ]
+  },
+  {
+   "resourceId": "R31",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

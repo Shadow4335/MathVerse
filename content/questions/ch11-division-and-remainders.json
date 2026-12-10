@@ -1,0 +1,358 @@
+[
+ {
+  "id": "ch11-division-and-remainders-q01",
+  "topics": [
+   "division with remainder"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $23$ is divided by $7$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Find the largest multiple of 7 not above 23."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$23 = 7(3)+2$",
+     "why": "$7\\times3=21$ and $23-21=2$."
+    }
+   ],
+   "concept": "Remainder is the leftover after full groups."
+  },
+  "similarId": "ch11-division-and-remainders-q04",
+  "verify": "Mod(23, 7)",
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q02",
+  "topics": [
+   "quotient and remainder"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the quotient when $108$ is divided by $3$.",
+  "answer": {
+   "display": "36",
+   "canonical": "36"
+  },
+  "hints": [
+   "How many 3s fit into 108?"
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$108 = 3(36)+0$",
+     "why": "108 is a multiple of 3."
+    }
+   ],
+   "concept": "Quotient counts complete groups."
+  },
+  "verify": "floor(Rational(108,3))",
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q03",
+  "topics": [
+   "division with remainder"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which of these cannot be a remainder when dividing by $5$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "0",
+    "correct": false,
+    "explanation": "0 occurs for multiples of 5."
+   },
+   {
+    "id": "b",
+    "text": "4",
+    "correct": false,
+    "explanation": "4 is the largest possible remainder."
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "correct": true,
+    "explanation": "A remainder must be less than 5."
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "correct": false,
+    "explanation": "2 occurs, e.g. for 7."
+   }
+  ],
+  "answer": {
+   "display": "c",
+   "canonical": "c"
+  },
+  "hints": [
+   "Remainder must be smaller than the divisor."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$0\\le r<5$",
+     "why": "So $r=5$ is not allowed."
+    }
+   ],
+   "concept": "Remainders lie in $0,\\dots,n-1$."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q04",
+  "topics": [
+   "division with remainder"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $1000$ is divided by $13$.",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "$13\\times 76 = 988$."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1000 = 13(76)+12$",
+     "why": "$13\\times76=988$, and $1000-988=12$."
+    }
+   ],
+   "concept": "Subtract the nearest lower multiple."
+  },
+  "similarId": "ch11-division-and-remainders-q01",
+  "verify": "Mod(1000, 13)",
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q05",
+  "topics": [
+   "division with remainder"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write $-17$ as $5q+r$ with $0\\le r<5$. Give $(q, r)$.",
+  "answer": {
+   "display": "(-4, 3)",
+   "canonical": "(-4, 3)"
+  },
+  "hints": [
+   "Choose the multiple of 5 at or below $-17$."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$-17 = 5(-4)+3$",
+     "why": "$5(-4)=-20$ and $-17+20=3$."
+    }
+   ],
+   "concept": "Remainder stays non-negative."
+  },
+  "verify": "(floor(Rational(-17,5)), Mod(-17, 5))",
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q06",
+  "topics": [
+   "quotient and remainder"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $29 = 6(3)+11$ is a valid division form (with $0\\le r<6$).",
+  "answer": {
+   "display": "false",
+   "canonical": "false"
+  },
+  "hints": [
+   "Check the size of the remainder."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$11\\ge 6$",
+     "why": "The remainder must be less than 6. The correct form is $29=6(4)+5$."
+    }
+   ],
+   "concept": "Remainder must be less than divisor."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q07",
+  "topics": [
+   "division with remainder"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A number leaves quotient $12$ and remainder $5$ on division by $11$. What remainder does it leave on division by $4$?",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "First find the number using $a=nq+r$."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$a = 11(12)+5 = 137$",
+     "why": "Rebuild the number."
+    },
+    {
+     "math": "$137 = 4(34)+1$",
+     "why": "Divide by 4."
+    }
+   ],
+   "concept": "Rebuild with $a=nq+r$, then divide again."
+  },
+  "verify": "Mod(11*12+5, 4)",
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q08",
+  "topics": [
+   "division with remainder"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "List all possible remainders when a perfect square is divided by $4$, as a set.",
+  "answer": {
+   "display": "{0, 1}",
+   "canonical": "{0, 1}"
+  },
+  "hints": [
+   "Even numbers are $2k$, odd numbers are $2k+1$."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(2k)^2=4k^2$, $(2k+1)^2=4(k^2+k)+1$",
+     "why": "Split into even and odd."
+    }
+   ],
+   "concept": "Squares mod 4 are 0 or 1."
+  },
+  "verify": "FiniteSet(0, 1)",
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-division-and-remainders-q09",
+  "topics": [
+   "quotient and remainder"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why dividing by $n$ can leave only $n$ different remainders.",
+  "answer": {
+   "display": "Each remainder satisfies $0\\le r<n$, so it is one of $0,1,\\dots,n-1$, which are $n$ values.",
+   "canonical": "Each remainder satisfies 0 <= r < n, so only n values."
+  },
+  "hints": [
+   "Think about when a remainder would be big enough to make another group."
+  ],
+  "formulaIds": [
+   "ch11-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "If $r\\ge n$, another group of $n$ fits.",
+     "why": "So the remainder must be smaller than $n$."
+    }
+   ],
+   "concept": "Remainder is less than divisor."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-division-and-remainders",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

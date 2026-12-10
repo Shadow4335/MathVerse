@@ -1,0 +1,381 @@
+[
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q01",
+  "topics": [
+   "nth term of AP"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the 15th term of the AP $2, 5, 8, 11, \\dots$",
+  "answer": {
+   "display": "44",
+   "canonical": "44"
+  },
+  "hints": [
+   "Find $d$ first.",
+   "Use $a_n = a + (n-1)d$."
+  ],
+  "formulaIds": [
+   "ch14-ap-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a=2,\\ d=3",
+     "why": "Read from the list."
+    },
+    {
+     "math": "a_{15}=2+14\\cdot3=44",
+     "why": "Apply the nth term formula."
+    }
+   ],
+   "concept": "Add $d$ exactly $n-1$ times."
+  },
+  "similarId": "ch14-arithmetic-progressions-basics-and-formulas-q04",
+  "verify": "2+14*3",
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q02",
+  "topics": [
+   "common difference"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the common difference of the AP $13, 7, 1, -5, \\dots$",
+  "answer": {
+   "display": "-6",
+   "canonical": "-6"
+  },
+  "hints": [
+   "Subtract the first term from the second."
+  ],
+  "formulaIds": [
+   "ch14-ap-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "d=7-13=-6",
+     "why": "Later term minus earlier term."
+    }
+   ],
+   "concept": "A decreasing AP has negative $d$."
+  },
+  "verify": "7-13",
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q03",
+  "topics": [
+   "AP"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the sequence $2, 4, 8, 16, \\dots$ is an arithmetic progression.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Check whether consecutive differences are equal."
+  ],
+  "formulaIds": [
+   "ch14-ap-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4-2=2,\\ 8-4=4",
+     "why": "The differences are not equal."
+    }
+   ],
+   "concept": "An AP needs a constant difference\\; this one has a constant ratio instead."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q04",
+  "topics": [
+   "nth term of AP"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which term of the AP $7, 12, 17, \\dots$ equals $102$? Give the term number $n$.",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Set $a + (n-1)d = 102$ and solve for $n$."
+  ],
+  "formulaIds": [
+   "ch14-ap-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "7+(n-1)5=102",
+     "why": "Use the nth term formula."
+    },
+    {
+     "math": "n-1=19\\Rightarrow n=20",
+     "why": "Solve for $n$."
+    }
+   ],
+   "concept": "Solve the nth-term equation for $n$."
+  },
+  "verify": "solve(7+(x-1)*5-102,x)[0]",
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q05",
+  "topics": [
+   "sum of AP"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the sum of the first 30 terms of the AP $3, 7, 11, \\dots$",
+  "answer": {
+   "display": "1830",
+   "canonical": "1830"
+  },
+  "hints": [
+   "Here $a=3$, $d=4$, $n=30$.",
+   "Use $S_n=\\frac n2(2a+(n-1)d)$."
+  ],
+  "formulaIds": [
+   "ch14-ap-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S_{30}=15(6+29\\cdot4)",
+     "why": "Substitute into the sum formula."
+    },
+    {
+     "math": "=15\\cdot122=1830",
+     "why": "Compute."
+    }
+   ],
+   "concept": "Use the $2a+(n-1)d$ form when the last term is unknown."
+  },
+  "verify": "15*(6+29*4)",
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q06",
+  "topics": [
+   "sum of AP"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is $1 + 2 + 3 + \\dots + 100$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "5000",
+    "correct": false,
+    "explanation": "This would be $100\\cdot 100/2$\\; the last term is 100 and first is 1, so $(1+100)$ is needed."
+   },
+   {
+    "id": "b",
+    "text": "5050",
+    "correct": true,
+    "explanation": "$\\frac{100}{2}(1+100)=5050$."
+   },
+   {
+    "id": "c",
+    "text": "5100",
+    "correct": false,
+    "explanation": "This uses $n+2$ in place of $1+n$."
+   },
+   {
+    "id": "d",
+    "text": "10100",
+    "correct": false,
+    "explanation": "You forgot to halve."
+   }
+  ],
+  "answer": {
+   "display": "5050",
+   "canonical": "b"
+  },
+  "hints": [
+   "Pair first and last terms."
+  ],
+  "formulaIds": [
+   "ch14-ap-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S=\\frac{100}{2}(1+100)=5050",
+     "why": "Gauss' pairing."
+    }
+   ],
+   "concept": "Each pair sums to 101 and there are 50 pairs."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q07",
+  "topics": [
+   "AP",
+   "nth term of AP"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In an AP, $a_3 = 10$ and $a_7 = 22$. Find $a_{20}$.",
+  "answer": {
+   "display": "61",
+   "canonical": "61"
+  },
+  "hints": [
+   "Subtract the two equations to get $d$.",
+   "Then find $a$."
+  ],
+  "formulaIds": [
+   "ch14-ap-nth-term"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4d=22-10=12\\Rightarrow d=3",
+     "why": "$a_7-a_3=4d$."
+    },
+    {
+     "math": "a=10-2\\cdot3=4",
+     "why": "From $a_3=a+2d$."
+    },
+    {
+     "math": "a_{20}=4+19\\cdot3=61",
+     "why": "Apply the formula."
+    }
+   ],
+   "concept": "Two terms determine an AP."
+  },
+  "verify": "4+19*3",
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q08",
+  "topics": [
+   "sum of AP"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The sum of the first $n$ terms of an AP is $S_n = 3n^2 + 2n$. Find the 10th term.",
+  "answer": {
+   "display": "59",
+   "canonical": "59"
+  },
+  "hints": [
+   "Use $a_{10}=S_{10}-S_9$."
+  ],
+  "formulaIds": [
+   "ch14-ap-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "S_{10}=320,\\ S_9=261",
+     "why": "Substitute."
+    },
+    {
+     "math": "a_{10}=320-261=59",
+     "why": "Difference of consecutive sums."
+    }
+   ],
+   "concept": "$a_n=S_n-S_{n-1}$."
+  },
+  "verify": "(3*100+20)-(3*81+18)",
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-arithmetic-progressions-basics-and-formulas-q09",
+  "topics": [
+   "AP"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why, in an AP, the sum of the 1st and last terms equals the sum of the 2nd and second-last terms.",
+  "answer": {
+   "display": "The 2nd term is $a+d$ and the second-last is $a_n-d$, so their sum is $a+a_n$.",
+   "canonical": "The 2nd term is a+d and the second-last is a_n-d, so their sum is a+a_n."
+  },
+  "hints": [
+   "Write the 2nd term as $a+d$ and the second-last as $a_n-d$."
+  ],
+  "formulaIds": [
+   "ch14-ap-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(a+d)+(a_n-d)=a+a_n",
+     "why": "The $d$ terms cancel."
+    }
+   ],
+   "concept": "This is the pairing idea behind the sum formula."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

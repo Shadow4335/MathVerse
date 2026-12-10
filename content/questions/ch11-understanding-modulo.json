@@ -1,0 +1,359 @@
+[
+ {
+  "id": "ch11-understanding-modulo-q01",
+  "topics": [
+   "modulo"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $10 \\bmod 7$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Remove one full round of 7."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$10=7+3$",
+     "why": "One full round, 3 left."
+    }
+   ],
+   "concept": "Standard remainder."
+  },
+  "similarId": "ch11-understanding-modulo-q04",
+  "verify": "Mod(10, 7)",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q02",
+  "topics": [
+   "modulo"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $25 \\bmod 7$.",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "$7\\times3=21$."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$25=7(3)+4$",
+     "why": "Three rounds then 4 left."
+    }
+   ],
+   "concept": "Standard remainder."
+  },
+  "verify": "Mod(25, 7)",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q03",
+  "topics": [
+   "negative representatives"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "On the modulo 5 cycle, the position $2$ can also be written as a negative number. Which one?",
+  "answer": {
+   "display": "-3",
+   "canonical": "-3"
+  },
+  "hints": [
+   "Subtract 5 from 2."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2-5=-3$",
+     "why": "Walk 3 steps backward."
+    }
+   ],
+   "concept": "Negative representative is $r-n$."
+  },
+  "verify": "2 - 5",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q04",
+  "topics": [
+   "modulo"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $-3 \\bmod 7$.",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Add 7."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$-3+7=4$",
+     "why": "Bring into $0..6$."
+    }
+   ],
+   "concept": "Reduce negatives by adding $n$."
+  },
+  "similarId": "ch11-understanding-modulo-q01",
+  "verify": "Mod(-3, 7)",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q05",
+  "topics": [
+   "modulo"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $-23 \\bmod 7$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Add $28$."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$-23+28=5$",
+     "why": "$28=4\\times 7$."
+    }
+   ],
+   "concept": "Add multiples of $n$."
+  },
+  "verify": "Mod(-23, 7)",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q06",
+  "topics": [
+   "modulo"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which number lands on the same modulo 11 position as $25$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "3",
+    "correct": true,
+    "explanation": "$25=22+3$."
+   },
+   {
+    "id": "b",
+    "text": "4",
+    "correct": false,
+    "explanation": "25 mod 11 is 3, not 4."
+   },
+   {
+    "id": "c",
+    "text": "-3",
+    "correct": false,
+    "explanation": "-3 mod 11 is 8."
+   },
+   {
+    "id": "d",
+    "text": "15",
+    "correct": false,
+    "explanation": "15 mod 11 is 4."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Compute $25 \\bmod 11$."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$25 \\bmod 11 = 3$",
+     "why": "$25=2(11)+3$."
+    }
+   ],
+   "concept": "Same remainder, same position."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q07",
+  "topics": [
+   "negative representatives"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $-15 \\bmod 11$.",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "Add $22$."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$-15+22=7$",
+     "why": "Add $2\\times11$."
+    }
+   ],
+   "concept": "Reduce negatives."
+  },
+  "verify": "Mod(-15, 11)",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q08",
+  "topics": [
+   "modulo"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the negative representative (the value in $-12..-1$) of $1000$ modulo $13$.",
+  "answer": {
+   "display": "-1",
+   "canonical": "-1"
+  },
+  "hints": [
+   "First find $1000 \\bmod 13$.",
+   "Then subtract 13."
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1000 = 13(76)+12$",
+     "why": "Standard remainder 12."
+    },
+    {
+     "math": "$12-13=-1$",
+     "why": "Negative representative."
+    }
+   ],
+   "concept": "$r-n$."
+  },
+  "verify": "Mod(1000, 13) - 13",
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-understanding-modulo-q09",
+  "topics": [
+   "modulo"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $-21$ and $0$ land on the same position on the modulo 7 cycle.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Is $-21$ a multiple of 7?"
+  ],
+  "formulaIds": [
+   "ch11-modulo-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$-21=7(-3)$",
+     "why": "So the remainder is 0."
+    }
+   ],
+   "concept": "Multiples of $n$ land on 0."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-understanding-modulo",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

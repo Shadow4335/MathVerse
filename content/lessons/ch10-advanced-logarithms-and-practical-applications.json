@@ -1,0 +1,222 @@
+{
+ "title": "Advanced Logarithms and Practical Applications",
+ "topics": [
+  "change of base",
+  "logarithmic scales",
+  "binary search"
+ ],
+ "prerequisites": [
+  "Understanding Logarithms"
+ ],
+ "minutes": 90,
+ "sections": {
+  "intro": "Real problems rarely come in a base you like. The change-of-base rule lets you move any log to base 2, 10 or $e$. Logs also compress huge ranges: pH, decibels and earthquake magnitude use them, and a binary search finds one item among $2^n$ in only $n$ halvings. We finish with log inequalities, where the base decides the direction.",
+  "definitions": [
+   {
+    "term": "Change of base",
+    "meaning": "$\\log_b x=\\dfrac{\\log_c x}{\\log_c b}$ for any valid new base $c$."
+   },
+   {
+    "term": "Natural logarithm",
+    "meaning": "$\\ln x=\\log_e x$ with $e\\approx2.718$. If 1 grows continuously at 100% per year, $A=e^t$, so $t=\\ln A$."
+   },
+   {
+    "term": "Logarithmic scale",
+    "meaning": "A scale where each step of 1 multiplies the quantity by the base, e.g. pH $=-\\log_{10}[H^+]$."
+   },
+   {
+    "term": "Binary search",
+    "meaning": "Repeatedly halve a sorted list. A list of $N$ items needs at most $\\lceil\\log_2 N\\rceil$ decisions."
+   }
+  ],
+  "properties": [
+   "$\\log_b a\\cdot\\log_a b=1$.",
+   "If $b>1$: $\\log_b x>\\log_b y\\iff x>y$ (order preserved).",
+   "If $0<b<1$: $\\log_b x>\\log_b y\\iff x<y$ (order reversed).",
+   "Always impose the positive-input condition before solving an inequality.",
+   "One step on a base-10 log scale means a factor of 10."
+  ],
+  "formulaIds": [
+   "ch10-change-of-base",
+   "ch10-log-inequality",
+   "ch10-binary-search-steps"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A library has 4096 sorted records. How many binary-search decisions are enough?",
+    "steps": [
+     {
+      "math": "$2^n\\ge4096$",
+      "why": "Each decision halves the list, so after $n$ decisions at most $4096/2^n$ remain; we need that to reach 1."
+     },
+     {
+      "math": "$n=\\log_2 4096=12$",
+      "why": "$2^{12}=4096$."
+     }
+    ],
+    "answer": "12",
+    "verify": "log(4096,2) - 12",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Evaluate $\\log_4 8$.",
+    "steps": [
+     {
+      "math": "$\\log_4 8=\\dfrac{\\log_2 8}{\\log_2 4}$",
+      "why": "Change to base 2, where both numbers are easy."
+     },
+     {
+      "math": "$=\\dfrac32$",
+      "why": "$\\log_2 8=3$, $\\log_2 4=2$."
+     }
+    ],
+    "answer": "3/2",
+    "verify": "log(8,4) - Rational(3,2)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Solve $\\log_3(x+1)<2$.",
+    "steps": [
+     {
+      "math": "$x+1>0\\Rightarrow x>-1$",
+      "why": "Domain first."
+     },
+     {
+      "math": "$x+1<3^2=9$",
+      "why": "Base $3>1$, so the inequality direction is kept."
+     },
+     {
+      "math": "$-1<x<8$",
+      "why": "Combine with the domain."
+     }
+    ],
+    "answer": "Interval.open(-1, 8)",
+    "verify": "log(8+1,3) - 2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "pH is $-\\log_{10}[H^+]$. Find the pH when $[H^+]=10^{-5}$.",
+    "steps": [
+     {
+      "math": "$\\text{pH}=-\\log_{10}10^{-5}$",
+      "why": "Substitute."
+     },
+     {
+      "math": "$=-(-5)=5$",
+      "why": "$\\log_{10}10^{k}=k$."
+     }
+    ],
+    "answer": "5",
+    "verify": "-log(10**(-5),10) - 5",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Compute $\\log_2 3\\cdot\\log_3 8$.",
+    "steps": [
+     {
+      "math": "$\\log_3 8=\\dfrac{\\log_2 8}{\\log_2 3}$",
+      "why": "Change to base 2."
+     },
+     {
+      "math": "$\\log_2 3\\cdot\\dfrac{\\log_2 8}{\\log_2 3}=\\log_2 8$",
+      "why": "The $\\log_2 3$ factors cancel."
+     },
+     {
+      "math": "$=3$",
+      "why": "$2^3=8$."
+     }
+    ],
+    "answer": "3",
+    "verify": "simplify(expand_log(log(3,2)*log(8,3), force=True)) - 3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Solve $\\log_{1/2}x>2$.",
+    "steps": [
+     {
+      "math": "$x>0$",
+      "why": "Domain."
+     },
+     {
+      "math": "$x<\\left(\\tfrac12\\right)^2=\\tfrac14$",
+      "why": "Base is between 0 and 1, so the inequality reverses."
+     },
+     {
+      "math": "$0<x<\\tfrac14$",
+      "why": "Combine."
+     }
+    ],
+    "answer": "Interval.open(0, Rational(1,4))",
+    "verify": "log(Rational(1,8),Rational(1,2)) - 3",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Binary search: 4096 records need at most 12 decisions, 1 million need 20.",
+   "Natural log: the time for continuous growth to reach $A$ is $t=\\ln A$.",
+   "Log scales: a pH drop of 1 means ten times more hydrogen ions."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $\\log_b x=\\log_c x-\\log_c b$ for change of base.",
+    "fix": "It is a quotient: $\\dfrac{\\log_c x}{\\log_c b}$."
+   },
+   {
+    "mistake": "Keeping the inequality direction when the base is between 0 and 1.",
+    "fix": "A base in $(0,1)$ is a decay machine, so the order reverses."
+   },
+   {
+    "mistake": "Forgetting the domain in a log inequality.",
+    "fix": "Write the positive-input condition first and intersect it with the solution."
+   }
+  ],
+  "examTips": [
+   "Choose the new base so both numbers become easy powers (often 2 or 10).",
+   "Check base $>1$ or $<1$ before turning a log inequality into a plain one.",
+   "For counting steps, find the smallest $n$ with $2^n\\ge N$."
+  ],
+  "summary": [
+   "$\\log_b x=\\log_c x/\\log_c b$.",
+   "$\\ln$ is the log with base $e$ and answers continuous-growth time questions.",
+   "Base $>1$ keeps inequality direction; base in $(0,1)$ reverses it.",
+   "Binary search needs about $\\log_2 N$ decisions.",
+   "Log scales turn multiplication into equal steps."
+  ]
+ },
+ "official": [],
+ "id": "ch10-advanced-logarithms-and-practical-applications",
+ "chapter": 10,
+ "sources": [
+  {
+   "resourceId": "R10",
+   "pages": [
+    13,
+    14,
+    1,
+    2,
+    6,
+    7,
+    3,
+    4,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

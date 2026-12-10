@@ -1,0 +1,489 @@
+[
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q01",
+  "topics": [
+   "divisibility",
+   "factors and multiples"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many positive divisors does $36$ have?",
+  "answer": {
+   "display": "9",
+   "canonical": "9"
+  },
+  "hints": [
+   "List divisors in pairs that multiply to $36$.",
+   "Start with $1\\times36$, $2\\times18$, $3\\times 12$, $4\\times9$, $6\\times6$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "36=1\\cdot36=2\\cdot18=3\\cdot12=4\\cdot9=6\\cdot6",
+     "why": "Test every $d\\le \\sqrt{36}=6$; each success gives a pair."
+    },
+    {
+     "math": "\\{1,2,3,4,6,9,12,18,36\\}",
+     "why": "The pair $6\\times 6$ gives only one new number ($6$), so we get $2\\cdot4+1=9$ divisors."
+    }
+   ],
+   "concept": "Count factors by pairing $d$ with $n/d$; a perfect square has an odd number of divisors."
+  },
+  "verify": "divisor_count(36)",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q02",
+  "topics": [
+   "primes and composites"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which of these numbers is prime?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$51$",
+    "correct": false,
+    "explanation": "$51=3\\times17$ (digit sum $6$ is a multiple of $3$)."
+   },
+   {
+    "id": "b",
+    "text": "$57$",
+    "correct": false,
+    "explanation": "$57=3\\times 19$ (digit sum $12$)."
+   },
+   {
+    "id": "c",
+    "text": "$59$",
+    "correct": true,
+    "explanation": "No prime up to $7$ divides $59$, so it is prime."
+   },
+   {
+    "id": "d",
+    "text": "$91$",
+    "correct": false,
+    "explanation": "$91=7\\times13$, a classic trap since it looks prime."
+   }
+  ],
+  "answer": {
+   "display": "59",
+   "canonical": "c"
+  },
+  "hints": [
+   "Test small primes $2,3,5,7$; you only need those with $p^2\\le n$.",
+   "Look for the numbers that are obviously a product."
+  ],
+  "formulaIds": [
+   "ch06-prime-composite"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "51=3\\cdot17,\\ 57=3\\cdot19,\\ 91=7\\cdot13",
+     "why": "Three options have a visible small factor, so they are composite."
+    },
+    {
+     "math": "59:\\ 2,3,5,7\\nmid59",
+     "why": "Primes up to $\\sqrt{59}<8$ do not divide $59$, so $59$ is prime."
+    }
+   ],
+   "concept": "A number is prime if no prime with $p^2\\le n$ divides it."
+  },
+  "verify": "\"abcd\"[[isprime(51),isprime(57),isprime(59),isprime(91)].index(True)]",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q03",
+  "topics": [
+   "primes and composites"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $1$ is a prime number.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Recall: a prime has exactly two positive divisors."
+  ],
+  "formulaIds": [
+   "ch06-prime-composite"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{positive divisors of }1:\\ \\{1\\}",
+     "why": "There is only one divisor."
+    },
+    {
+     "math": "1\\text{ has 1 divisor}\\ne 2",
+     "why": "So $1$ fails the definition of prime (and is not composite either)."
+    }
+   ],
+   "concept": "Prime means exactly two positive divisors."
+  },
+  "verify": "isprime(1)",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q04",
+  "topics": [
+   "divisibility",
+   "factors and multiples"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the set of all positive common factors of $18$ and $30$.",
+  "answer": {
+   "display": "$\\{1,2,3,6\\}$",
+   "canonical": "{1, 2, 3, 6}"
+  },
+  "hints": [
+   "Write the positive factors of each number.",
+   "Keep only the numbers that appear in both lists."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "18:\\ 1,2,3,6,9,18",
+     "why": "Pair up divisors of $18$."
+    },
+    {
+     "math": "30:\\ 1,2,3,5,6,10,15,30",
+     "why": "Pair up divisors of $30$."
+    },
+    {
+     "math": "\\text{common}=\\{1,2,3,6\\}",
+     "why": "These are the numbers in both lists. Note that $6=\\gcd(18,30)$ and every common factor divides $6$."
+    }
+   ],
+   "concept": "Common factors are the factors of the gcd."
+  },
+  "verify": "set(divisors(18)).intersection(set(divisors(30)))",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q05",
+  "topics": [
+   "divisibility"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The three-digit number $47d$ has units digit $d$. Find the digit $d$ for which $47d$ is divisible by $9$.",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "A number is divisible by $9$ when its digit sum is.",
+   "Digit sum is $4+7+d=11+d$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-rules"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4+7+d=11+d",
+     "why": "Add the digits."
+    },
+    {
+     "math": "11+d\\in\\{9,18,27,\\dots\\}\\Rightarrow d=7",
+     "why": "$d$ is a digit $0$ to $9$ so $11+d$ lies between $11$ and $20$; the only multiple of $9$ there is $18$."
+    },
+    {
+     "math": "477=9\\cdot53",
+     "why": "Check."
+    }
+   ],
+   "concept": "Divisibility by 9 depends only on the digit sum."
+  },
+  "verify": "Mod(-470,9)",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q06",
+  "topics": [
+   "divisibility"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: if $4\\mid n$ and $6\\mid n$ then $24\\mid n$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Try the smallest number divisible by both $4$ and $6$.",
+   "Try $n=12$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n=12:\\ 4\\mid12,\\ 6\\mid12",
+     "why": "$12$ satisfies both conditions."
+    },
+    {
+     "math": "24\\nmid 12",
+     "why": "But $12$ is smaller than $24$, so $24\\nmid12$. One counterexample disproves the claim."
+    }
+   ],
+   "concept": "Divisible by two numbers means divisible by their lcm, not necessarily their product (they are not coprime)."
+  },
+  "verify": "all([Mod(12,4)==0, Mod(12,6)==0, Mod(12,24)==0])",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q07",
+  "topics": [
+   "divisibility"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many integers from $1$ to $200$ are divisible by $6$ or by $15$ (or both)?",
+  "answer": {
+   "display": "40",
+   "canonical": "40"
+  },
+  "hints": [
+   "Count multiples of $6$ and multiples of $15$ separately.",
+   "Numbers divisible by both were counted twice; they are the multiples of $\\operatorname{lcm}(6,15)=30$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\lfloor200/6\\rfloor=33,\\ \\lfloor200/15\\rfloor=13",
+     "why": "Count multiples of each."
+    },
+    {
+     "math": "\\lfloor200/30\\rfloor=6",
+     "why": "Multiples of $30$ are divisible by both, so they were counted twice."
+    },
+    {
+     "math": "33+13-6=40",
+     "why": "Inclusion-exclusion: add, then remove the double count."
+    }
+   ],
+   "concept": "Inclusion-exclusion with floor division counts multiples in a range."
+  },
+  "verify": "floor(200/6)+floor(200/15)-floor(200/30)",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q08",
+  "topics": [
+   "divisibility"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Prove that the sum of any three consecutive integers is divisible by $3$.",
+  "answer": {
+   "display": "Sum $=3(n+1)$",
+   "canonical": "Let the integers be n, n+1, n+2. Their sum is 3n+3 = 3(n+1), which is 3 times an integer, so 3 divides the sum."
+  },
+  "hints": [
+   "Call the middle integer $m$ and write the three numbers in terms of $m$.",
+   "Add them and look for a factor of $3$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n+(n+1)+(n+2)=3n+3",
+     "why": "Add like terms."
+    },
+    {
+     "math": "3n+3=3(n+1)",
+     "why": "Factor out $3$."
+    },
+    {
+     "math": "n+1\\in\\mathbb Z\\Rightarrow 3\\mid\\text{sum}",
+     "why": "The sum equals $3$ times an integer, which is exactly the definition of divisibility by $3$."
+    }
+   ],
+   "concept": "To prove $a\\mid b$, exhibit the integer $k$ with $b=ak$."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q09",
+  "topics": [
+   "divisibility"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The four-digit number $2d4d$ (digits $2,d,4,d$ in order) is divisible by $11$. Find the digit $d$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Use the alternating sum test: (digits in odd positions) minus (digits in even positions).",
+   "Positions from left: $2$, $d$, $4$, $d$. Odd positions: $2$ and $4$; even positions: $d$ and $d$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-rules"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(2+4)-(d+d)=6-2d",
+     "why": "Alternating sum of the digits."
+    },
+    {
+     "math": "11\\mid 6-2d,\\ \\ 6-2d\\in[-12,6]\\Rightarrow 6-2d=0",
+     "why": "The only multiple of $11$ in $[-12,6]$ is $0$ (since $-11$ is odd and $6-2d$ is even)."
+    },
+    {
+     "math": "d=3",
+     "why": "Solve $6-2d=0$."
+    },
+    {
+     "math": "2343=11\\cdot213",
+     "why": "Check."
+    }
+   ],
+   "concept": "Divisibility by 11 uses the alternating digit sum."
+  },
+  "verify": "Mod(-2040*mod_inverse(101,11),11)",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-basics-of-divisibility-and-factors-q10",
+  "topics": [
+   "coprime numbers"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which pair of numbers is coprime?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$12$ and $18$",
+    "correct": false,
+    "explanation": "Both divisible by $6$, so $\\gcd=6$."
+   },
+   {
+    "id": "b",
+    "text": "$21$ and $35$",
+    "correct": false,
+    "explanation": "Both divisible by $7$."
+   },
+   {
+    "id": "c",
+    "text": "$14$ and $25$",
+    "correct": true,
+    "explanation": "$14=2\\cdot7$, $25=5^2$ share no prime, $\\gcd=1$. Neither is prime but they are coprime."
+   },
+   {
+    "id": "d",
+    "text": "$24$ and $40$",
+    "correct": false,
+    "explanation": "$\\gcd=8$."
+   }
+  ],
+  "answer": {
+   "display": "$14$ and $25$",
+   "canonical": "c"
+  },
+  "hints": [
+   "Coprime means the only common positive factor is $1$.",
+   "Look for a shared prime."
+  ],
+  "formulaIds": [
+   "ch06-coprime-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\gcd(14,25)=1",
+     "why": "$14=2\\cdot7$ and $25=5^2$ share no prime."
+    },
+    {
+     "math": "\\text{others share a prime}",
+     "why": "$12,18$ share $2,3$; $21,35$ share $7$; $24,40$ share $2$ and $5$."
+    }
+   ],
+   "concept": "Coprime numbers share no prime factor."
+  },
+  "verify": "\"abcd\"[[igcd(12,18),igcd(21,35),igcd(14,25),igcd(24,40)].index(1)]",
+  "status": "auto_verified",
+  "chapter": 6,
+  "lesson": "ch06-basics-of-divisibility-and-factors",
+  "generatedBy": "claude"
+ }
+]

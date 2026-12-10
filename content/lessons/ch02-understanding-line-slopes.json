@@ -1,0 +1,207 @@
+{
+ "title": "Understanding Line Slopes",
+ "topics": [
+  "slope",
+  "rise over run"
+ ],
+ "prerequisites": [
+  "Basic Geometric Relations"
+ ],
+ "minutes": 40,
+ "sections": {
+  "intro": "Slope measures how steep a line is and which way it leans. Moving along the line, slope is the rise (change in $y$) divided by the run (change in $x$). Positive slope climbs to the right, negative slope falls, zero slope is flat, and a vertical line has no slope at all. Slope is the same between any two points on a line.",
+  "definitions": [
+   {
+    "term": "Slope",
+    "meaning": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{\\text{rise}}{\\text{run}}$, for $x_1\\ne x_2$."
+   },
+   {
+    "term": "Rise and run",
+    "meaning": "Rise is the vertical change $y_2-y_1$. Run is the horizontal change $x_2-x_1$."
+   },
+   {
+    "term": "Horizontal line",
+    "meaning": "A line $y=c$. Rise is 0, so $m=0$."
+   },
+   {
+    "term": "Vertical line",
+    "meaning": "A line $x=c$. Run is 0, so the slope is undefined."
+   }
+  ],
+  "properties": [
+   "$m>0$: line rises left to right. $m<0$: line falls.",
+   "A larger $|m|$ means a steeper line.",
+   "The order of points does not matter if you subtract in the same order top and bottom.",
+   "Any two points on one line give the same slope, so three points $A,B,C$ are collinear when slope $AB$ = slope $BC$."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the slope through $(1,2)$ and $(5,10)$.",
+    "steps": [
+     {
+      "math": "\\text{rise}=10-2=8,\\ \\text{run}=5-1=4",
+      "why": "Subtract y's on top, x's on the bottom, in the same order."
+     },
+     {
+      "math": "m=\\frac{8}{4}=2",
+      "why": "Divide rise by run."
+     }
+    ],
+    "answer": "2",
+    "verify": "Rational(10-2,5-1)-2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the slope through $(-3,4)$ and $(5,-2)$.",
+    "steps": [
+     {
+      "math": "m=\\frac{-2-4}{5-(-3)}",
+      "why": "Substitute carefully; subtracting a negative adds."
+     },
+     {
+      "math": "m=\\frac{-6}{8}=-\\frac34",
+      "why": "Simplify. The negative slope means the line falls."
+     }
+    ],
+    "answer": "-3/4",
+    "verify": "Rational(-2-4,5+3)+Rational(3,4)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A player writes $m=\\frac{x_2-x_1}{y_2-y_1}$. Test it with $(1,2)$ and $(5,10)$.",
+    "steps": [
+     {
+      "math": "\\frac{5-1}{10-2}=\\frac48=\\frac12",
+      "why": "Compute the player's formula."
+     },
+     {
+      "math": "\\text{true slope}=\\frac{10-2}{5-1}=2",
+      "why": "The correct slope is rise over run."
+     }
+    ],
+    "answer": "No: the formula is upside down, giving 1/2 instead of 2.",
+    "verify": "Rational(5-1,10-2)-Rational(1,2)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $k$ so that $(1,2)$, $(3,6)$ and $(5,k)$ are collinear.",
+    "steps": [
+     {
+      "math": "m_{12}=\\frac{6-2}{3-1}=2",
+      "why": "Slope of the first two points."
+     },
+     {
+      "math": "\\frac{k-6}{5-3}=2",
+      "why": "The third point must give the same slope."
+     },
+     {
+      "math": "k-6=4\\Rightarrow k=10",
+      "why": "Solve."
+     }
+    ],
+    "answer": "10",
+    "verify": "solve((k-6)/2-2,k)[0]-10",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Lines with slopes 1, -1, 0",
+    "view": [
+     -4,
+     4,
+     -4,
+     4
+    ],
+    "functions": [
+     {
+      "expr": "x",
+      "label": "m = 1"
+     },
+     {
+      "expr": "-x",
+      "label": "m = -1"
+     },
+     {
+      "expr": "1",
+      "label": "m = 0"
+     }
+    ],
+    "points": [],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Slope is a rate of change: speed on a distance-time graph, or the gradient of a road.",
+   "In data fitting, slope tells how much $y$ changes per unit of $x$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Putting run over rise.",
+    "fix": "Slope is $\\Delta y/\\Delta x$. Rise (up) goes on top."
+   },
+   {
+    "mistake": "Subtracting in different orders on top and bottom.",
+    "fix": "If you use $y_2-y_1$, use $x_2-x_1$ too."
+   },
+   {
+    "mistake": "Saying a vertical line has slope 0.",
+    "fix": "Vertical: undefined. Horizontal: 0."
+   }
+  ],
+  "examTips": [
+   "Sketch the line to check the sign of the slope.",
+   "Reduce the fraction at the end."
+  ],
+  "summary": [
+   "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
+   "Positive rises, negative falls, 0 is horizontal, vertical is undefined.",
+   "Any two points on a line give the same slope.",
+   "Equal slopes between pairs of points means the points are collinear."
+  ]
+ },
+ "official": [],
+ "id": "ch02-understanding-line-slopes",
+ "chapter": 2,
+ "sources": [
+  {
+   "resourceId": "R11",
+   "pages": [
+    1,
+    2,
+    8,
+    9,
+    14,
+    15,
+    10
+   ]
+  },
+  {
+   "resourceId": "R33",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R27",
+   "pages": [
+    3,
+    4,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

@@ -1,0 +1,171 @@
+[
+ {
+  "id": "ch07-point-on-graph",
+  "name": "Point on a graph",
+  "latex": "(a,b)\\text{ on }y=f(x)\\iff f(a)=b",
+  "explanation": "A point lies on the graph exactly when its coordinates satisfy the rule.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "input (x-coordinate)"
+   },
+   {
+    "symbol": "b",
+    "meaning": "output (y-coordinate)"
+   }
+  ],
+  "conditions": [
+   "a must be in the domain of f"
+  ],
+  "whenToUse": "To test whether a point is on a graph or to find an unknown constant in a rule.",
+  "example": {
+   "problem": "Is (2, 5) on y = 2x + 1?",
+   "steps": [
+    "Compute 2(2)+1 = 5",
+    "This equals the given y, so yes"
+   ],
+   "answer": "yes",
+   "verify": "2*2+1-5"
+  },
+  "mistakes": [
+   "Swapping input and output"
+  ],
+  "chapter": 7,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-intercepts",
+  "name": "Intercepts",
+  "latex": "y\\text{-int: }(0,f(0));\\quad x\\text{-int: }f(a)=0",
+  "explanation": "Set x = 0 for the y-intercept and y = 0 for x-intercepts.",
+  "variables": [
+   {
+    "symbol": "f(0)",
+    "meaning": "y-intercept value"
+   },
+   {
+    "symbol": "a",
+    "meaning": "x-value where the graph meets the x-axis"
+   }
+  ],
+  "conditions": [
+   "0 must be in the domain for a y-intercept"
+  ],
+  "whenToUse": "To find where a graph crosses the axes.",
+  "example": {
+   "problem": "x-intercepts of y = x^2 - 9",
+   "steps": [
+    "Set x^2 - 9 = 0",
+    "x = 3 or x = -3"
+   ],
+   "answer": "x = -3, 3",
+   "verify": "3**2-9"
+  },
+  "mistakes": [
+   "Using x = 0 for x-intercepts"
+  ],
+  "chapter": 7,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-quadratic-turning-point",
+  "name": "Turning point of a quadratic",
+  "latex": "x=-\\dfrac{b}{2a},\\quad y=f\\!\\left(-\\dfrac{b}{2a}\\right)",
+  "explanation": "The parabola y = ax^2 + bx + c turns at this x. It is a minimum if a>0 and a maximum if a<0.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "coefficients of x^2 and x"
+   }
+  ],
+  "conditions": [
+   "a is not zero"
+  ],
+  "whenToUse": "To find the maximum or minimum and where a quadratic rises and falls.",
+  "example": {
+   "problem": "Minimum of x^2 - 6x + 5",
+   "steps": [
+    "x = 6/2 = 3",
+    "f(3) = 9 - 18 + 5 = -4"
+   ],
+   "answer": "-4",
+   "verify": "3**2-6*3+5+4"
+  },
+  "mistakes": [
+   "Giving the x-location as the extreme value"
+  ],
+  "chapter": 7,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-reciprocal-asymptotes",
+  "name": "Asymptotes of reciprocal-type graphs",
+  "latex": "y=\\dfrac{1}{x-h}+k:\\ x=h,\\ y=k",
+  "explanation": "A zero denominator gives a vertical asymptote; for large |x| the fraction vanishes, leaving the horizontal asymptote.",
+  "variables": [
+   {
+    "symbol": "h",
+    "meaning": "horizontal shift"
+   },
+   {
+    "symbol": "k",
+    "meaning": "vertical shift"
+   }
+  ],
+  "conditions": [
+   "The numerator is not zero at x = h"
+  ],
+  "whenToUse": "To find asymptotes of simple rational functions.",
+  "example": {
+   "problem": "Asymptotes of 1/(x-2)+3",
+   "steps": [
+    "x - 2 = 0 gives x = 2",
+    "Large x gives y near 3"
+   ],
+   "answer": "x = 2, y = 3",
+   "verify": "2-2"
+  },
+  "mistakes": [
+   "Using x = -h instead of x = h"
+  ],
+  "chapter": 7,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-shift-rule",
+  "name": "Shift rule",
+  "latex": "y=f(x-h)+k",
+  "explanation": "Moves the graph of f right by h and up by k.",
+  "variables": [
+   {
+    "symbol": "h",
+    "meaning": "right shift (negative for left)"
+   },
+   {
+    "symbol": "k",
+    "meaning": "up shift (negative for down)"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "To sketch or write the equation of a shifted parent graph.",
+  "example": {
+   "problem": "y = x^2 moved 3 right, 1 up",
+   "steps": [
+    "Replace x by x - 3",
+    "Add 1"
+   ],
+   "answer": "(x-3)^2 + 1",
+   "verify": "(3-3)**2+1-1"
+  },
+  "mistakes": [
+   "Shifting left when the bracket shows x - h"
+  ],
+  "chapter": 7,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

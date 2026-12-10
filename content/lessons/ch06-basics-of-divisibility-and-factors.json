@@ -1,0 +1,356 @@
+{
+ "title": "Basics of Divisibility and Factors",
+ "topics": [
+  "divisibility",
+  "multiples and factors",
+  "primes and composites",
+  "coprime numbers"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "Numbers can be **built from** and **split into** smaller numbers. Twelve tiles can be laid out as a $3\\times 4$ rectangle, or as $2\\times 6$, or as one long row of $1\\times 12$. Seven tiles can only make a single row of $1\\times 7$. That small difference is the starting point of this whole chapter. In this lesson we say precisely what it means for one whole number to *divide* another, meet factors, multiples, primes, composites and coprime numbers, and learn quick tests to decide divisibility without a calculator. Everything here uses only whole numbers (integers), so there are no decimals and no fractions to worry about.",
+  "definitions": [
+   {
+    "term": "Divides ($a\\mid b$)",
+    "meaning": "For integers $a\\ne 0$ and $b$, we say $a$ divides $b$, written $a\\mid b$, if $b = a\\cdot k$ for some integer $k$. In plain words: $b$ is an exact whole-number multiple of $a$, with nothing left over. Example: $4\\mid 20$ because $20 = 4\\cdot 5$. If $a$ does not divide $b$ we write $a\\nmid b$."
+   },
+   {
+    "term": "Factor (divisor)",
+    "meaning": "If $a\\mid b$ then $a$ is a factor (also called divisor) of $b$. The positive factors of $12$ are $1,2,3,4,6,12$. Factors come in pairs that multiply to $12$: $1\\times12$, $2\\times6$, $3\\times4$."
+   },
+   {
+    "term": "Multiple",
+    "meaning": "If $a\\mid b$ then $b$ is a multiple of $a$. The positive multiples of $3$ are $3,6,9,12,15,\\dots$ (obtained by multiplying $3$ by $1,2,3,\\dots$). A **common multiple** of two numbers is a number that is a multiple of both."
+   },
+   {
+    "term": "Prime number",
+    "meaning": "A natural number greater than $1$ with exactly two positive divisors, namely $1$ and itself. Examples: $2,3,5,7,11,13,\\dots$ For instance $7$ has divisors $1,7$ only."
+   },
+   {
+    "term": "Composite number",
+    "meaning": "A natural number greater than $1$ with more than two positive divisors. Example: $12$ has divisors $1,2,3,4,6,12$. The number $1$ is neither prime nor composite (it has only one positive divisor)."
+   },
+   {
+    "term": "Coprime (relatively prime)",
+    "meaning": "Two integers are coprime when their only common positive factor is $1$, i.e. $\\gcd(a,b)=1$. Example: $8$ and $15$ are coprime although neither of them is prime."
+   }
+  ],
+  "properties": [
+   "Every integer divides $0$ (because $0 = a\\cdot 0$), and $1$ divides every integer.",
+   "**Reflexive:** $a\\mid a$ for every $a\\neq 0$.",
+   "**Transitive:** if $a\\mid b$ and $b\\mid c$ then $a\\mid c$. (If $b=ak$ and $c=bm$, then $c=a(km)$.)",
+   "**Linear combination:** if $a\\mid b$ and $a\\mid c$ then $a\\mid (bx+cy)$ for all integers $x,y$. In particular $a\\mid(b+c)$ and $a\\mid(b-c)$.",
+   "**Size:** if $a\\mid b$ and $b\\neq 0$ then $|a|\\le |b|$, so a positive number has only finitely many divisors.",
+   "**Pairing:** divisors of $n$ come in pairs $(d,\\,n/d)$. To list all divisors of $n$ you only need to test $d$ up to $\\sqrt n$.",
+   "**Testing for primes:** $n>1$ is prime if no prime $p$ with $p^2\\le n$ divides $n$.",
+   "**Divisibility rules (decimal digits):** by $2$: last digit even. By $5$: last digit $0$ or $5$. By $4$: last two digits form a number divisible by $4$. By $8$: last three digits divisible by $8$. By $3$ (or $9$): digit sum divisible by $3$ (or $9$). By $11$: (sum of digits in odd places) $-$ (sum in even places) is divisible by $11$ (including $0$).",
+   "Why the rules for 3 and 9 work: $10\\equiv 1$ (one more than a multiple of $9$), so $10^k-1$ is always a multiple of $9$, and a number differs from its digit sum by a multiple of $9$."
+  ],
+  "formulaIds": [
+   "ch06-divisibility-definition",
+   "ch06-divisibility-linear-combination",
+   "ch06-prime-composite",
+   "ch06-divisibility-rules",
+   "ch06-coprime-definition"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "List all positive factors of $24$.",
+    "steps": [
+     {
+      "math": "24 = 1\\times 24,\\ 2\\times 12,\\ 3\\times 8,\\ 4\\times 6",
+      "why": "Factors come in pairs that multiply to 24. Try $d=1,2,3,4,\\dots$ and keep those that divide $24$ exactly."
+     },
+     {
+      "math": "5\\nmid 24,\\ \\ \\ 6\\times 4 = 24",
+      "why": "$d=5$ fails ($24=5\\cdot4+4$). Next $d=6$ gives partner $4$, which we already have, so we can stop (we passed $\\sqrt{24}\\approx 4.9$)."
+     },
+     {
+      "math": "\\{1,2,3,4,6,8,12,24\\}",
+      "why": "Collect every number from the pairs, in increasing order."
+     }
+    ],
+    "answer": "$1,2,3,4,6,8,12,24$ (eight factors)",
+    "verify": "len(divisors(24))==8 and sum(divisors(24))==60",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Decide whether $23,\\ 42,\\ 17,\\ 9$ are prime or composite.",
+    "steps": [
+     {
+      "math": "23:\\ \\sqrt{23}<5,\\ \\text{test }2,3",
+      "why": "We only need to test primes $p$ with $p^2\\le 23$, i.e. $2$ and $3$. Neither divides $23$, so $23$ is prime."
+     },
+     {
+      "math": "42 = 2\\times 21",
+      "why": "$42$ is even, so $2$ is an extra divisor: composite."
+     },
+     {
+      "math": "17:\\ 2\\nmid17,\\ 3\\nmid 17",
+      "why": "$p^2\\le 17$ means $p\\in\\{2,3\\}$; neither divides $17$, so $17$ is prime."
+     },
+     {
+      "math": "9 = 3\\times 3",
+      "why": "$3\\mid 9$, so $9$ has divisors $1,3,9$: composite."
+     }
+    ],
+    "answer": "$23$ and $17$ are prime; $42$ and $9$ are composite.",
+    "verify": "isprime(23) and isprime(17) and Not(isprime(42)) and Not(isprime(9))",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Without dividing fully, decide whether $4728$ is divisible by $2$, $3$, $4$, $9$.",
+    "steps": [
+     {
+      "math": "\\text{last digit }8\\Rightarrow 2\\mid 4728",
+      "why": "A number is even exactly when its last digit is even."
+     },
+     {
+      "math": "4+7+2+8=21,\\ \\ 3\\mid 21",
+      "why": "Digit sum $21$ is a multiple of $3$, so $3\\mid 4728$."
+     },
+     {
+      "math": "21 = 9\\cdot 2+3,\\ \\ 9\\nmid 21",
+      "why": "The digit sum is not a multiple of $9$, so $9\\nmid 4728$ (the remainder is $3$)."
+     },
+     {
+      "math": "28 = 4\\cdot 7\\Rightarrow 4\\mid 4728",
+      "why": "For $4$ look only at the last two digits, $28$, which is a multiple of $4$."
+     }
+    ],
+    "answer": "Divisible by $2,3,4$ but not by $9$.",
+    "verify": "Mod(4728,2)==0 and Mod(4728,3)==0 and Mod(4728,4)==0 and Mod(4728,9)==3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Is $3185$ divisible by $7$? Use a clever split instead of long division.",
+    "steps": [
+     {
+      "math": "3185 = 3500-315",
+      "why": "Break the number into pieces that are easy to test. $3500$ and $315$ are both obvious multiples of $7$."
+     },
+     {
+      "math": "3500 = 7\\cdot 500,\\ \\ 315 = 7\\cdot 45",
+      "why": "Write each piece as $7\\times$ something."
+     },
+     {
+      "math": "3185 = 7(500-45)=7\\cdot 455",
+      "why": "By the linear-combination property, a difference of two multiples of $7$ is a multiple of $7$."
+     }
+    ],
+    "answer": "Yes, $3185 = 7\\times 455$.",
+    "verify": "Mod(3185,7)==0 and 3500-315==3185 and 7*455==3185",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Are $35$ and $48$ coprime? Are $36$ and $48$ coprime?",
+    "steps": [
+     {
+      "math": "35: \\{1,5,7,35\\},\\ \\ 48:\\{1,2,3,4,6,8,12,16,24,48\\}",
+      "why": "List every positive factor of each number."
+     },
+     {
+      "math": "\\text{common factors of 35 and 48: } \\{1\\}",
+      "why": "Only $1$ appears in both lists, so $\\gcd(35,48)=1$: they are coprime, even though $48$ and $35$ are both composite."
+     },
+     {
+      "math": "\\text{common factors of 36 and 48: }1,2,3,4,6,12",
+      "why": "$12$ divides both $36=12\\cdot3$ and $48=12\\cdot4$, so they share factors beyond $1$: not coprime."
+     }
+    ],
+    "answer": "$35,48$ coprime; $36,48$ not coprime ($\\gcd=12$).",
+    "verify": "igcd(35,48)==1 and igcd(36,48)==12",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Show that if $7\\mid n$ and $7\\mid m$ then $7\\mid (3n-5m)$, and test it for $n=21$, $m=35$.",
+    "steps": [
+     {
+      "math": "n=7a,\\ m=7b",
+      "why": "Divisibility by $7$ means each number is $7$ times an integer."
+     },
+     {
+      "math": "3n-5m = 21a-35b = 7(3a-5b)",
+      "why": "Substitute and take $7$ out as a common factor."
+     },
+     {
+      "math": "3a-5b\\in\\mathbb Z\\Rightarrow 7\\mid(3n-5m)",
+      "why": "An integer combination of integers is an integer, so the result is $7\\times$ an integer."
+     },
+     {
+      "math": "3(21)-5(35)=63-175=-112=7(-16)",
+      "why": "Check with numbers: the result is $7$ times $-16$, as predicted."
+     }
+    ],
+    "answer": "$7\\mid(3n-5m)$; the example gives $-112=7\\cdot(-16)$.",
+    "verify": "Mod(3*21-5*35,7)==0 and 3*21-5*35==7*(-16)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Prove that $2^n+2^{n+1}+2^{n+2}$ is divisible by $7$ for every integer $n\\ge 0$. Can it ever be divisible by $49$?",
+    "steps": [
+     {
+      "math": "2^n+2^{n+1}+2^{n+2}=2^n(1+2+4)",
+      "why": "Factor out the smallest power $2^n$ (use $2^{n+1}=2\\cdot2^n$ and $2^{n+2}=4\\cdot 2^n$)."
+     },
+     {
+      "math": "=7\\cdot 2^n",
+      "why": "$1+2+4=7$, so the sum is $7$ times the integer $2^n$. Hence $7\\mid$ the sum for every $n$."
+     },
+     {
+      "math": "49\\mid 7\\cdot 2^n\\iff 7\\mid 2^n",
+      "why": "Dividing $7\\cdot2^n$ by $49$ leaves $2^n/7$, which must be a whole number."
+     },
+     {
+      "math": "2^n\\text{ has only prime factor }2",
+      "why": "The only prime that divides $2^n$ is $2$, so $7\\nmid 2^n$. Therefore the expression is never divisible by $49$."
+     }
+    ],
+    "answer": "Always divisible by $7$ (it equals $7\\cdot2^n$); never divisible by $49$.",
+    "verify": "simplify(2**n+2**(n+1)+2**(n+2)-7*2**n)==0 and Mod(7*2**5,49)!=0",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Euclid's idea: let the first six primes be $2,3,5,7,11,13$ and $N=2\\cdot3\\cdot5\\cdot7\\cdot11\\cdot13+1$. What remainder does $N$ leave on division by each of these primes? What does that say about a 'complete list of primes'?",
+    "steps": [
+     {
+      "math": "N = 30030+1 = 30031",
+      "why": "The product $2\\cdot3\\cdot5\\cdot7\\cdot11\\cdot13=30030$."
+     },
+     {
+      "math": "N = p\\cdot k+1\\text{ for each listed prime }p",
+      "why": "Each listed prime $p$ divides $30030$, so $30030=p\\cdot k$ and $N=pk+1$."
+     },
+     {
+      "math": "\\text{remainder }=1",
+      "why": "Because $1<p$, dividing $N$ by $p$ gives quotient $k$ and remainder exactly $1$. So none of the six primes divides $N$."
+     },
+     {
+      "math": "30031 = 59\\times 509",
+      "why": "Yet $N>1$ must have a prime factor (here $59$ and $509$, both prime), and these are NOT in our list. So the list was incomplete. The same argument works for any finite list, so there are infinitely many primes."
+     }
+    ],
+    "answer": "Remainder $1$ for every listed prime; $N=59\\times509$ introduces new primes. A finite list of primes can never be complete.",
+    "verify": "Mod(30031,2)==1 and Mod(30031,3)==1 and Mod(30031,5)==1 and Mod(30031,7)==1 and Mod(30031,11)==1 and Mod(30031,13)==1 and 59*509==30031 and isprime(59) and isprime(509)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "In the 'Threeverse' the only numbers are $3,6,9,12,\\dots$ (positive multiples of $3$). A Three-prime is a Threeverse number that is not a product of two smaller Threeverse numbers. Is $36$ a Three-prime? Is factorisation into Three-primes unique?",
+    "steps": [
+     {
+      "math": "36=3\\times 12",
+      "why": "Both $3$ and $12$ belong to the Threeverse and are smaller than $36$, so $36$ is **not** a Three-prime."
+     },
+     {
+      "math": "\\text{Product of two Threeverse numbers}=(3a)(3b)=9ab",
+      "why": "So a Threeverse number is Three-prime exactly when it is not a multiple of $9$. $3$ and $6$ and $12$ are Three-primes (not multiples of $9$)."
+     },
+     {
+      "math": "36=3\\times12=6\\times 6",
+      "why": "Here $3,12,6$ are all Three-primes, yet we have two different complete factorisations of $36$ into Three-primes."
+     },
+     {
+      "math": "\\text{not unique}",
+      "why": "So unique factorisation fails in the Threeverse. In the ordinary natural numbers it does hold, which is the next lesson."
+     }
+    ],
+    "answer": "$36$ is not Three-prime ($36=3\\times12$); factorisation into Three-primes is not unique ($3\\times12=6\\times6$).",
+    "verify": "3*12==36 and 6*6==36 and Mod(12,9)!=0 and Mod(6,9)!=0 and Mod(3,9)!=0",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Packing and arranging: $12$ items can be arranged in several rectangles but $7$ items only in one row, which is why factors matter in layout and scheduling problems.",
+   "Checking data: divisibility by $9$ and $11$ is used in simple error-detecting check digits.",
+   "Cryptography (RSA) depends on how hard it is to split a huge number into its prime factors.",
+   "In programming, `n % d == 0` is the divisibility test used in loops, FizzBuzz, hashing and clock arithmetic."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Calling $1$ a prime number.",
+    "fix": "A prime needs exactly two positive divisors. $1$ has only one, so it is neither prime nor composite."
+   },
+   {
+    "mistake": "Thinking $2$ is not prime because it is even.",
+    "fix": "$2$ has exactly two divisors ($1$ and $2$), so it is prime. It is the only even prime."
+   },
+   {
+    "mistake": "Believing coprime numbers must themselves be prime.",
+    "fix": "Coprime only means $\\gcd=1$. $8$ and $15$ are coprime and both are composite."
+   },
+   {
+    "mistake": "Writing '$a\\mid b$' when you mean $a/b$, or reading $4\\mid 20$ as '4 divided by 20'.",
+    "fix": "$a\\mid b$ is the statement 'b is a multiple of a'. It is true or false; it is not a number."
+   },
+   {
+    "mistake": "Concluding $24\\mid n$ because $4\\mid n$ and $6\\mid n$.",
+    "fix": "$n=12$ is divisible by $4$ and $6$ but not $24$. The factors $4$ and $6$ share the factor $2$; the correct test is divisibility by $\\operatorname{lcm}(4,6)=12$."
+   }
+  ],
+  "examTips": [
+   "To list factors of $n$, test $d=1,2,3,\\dots$ up to $\\sqrt n$ and write down each pair.",
+   "Show the line '$b=a\\cdot k$' when proving $a\\mid b$; the marker wants to see the integer $k$.",
+   "When asked to show a sum or difference is divisible by $a$, factor $a$ out of every term.",
+   "Use the digit-sum test for $3$ and $9$, and the alternating-sum test for $11$, before attempting long division."
+  ],
+  "summary": [
+   "$a\\mid b$ means $b=ak$ for some integer $k$.",
+   "Divisibility is transitive and survives sums, differences and integer combinations.",
+   "A prime has exactly two positive divisors; $1$ is neither prime nor composite.",
+   "Coprime means $\\gcd(a,b)=1$, which does not require either number to be prime.",
+   "Digit rules for $2,3,4,5,8,9,11$ let you test divisibility quickly.",
+   "There are infinitely many primes: $p_1\\cdots p_n+1$ always leaves remainder $1$."
+  ]
+ },
+ "official": [],
+ "id": "ch06-basics-of-divisibility-and-factors",
+ "chapter": 6,
+ "sources": [
+  {
+   "resourceId": "R15",
+   "pages": [
+    1,
+    2,
+    5,
+    13,
+    3,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

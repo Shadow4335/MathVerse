@@ -1,0 +1,380 @@
+{
+ "title": "Introduction to the Cartesian Plane",
+ "topics": [
+  "Cartesian system",
+  "coordinates and quadrants"
+ ],
+ "prerequisites": [],
+ "minutes": 30,
+ "sections": {
+  "intro": "Every point on a flat sheet can be named with just **two numbers**. Draw two number lines that cross at right angles: a horizontal one (the **x-axis**) and a vertical one (the **y-axis**). The crossing point is the **origin** $O=(0,0)$. A point is written $(x,y)$: first how far to go sideways, then how far to go up or down. This simple idea, due to Descartes, lets us turn geometry questions (distance, midpoint, lines) into arithmetic.",
+  "definitions": [
+   {
+    "term": "Cartesian plane",
+    "meaning": "A flat surface with a horizontal x-axis and a vertical y-axis meeting at the origin; every point has a unique pair of coordinates."
+   },
+   {
+    "term": "Coordinates",
+    "meaning": "The ordered pair $(x,y)$: $x$ is the horizontal movement from the origin (right $+$, left $-$), $y$ is the vertical movement (up $+$, down $-$)."
+   },
+   {
+    "term": "Quadrant",
+    "meaning": "One of the four regions the axes cut the plane into: I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$, numbered anticlockwise from the top-right."
+   },
+   {
+    "term": "Displacement",
+    "meaning": "The change from one point to another: $\\Delta x = x_2-x_1$ and $\\Delta y = y_2-y_1$ (final minus initial)."
+   }
+  ],
+  "properties": [
+   "The order matters: $(1,2)$ and $(2,1)$ are different points.",
+   "Points on the x-axis have $y=0$; points on the y-axis have $x=0$. Such points belong to no quadrant.",
+   "Distance from the origin to $(x,y)$ is $\\sqrt{x^2+y^2}$; the distance to the x-axis is $|y|$ and to the y-axis is $|x|$.",
+   "Midpoint of $P(x_1,y_1)$ and $Q(x_2,y_2)$ is $M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$: average each coordinate separately.",
+   "Distance between $P$ and $Q$ is $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$ (Pythagoras on the displacement triangle)."
+  ],
+  "formulaIds": [
+   "ch02-coordinate-displacement",
+   "ch02-distance-formula",
+   "ch02-midpoint-formula"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Write down which quadrant the point $P(-3, 2)$ lies in.",
+    "steps": [
+     {
+      "math": "x=-3<0,\\ y=2>0",
+      "why": "Read the signs of the two coordinates first. The first number is the sideways (x) position, the second is the up/down (y) position."
+     },
+     {
+      "math": "x<0 \\Rightarrow \\text{left of the } y\\text{-axis};\\ y>0 \\Rightarrow \\text{above the } x\\text{-axis}",
+      "why": "Negative x means left of the vertical axis, positive y means above the horizontal axis."
+     },
+     {
+      "math": "\\text{left and above} \\Rightarrow \\text{Quadrant II}",
+      "why": "Quadrants are numbered anticlockwise starting from the top-right (I, II, III, IV). Top-left is II."
+     }
+    ],
+    "answer": "Quadrant II",
+    "verify": "(-3<0) and (2>0)",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "A robot starts at $A=(-3,2)$. It moves $7$ units right and $5$ units down. Find its final position $B$ and the horizontal and vertical changes.",
+    "steps": [
+     {
+      "math": "\\text{Right } 7 \\Rightarrow x \\text{ increases by } 7:\\ -3+7=4",
+      "why": "Moving right adds to the x-coordinate."
+     },
+     {
+      "math": "\\text{Down } 5 \\Rightarrow y \\text{ decreases by } 5:\\ 2-5=-3",
+      "why": "Moving down subtracts from the y-coordinate."
+     },
+     {
+      "math": "B=(4,-3)",
+      "why": "Combine the new x and new y."
+     },
+     {
+      "math": "\\Delta x = 4-(-3)=7,\\quad \\Delta y=-3-2=-5",
+      "why": "Change = final minus initial. Down shows up as a negative change."
+     },
+     {
+      "math": "x=4>0,\\ y=-3<0 \\Rightarrow \\text{Quadrant IV}",
+      "why": "Right and below the origin is the bottom-right quadrant."
+     }
+    ],
+    "answer": "B = (4, -3); horizontal change 7, vertical change -5; Quadrant IV",
+    "verify": "-3+7 == 4 and 2-5 == -3 and 4-(-3) == 7 and -3-2 == -5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A baseball diamond is a square with $90$ ft between bases. Home plate $O$ is at the origin, first base $A$ on the positive $x$-axis, third base $B$ on the positive $y$-axis. Find the coordinates of all bases and the length of the throw from third base to first base.",
+    "steps": [
+     {
+      "math": "O=(0,0),\\ A=(90,0),\\ B=(0,90)",
+      "why": "First base is 90 ft along the x-axis; third base is 90 ft along the y-axis."
+     },
+     {
+      "math": "C=(90,90)",
+      "why": "Second base is the fourth corner of the square: 90 across and 90 up."
+     },
+     {
+      "math": "\\Delta x = 90-0=90,\\quad \\Delta y=0-90=-90",
+      "why": "Find the horizontal and vertical gaps between B and A."
+     },
+     {
+      "math": "d=\\sqrt{90^2+(-90)^2}=\\sqrt{16200}=90\\sqrt2",
+      "why": "The throw is the diagonal of a right triangle with both legs 90 (Pythagoras)."
+     },
+     {
+      "math": "90\\sqrt2\\approx 127.3\\ \\text{ft}",
+      "why": "Convert to a decimal to feel the size."
+     }
+    ],
+    "answer": "$90\\sqrt2 \\approx 127.3$ ft",
+    "verify": "sqrt((90-0)**2+(0-90)**2) == 90*sqrt(2)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "From his house (taken as the origin), Barun walks $6$ cm west and $8$ cm north to his kid's school. Find the school's coordinates and its distance from the house.",
+    "steps": [
+     {
+      "math": "\\text{West} \\Rightarrow x=-6;\\ \\text{north} \\Rightarrow y=+8",
+      "why": "East is +x, west is -x, north is +y, south is -y."
+     },
+     {
+      "math": "\\text{School}=(-6,8)",
+      "why": "Write the position as (x, y)."
+     },
+     {
+      "math": "d=\\sqrt{(-6)^2+8^2}=\\sqrt{36+64}=\\sqrt{100}=10",
+      "why": "Distance from the origin is $\\sqrt{x^2+y^2}$ (Pythagoras)."
+     },
+     {
+      "math": "\\text{Quadrant II}",
+      "why": "x negative and y positive."
+     }
+    ],
+    "answer": "School = (-6, 8), distance 10 cm",
+    "verify": "sqrt((-6)**2+8**2) == 10",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A point $P(x,y)$ lies on $3x+5y=15$ and is equidistant from the two axes. Find all such points and their quadrants.",
+    "steps": [
+     {
+      "math": "|x|=|y| \\Rightarrow y=x \\ \\text{or}\\ y=-x",
+      "why": "Distance to the y-axis is |x| and to the x-axis is |y|; equal distances means equal absolute values, giving two cases."
+     },
+     {
+      "math": "\\text{Case } y=x:\\ 3x+5x=15 \\Rightarrow x=\\tfrac{15}{8}",
+      "why": "Substitute y = x into the line."
+     },
+     {
+      "math": "P_1=\\left(\\tfrac{15}{8},\\tfrac{15}{8}\\right) \\Rightarrow \\text{Quadrant I}",
+      "why": "Both coordinates positive."
+     },
+     {
+      "math": "\\text{Case } y=-x:\\ 3x-5x=15 \\Rightarrow x=-\\tfrac{15}{2}",
+      "why": "Substitute y = -x into the line."
+     },
+     {
+      "math": "P_2=\\left(-\\tfrac{15}{2},\\tfrac{15}{2}\\right) \\Rightarrow \\text{Quadrant II}",
+      "why": "x negative, y positive. Quadrants III and IV give no solution because the line 3x+5y=15 has no such point equal in size there."
+     }
+    ],
+    "answer": "$\\left(\\tfrac{15}{8},\\tfrac{15}{8}\\right)$ in Quadrant I and $\\left(-\\tfrac{15}{2},\\tfrac{15}{2}\\right)$ in Quadrant II",
+    "verify": "solve(8*x-15,x)[0] == Rational(15,8) and solve(-2*x-15,x)[0] == -Rational(15,2) and 3*Rational(15,8)+5*Rational(15,8) == 15 and 3*(-Rational(15,2))+5*Rational(15,2) == 15",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The midpoint of $A(2,7)$ and $B(x,-1)$ is $(5,3)$. Find $x$, and give a different pair of points with the same midpoint.",
+    "steps": [
+     {
+      "math": "\\frac{2+x}{2}=5",
+      "why": "The midpoint's x-coordinate is the average of the two x-coordinates."
+     },
+     {
+      "math": "2+x=10 \\Rightarrow x=8",
+      "why": "Multiply by 2, then subtract 2."
+     },
+     {
+      "math": "\\frac{7+(-1)}{2}=3 \\ \\checkmark",
+      "why": "Check the y-coordinate: average of 7 and -1 is 3, matching the given midpoint."
+     },
+     {
+      "math": "(4,1)\\text{ and }(6,5):\\ \\left(\\tfrac{4+6}{2},\\tfrac{1+5}{2}\\right)=(5,3)",
+      "why": "Any two points whose coordinates add to (10, 6) work, e.g. (4,1) and (6,5)."
+     }
+    ],
+    "answer": "x = 8; e.g. (4,1) and (6,5)",
+    "verify": "solve((2+x)/2-5,x)[0] == 8 and Rational(7-1,2) == 3 and Rational(4+6,2) == 5 and Rational(1+5,2) == 3",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Robot path from A(-3,2) to B(4,-3)",
+    "view": [
+     -8,
+     8,
+     -8,
+     8
+    ],
+    "functions": [],
+    "points": [
+     {
+      "x": -3,
+      "y": 2,
+      "label": "A(-3,2)"
+     },
+     {
+      "x": 4,
+      "y": -3,
+      "label": "B(4,-3)"
+     },
+     {
+      "x": 4,
+      "y": 2,
+      "label": "corner (4,2)"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": [
+     [
+      [
+       -3,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      [
+       4,
+       2
+      ],
+      [
+       4,
+       -3
+      ]
+     ]
+    ]
+   },
+   {
+    "title": "Quadrants with sample points",
+    "view": [
+     -6,
+     6,
+     -6,
+     6
+    ],
+    "functions": [],
+    "points": [
+     {
+      "x": 2,
+      "y": 3,
+      "label": "I"
+     },
+     {
+      "x": -3,
+      "y": 2,
+      "label": "II"
+     },
+     {
+      "x": -4,
+      "y": -2,
+      "label": "III"
+     },
+     {
+      "x": 3,
+      "y": -4,
+      "label": "IV"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Game and robot positions are stored as (x, y) pairs, and moves are added to them.",
+   "Maps, screens and CAD drawings all use a coordinate grid.",
+   "Engineering plots (voltage vs time, force vs extension) are points on a Cartesian plane."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing the point as (y, x).",
+    "fix": "x always comes first: go sideways, then up or down."
+   },
+   {
+    "mistake": "Taking 'down 5' as +5.",
+    "fix": "Down and left are negative directions. Down 5 means y decreases by 5."
+   },
+   {
+    "mistake": "Putting (0, 3) in a quadrant.",
+    "fix": "Points on an axis belong to no quadrant."
+   },
+   {
+    "mistake": "Computing displacement as initial minus final.",
+    "fix": "Always final minus initial, so the sign shows the direction."
+   }
+  ],
+  "examTips": [
+   "Sketch a quick axis diagram before computing; signs are easy to check visually.",
+   "For 'equidistant from the axes' use |x| = |y| and remember both y = x and y = -x.",
+   "After finding any point, state its quadrant by reading the signs."
+  ],
+  "summary": [
+   "A point is an ordered pair (x, y) measured from the origin.",
+   "Quadrants I to IV have sign patterns (+,+), (-,+), (-,-), (+,-).",
+   "Displacement is final minus initial in each coordinate.",
+   "Distance uses Pythagoras; midpoint averages the coordinates."
+  ]
+ },
+ "official": [
+  {
+   "field": "sections.examples[1]",
+   "resourceId": "R27",
+   "page": 1
+  },
+  {
+   "field": "sections.examples[3]",
+   "resourceId": "R41",
+   "page": 3
+  },
+  {
+   "field": "sections.examples[5]",
+   "resourceId": "R11",
+   "page": 6
+  }
+ ],
+ "id": "ch02-introduction-to-the-cartesian-plane",
+ "chapter": 2,
+ "sources": [
+  {
+   "resourceId": "R27",
+   "pages": [
+    1,
+    5,
+    2
+   ]
+  },
+  {
+   "resourceId": "R11",
+   "pages": [
+    6,
+    7,
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R06",
+   "pages": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

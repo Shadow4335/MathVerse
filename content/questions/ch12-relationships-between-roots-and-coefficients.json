@@ -121,7 +121,7 @@
    "concept": "Reconstructing a quadratic equation from partial information using Vieta's relations."
   },
   "verify": "{6, -1}",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",
@@ -264,7 +264,7 @@
    "concept": "Optimization of root-dependent expressions using Vieta's formulas and quadratic minimization."
   },
   "verify": "1",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",
@@ -315,7 +315,7 @@
    "concept": "Expressing symmetric algebraic functions of roots in terms of elementary symmetric polynomials."
   },
   "verify": "(p**2 - 2*q)/q**2",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",
@@ -371,7 +371,7 @@
    "concept": "Finding common roots of polynomial equations by linear combination and elimination."
   },
   "verify": "-1",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",
@@ -427,7 +427,7 @@
    "concept": "Vieta's formulas and symmetric functions of roots."
   },
   "verify": "x**2 - (5/3)*x - 100/3",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",
@@ -473,7 +473,7 @@
    "concept": "Transforming quadratic equations to find reciprocal roots by reversing coefficient order."
   },
   "verify": "True",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini"

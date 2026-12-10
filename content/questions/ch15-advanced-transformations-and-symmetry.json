@@ -1,0 +1,368 @@
+[
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q01",
+  "topics": [
+   "absolute value"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What does the graph of $y=|f(x)|$ do to the parts of $y=f(x)$ that lie below the $x$-axis?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Reflects them upward",
+    "correct": true,
+    "explanation": "Negative outputs become positive."
+   },
+   {
+    "id": "b",
+    "text": "Deletes them",
+    "correct": false,
+    "explanation": "They are folded, not removed."
+   },
+   {
+    "id": "c",
+    "text": "Reflects them across the $y$-axis",
+    "correct": false,
+    "explanation": "That is $f(|x|)$-type behaviour on inputs."
+   },
+   {
+    "id": "d",
+    "text": "Shifts them left",
+    "correct": false,
+    "explanation": "Absolute value does not shift."
+   }
+  ],
+  "answer": {
+   "display": "Reflects them upward",
+   "canonical": "a"
+  },
+  "hints": [
+   "Absolute value makes outputs nonnegative."
+  ],
+  "formulaIds": [
+   "ch15-abs-output"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "|{-b}|=b",
+     "why": "Negative heights become positive."
+    }
+   ],
+   "concept": "Fold negatives up."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q02",
+  "topics": [
+   "symmetry"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the graph of $y=f(|x|)$ is always symmetric about the $y$-axis.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Compare $f(|-x|)$ and $f(|x|)$."
+  ],
+  "formulaIds": [
+   "ch15-abs-input"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(|-x|)=f(|x|)",
+     "why": "$|-x|=|x|$, so the function is even."
+    }
+   ],
+   "concept": "$f(|x|)$ is even."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q03",
+  "topics": [
+   "absolute value"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $f(1)=-5$, find $|f(1)|$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Take the absolute value of $-5$."
+  ],
+  "formulaIds": [
+   "ch15-abs-output"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "|-5|=5",
+     "why": "Absolute value removes the sign."
+    }
+   ],
+   "concept": "$|f|$ shows magnitude."
+  },
+  "verify": "abs(-5)",
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q04",
+  "topics": [
+   "combined"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$L(t)$ has range $[0,8]$. What is the maximum value of $g(t)=\\tfrac12L(t-1)+2$?",
+  "answer": {
+   "display": "6",
+   "canonical": "6"
+  },
+  "hints": [
+   "Scale the maximum by $\\tfrac12$, then add 2."
+  ],
+  "formulaIds": [
+   "ch15-combined-transformation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\tfrac12\\cdot8+2=6",
+     "why": "Outputs are halved then raised; the inside shift does not affect the range."
+    }
+   ],
+   "concept": "Range ignores inside shifts."
+  },
+  "verify": "Rational(1,2)*8+2",
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q05",
+  "topics": [
+   "combined"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$L(t)$ has domain $[0,6]$. Find the domain of $g(t)=\\tfrac12L(t-1)+2$.",
+  "answer": {
+   "display": "[1, 7]",
+   "canonical": "Interval(1, 7)"
+  },
+  "hints": [
+   "Need $0\\le t-1\\le6$."
+  ],
+  "formulaIds": [
+   "ch15-combined-transformation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "0\\le t-1\\le6",
+     "why": "The bracket must lie in the domain of $L$."
+    },
+    {
+     "math": "1\\le t\\le7",
+     "why": "Add 1 throughout."
+    }
+   ],
+   "concept": "Domain shifts right by $h$."
+  },
+  "verify": "Interval(1, 7)",
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q06",
+  "topics": [
+   "combined"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Starting from $f(x)=x^2$, shift right 1, then halve every output, then add 2. Write the final function.",
+  "answer": {
+   "display": "$\\tfrac12(x-1)^2+2$",
+   "canonical": "(x-1)**2/2+2"
+  },
+  "hints": [
+   "Stages: $f(x-1)$, then $\\tfrac12f(x-1)$, then $+2$."
+  ],
+  "formulaIds": [
+   "ch15-combined-transformation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(x-1)=(x-1)^2",
+     "why": "Inside shift."
+    },
+    {
+     "math": "\\tfrac12(x-1)^2+2",
+     "why": "Halve, then add 2."
+    }
+   ],
+   "concept": "Build one stage at a time."
+  },
+  "verify": "(x-1)**2/2+2",
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q07",
+  "topics": [
+   "absolute value"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=x^2-2x$. Find the value of $f(|x|)$ at $x=-3$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Replace $-3$ by $|-3|=3$ first."
+  ],
+  "formulaIds": [
+   "ch15-abs-input"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(3)=9-6",
+     "why": "Input absolute value gives 3."
+    },
+    {
+     "math": "=3",
+     "why": "Compute."
+    }
+   ],
+   "concept": "Act on the input first."
+  },
+  "verify": "3**2-2*3",
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q08",
+  "topics": [
+   "absolute value"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $|x^2-4|=4$ for real $x$.",
+  "answer": {
+   "display": "{-2*sqrt(2), 0, 2*sqrt(2)}",
+   "canonical": "{-2*sqrt(2), 0, 2*sqrt(2)}"
+  },
+  "hints": [
+   "Split into $x^2-4=4$ and $x^2-4=-4$."
+  ],
+  "formulaIds": [
+   "ch15-abs-output"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x^2-4=4\\Rightarrow x=\\pm2\\sqrt2",
+     "why": "Positive case."
+    },
+    {
+     "math": "x^2-4=-4\\Rightarrow x=0",
+     "why": "Negative case."
+    }
+   ],
+   "concept": "Two cases for $|u|=c$."
+  },
+  "verify": "solve((x**2-8)*x,x)",
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-advanced-transformations-and-symmetry-q09",
+  "topics": [
+   "symmetry"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $y=x^3$ satisfies $-f(x)=f(-x)$, so its graph is the same after reflecting across the $x$-axis or the $y$-axis.",
+  "answer": {
+   "display": "$f(-x)=(-x)^3=-x^3=-f(x)$, so $x^3$ is odd and the two reflections coincide.",
+   "canonical": "f(-x)=(-x)^3=-x^3=-f(x), so f is odd."
+  },
+  "hints": [
+   "Compute $f(-x)$."
+  ],
+  "formulaIds": [
+   "ch15-even-odd"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(-x)=(-x)^3=-x^3=-f(x)",
+     "why": "An odd power keeps the minus sign."
+    }
+   ],
+   "concept": "Odd functions are symmetric about the origin."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-advanced-transformations-and-symmetry",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

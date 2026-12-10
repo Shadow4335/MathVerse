@@ -1,0 +1,423 @@
+[
+ {
+  "id": "ch13-foundations-of-relations-q01",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $n(A)=4$ and $n(B)=5$, find $n(A\\times B)$.",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Multiply the sizes."
+  ],
+  "formulaIds": [
+   "ch13-cartesian-product-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n(A\\times B)=n(A)\\,n(B)=4\\cdot5=20",
+     "why": "Each of 4 first entries pairs with each of 5 second entries."
+    }
+   ],
+   "concept": "Counting rule for Cartesian products."
+  },
+  "verify": "4*5",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q02",
+  "topics": [],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the ordered pairs $(2,5)$ and $(5,2)$ are equal.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Equal pairs need equal first entries and equal second entries."
+  ],
+  "formulaIds": [
+   "ch13-cartesian-product-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2\\neq5",
+     "why": "The first entries differ, so the pairs differ."
+    }
+   ],
+   "concept": "Order matters in an ordered pair."
+  },
+  "verify": "str(Tuple(2,5)==Tuple(5,2))",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q03",
+  "topics": [],
+  "type": "set",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $A=\\{1,2,3,4\\}$, $B=\\{1,2,\\dots,10\\}$ and $aRb$ iff $b=a^2$. Find $\\text{Dom}(R)$.",
+  "answer": {
+   "display": "$\\{1,2,3\\}$",
+   "canonical": "{1, 2, 3}"
+  },
+  "hints": [
+   "Square each $a$ and check the result is in $B$."
+  ],
+  "formulaIds": [
+   "ch13-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1^2=1,\\ 2^2=4,\\ 3^2=9,\\ 4^2=16",
+     "why": "Compute each square."
+    },
+    {
+     "math": "16\\notin B",
+     "why": "So $a=4$ has no partner."
+    },
+    {
+     "math": "\\text{Dom}(R)=\\{1,2,3\\}",
+     "why": "Domain = first entries that occur."
+    }
+   ],
+   "concept": "Domain only contains elements that really have a partner."
+  },
+  "verify": "FiniteSet(1,2,3,4).intersect(imageset(Lambda(b,sqrt(b)),FiniteSet(1,2,3,4,5,6,7,8,9,10)))",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q04",
+  "topics": [],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $n(A)=2$ and $n(B)=3$, how many relations are there from $A$ to $B$?",
+  "options": [
+   {
+    "id": "A",
+    "text": "6",
+    "correct": false,
+    "explanation": "That is just $n(A\\times B)$, the number of pairs, not the number of subsets."
+   },
+   {
+    "id": "B",
+    "text": "8",
+    "correct": false,
+    "explanation": "That is $2^3$, using only $n(B)$."
+   },
+   {
+    "id": "C",
+    "text": "36",
+    "correct": false,
+    "explanation": "That is $6^2$; the exponent and base are swapped."
+   },
+   {
+    "id": "D",
+    "text": "64",
+    "correct": true,
+    "explanation": "Correct: $2^{2\\cdot3}=64$."
+   }
+  ],
+  "answer": {
+   "display": "$64$",
+   "canonical": "D"
+  },
+  "hints": [
+   "A relation is a subset of $A\\times B$.",
+   "Count subsets of a 6-element set."
+  ],
+  "formulaIds": [
+   "ch13-relation-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n(A\\times B)=6",
+     "why": "Pairs available."
+    },
+    {
+     "math": "2^6=64",
+     "why": "Each pair is in or out."
+    }
+   ],
+   "concept": "Relations from A to B number $2^{n(A)n(B)}$."
+  },
+  "verify": "'ABCD'[[6,8,36,64].index(2**(2*3))]",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q05",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$A\\times A$ has 25 elements. How many elements does $A$ have?",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "$n(A\\times A)=n(A)^2$."
+  ],
+  "formulaIds": [
+   "ch13-cartesian-product-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n(A)^2=25",
+     "why": "Product rule with both sets equal."
+    },
+    {
+     "math": "n(A)=5",
+     "why": "A size is positive."
+    }
+   ],
+   "concept": "Counting rule for Cartesian products."
+  },
+  "verify": "sqrt(25)",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q06",
+  "topics": [],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Set $A$ has $x$ elements and $B$ has 3 elements. Write the number of relations from $A$ to $B$ in terms of $x$.",
+  "answer": {
+   "display": "$2^{3x}$",
+   "canonical": "2**(3*x)"
+  },
+  "hints": [
+   "First find $n(A\\times B)$ in terms of $x$."
+  ],
+  "formulaIds": [
+   "ch13-relation-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n(A\\times B)=3x",
+     "why": "Product rule."
+    },
+    {
+     "math": "\\text{relations}=2^{3x}",
+     "why": "Subsets of a $3x$-element set."
+    }
+   ],
+   "concept": "Relations are subsets of the product."
+  },
+  "verify": "2**(x*3)",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q07",
+  "topics": [],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $A=\\{-2,-1,0,1,2\\}$, $B=\\{0,1,2,3,4\\}$ and $R=\\{(x,y):y=x^2\\}$ from $A$ to $B$. Give $(n(R),\\ n(\\text{Range}(R)))$.",
+  "answer": {
+   "display": "$(5,3)$",
+   "canonical": "(5, 3)"
+  },
+  "hints": [
+   "List the pairs first.",
+   "Range counts distinct second entries."
+  ],
+  "formulaIds": [
+   "ch13-domain-range"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "R=\\{(-2,4),(-1,1),(0,0),(1,1),(2,4)\\}",
+     "why": "Square each $x$; all squares are in $B$."
+    },
+    {
+     "math": "n(R)=5",
+     "why": "Five pairs."
+    },
+    {
+     "math": "\\text{Range}=\\{0,1,4\\}\\Rightarrow 3",
+     "why": "Repeated second entries 1 and 4 count once."
+    }
+   ],
+   "concept": "Range counts distinct second entries."
+  },
+  "verify": "(len(FiniteSet(-2,-1,0,1,2)), len(imageset(Lambda(x,x**2),FiniteSet(-2,-1,0,1,2))))",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q08",
+  "topics": [],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $A\\times B\\neq B\\times A$ in general, yet $n(A\\times B)=n(B\\times A)$. When are the two products equal?",
+  "answer": {
+   "display": "See steps",
+   "canonical": "Order of entries differs, so the sets of pairs differ, but both have n(A)n(B) pairs. They are equal when A=B or when one set is empty (both products empty)."
+  },
+  "hints": [
+   "Compare $(a,b)$ with $(b,a)$.",
+   "Count both products with the rule."
+  ],
+  "formulaIds": [
+   "ch13-cartesian-product-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(1,2)\\in A\\times B\\text{ but }(1,2)\\notin B\\times A\\text{ if }1\\notin B",
+     "why": "Pairs in $A\\times B$ have first entry from $A$, in $B\\times A$ from $B$, so the sets differ."
+    },
+    {
+     "math": "n(A)n(B)=n(B)n(A)",
+     "why": "Multiplication of numbers is commutative, so sizes agree."
+    },
+    {
+     "math": "A=B\\ \\text{or}\\ A=\\varnothing\\ \\text{or}\\ B=\\varnothing",
+     "why": "In these cases the two products coincide."
+    }
+   ],
+   "concept": "Equality of sets of ordered pairs depends on order; the count does not."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q09",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$n(A)=3$ and $n(B)=4$. How many relations from $A$ to $B$ contain both $(a_1,b_1)$ and $(a_2,b_2)$ (two different fixed pairs)?",
+  "answer": {
+   "display": "1024",
+   "canonical": "1024"
+  },
+  "hints": [
+   "Those two pairs are forced in. Count the free pairs."
+  ],
+  "formulaIds": [
+   "ch13-relation-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n(A\\times B)=12",
+     "why": "All pairs available."
+    },
+    {
+     "math": "12-2=10\\text{ free pairs}",
+     "why": "Two pairs are forced to be in $R$."
+    },
+    {
+     "math": "2^{10}=1024",
+     "why": "Each free pair is in or out."
+    }
+   ],
+   "concept": "Counting subsets that contain fixed elements."
+  },
+  "verify": "2**(3*4-2)",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-foundations-of-relations-q10",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many relations on $A=\\{1,2,3\\}$ contain all of $(1,1),(2,2),(3,3)$?",
+  "answer": {
+   "display": "64",
+   "canonical": "64"
+  },
+  "hints": [
+   "A relation on $A$ is a subset of $A\\times A$."
+  ],
+  "formulaIds": [
+   "ch13-relation-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "n(A\\times A)=9",
+     "why": "All pairs."
+    },
+    {
+     "math": "9-3=6\\text{ free}",
+     "why": "Three pairs are forced."
+    },
+    {
+     "math": "2^6=64",
+     "why": "Each free pair in or out."
+    }
+   ],
+   "concept": "Forced pairs reduce the exponent."
+  },
+  "verify": "2**(3*3-3)",
+  "status": "auto_verified",
+  "chapter": 13,
+  "lesson": "ch13-foundations-of-relations",
+  "generatedBy": "claude"
+ }
+]

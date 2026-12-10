@@ -1,0 +1,160 @@
+{
+ "title": "Classification of Functions",
+ "topics": [
+  "one-one",
+  "many-one",
+  "onto",
+  "not onto",
+  "bijective"
+ ],
+ "prerequisites": [
+  "Introduction to Functions"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Functions differ in how they use their domain and codomain. A one-one function never sends two different inputs to the same output. An onto function reaches every element of the codomain. A function that is both is a bijection: a perfect pairing between the two sets. These ideas decide whether we can undo a function, that is, whether it has an inverse.",
+  "definitions": [
+   {
+    "term": "One-one (injective)",
+    "meaning": "$f(a_1)=f(a_2)\\Rightarrow a_1=a_2$. Different inputs give different outputs."
+   },
+   {
+    "term": "Many-one",
+    "meaning": "Not one-one: some two different inputs share an output."
+   },
+   {
+    "term": "Onto (surjective)",
+    "meaning": "Range equals codomain: every $b\\in B$ equals $f(a)$ for some $a$."
+   },
+   {
+    "term": "Bijective",
+    "meaning": "One-one and onto. Only bijections have inverse functions."
+   }
+  ],
+  "properties": [
+   "To prove one-one, assume $f(a_1)=f(a_2)$ and derive $a_1=a_2$. To disprove, give two different inputs with the same output.",
+   "To prove onto, solve $f(x)=y$ for $x$ in the domain for every $y$ in the codomain. To disprove, find one $y$ with no solution.",
+   "Onto depends on the codomain: $x^2:\\mathbb R\\to\\mathbb R$ is not onto, but $x^2:\\mathbb R\\to[0,\\infty)$ is.",
+   "Horizontal Line Test: one-one iff every horizontal line meets the graph at most once."
+  ],
+  "formulaIds": [
+   "ch13-one-one-test",
+   "ch13-count-injective"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Classify the signum function $f:\\mathbb R\\to\\mathbb R$: $f(x)=-1$ for $x<0$, $0$ for $x=0$, $1$ for $x>0$.",
+    "steps": [
+     {
+      "math": "$f(1)=f(2)=1$ with $1\\ne2$",
+      "why": "Two inputs share an output, so many-one."
+     },
+     {
+      "math": "Range $=\\{-1,0,1\\}\\ne\\mathbb R$",
+      "why": "For example $5$ is never an output, so not onto."
+     },
+     {
+      "math": "Not one-one, so not bijective",
+      "why": "Bijective needs both properties."
+     }
+    ],
+    "answer": "Many-one, not onto, not bijective",
+    "verify": "1-1",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Show $f:\\mathbb R\\to\\mathbb R$, $f(x)=2x+1$ is bijective and find its inverse.",
+    "steps": [
+     {
+      "math": "$2a+1=2b+1\\Rightarrow a=b$",
+      "why": "Cancel $1$ then $2$: one-one."
+     },
+     {
+      "math": "Given $y$, take $x=\\frac{y-1}{2}$; then $f(x)=y$",
+      "why": "Every real $y$ is reached: onto."
+     },
+     {
+      "math": "$f^{-1}(y)=\\frac{y-1}{2}$",
+      "why": "Solving for $x$ undoes $f$."
+     }
+    ],
+    "answer": "Bijective; inverse is (y-1)/2",
+    "verify": "2*((3-1)/2)+1-3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "For $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-4x+5$, decide one-one and onto, and find the range.",
+    "steps": [
+     {
+      "math": "$f(1)=2=f(3)$",
+      "why": "Two inputs give 2, so many-one."
+     },
+     {
+      "math": "$f(x)=(x-2)^2+1\\ge1$",
+      "why": "Complete the square."
+     },
+     {
+      "math": "Range $=[1,\\infty)\\ne\\mathbb R$, so not onto",
+      "why": "Values below 1 are never reached."
+     }
+    ],
+    "answer": "Many-one, not onto, range [1, oo)",
+    "verify": "(1**2-4*1+5)-(3**2-4*3+5)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Encryption needs bijections so messages can be decoded.",
+   "Hash functions are many-one by design; ID lookups need one-one maps."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Deciding onto without looking at the codomain.",
+    "fix": "Always compare the range with the stated codomain."
+   },
+   {
+    "mistake": "Testing one-one with just one pair of inputs.",
+    "fix": "A proof must work for all $a_1,a_2$; one pair only disproves."
+   },
+   {
+    "mistake": "Thinking many-one means not a function.",
+    "fix": "Many-one functions are valid; they just reuse outputs."
+   }
+  ],
+  "examTips": [
+   "Write three verdicts: one-one or many-one, onto or not onto, bijective or not.",
+   "Justify with a counterexample or a short proof, never just a word."
+  ],
+  "summary": [
+   "One-one: no output is shared.",
+   "Onto: range equals codomain.",
+   "Bijective: one-one and onto, so invertible.",
+   "Disprove with one example, prove for all elements.",
+   "Counting: one-one maps $A\\to B$ number $n(n-1)\\cdots(n-m+1)$ for $|A|=m,|B|=n$."
+  ]
+ },
+ "official": [],
+ "id": "ch13-classification-of-functions",
+ "chapter": 13,
+ "sources": [
+  {
+   "resourceId": "R03",
+   "pages": [
+    24,
+    25,
+    26,
+    1,
+    2,
+    23,
+    21,
+    22
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

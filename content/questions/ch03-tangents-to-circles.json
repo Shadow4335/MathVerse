@@ -1,0 +1,385 @@
+[
+ {
+  "id": "ch03-tangents-to-circles-q01",
+  "topics": [
+   "tangents"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the slope of the tangent to $x^2+y^2=25$ at $(3,4)$.",
+  "answer": {
+   "display": "-3/4",
+   "canonical": "-3/4"
+  },
+  "hints": [
+   "Find the radius slope first.",
+   "Tangent slope is its negative reciprocal."
+  ],
+  "formulaIds": [
+   "ch03-tangent-at-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Radius slope $=4/3$",
+     "why": "Joins $(0,0)$ and $(3,4)$."
+    },
+    {
+     "math": "Tangent slope $=-3/4$",
+     "why": "Perpendicular."
+    }
+   ],
+   "concept": "Tangent is perpendicular to radius."
+  },
+  "similarId": "ch03-tangents-to-circles-q04",
+  "verify": "Rational(-3,4)",
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q02",
+  "topics": [
+   "radius–tangent relationship"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the tangent at a point of a circle is perpendicular to the radius drawn to that point.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Think of the shortest distance from the centre to the tangent line."
+  ],
+  "formulaIds": [
+   "ch03-tangent-at-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Radius $\\perp$ tangent",
+     "why": "This is the radius–tangent theorem."
+    }
+   ],
+   "concept": "Radius–tangent relationship."
+  },
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q03",
+  "topics": [
+   "tangents"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the length of the tangent from $(5,12)$ to $x^2+y^2=25$.",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "$L^2=OP^2-r^2$."
+  ],
+  "formulaIds": [
+   "ch03-tangent-length"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$L^2=25+144-25=144$",
+     "why": "Apply the tangent length formula."
+    },
+    {
+     "math": "$L=12$",
+     "why": "Square root."
+    }
+   ],
+   "concept": "Tangent length from the power of the point."
+  },
+  "verify": "sqrt(25+144-25)",
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q04",
+  "topics": [
+   "tangent equations"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which is the tangent to $x^2+y^2=20$ at $(2,4)$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$x+2y=10$",
+    "correct": true,
+    "explanation": "$2x+4y=20$ simplifies to this."
+   },
+   {
+    "id": "b",
+    "text": "$2x+y=10$",
+    "correct": false,
+    "explanation": "Coefficients swapped."
+   },
+   {
+    "id": "c",
+    "text": "$x+2y=20$",
+    "correct": false,
+    "explanation": "Right-hand side must be $r^2=20$ before dividing, not after."
+   },
+   {
+    "id": "d",
+    "text": "$2x-y=0$",
+    "correct": false,
+    "explanation": "That is the line through the centre with slope 2, not the tangent."
+   }
+  ],
+  "answer": {
+   "display": "$x+2y=10$",
+   "canonical": "a"
+  },
+  "hints": [
+   "Use $xx_1+yy_1=r^2$."
+  ],
+  "formulaIds": [
+   "ch03-tangent-at-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2x+4y=20\\Rightarrow x+2y=10$",
+     "why": "Substitute $(x_1,y_1)=(2,4)$, $r^2=20$."
+    }
+   ],
+   "concept": "Tangent at a point of the origin-centred circle."
+  },
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q05",
+  "topics": [
+   "tangent equations"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all $c$ such that $y=x+c$ is tangent to $x^2+y^2=18$.",
+  "answer": {
+   "display": "{-6, 6}",
+   "canonical": "{-6, 6}"
+  },
+  "hints": [
+   "Use $c^2=r^2(1+m^2)$ with $m=1$."
+  ],
+  "formulaIds": [
+   "ch03-tangent-condition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$c^2=18(1+1)=36$",
+     "why": "Tangency condition."
+    },
+    {
+     "math": "$c=\\pm6$",
+     "why": "Square root."
+    }
+   ],
+   "concept": "Tangency condition."
+  },
+  "verify": "solve(c**2-36,c)",
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q06",
+  "topics": [
+   "tangents"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the length of the tangent from $(10,9)$ to $x^2+y^2-4x-6y-12=0$.",
+  "answer": {
+   "display": "$5\\sqrt3$",
+   "canonical": "5*sqrt(3)"
+  },
+  "hints": [
+   "Substitute the point into the left side of the circle equation.",
+   "Length is the square root of that value."
+  ],
+  "formulaIds": [
+   "ch03-tangent-length"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$100+81-40-54-12=75$",
+     "why": "Value of the circle expression at the point."
+    },
+    {
+     "math": "$L=\\sqrt{75}=5\\sqrt3$",
+     "why": "Tangent length is the square root."
+    }
+   ],
+   "concept": "Power of a point."
+  },
+  "verify": "sqrt(10**2+9**2-4*10-6*9-12)",
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q07",
+  "topics": [
+   "tangent equations"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Tangents are drawn from $(0,5)$ to $x^2+y^2=9$. Find all possible slopes.",
+  "answer": {
+   "display": "{-4/3, 4/3}",
+   "canonical": "{-4/3, 4/3}"
+  },
+  "hints": [
+   "Line: $y=mx+5$.",
+   "Use $c^2=r^2(1+m^2)$."
+  ],
+  "formulaIds": [
+   "ch03-tangent-condition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$25=9(1+m^2)$",
+     "why": "Here $c=5$, $r^2=9$."
+    },
+    {
+     "math": "$m^2=\\dfrac{16}{9}\\Rightarrow m=\\pm\\dfrac43$",
+     "why": "Solve for $m$."
+    }
+   ],
+   "concept": "Two tangents from an external point."
+  },
+  "verify": "solve(25-9*(1+m**2),m)",
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q08",
+  "topics": [
+   "tangents"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the radius of every circle through $(9,2)$ that is tangent to both coordinate axes.",
+  "answer": {
+   "display": "{5, 17}",
+   "canonical": "{5, 17}"
+  },
+  "hints": [
+   "Centre is $(r,r)$.",
+   "Distance from centre to $(9,2)$ equals $r$."
+  ],
+  "formulaIds": [
+   "ch03-tangent-at-point"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(9-r)^2+(2-r)^2=r^2$",
+     "why": "Centre $(r,r)$, point on the circle."
+    },
+    {
+     "math": "$r^2-22r+85=0\\Rightarrow r=5,17$",
+     "why": "Expand and factor."
+    }
+   ],
+   "concept": "Tangent to both axes means centre $(r,r)$."
+  },
+  "verify": "solve(r**2-22*r+85,r)",
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch03-tangents-to-circles-q09",
+  "topics": [
+   "tangents"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why two tangents can be drawn from an external point to a circle, but none from a point inside.",
+  "answer": {
+   "display": "From an outside point, $OP>r$ so the right triangle with legs $r$ and $L$ exists, giving two symmetric contact points. Inside, $OP<r$ gives $L^2<0$, which is impossible.",
+   "canonical": "free text"
+  },
+  "hints": [
+   "Look at $L^2=OP^2-r^2$."
+  ],
+  "formulaIds": [
+   "ch03-tangent-length"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$L^2=OP^2-r^2$",
+     "why": "Tangent length formula."
+    },
+    {
+     "math": "Inside: $OP<r\\Rightarrow L^2<0$",
+     "why": "No real tangent length, so no tangent."
+    }
+   ],
+   "concept": "Tangents exist only from outside points."
+  },
+  "verify": null,
+  "chapter": 3,
+  "lesson": "ch03-tangents-to-circles",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

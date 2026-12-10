@@ -1,0 +1,365 @@
+[
+ {
+  "id": "ch15-scaling-and-reflections-q01",
+  "topics": [
+   "reflections"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The point $(5,-2)$ is on $y=f(x)$. What is the $x$-coordinate of its image on $y=f(-x)$?",
+  "answer": {
+   "display": "-5",
+   "canonical": "-5"
+  },
+  "hints": [
+   "$f(-x)$ reflects across the $y$-axis."
+  ],
+  "formulaIds": [
+   "ch15-reflection"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(5,-2)\\to(-5,-2)",
+     "why": "A $y$-axis reflection changes the sign of $x$."
+    }
+   ],
+   "concept": "$f(-x)$ flips left/right."
+  },
+  "verify": "-5",
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q02",
+  "topics": [
+   "reflections"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which equation reflects the graph of $y=f(x)$ across the $x$-axis?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$y=-f(x)$",
+    "correct": true,
+    "explanation": "Outputs change sign, so points flip up/down."
+   },
+   {
+    "id": "b",
+    "text": "$y=f(-x)$",
+    "correct": false,
+    "explanation": "This reflects across the $y$-axis."
+   },
+   {
+    "id": "c",
+    "text": "$y=f(x)-1$",
+    "correct": false,
+    "explanation": "This is a shift down."
+   },
+   {
+    "id": "d",
+    "text": "$y=2f(x)$",
+    "correct": false,
+    "explanation": "This is a vertical stretch."
+   }
+  ],
+  "answer": {
+   "display": "$y=-f(x)$",
+   "canonical": "a"
+  },
+  "hints": [
+   "Which change flips the sign of $y$?"
+  ],
+  "formulaIds": [
+   "ch15-reflection"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(a,b)\\to(a,-b)",
+     "why": "This needs $y=-f(x)$."
+    }
+   ],
+   "concept": "Outside minus gives an $x$-axis reflection."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q03",
+  "topics": [
+   "scaling"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the $x$-intercepts of $y=2f(x)$ are the same as those of $y=f(x)$.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "If $f(x)=0$, what is $2f(x)$?"
+  ],
+  "formulaIds": [
+   "ch15-vertical-scaling"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2\\cdot0=0",
+     "why": "Zero outputs stay zero under multiplication."
+    }
+   ],
+   "concept": "Vertical scaling fixes $x$-intercepts."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q04",
+  "topics": [
+   "scaling"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=x^2$ and $g(x)=3f(x)$. Find $g(2)$.",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "$f(2)=4$."
+  ],
+  "formulaIds": [
+   "ch15-vertical-scaling"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "g(2)=3\\cdot f(2)=3\\cdot4",
+     "why": "The factor 3 multiplies the output."
+    },
+    {
+     "math": "=12",
+     "why": "Multiply."
+    }
+   ],
+   "concept": "Vertical stretch by 3."
+  },
+  "similarId": "ch15-scaling-and-reflections-q07",
+  "verify": "3*2**2",
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q05",
+  "topics": [
+   "reflections"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The point $(4,6)$ is on $y=f(x)$. Find its image on $y=-f(x)$.",
+  "answer": {
+   "display": "(4, -6)",
+   "canonical": "(4, -6)"
+  },
+  "hints": [
+   "Only the $y$-coordinate changes."
+  ],
+  "formulaIds": [
+   "ch15-reflection"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(4,6)\\to(4,-6)",
+     "why": "Reflection across the $x$-axis negates $y$."
+    }
+   ],
+   "concept": "$-f(x)$ negates outputs."
+  },
+  "verify": "(4, -6)",
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q06",
+  "topics": [
+   "reflections"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=\\sqrt{x}$. Write the function $g(x)$ obtained by reflecting the graph of $f$ across the $y$-axis.",
+  "answer": {
+   "display": "$\\sqrt{-x}$",
+   "canonical": "sqrt(-x)"
+  },
+  "hints": [
+   "Replace $x$ by $-x$."
+  ],
+  "formulaIds": [
+   "ch15-reflection"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "g(x)=f(-x)=\\sqrt{-x}",
+     "why": "A $y$-axis reflection replaces $x$ with $-x$."
+    }
+   ],
+   "concept": "$f(-x)$ flips left/right."
+  },
+  "verify": "sqrt(-x)",
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q07",
+  "topics": [
+   "scaling"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The point $(6,4)$ is on $y=f(x)$. What is the $x$-coordinate of the matching point on $y=f\\!\\left(\\tfrac{x}{3}\\right)$?",
+  "answer": {
+   "display": "18",
+   "canonical": "18"
+  },
+  "hints": [
+   "Need $x/3=6$."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-scaling"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\tfrac{x}{3}=6",
+     "why": "The old input 6 must appear inside $f$."
+    },
+    {
+     "math": "x=18",
+     "why": "Multiply by 3."
+    }
+   ],
+   "concept": "$f(bx)$ divides $x$-coordinates by $b$."
+  },
+  "verify": "3*6",
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q08",
+  "topics": [
+   "scaling"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=(x+2)(x-3)$ has zeros $-2$ and $3$. Find the zeros of $g(x)=f(2x)$.",
+  "answer": {
+   "display": "{-1, 3/2}",
+   "canonical": "{-1, 3/2}"
+  },
+  "hints": [
+   "Solve $2x=-2$ and $2x=3$."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-scaling"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2x=-2\\Rightarrow x=-1",
+     "why": "Bracket equals the first zero."
+    },
+    {
+     "math": "2x=3\\Rightarrow x=\\tfrac32",
+     "why": "Bracket equals the second zero."
+    }
+   ],
+   "concept": "Zeros are divided by $b$."
+  },
+  "verify": "solve((2*x+2)*(2*x-3),x)",
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-scaling-and-reflections-q09",
+  "topics": [
+   "reflections"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $y=-f(x)$ and $y=f(-x)$ usually give different graphs.",
+  "answer": {
+   "display": "$-f(x)$ changes the sign of outputs (flip across the $x$-axis); $f(-x)$ changes the sign of inputs (flip across the $y$-axis).",
+   "canonical": "-f(x) flips outputs across the x-axis; f(-x) flips inputs across the y-axis."
+  },
+  "hints": [
+   "Which one acts on $x$, which on $y$?"
+  ],
+  "formulaIds": [
+   "ch15-reflection"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(a,b)\\to(a,-b)\\ \\text{vs}\\ (a,b)\\to(-a,b)",
+     "why": "They send each point to different places; they agree only for special symmetric functions."
+    }
+   ],
+   "concept": "Outside acts on $y$, inside acts on $x$."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-scaling-and-reflections",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

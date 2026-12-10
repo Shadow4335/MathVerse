@@ -1,0 +1,179 @@
+{
+ "title": "Calculating GCD and LCM",
+ "topics": [
+  "GCD/HCF",
+  "LCM",
+  "prime factorisation method",
+  "GCD–LCM relationship"
+ ],
+ "prerequisites": [
+  "Fundamental Theorem of Arithmetic"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "GCD asks \"how large?\" and LCM asks \"how soon?\". The GCD is the largest number that divides both numbers. The LCM is the smallest positive number that both divide. Listing factors or multiples works for small numbers, but prime factorisation is faster and always works. Think of each number as a machine built from prime blocks: the GCD uses only blocks both machines have, and the LCM uses enough blocks to cover either machine.",
+  "definitions": [
+   {
+    "term": "GCD / HCF",
+    "meaning": "$\\gcd(a,b)$ is the greatest positive integer that divides both $a$ and $b$."
+   },
+   {
+    "term": "LCM",
+    "meaning": "$\\operatorname{lcm}(a,b)$ is the smallest positive integer that is a multiple of both $a$ and $b$."
+   },
+   {
+    "term": "Coprime numbers",
+    "meaning": "Two numbers are coprime (relatively prime) when their GCD is 1."
+   },
+   {
+    "term": "Prime exponent table",
+    "meaning": "A table listing the exponent of each prime in each number, used to read off GCD (minimum) and LCM (maximum)."
+   }
+  ],
+  "properties": [
+   "Write $a=\\prod p^{a_i}$ and $b=\\prod p^{b_i}$. Then $\\gcd(a,b)=\\prod p^{\\min(a_i,b_i)}$.",
+   "Likewise $\\operatorname{lcm}(a,b)=\\prod p^{\\max(a_i,b_i)}$.",
+   "For positive integers, $\\gcd(a,b)\\times\\operatorname{lcm}(a,b)=a\\times b$.",
+   "The GCD divides both numbers, and the LCM is divisible by both.",
+   "If $\\gcd(a,b)=1$ then $\\operatorname{lcm}(a,b)=ab$."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method",
+   "ch06-gcd-lcm-product"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find $\\operatorname{lcm}(6,8)$ by listing multiples.",
+    "steps": [
+     {
+      "math": "Multiples of 6: 6, 12, 18, 24, 30, ...",
+      "why": "List multiples of the first number."
+     },
+     {
+      "math": "Multiples of 8: 8, 16, 24, 32, ...",
+      "why": "List multiples of the second number."
+     },
+     {
+      "math": "First common multiple: 24",
+      "why": "The LCM is the smallest number in both lists."
+     }
+    ],
+    "answer": "24",
+    "verify": "lcm(6,8)-24",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Use prime factorisation to find $\\gcd(24,90)$ and $\\operatorname{lcm}(24,90)$.",
+    "steps": [
+     {
+      "math": "$24=2^3\\cdot3,\\quad 90=2\\cdot3^2\\cdot5$",
+      "why": "Write each number as a product of primes."
+     },
+     {
+      "math": "GCD: $2^{\\min(3,1)}3^{\\min(1,2)}5^{\\min(0,1)}=2\\cdot3=6$",
+      "why": "GCD takes the smaller exponent of each prime."
+     },
+     {
+      "math": "LCM: $2^3\\cdot3^2\\cdot5=360$",
+      "why": "LCM takes the larger exponent of each prime."
+     },
+     {
+      "math": "Check: $6\\times360=2160=24\\times90$",
+      "why": "Product of GCD and LCM must equal product of the numbers."
+     }
+    ],
+    "answer": "$\\gcd=6,\\ \\operatorname{lcm}=360$",
+    "verify": "gcd(24,90)*lcm(24,90)-24*90",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Two positive integers have GCD 6 and LCM 180. One of them is 30. Find the other.",
+    "steps": [
+     {
+      "math": "$ab=\\gcd\\times\\operatorname{lcm}=6\\times180=1080$",
+      "why": "Use $\\gcd\\times\\operatorname{lcm}=ab$."
+     },
+     {
+      "math": "$b=1080/30=36$",
+      "why": "Divide by the known number."
+     },
+     {
+      "math": "$\\gcd(30,36)=6,\\ \\operatorname{lcm}(30,36)=180$",
+      "why": "Check that 36 really gives the stated GCD and LCM."
+     }
+    ],
+    "answer": "36",
+    "verify": "gcd(30,36)+lcm(30,36)-186",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Bells or lights that repeat every 12, 18 and 30 minutes meet again after the LCM.",
+   "Cutting a 168 by 126 floor into the largest square tiles uses the GCD as the side length.",
+   "Adding fractions needs the LCM of denominators."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using the larger exponent for GCD.",
+    "fix": "GCD uses the minimum exponent, LCM uses the maximum."
+   },
+   {
+    "mistake": "Forgetting a prime that is missing from one number.",
+    "fix": "Missing means exponent 0, so the GCD loses that prime but the LCM keeps it."
+   },
+   {
+    "mistake": "Applying $\\gcd\\times\\operatorname{lcm}=ab$ to three numbers.",
+    "fix": "That identity is only for two numbers."
+   }
+  ],
+  "examTips": [
+   "Build a small exponent table; read min for GCD and max for LCM.",
+   "Always check with $\\gcd\\times\\operatorname{lcm}=ab$ for two numbers."
+  ],
+  "summary": [
+   "GCD is the largest common divisor, LCM the smallest common multiple.",
+   "GCD takes min exponents, LCM takes max exponents.",
+   "$\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$.",
+   "Coprime means GCD is 1.",
+   "Use GCD for splitting into equal groups and LCM for repeating events."
+  ]
+ },
+ "official": [],
+ "id": "ch06-calculating-gcd-and-lcm",
+ "chapter": 6,
+ "sources": [
+  {
+   "resourceId": "R15",
+   "pages": [
+    1,
+    2,
+    6,
+    7,
+    5,
+    8,
+    13
+   ]
+  },
+  {
+   "resourceId": "R29",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    11,
+    12,
+    13
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

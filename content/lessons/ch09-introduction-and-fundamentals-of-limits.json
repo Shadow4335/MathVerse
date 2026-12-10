@@ -1,0 +1,327 @@
+{
+ "title": "Introduction and Fundamentals of Limits",
+ "topics": [
+  "introduction",
+  "numerical patterns",
+  "tables and graphs",
+  "notation"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "Some questions in maths are about a value that is *approached* but maybe never *reached*. Imagine standing 100 m from a wall and walking half of the remaining distance every step: 50 m, 25 m, 12.5 m, ... You never touch the wall, yet you get as close as you like. The number you are heading towards (here $0$ m left) is called the **limit**.\n\nIn this lesson we start from this walking story, move to sequences, and then to functions: what number does $f(x)$ get close to when $x$ gets close to some value? We use tables first, then graphs, then the symbol $\\lim$. No tricky algebra yet, only careful looking at patterns.",
+  "definitions": [
+   {
+    "term": "Sequence",
+    "meaning": "An ordered list of numbers $a_1, a_2, a_3, \\dots$. It is a function whose inputs are natural numbers $1,2,3,\\dots$."
+   },
+   {
+    "term": "Limit of a sequence",
+    "meaning": "The value the terms get closer and closer to as the sequence goes on. For $a_n=\\frac1n$ the limit is $0$, written $\\lim_{n\\to\\infty}\\frac1n=0$."
+   },
+   {
+    "term": "Limit of a function",
+    "meaning": "If $f(x)$ gets closer and closer to a number $L$ as $x$ gets closer and closer to $a$ (from both sides, but $x\\neq a$), we write $\\lim_{x\\to a} f(x)=L$."
+   },
+   {
+    "term": "Approaches ($x\\to a$)",
+    "meaning": "$x$ takes values nearer and nearer to $a$. It is allowed to get very close, but we never need $x=a$ itself."
+   },
+   {
+    "term": "Limit does not exist",
+    "meaning": "The outputs do not settle near one single number: they may grow without bound, or jump between values."
+   }
+  ],
+  "properties": [
+   "A limit describes where outputs are *heading*, not necessarily what the function equals at the point.",
+   "A limit can exist even when $f(a)$ is undefined, or when $f(a)$ is a different number.",
+   "A sequence is the same idea as a function, only the inputs are natural numbers; a real function has real-number inputs.",
+   "To believe a limit from a table, check values on **both** sides of $a$ and see that they head to the same number.",
+   "The limit, if it exists, is a single number. Two different numbers from the two sides mean no limit."
+  ],
+  "formulaIds": [
+   "ch09-limit-notation",
+   "ch09-reciprocal-sequence-limit"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "You stand 100 m from a wall and each step covers half the remaining distance. How far are you from the wall after 5 steps? What is the limit of the remaining distance?",
+    "steps": [
+     {
+      "math": "100 \\to 50 \\to 25 \\to 12.5 \\to 6.25 \\to 3.125",
+      "why": "Each step multiplies the remaining distance by $\\tfrac12$, so we halve repeatedly."
+     },
+     {
+      "math": "\\text{Remaining after } n \\text{ steps}=100\\left(\\tfrac12\\right)^n",
+      "why": "The same rule written as a formula. For $n=5$: $100/32=3.125$."
+     },
+     {
+      "math": "\\text{Terms keep getting smaller and positive, never } 0",
+      "why": "Halving a positive number never gives exactly $0$, but the values can be made as close to $0$ as we like."
+     },
+     {
+      "math": "\\lim (\\text{remaining distance}) = 0",
+      "why": "The number the terms approach is the limit, even though it is never reached."
+     }
+    ],
+    "answer": "After 5 steps: 3.125 m left. The limit of the remaining distance is 0 m.",
+    "verify": "100*Rational(1,2)**5 == Rational(25,8) and limit(100*Rational(1,2)**n,n,oo)==0",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Complete a table of $a_n=\\frac1n$ for $n=1,10,100,1000$ and state $\\lim_{n\\to\\infty}a_n$.",
+    "steps": [
+     {
+      "math": "a_1=1,\\; a_{10}=0.1,\\; a_{100}=0.01,\\; a_{1000}=0.001",
+      "why": "Just substitute each $n$ into $\\frac1n$."
+     },
+     {
+      "math": "\\text{Terms shrink towards } 0",
+      "why": "A bigger $n$ means a bigger denominator, so the fraction gets smaller but stays positive."
+     },
+     {
+      "math": "\\lim_{n\\to\\infty}\\frac1n=0",
+      "why": "The terms get as close to $0$ as we like, so $0$ is the limit."
+     }
+    ],
+    "answer": "The limit is 0.",
+    "verify": "limit(1/n,n,oo)==0 and 1/Rational(1000)==Rational(1,1000)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "For $f(x)=x^2$, make a table for $x$ near $2$ and find $\\lim_{x\\to2}x^2$.",
+    "steps": [
+     {
+      "math": "f(1.9)=3.61,\\; f(1.99)=3.9601,\\; f(1.999)\\approx3.996",
+      "why": "Approach $2$ from the left (values below $2$)."
+     },
+     {
+      "math": "f(2.001)\\approx4.004,\\; f(2.01)=4.0401,\\; f(2.1)=4.41",
+      "why": "Approach $2$ from the right (values above $2$)."
+     },
+     {
+      "math": "\\text{Both sides head to } 4",
+      "why": "Left and right outputs agree, so a single number is being approached."
+     },
+     {
+      "math": "\\lim_{x\\to2}x^2=4",
+      "why": "Matches $2^2=4$, as expected for such a smooth function."
+     }
+    ],
+    "answer": "The limit is 4.",
+    "verify": "limit(x**2,x,2)==4 and Rational(199,100)**2==Rational(39601,10000)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Use a table to estimate $\\lim_{x\\to3}(2x+5)$, then check by substituting $x=3$.",
+    "steps": [
+     {
+      "math": "f(2.9)=10.8,\\; f(2.99)=10.98,\\; f(3.01)=11.02,\\; f(3.1)=11.2",
+      "why": "Substitute values on both sides of $3$ into $2x+5$."
+     },
+     {
+      "math": "\\text{Outputs approach } 11",
+      "why": "All values squeeze towards $11$ from both sides."
+     },
+     {
+      "math": "2(3)+5=11",
+      "why": "For a simple straight-line function, direct substitution gives the same number."
+     }
+    ],
+    "answer": "The limit is 11.",
+    "verify": "limit(2*x+5,x,3)==11 and 2*3+5==11",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Estimate $\\lim_{x\\to2}\\dfrac{x^2-4}{x-2}$ using a table. What is $f(2)$?",
+    "steps": [
+     {
+      "math": "f(2)=\\dfrac{0}{0}",
+      "why": "At $x=2$ the denominator is $0$, so $f(2)$ is undefined. A table is allowed because $x$ only needs to be *near* $2$."
+     },
+     {
+      "math": "f(1.9)=3.9,\\; f(1.99)=3.99,\\; f(1.999)=3.999",
+      "why": "Compute $\\frac{x^2-4}{x-2}$; for example $\\frac{3.61-4}{-0.1}=3.9$."
+     },
+     {
+      "math": "f(2.001)=4.001,\\; f(2.01)=4.01,\\; f(2.1)=4.1",
+      "why": "Right side values."
+     },
+     {
+      "math": "\\text{Both sides} \\to 4",
+      "why": "The outputs settle at $4$ even though $f(2)$ does not exist."
+     }
+    ],
+    "answer": "The limit is 4, although f(2) is undefined.",
+    "verify": "limit((x**2-4)/(x-2),x,2)==4 and (Rational(19,10)**2-4)/(Rational(19,10)-2)==Rational(39,10)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Let $g(x)=x^2$ for $x\\neq2$ and $g(2)=10$. Find $\\lim_{x\\to2}g(x)$ and compare it with $g(2)$.",
+    "steps": [
+     {
+      "math": "\\text{For } x\\neq 2:\\; g(x)=x^2",
+      "why": "A limit only looks at $x$ near $2$, never at $x=2$ itself."
+     },
+     {
+      "math": "\\lim_{x\\to2}g(x)=\\lim_{x\\to2}x^2=4",
+      "why": "Near $2$ the outputs head to $4$, as in the previous table."
+     },
+     {
+      "math": "g(2)=10\\neq4",
+      "why": "The single point value is different from where the outputs are heading."
+     },
+     {
+      "math": "\\text{Limit} \\neq \\text{value at the point}",
+      "why": "So a limit does not tell us the value at the point and vice versa."
+     }
+    ],
+    "answer": "Limit is 4 but g(2)=10, so they are different.",
+    "verify": "limit(x**2,x,2)==4 and 10!=4",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Examine $f(x)=\\dfrac1{x^2}$ as $x\\to0$ using a table.",
+    "steps": [
+     {
+      "math": "f(0.1)=100,\\; f(0.01)=10000,\\; f(0.001)=1000000",
+      "why": "Substitute smaller and smaller $x$."
+     },
+     {
+      "math": "f(-0.1)=100,\\; f(-0.01)=10000",
+      "why": "Negative $x$ gives the same, since $x^2$ is positive."
+     },
+     {
+      "math": "\\text{Outputs grow without bound}",
+      "why": "They do not settle near any single real number."
+     },
+     {
+      "math": "\\text{The limit does not exist as a finite number}",
+      "why": "We say $f(x)\\to\\infty$; the limit is not a real number."
+     }
+    ],
+    "answer": "Outputs grow without bound, so no finite limit.",
+    "verify": "limit(1/x**2,x,0)>1000000 and 1/Rational(1,10)**2==100",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Outputs of x^2 settle at 4 as x nears 2",
+    "view": [
+     -1,
+     4,
+     -1,
+     9
+    ],
+    "functions": [
+     {
+      "expr": "x^2",
+      "label": "y = x²"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": 4,
+      "label": "x→2, y→4"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   },
+   {
+    "title": "A hole in the graph: limit exists but f(2) does not",
+    "view": [
+     -1,
+     5,
+     -1,
+     7
+    ],
+    "functions": [
+     {
+      "expr": "x+2",
+      "label": "y = (x²−4)/(x−2), same as x+2 for x≠2"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": 4,
+      "label": "hole at (2, 4)"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Speed at an instant: average speed over a shorter and shorter time interval approaches a limit, which is the instantaneous speed.",
+   "Computing: repeated algorithms (like halving steps in bisection search) converge to a limit.",
+   "Engineering: a capacitor charging or a cooling cup of tea approaches a final value without exactly reaching it."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Thinking the limit is the value at the point, f(a).",
+    "fix": "The limit is where outputs head as x nears a. f(a) can be different or not exist."
+   },
+   {
+    "mistake": "Checking only one side in a table.",
+    "fix": "Always test values on both sides of a; they must agree."
+   },
+   {
+    "mistake": "Saying a sequence must reach its limit.",
+    "fix": "Terms can get closer forever without ever equalling the limit, like 100, 50, 25, ... and 0."
+   },
+   {
+    "mistake": "Writing 'limit = infinity' as if infinity is a normal number.",
+    "fix": "Growing without bound means no finite limit; infinity is not a number to be reached."
+   }
+  ],
+  "examTips": [
+   "Write the table with at least two values on each side, ideally 0.1, 0.01, 0.001 away from a.",
+   "State the answer in a full sentence: 'as x approaches a, f(x) approaches L'.",
+   "If the question says 'find the limit', a table is a good first look; later we use algebra for exactness."
+  ],
+  "summary": [
+   "A limit is the value outputs approach, not necessarily reach.",
+   "lim_{x→a} f(x)=L means f(x) gets close to L as x gets close to a, from both sides.",
+   "The limit ignores what happens exactly at x=a.",
+   "Outputs that blow up or settle on different numbers mean the limit does not exist.",
+   "Sequences are functions on natural numbers, with the same idea of approaching."
+  ]
+ },
+ "official": [],
+ "id": "ch09-introduction-and-fundamentals-of-limits",
+ "chapter": 9,
+ "sources": [
+  {
+   "resourceId": "R12",
+   "pages": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    11,
+    12,
+    3,
+    7,
+    8,
+    15,
+    16
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

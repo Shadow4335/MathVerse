@@ -1,0 +1,175 @@
+{
+ "title": "Combinations and Repeated Objects",
+ "topics": [
+  "combinations",
+  "repeated objects"
+ ],
+ "prerequisites": [
+  "Permutations and Factorials"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Sometimes we only pick a group and do not care about order. Choosing students A, B, C for a team is the same group as C, B, A. That is a combination. Each group of $r$ objects can be arranged in $r!$ ways, so we divide the permutation count by $r!$. A second idea: when some objects are identical, swapping them changes nothing, so we divide by the factorial of each repeat count.",
+  "definitions": [
+   {
+    "term": "Combination",
+    "meaning": "A selection of objects where order does not matter."
+   },
+   {
+    "term": "$^nC_r$ or $\\binom{n}{r}$",
+    "meaning": "The number of ways to choose $r$ objects from $n$ distinct objects, order ignored."
+   },
+   {
+    "term": "Repeated (identical) objects",
+    "meaning": "Objects of the same kind that cannot be told apart, such as the 4 S's in MISSISSIPPI."
+   },
+   {
+    "term": "Arrangement with repetition of kinds",
+    "meaning": "An ordering of $n$ objects where $n_1$ are of one kind, $n_2$ of another, and so on."
+   }
+  ],
+  "properties": [
+   "$\\binom{n}{r}=\\dfrac{n!}{r!\\,(n-r)!}=\\dfrac{^nP_r}{r!}$.",
+   "$\\binom{n}{r}=\\binom{n}{n-r}$: choosing $r$ to take is the same as choosing $n-r$ to leave.",
+   "$\\binom{n}{0}=\\binom{n}{n}=1$ and $\\binom{n}{1}=n$.",
+   "Arrangements of $n$ objects with $n_1,n_2,\\dots$ identical of each kind: $\\dfrac{n!}{n_1!\\,n_2!\\cdots}$.",
+   "For 'and' conditions, multiply combinations: pick from group 1 and from group 2."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula",
+   "ch04-repeated-arrangements"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "In how many distinct ways can the letters of BANANA be arranged?",
+    "steps": [
+     {
+      "math": "6 letters: B once, A three times, N twice",
+      "why": "Count how often each letter repeats."
+     },
+     {
+      "math": "$\\dfrac{6!}{1!\\,3!\\,2!}$",
+      "why": "Divide by the factorial of each repeat count to remove duplicate-looking orderings."
+     },
+     {
+      "math": "$=\\dfrac{720}{12}=60$",
+      "why": "Evaluate."
+     }
+    ],
+    "answer": "60",
+    "verify": "factorial(6)/(factorial(3)*factorial(2))-60",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A group has 4 boys and 3 girls. In how many ways can a team of 2 boys and 2 girls be chosen?",
+    "steps": [
+     {
+      "math": "Boys: $\\binom{4}{2}=6$",
+      "why": "Order within the team does not matter."
+     },
+     {
+      "math": "Girls: $\\binom{3}{2}=3$",
+      "why": "Same reasoning for the girls."
+     },
+     {
+      "math": "$6\\times3=18$",
+      "why": "Both choices are made, so multiply."
+     }
+    ],
+    "answer": "18",
+    "verify": "binomial(4,2)*binomial(3,2)-18",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "How many distinct arrangements are there of the letters of MISSISSIPPI?",
+    "steps": [
+     {
+      "math": "11 letters: M1, I4, S4, P2",
+      "why": "Count the letters and repeats; $1+4+4+2=11$."
+     },
+     {
+      "math": "$\\dfrac{11!}{1!\\,4!\\,4!\\,2!}$",
+      "why": "Divide by the factorials of repeat counts."
+     },
+     {
+      "math": "$=\\dfrac{39916800}{1152}=34650$",
+      "why": "$4!\\cdot4!\\cdot2!=24\\cdot24\\cdot2=1152$."
+     }
+    ],
+    "answer": "34650",
+    "verify": "factorial(11)/(factorial(4)*factorial(4)*factorial(2))-34650",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Choosing a committee, a hand of cards, or a lottery ticket.",
+   "Counting distinct passwords or codes when some symbols repeat.",
+   "Counting handshakes: with $n$ people there are $\\binom{n}{2}$ handshakes."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using permutations when order does not matter.",
+    "fix": "Ask if swapping two chosen items gives the same outcome. If yes, use $\\binom{n}{r}$."
+   },
+   {
+    "mistake": "Forgetting to divide for repeated letters.",
+    "fix": "Divide $n!$ by $k!$ for each letter repeated $k$ times."
+   },
+   {
+    "mistake": "Adding instead of multiplying for 'and' choices.",
+    "fix": "Choose from group 1 and group 2: multiply."
+   }
+  ],
+  "examTips": [
+   "Write $n$, $r$ clearly before using the formula.",
+   "Use $\\binom{n}{r}=\\binom{n}{n-r}$ to shrink the arithmetic.",
+   "For 'at least one', try total minus none."
+  ],
+  "summary": [
+   "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$ counts selections with no order.",
+   "$\\binom{n}{r}=\\binom{n}{n-r}$.",
+   "Repeated objects: $\\dfrac{n!}{n_1!n_2!\\cdots}$.",
+   "Different groups chosen together: multiply."
+  ]
+ },
+ "official": [],
+ "id": "ch04-combinations-and-repeated-objects",
+ "chapter": 4,
+ "sources": [
+  {
+   "resourceId": "R17",
+   "pages": [
+    1,
+    2,
+    13,
+    10,
+    11,
+    8,
+    9,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    10
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

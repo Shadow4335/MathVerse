@@ -1,0 +1,365 @@
+[
+ {
+  "id": "ch02-equations-of-lines-q01",
+  "topics": [
+   "slope-intercept"
+  ],
+  "type": "expression",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write the line with slope $3$ and $y$-intercept $-2$ as $y=\\dots$",
+  "answer": {
+   "display": "3*x - 2",
+   "canonical": "3*x - 2"
+  },
+  "hints": [
+   "Use $y=mx+c$."
+  ],
+  "formulaIds": [
+   "ch02-slope-intercept-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "y=3x-2",
+     "why": "Substitute $m=3,c=-2$."
+    }
+   ],
+   "concept": "Slope-intercept form."
+  },
+  "verify": "3*x-2",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q02",
+  "topics": [
+   "slope-intercept"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A tank has 120 L and gains 18 L per minute. How many litres after 14 minutes?",
+  "answer": {
+   "display": "372",
+   "canonical": "372"
+  },
+  "hints": [
+   "$V=18t+120$."
+  ],
+  "formulaIds": [
+   "ch02-slope-intercept-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "V=18(14)+120=372",
+     "why": "Substitute."
+    }
+   ],
+   "concept": "Rate is slope, start is intercept."
+  },
+  "similarId": "ch02-equations-of-lines-q05",
+  "verify": "18*14+120",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q03",
+  "topics": [
+   "general form"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the slope of $2x+y-3=0$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "2",
+    "correct": false,
+    "explanation": "Sign is wrong."
+   },
+   {
+    "id": "b",
+    "text": "$-2$",
+    "correct": true,
+    "explanation": "$y=-2x+3$."
+   },
+   {
+    "id": "c",
+    "text": "3",
+    "correct": false,
+    "explanation": "3 is the intercept."
+   },
+   {
+    "id": "d",
+    "text": "$-3$",
+    "correct": false,
+    "explanation": "Not the coefficient of x."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Solve for $y$."
+  ],
+  "formulaIds": [
+   "ch02-general-form-line"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "y=-2x+3",
+     "why": "Isolate $y$."
+    }
+   ],
+   "concept": "Slope is $-a/b$."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q04",
+  "topics": [
+   "point-slope"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the line with slope $-2$ through $(1,5)$, as $y=\\dots$",
+  "answer": {
+   "display": "-2*x + 7",
+   "canonical": "-2*x + 7"
+  },
+  "hints": [
+   "$y-5=-2(x-1)$."
+  ],
+  "formulaIds": [
+   "ch02-point-slope-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "y-5=-2(x-1)",
+     "why": "Point-slope."
+    },
+    {
+     "math": "y=-2x+7",
+     "why": "Expand."
+    }
+   ],
+   "concept": "Point-slope form."
+  },
+  "verify": "-2*x+7",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q05",
+  "topics": [
+   "slope-intercept"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A tank starts with 120 L and gains 18 L per minute. After how many minutes does it hold 480 L?",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Solve $18t+120=480$."
+  ],
+  "formulaIds": [
+   "ch02-slope-intercept-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "18t=360\\Rightarrow t=20",
+     "why": "Solve the linear equation."
+    }
+   ],
+   "concept": "Linear model."
+  },
+  "verify": "solve(18*t+120-480,t)[0]",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q06",
+  "topics": [
+   "two-point"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the line through $(-2,7)$ and $(4,-5)$, as $y=\\dots$",
+  "answer": {
+   "display": "-2*x + 3",
+   "canonical": "-2*x + 3"
+  },
+  "hints": [
+   "Slope is $-2$."
+  ],
+  "formulaIds": [
+   "ch02-two-point-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "m=\\frac{-5-7}{4+2}=-2",
+     "why": "Slope."
+    },
+    {
+     "math": "y-7=-2(x+2)\\Rightarrow y=-2x+3",
+     "why": "Point-slope then expand."
+    }
+   ],
+   "concept": "Two-point form."
+  },
+  "verify": "-2*x+3",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q07",
+  "topics": [
+   "intercept form"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A line has $x$-intercept $-4$ and $y$-intercept $6$. Find its slope.",
+  "answer": {
+   "display": "3/2",
+   "canonical": "3/2"
+  },
+  "hints": [
+   "Slope = rise/run between $(-4,0)$ and $(0,6)$."
+  ],
+  "formulaIds": [
+   "ch02-intercept-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "m=\\frac{6-0}{0-(-4)}=\\frac32",
+     "why": "Use the intercept points."
+    }
+   ],
+   "concept": "Intercepts are two points."
+  },
+  "verify": "Rational(6,4)",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q08",
+  "topics": [
+   "general form"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the intercepts of $3x-2y+12=0$ as $(x\\text{-intercept},\\ y\\text{-intercept})$.",
+  "answer": {
+   "display": "(-4, 6)",
+   "canonical": "(-4, 6)"
+  },
+  "hints": [
+   "Set $y=0$, then $x=0$."
+  ],
+  "formulaIds": [
+   "ch02-general-form-line"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "y=0:\\ x=-4",
+     "why": "x-intercept."
+    },
+    {
+     "math": "x=0:\\ y=6",
+     "why": "y-intercept."
+    }
+   ],
+   "concept": "Intercepts from general form."
+  },
+  "verify": "(solve(3*x+12,x)[0], solve(-2*y+12,y)[0])",
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-equations-of-lines-q09",
+  "topics": [
+   "equation of a line"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the point $(3,-3)$ lies on the line $y=-2x+3$.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Substitute $x=3$."
+  ],
+  "formulaIds": [
+   "ch02-slope-intercept-form"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-2(3)+3=-3",
+     "why": "Gives the y-value of the point."
+    }
+   ],
+   "concept": "A point is on the line iff it satisfies the equation."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-equations-of-lines",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

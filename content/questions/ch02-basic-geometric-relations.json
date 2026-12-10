@@ -1,0 +1,366 @@
+[
+ {
+  "id": "ch02-basic-geometric-relations-q01",
+  "topics": [
+   "distance"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the distance between $(1,2)$ and $(4,6)$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Find $\\Delta x$ and $\\Delta y$."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\sqrt{3^2+4^2}=5",
+     "why": "Apply the distance formula."
+    }
+   ],
+   "concept": "Distance is the hypotenuse of a right triangle."
+  },
+  "similarId": "ch02-basic-geometric-relations-q04",
+  "verify": "sqrt((4-1)**2+(6-2)**2)",
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q02",
+  "topics": [
+   "midpoint"
+  ],
+  "type": "tuple",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the midpoint of $(2,-4)$ and $(8,10)$.",
+  "answer": {
+   "display": "(5, 3)",
+   "canonical": "(5, 3)"
+  },
+  "hints": [
+   "Average each coordinate."
+  ],
+  "formulaIds": [
+   "ch02-midpoint-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\left(\\frac{2+8}{2},\\frac{-4+10}{2}\\right)=(5,3)",
+     "why": "Average x and y separately."
+    }
+   ],
+   "concept": "Midpoint = average of coordinates."
+  },
+  "verify": "(Rational(2+8,2), Rational(-4+10,2))",
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q03",
+  "topics": [
+   "distance"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the distance from $A$ to $B$ always equals the distance from $B$ to $A$.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Squares remove signs."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(x_2-x_1)^2=(x_1-x_2)^2",
+     "why": "Squaring ignores the sign."
+    }
+   ],
+   "concept": "Distance is symmetric."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q04",
+  "topics": [
+   "distance"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the distance between $(-3,5)$ and $(2,-7)$.",
+  "answer": {
+   "display": "13",
+   "canonical": "13"
+  },
+  "hints": [
+   "$\\Delta x=5,\\ \\Delta y=-12$."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\sqrt{25+144}=\\sqrt{169}=13",
+     "why": "Add squares and take the root."
+    }
+   ],
+   "concept": "5-12-13 triple."
+  },
+  "verify": "sqrt((2+3)**2+(-7-5)**2)",
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q05",
+  "topics": [
+   "midpoint"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The endpoints of a segment are $P(-6,4)$ and $Q(8,-2)$. Which point is its midpoint?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$(2,1)$",
+    "correct": false,
+    "explanation": "x should be $(−6+8)/2=1$, not 2."
+   },
+   {
+    "id": "b",
+    "text": "$(1,1)$",
+    "correct": true,
+    "explanation": "$(1,1)$ is the average of both coordinates."
+   },
+   {
+    "id": "c",
+    "text": "$(1,2)$",
+    "correct": false,
+    "explanation": "y should be $(4-2)/2=1$."
+   },
+   {
+    "id": "d",
+    "text": "$(-1,1)$",
+    "correct": false,
+    "explanation": "x should be 1, not $-1$."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Average the x-values and the y-values."
+  ],
+  "formulaIds": [
+   "ch02-midpoint-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\left(\\frac{-6+8}{2},\\frac{4-2}{2}\\right)=(1,1)",
+     "why": "Average each coordinate."
+    }
+   ],
+   "concept": "Midpoint formula."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q06",
+  "topics": [
+   "distance"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A point $(x,0)$ on the x-axis is 5 units from $(3,4)$ and has $x>3$. Find $x$ as a number.",
+  "answer": {
+   "display": "6",
+   "canonical": "6"
+  },
+  "hints": [
+   "Set the distance equal to 5 and square."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "(x-3)^2+16=25",
+     "why": "Square the distance condition."
+    },
+    {
+     "math": "x-3=\\pm3\\Rightarrow x=6 \\text{ (since } x>3)",
+     "why": "Pick the root with $x>3$."
+    }
+   ],
+   "concept": "Distance equations give quadratics."
+  },
+  "verify": "6",
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q07",
+  "topics": [
+   "midpoint"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$M(2,-3)$ is the midpoint of $AB$ and $A=(-4,1)$. Find $B$.",
+  "answer": {
+   "display": "(8, -7)",
+   "canonical": "(8, -7)"
+  },
+  "hints": [
+   "$x_M=(x_A+x_B)/2$, so $x_B=2x_M-x_A$."
+  ],
+  "formulaIds": [
+   "ch02-midpoint-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x_B=2(2)-(-4)=8",
+     "why": "Solve the x average."
+    },
+    {
+     "math": "y_B=2(-3)-1=-7",
+     "why": "Solve the y average."
+    }
+   ],
+   "concept": "Reverse the midpoint formula."
+  },
+  "verify": "(2*2+4, 2*(-3)-1)",
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q08",
+  "topics": [
+   "distance"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $k$ so that $(k,0)$ is equidistant from $(0,3)$ and $(6,3)$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Set the two squared distances equal."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "k^2+9=(k-6)^2+9",
+     "why": "Equal squared distances."
+    },
+    {
+     "math": "12k=36\\Rightarrow k=3",
+     "why": "Expand and solve."
+    }
+   ],
+   "concept": "Equidistant points lie on the perpendicular bisector."
+  },
+  "verify": "solve(k**2-(k-6)**2,k)[0]",
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-basic-geometric-relations-q09",
+  "topics": [
+   "distance",
+   "midpoint"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the distance formula follows from the Pythagorean theorem.",
+  "answer": {
+   "display": "The horizontal and vertical changes are the legs of a right triangle; the segment is the hypotenuse.",
+   "canonical": "legs |x2-x1| and |y2-y1|, hypotenuse is distance"
+  },
+  "hints": [
+   "Draw a right triangle with the segment as hypotenuse."
+  ],
+  "formulaIds": [
+   "ch02-distance-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "d^2=\\Delta x^2+\\Delta y^2",
+     "why": "Pythagoras on the triangle."
+    }
+   ],
+   "concept": "Distance = hypotenuse."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-basic-geometric-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

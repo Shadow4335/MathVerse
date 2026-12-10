@@ -1,0 +1,351 @@
+[
+ {
+  "id": "ch15-vertical-shift",
+  "name": "Vertical shift",
+  "latex": "y=f(x)+k",
+  "explanation": "Adding $k$ outside $f$ moves the graph up if $k>0$ and down if $k<0$.",
+  "variables": [
+   {
+    "symbol": "k",
+    "meaning": "vertical shift amount"
+   }
+  ],
+  "conditions": [
+   "$k$ is a real constant"
+  ],
+  "whenToUse": "When a constant is added to or subtracted from the whole output.",
+  "example": {
+   "problem": "Point $(2,5)$ is on $f$. Find the $y$-value on $f(x)-3$.",
+   "steps": [
+    "Outside $-3$ lowers outputs by 3.",
+    "$5-3=2$."
+   ],
+   "answer": "2",
+   "verify": "5-3-2"
+  },
+  "mistakes": [
+   "Applying the shift to $x$ instead of $y$."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-horizontal-shift",
+  "name": "Horizontal shift",
+  "latex": "y=f(x-h)",
+  "explanation": "Replacing $x$ by $x-h$ moves the graph right by $h$ (left if $h<0$).",
+  "variables": [
+   {
+    "symbol": "h",
+    "meaning": "horizontal shift amount"
+   }
+  ],
+  "conditions": [
+   "$h$ is a real constant"
+  ],
+  "whenToUse": "When a constant is added to or subtracted from the input inside the brackets.",
+  "example": {
+   "problem": "Point $(3,4)$ is on $f$. Find the $x$-value on $f(x+2)$.",
+   "steps": [
+    "$x+2=3$.",
+    "$x=1$."
+   ],
+   "answer": "1",
+   "verify": "3-2-1"
+  },
+  "mistakes": [
+   "Moving the wrong way: $f(x+2)$ goes left."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-reflection",
+  "name": "Reflections",
+  "latex": "y=-f(x),\\quad y=f(-x)",
+  "explanation": "$-f(x)$ reflects across the $x$-axis; $f(-x)$ reflects across the $y$-axis.",
+  "variables": [
+   {
+    "symbol": "f",
+    "meaning": "original function"
+   }
+  ],
+  "conditions": [
+   "Points $(a,b)$ go to $(a,-b)$ and $(-a,b)$ respectively"
+  ],
+  "whenToUse": "When a minus sign appears outside or inside the function.",
+  "example": {
+   "problem": "Image of $(2,3)$ under $y=f(-x)$.",
+   "steps": [
+    "Negate the $x$-coordinate.",
+    "$(-2,3)$."
+   ],
+   "answer": "-2",
+   "verify": "-2+2"
+  },
+  "mistakes": [
+   "Treating $-f(x)$ and $f(-x)$ as the same."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-vertical-scaling",
+  "name": "Vertical scaling",
+  "latex": "y=a\\,f(x)",
+  "explanation": "Outputs are multiplied by $a$: stretch if $|a|>1$, shrink if $0<|a|<1$, with a flip if $a<0$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "vertical scale factor"
+   }
+  ],
+  "conditions": [
+   "$a\\ne0$"
+  ],
+  "whenToUse": "When the whole output is multiplied by a constant.",
+  "example": {
+   "problem": "$f(x)=x^2$, find $3f(2)$.",
+   "steps": [
+    "$f(2)=4$.",
+    "$3\\cdot4=12$."
+   ],
+   "answer": "12",
+   "verify": "3*2**2-12"
+  },
+  "mistakes": [
+   "Scaling $x$-coordinates instead of $y$."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-horizontal-scaling",
+  "name": "Horizontal scaling",
+  "latex": "y=f(bx)",
+  "explanation": "Each $x$-coordinate is divided by $b$: compression if $|b|>1$, stretch if $0<|b|<1$, with a flip if $b<0$.",
+  "variables": [
+   {
+    "symbol": "b",
+    "meaning": "horizontal scale factor"
+   }
+  ],
+  "conditions": [
+   "$b\\ne0$"
+  ],
+  "whenToUse": "When the input is multiplied by a constant inside the brackets.",
+  "example": {
+   "problem": "Point $(6,4)$ on $f$. Find the $x$ on $f(x/3)$.",
+   "steps": [
+    "$x/3=6$.",
+    "$x=18$."
+   ],
+   "answer": "18",
+   "verify": "3*6-18"
+  },
+  "mistakes": [
+   "Multiplying $x$-coordinates by $b$ instead of dividing."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-combined-transformation",
+  "name": "Combined transformation",
+  "latex": "y=a\\,f(x-h)+k",
+  "explanation": "Point $(p,q)$ on $f$ goes to $(p+h,\\,aq+k)$. Work in stages and track domain and range.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "vertical scale"
+   },
+   {
+    "symbol": "h",
+    "meaning": "horizontal shift"
+   },
+   {
+    "symbol": "k",
+    "meaning": "vertical shift"
+   }
+  ],
+  "conditions": [
+   "$a\\ne0$"
+  ],
+  "whenToUse": "When several shifts and scalings act together.",
+  "example": {
+   "problem": "$(6,-2)$ on $f$; image on $2f(x-1)+3$.",
+   "steps": [
+    "$x:6+1=7$.",
+    "$y:2(-2)+3=-1$."
+   ],
+   "answer": "-1",
+   "verify": "2*(-2)+3+1"
+  },
+  "mistakes": [
+   "Jumping to the final expression without stages."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-abs-output",
+  "name": "Absolute value of output",
+  "latex": "y=|f(x)|",
+  "explanation": "Parts of the graph below the $x$-axis are reflected upward; the rest stays.",
+  "variables": [
+   {
+    "symbol": "f(x)",
+    "meaning": "original output"
+   }
+  ],
+  "conditions": [
+   "Zeros of $f$ remain zeros"
+  ],
+  "whenToUse": "When only the magnitude of an output matters.",
+  "example": {
+   "problem": "$f(0)=-4$. Find $|f(0)|$.",
+   "steps": [
+    "Take absolute value of $-4$."
+   ],
+   "answer": "4",
+   "verify": "abs(-4)-4"
+  },
+  "mistakes": [
+   "Confusing with $f(|x|)$."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-abs-input",
+  "name": "Absolute value of input",
+  "latex": "y=f(|x|)",
+  "explanation": "Keep the part for $x\\ge0$ and mirror it across the $y$-axis; the result is even.",
+  "variables": [
+   {
+    "symbol": "x",
+    "meaning": "input"
+   }
+  ],
+  "conditions": [
+   "Only values of $f$ for $x\\ge0$ matter"
+  ],
+  "whenToUse": "When a system must respond the same to $x$ and $-x$.",
+  "example": {
+   "problem": "$f(x)=x-1$; find $f(|{-3}|)$.",
+   "steps": [
+    "$|{-3}|=3$.",
+    "$f(3)=2$."
+   ],
+   "answer": "2",
+   "verify": "3-1-2"
+  },
+  "mistakes": [
+   "Applying the absolute value to the output."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-even-odd",
+  "name": "Even and odd functions",
+  "latex": "f(-x)=f(x)\\ \\text{(even)},\\quad f(-x)=-f(x)\\ \\text{(odd)}",
+  "explanation": "Even graphs are symmetric about the $y$-axis; odd graphs about the origin.",
+  "variables": [
+   {
+    "symbol": "f",
+    "meaning": "function tested"
+   }
+  ],
+  "conditions": [
+   "Domain symmetric about 0"
+  ],
+  "whenToUse": "To test symmetry of a graph from its formula.",
+  "example": {
+   "problem": "Is $f(x)=x^3$ even or odd?",
+   "steps": [
+    "$f(-x)=-x^3=-f(x)$."
+   ],
+   "answer": "odd",
+   "verify": "expand((-x)**3+x**3)"
+  },
+  "mistakes": [
+   "Testing only one value of $x$."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-parent-domain-range",
+  "name": "Domain and range of parent graphs",
+  "latex": "\\text{Domain and range of }f",
+  "explanation": "Domain is the set of allowed inputs; range is the set of outputs the graph reaches.",
+  "variables": [
+   {
+    "symbol": "x",
+    "meaning": "input"
+   },
+   {
+    "symbol": "y",
+    "meaning": "output"
+   }
+  ],
+  "conditions": [
+   "Check restrictions such as division by zero and square roots"
+  ],
+  "whenToUse": "When describing a parent graph before transforming it.",
+  "example": {
+   "problem": "Domain of $\\sqrt{x}$.",
+   "steps": [
+    "Need $x\\ge0$."
+   ],
+   "answer": "[0, oo)",
+   "verify": "sqrt(4)-2"
+  },
+  "mistakes": [
+   "Confusing domain with range."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-parent-exponential-log",
+  "name": "Exponential and logarithm parents",
+  "latex": "y=a^x,\\quad y=\\log_a x",
+  "explanation": "Exponential and logarithm graphs are mirror images across $y=x$; $a^x>0$ and $\\log_a x$ needs $x>0$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base, $a>0$, $a\\ne1$"
+   }
+  ],
+  "conditions": [
+   "$a>0$, $a\\ne1$"
+  ],
+  "whenToUse": "When sketching exponential or log parents.",
+  "example": {
+   "problem": "Find $\\log_2 8$.",
+   "steps": [
+    "$2^3=8$."
+   ],
+   "answer": "3",
+   "verify": "log(8,2)-3"
+  },
+  "mistakes": [
+   "Allowing negative inputs to a logarithm."
+  ],
+  "chapter": 15,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

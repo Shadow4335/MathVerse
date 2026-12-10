@@ -1,0 +1,197 @@
+{
+ "title": "Tangents to Circles",
+ "topics": [
+  "tangents",
+  "radius–tangent relationship",
+  "tangent equations"
+ ],
+ "prerequisites": [
+  "Basics of Circle Equations",
+  "Geometry of Points and Lines"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "A tangent touches a circle at exactly one point. The key fact: the tangent is perpendicular to the radius at that point. So if you know the radius slope, the tangent slope is its negative reciprocal. For a circle $x^2+y^2=r^2$ the tangent at $(x_1,y_1)$ has a neat equation $xx_1+yy_1=r^2$. From an outside point you can draw exactly two tangents, and their length comes from the Pythagoras theorem.",
+  "definitions": [
+   {
+    "term": "Tangent",
+    "meaning": "A line meeting the circle at exactly one point, the point of contact."
+   },
+   {
+    "term": "Radius–tangent relationship",
+    "meaning": "The radius to the point of contact is perpendicular to the tangent."
+   },
+   {
+    "term": "Length of tangent",
+    "meaning": "Distance from an external point $P$ to the point of contact."
+   },
+   {
+    "term": "Slope form of tangent",
+    "meaning": "Tangent of slope $m$ to $x^2+y^2=r^2$: $y=mx\\pm r\\sqrt{1+m^2}$."
+   }
+  ],
+  "properties": [
+   "Tangent at $(x_1,y_1)$ to $x^2+y^2=r^2$: $xx_1+yy_1=r^2$.",
+   "For a circle with centre $C$, slope of tangent $=-1/(\\text{slope of }CP)$ (horizontal and vertical cases handled separately).",
+   "Length of tangent from $(x_1,y_1)$ to $x^2+y^2+2gx+2fy+c=0$ is $\\sqrt{x_1^2+y_1^2+2gx_1+2fy_1+c}$.",
+   "Line $y=mx+c$ touches $x^2+y^2=r^2$ exactly when $c^2=r^2(1+m^2)$.",
+   "From an external point there are two tangents of equal length; from an internal point there are none."
+  ],
+  "formulaIds": [
+   "ch03-tangent-at-point",
+   "ch03-tangent-length",
+   "ch03-tangent-condition"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the tangent to $x^2+y^2=25$ at $P=(4,3)$.",
+    "steps": [
+     {
+      "math": "Slope of $OP=\\dfrac34$",
+      "why": "Radius runs from the origin to $P$."
+     },
+     {
+      "math": "Tangent slope $=-\\dfrac43$",
+      "why": "Tangent is perpendicular to the radius."
+     },
+     {
+      "math": "$4x+3y=25$",
+      "why": "Same as $xx_1+yy_1=r^2$; check slope $-4/3$."
+     }
+    ],
+    "answer": "$4x+3y=25$",
+    "verify": "4*4+3*3-25",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the length of the tangent from $(6,8)$ to $x^2+y^2=25$.",
+    "steps": [
+     {
+      "math": "$OP^2=36+64=100$",
+      "why": "Squared distance from the centre to $P$."
+     },
+     {
+      "math": "$L^2=OP^2-r^2=100-25=75$",
+      "why": "Radius, tangent and $OP$ form a right triangle with right angle at the contact point."
+     },
+     {
+      "math": "$L=5\\sqrt3$",
+      "why": "Take the square root."
+     }
+    ],
+    "answer": "$5\\sqrt3$",
+    "verify": "sqrt(36+64-25)-5*sqrt(3)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the tangent to $(x-1)^2+(y-2)^2=25$ at $(4,6)$.",
+    "steps": [
+     {
+      "math": "Centre $(1,2)$; slope of radius $=\\dfrac{6-2}{4-1}=\\dfrac43$",
+      "why": "Radius joins the centre to the contact point."
+     },
+     {
+      "math": "Tangent slope $=-\\dfrac34$",
+      "why": "Perpendicular to radius."
+     },
+     {
+      "math": "$y-6=-\\dfrac34(x-4)\\Rightarrow 3x+4y=36$",
+      "why": "Point-slope form, cleared of fractions."
+     }
+    ],
+    "answer": "$3x+4y=36$",
+    "verify": "3*4+4*6-36",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A rock whirls on $x^2+y^2=25$ and flies off along the tangent at $P=(4,3)$. It hits the wall $y=x+12$. Find the hit point.",
+    "steps": [
+     {
+      "math": "Tangent: $4x+3y=25$",
+      "why": "From the first example."
+     },
+     {
+      "math": "$4x+3(x+12)=25\\Rightarrow 7x=-11$",
+      "why": "Substitute the wall into the tangent line."
+     },
+     {
+      "math": "$x=-\\dfrac{11}{7},\\ y=\\dfrac{73}{7}$",
+      "why": "Back-substitute into $y=x+12$."
+     }
+    ],
+    "answer": "$\\left(-\\dfrac{11}{7},\\dfrac{73}{7}\\right)$",
+    "verify": "4*Rational(-11,7)+3*Rational(73,7)-25",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "A released rock, a car leaving a curved road, or a thrown hammer flies along the tangent at the release point."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using the same slope as the radius for the tangent.",
+    "fix": "The tangent slope is the negative reciprocal of the radius slope."
+   },
+   {
+    "mistake": "Using $xx_1+yy_1=r^2$ for a circle not centred at the origin.",
+    "fix": "Shift first, or use the radius-slope method."
+   },
+   {
+    "mistake": "Forgetting the $\\pm$ in $c=\\pm r\\sqrt{1+m^2}$.",
+    "fix": "There are two tangents with a given slope, one on each side."
+   }
+  ],
+  "examTips": [
+   "Draw the right triangle: centre, contact point, external point.",
+   "Check your tangent by confirming that the contact point satisfies it."
+  ],
+  "summary": [
+   "Tangent is perpendicular to the radius at the contact point.",
+   "Tangent at $(x_1,y_1)$ to $x^2+y^2=r^2$: $xx_1+yy_1=r^2$.",
+   "Tangent length $=\\sqrt{OP^2-r^2}$.",
+   "Tangency condition: $c^2=r^2(1+m^2)$."
+  ]
+ },
+ "official": [],
+ "id": "ch03-tangents-to-circles",
+ "chapter": 3,
+ "sources": [
+  {
+   "resourceId": "R18",
+   "pages": [
+    1,
+    2,
+    20,
+    21,
+    22,
+    24,
+    18,
+    19,
+    16,
+    17
+   ]
+  },
+  {
+   "resourceId": "R36",
+   "pages": [
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R06",
+   "pages": [
+    8,
+    9
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

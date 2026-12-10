@@ -1,0 +1,266 @@
+{
+ "title": "Introduction to Counting Principles",
+ "topics": [
+  "addition principle",
+  "multiplication principle"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "Counting problems ask: *in how many ways can something happen?* Listing every way works for tiny cases, but it gets slow and error-prone very quickly. This lesson gives you two simple rules, the **addition principle** and the **multiplication principle**, that let you count without listing. Almost every counting problem in this chapter is built from these two rules, so take your time here.\n\nThe whole lesson comes down to one question: are the choices alternatives (one **or** the other), or are they steps done one after another (this **and** then that)?",
+  "definitions": [
+   {
+    "term": "Outcome",
+    "meaning": "One complete result of an activity, for example one particular route, one particular meal, or one particular code."
+   },
+   {
+    "term": "Case",
+    "meaning": "One of several separate situations, only one of which actually happens. Cases do not overlap."
+   },
+   {
+    "term": "Stage",
+    "meaning": "One step in a process where you make a choice, for example choosing the flavour, then choosing the cone."
+   },
+   {
+    "term": "Addition principle",
+    "meaning": "If an outcome comes from one of several non-overlapping cases, the total is the sum of the case counts: $\\text{Total} = n_1 + n_2 + \\cdots$. Think: Case 1 **OR** Case 2."
+   },
+   {
+    "term": "Multiplication principle",
+    "meaning": "If successive stages have $n_1, n_2, \\ldots, n_k$ choices, the total is $n_1 \\cdot n_2 \\cdots n_k$. Think: Choice 1 **AND** Choice 2 **AND** ... Choice $k$."
+   }
+  ],
+  "properties": [
+   "Use **addition** when you pick from separate groups and take only one thing: 'either ... or ...'.",
+   "Use **multiplication** when you make several choices one after another and need all of them: 'first ..., then ..., then ...'.",
+   "Addition needs the cases to be non-overlapping: no outcome may belong to two cases (otherwise you count it twice).",
+   "For multiplication, the number of options at a later stage may depend on earlier choices (for example when repetition is not allowed), but you multiply the number available *at that moment*.",
+   "If repetition is allowed and every one of $r$ stages has $n$ choices, the total is $n^r$.",
+   "Real problems often combine both: multiply within each case, then add the cases."
+  ],
+  "formulaIds": [
+   "ch04-addition-principle",
+   "ch04-multiplication-principle",
+   "ch04-repetition-allowed"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A student can travel from City A to City B by one of 4 bus routes or by one of 3 train routes. She picks exactly one route. How many routes are possible?",
+    "steps": [
+     {
+      "math": "\\text{Case 1: bus} = 4,\\quad \\text{Case 2: train} = 3",
+      "why": "She uses a bus **or** a train, never both, so these are two separate cases."
+     },
+     {
+      "math": "\\text{Total} = 4 + 3",
+      "why": "The cases do not overlap, so the addition principle applies."
+     },
+     {
+      "math": "\\text{Total} = 7",
+      "why": "Just add."
+     }
+    ],
+    "answer": "7 routes",
+    "verify": "Eq(4+3,7)",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "An ice cream cone can be a cake cone or a waffle cone, and the flavour can be chocolate, vanilla or strawberry. How many different ice creams are possible?",
+    "steps": [
+     {
+      "math": "\\text{Stage 1 (cone)}: 2 \\text{ choices}",
+      "why": "The first thing you decide is the cone."
+     },
+     {
+      "math": "\\text{Stage 2 (flavour)}: 3 \\text{ choices}",
+      "why": "The second decision is the flavour, and it does not depend on the cone."
+     },
+     {
+      "math": "2 \\times 3 = 6",
+      "why": "You need a cone **and** a flavour, so multiply. A tree diagram would show 2 branches, each splitting into 3 smaller branches: 6 endings."
+     }
+    ],
+    "answer": "6 ice creams",
+    "verify": "Eq(2*3,6)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A college ID code is one letter followed by three digits. There are 26 letters and 10 digits, and repetition is allowed. How many codes are possible?",
+    "steps": [
+     {
+      "math": "\\text{letter}: 26,\\ \\text{digit 1}: 10,\\ \\text{digit 2}: 10,\\ \\text{digit 3}: 10",
+      "why": "There are 4 positions to fill, one after another. Repetition is allowed, so each digit position has all 10 choices."
+     },
+     {
+      "math": "26 \\times 10 \\times 10 \\times 10 = 26 \\times 10^3",
+      "why": "Four successive stages, so multiply."
+     },
+     {
+      "math": "= 26000",
+      "why": "Compute $26 \\times 1000$."
+     }
+    ],
+    "answer": "26000 codes",
+    "verify": "Eq(26*10**3,26000)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A robot must pass through one of 3 security gates, then one of 4 testing arenas, then one of 5 charging stations. How many different routes are possible?",
+    "steps": [
+     {
+      "math": "n_1 = 3,\\ n_2 = 4,\\ n_3 = 5",
+      "why": "Three stages happen one after another."
+     },
+     {
+      "math": "3 \\times 4 \\times 5",
+      "why": "It must pass through a gate **and** an arena **and** a station, so multiply."
+     },
+     {
+      "math": "= 60",
+      "why": "$3 \\times 4 = 12$, then $12 \\times 5 = 60$."
+     }
+    ],
+    "answer": "60 routes",
+    "verify": "Eq(3*4*5,60)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A restaurant offers a set meal made of one of 3 starters and one of 4 mains, or alternatively a single combo plate chosen from 5 combos. How many different orders are possible?",
+    "steps": [
+     {
+      "math": "\\text{Case 1: set meal} = 3 \\times 4 = 12",
+      "why": "Inside this case you choose a starter **and** a main, so multiply."
+     },
+     {
+      "math": "\\text{Case 2: combo plate} = 5",
+      "why": "This case is just one choice from 5."
+     },
+     {
+      "math": "\\text{Total} = 12 + 5",
+      "why": "The customer orders a set meal **or** a combo, not both, so the cases are separate and we add."
+     },
+     {
+      "math": "= 17",
+      "why": "Add."
+     }
+    ],
+    "answer": "17 orders",
+    "verify": "Eq(3*4+5,17)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "How many 3-digit even numbers can be formed using digits 0-9 with no digit repeated? (A 3-digit number cannot start with 0.)",
+    "steps": [
+     {
+      "math": "\\text{Case 1: last digit } 0",
+      "why": "Split by the last digit, because it controls both evenness and the zero restriction."
+     },
+     {
+      "math": "9 \\times 8 = 72",
+      "why": "Last digit is fixed as 0. First digit: any of the other 9 digits. Middle digit: 8 left. So $9 \\times 8$."
+     },
+     {
+      "math": "\\text{Case 2: last digit } 2,4,6,8",
+      "why": "The last digit is a non-zero even digit: 4 choices."
+     },
+     {
+      "math": "4 \\times 8 \\times 8 = 256",
+      "why": "Fill the last digit first (4 ways). The first digit cannot be 0 or the digit already used: $10-2 = 8$ ways. The middle digit can be anything not yet used, including 0: 8 ways."
+     },
+     {
+      "math": "72 + 256 = 328",
+      "why": "The two cases do not overlap (the last digit differs), so add them."
+     }
+    ],
+    "answer": "328",
+    "verify": "Eq(9*8+4*8*8,328)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Counting possible passwords, PINs and vehicle number plates.",
+   "Counting menu, outfit or route combinations in planning problems.",
+   "Estimating how many test cases or configurations a program must handle.",
+   "Foundation for probability: counting favourable and total outcomes."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Adding when the choices are successive stages (for example 3 sizes and 4 toppings gives $3+4$).",
+    "fix": "If you need a choice from **each** group, you are doing stage 1 AND stage 2, so multiply: $3 \\times 4$."
+   },
+   {
+    "mistake": "Multiplying when the options are alternatives (one bus route OR one train route).",
+    "fix": "If you take one item from one group or the other, never both, add the case counts."
+   },
+   {
+    "mistake": "Forgetting that repetition not allowed reduces later choices.",
+    "fix": "After each pick, ask how many options are still left for the next stage."
+   },
+   {
+    "mistake": "Letting a 3-digit number start with 0.",
+    "fix": "Fill the restricted position (first digit) carefully, or split into cases so that the restriction is respected."
+   }
+  ],
+  "examTips": [
+   "Say 'OR means add, AND means multiply' to yourself before you start.",
+   "Fill the most restricted position first; this avoids messy corrections.",
+   "If cases are involved, label each case clearly and check that no outcome belongs to two cases.",
+   "Check small cases by listing a few outcomes if you are unsure."
+  ],
+  "summary": [
+   "Addition principle: separate cases, total = sum of case counts.",
+   "Multiplication principle: successive stages, total = product of stage counts.",
+   "With repetition allowed over $r$ stages of $n$ choices, total = $n^r$.",
+   "Combine them: multiply inside a case, add across cases."
+  ]
+ },
+ "official": [],
+ "id": "ch04-introduction-to-counting-principles",
+ "chapter": 4,
+ "sources": [
+  {
+   "resourceId": "R17",
+   "pages": [
+    1,
+    2,
+    13,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    2,
+    3,
+    4,
+    12,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    10
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

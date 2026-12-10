@@ -1,0 +1,168 @@
+{
+ "title": "Understanding Continuity and Discontinuities",
+ "topics": [
+  "continuity",
+  "conditions",
+  "discontinuities"
+ ],
+ "prerequisites": [
+  "Analytical Methods for Evaluating Limits",
+  "One-Sided Limits and Behaviour"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "A function is continuous at a point if you can draw its graph through that point without lifting your pen. In symbols, three things must hold at $x=a$: $f(a)$ exists, the limit exists, and the limit equals $f(a)$. If any one fails, the function is discontinuous there. This lets us also find unknown constants that make a piecewise function continuous.",
+  "definitions": [
+   {
+    "term": "Continuous at $a$",
+    "meaning": "$f(a)$ exists, $\\lim_{x\\to a}f(x)$ exists, and $\\lim_{x\\to a}f(x)=f(a)$."
+   },
+   {
+    "term": "Removable discontinuity (hole)",
+    "meaning": "The limit exists but $f(a)$ is missing or different. Redefining $f(a)$ fixes it."
+   },
+   {
+    "term": "Jump discontinuity",
+    "meaning": "Left and right limits exist but are different."
+   },
+   {
+    "term": "Infinite discontinuity",
+    "meaning": "The function blows up near $a$, as $\\frac1x$ does at $0$."
+   }
+  ],
+  "properties": [
+   "Polynomials are continuous everywhere.",
+   "A rational function is continuous wherever its denominator is nonzero.",
+   "Sums, products and compositions of continuous functions are continuous.",
+   "For a piecewise function, check LHL, RHL and the function value at the joining point."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions",
+   "ch09-one-sided-limit-criterion"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Is $f(x)=x^2+1$ continuous at $x=2$? Find $\\lim_{x\\to2}f(x)$ and $f(2)$.",
+    "steps": [
+     {
+      "math": "f(2)=2^2+1=5",
+      "why": "Condition 1: the value exists."
+     },
+     {
+      "math": "\\lim_{x\\to2}(x^2+1)=5",
+      "why": "Condition 2: a polynomial allows substitution, so the limit exists."
+     },
+     {
+      "math": "\\lim f=f(2)=5",
+      "why": "Condition 3 holds, so $f$ is continuous at $2$."
+     }
+    ],
+    "answer": "5",
+    "verify": "2**2+1-5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Let $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\neq3$ and $f(3)=k$. Find $k$ so that $f$ is continuous at $3$.",
+    "steps": [
+     {
+      "math": "\\frac{(x-3)(x+3)}{x-3}=x+3",
+      "why": "Factorise and cancel to find the limit."
+     },
+     {
+      "math": "\\lim_{x\\to3}f(x)=6",
+      "why": "Substitute $x=3$ in $x+3$."
+     },
+     {
+      "math": "k=6",
+      "why": "Continuity needs $f(3)=\\lim f$."
+     }
+    ],
+    "answer": "6",
+    "verify": "limit((x**2-9)/(x-3),x,3)-6",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $k$ so $g$ is continuous at $x=1$, where $g(x)=kx+2$ for $x<1$, $g(1)=4$, and $g(x)=x+3$ for $x>1$.",
+    "steps": [
+     {
+      "math": "\\lim_{x\\to1^-}g=k+2",
+      "why": "Use the left piece."
+     },
+     {
+      "math": "\\lim_{x\\to1^+}g=1+3=4",
+      "why": "Use the right piece."
+     },
+     {
+      "math": "k+2=4=g(1)",
+      "why": "All three quantities must be equal."
+     },
+     {
+      "math": "k=2",
+      "why": "Solve."
+     }
+    ],
+    "answer": "2",
+    "verify": "solve(x+2-4,x)[0]-2",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Physical quantities like position and temperature change continuously, so continuity is the mathematical model of 'no sudden teleporting'.",
+   "Continuity is needed before differentiation: only continuous functions can be differentiable."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Checking only that the limit exists and calling the function continuous.",
+    "fix": "Also check $f(a)$ exists and equals the limit."
+   },
+   {
+    "mistake": "Forgetting to compute both one-sided limits at the joining point of a piecewise function.",
+    "fix": "Find LHL and RHL separately, then compare with $f(a)$."
+   },
+   {
+    "mistake": "Thinking a hole is a jump.",
+    "fix": "A hole has equal one-sided limits; a jump has different ones."
+   }
+  ],
+  "examTips": [
+   "Write the three-condition checklist for any continuity question.",
+   "For finding constants, set LHL = RHL = $f(a)$ and solve."
+  ],
+  "summary": [
+   "Continuous at $a$: $f(a)$ exists, limit exists, they are equal.",
+   "Discontinuities: removable, jump, infinite.",
+   "Polynomials are continuous everywhere; rational functions except where the denominator is $0$.",
+   "Solve for constants by equating one-sided limits and the value."
+  ]
+ },
+ "official": [],
+ "id": "ch09-understanding-continuity-and-discontinuities",
+ "chapter": 9,
+ "sources": [
+  {
+   "resourceId": "R12",
+   "pages": [
+    12,
+    13,
+    14,
+    17,
+    1,
+    2,
+    15,
+    16
+   ]
+  },
+  {
+   "resourceId": "R28",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

@@ -1,0 +1,635 @@
+[
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q01",
+  "topics": [
+   "numerical patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "You are 100 m from a wall and every step covers exactly half the remaining distance. How many metres remain after 3 steps?",
+  "answer": {
+   "display": "12.5 m",
+   "canonical": "25/2"
+  },
+  "hints": [
+   "Halve the remaining distance three times.",
+   "100 → 50 → ?"
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "100\\cdot\\frac12=50",
+     "why": "After step 1, half of 100 remains."
+    },
+    {
+     "math": "50\\cdot\\frac12=25",
+     "why": "After step 2."
+    },
+    {
+     "math": "25\\cdot\\frac12=12.5",
+     "why": "After step 3."
+    }
+   ],
+   "concept": "Repeated halving: remaining = 100(1/2)^n."
+  },
+  "verify": "100*Rational(1,2)**3",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q02",
+  "topics": [
+   "numerical patterns"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What does the sequence $a_n=\\frac1n$ approach as $n$ gets very large?",
+  "options": [
+   {
+    "id": "a",
+    "text": "0",
+    "correct": true,
+    "explanation": "Correct: larger n makes 1/n smaller and smaller, tending to 0."
+   },
+   {
+    "id": "b",
+    "text": "1",
+    "correct": false,
+    "explanation": "1 is only the first term; the terms keep falling."
+   },
+   {
+    "id": "c",
+    "text": "It grows without bound",
+    "correct": false,
+    "explanation": "1/n decreases as n grows."
+   },
+   {
+    "id": "d",
+    "text": "The limit does not exist",
+    "correct": false,
+    "explanation": "The terms settle near one number, 0."
+   }
+  ],
+  "answer": {
+   "display": "0",
+   "canonical": "a"
+  },
+  "hints": [
+   "Try n = 10, 100, 1000.",
+   "Is the value getting bigger or smaller?"
+  ],
+  "formulaIds": [
+   "ch09-reciprocal-sequence-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a_{10}=0.1,\\ a_{100}=0.01,\\ a_{1000}=0.001",
+     "why": "Compute some terms."
+    },
+    {
+     "math": "\\text{Terms approach } 0",
+     "why": "They shrink towards $0$."
+    }
+   ],
+   "concept": "The limit of 1/n as n grows is 0."
+  },
+  "verify": "Piecewise((a, Eq(limit(1/n,n,oo),0)), (b, True))",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q03",
+  "topics": [
+   "numerical patterns"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the sequence 100, 50, 25, 12.5, ... becomes exactly 0 after some finite number of steps.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Can you halve a positive number and get exactly 0?"
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "100\\left(\\tfrac12\\right)^n>0 \\text{ for every } n",
+     "why": "A positive number times a positive power of $\\tfrac12$ stays positive."
+    },
+    {
+     "math": "\\text{So it never equals } 0",
+     "why": "It only approaches $0$."
+    }
+   ],
+   "concept": "A sequence can approach a limit without ever reaching it."
+  },
+  "verify": "100*Rational(1,2)**20 == 0",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q04",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "As $x$ approaches $3$, what number does $f(x)=x^2$ approach?",
+  "answer": {
+   "display": "9",
+   "canonical": "9"
+  },
+  "hints": [
+   "Try x = 2.9, 2.99, 3.01.",
+   "Or substitute x = 3."
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(2.9)=8.41,\\ f(2.99)=8.9401",
+     "why": "Left side values."
+    },
+    {
+     "math": "f(3.01)=9.0601",
+     "why": "Right side value."
+    },
+    {
+     "math": "\\lim_{x\\to3}x^2=9",
+     "why": "Both sides head to $9$."
+    }
+   ],
+   "concept": "For simple powers the table points to f(a)."
+  },
+  "verify": "limit(x**2,x,3)",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q05",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Using tables near $x=3$, find $\\lim_{x\\to3}(2x+1)$.",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "Compute f(2.99) and f(3.01).",
+   "Both should be near the same number."
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(2.99)=6.98,\\ f(3.01)=7.02",
+     "why": "Values on both sides of $3$."
+    },
+    {
+     "math": "\\text{Both approach } 7",
+     "why": "They squeeze towards $7$."
+    }
+   ],
+   "concept": "Limit from a two-sided table."
+  },
+  "verify": "limit(2*x+1,x,3)",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q06",
+  "topics": [
+   "numerical patterns"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Consider $c_n=(-1)^n$: $-1, 1, -1, 1,\\dots$ Which statement is correct?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The limit is 0",
+    "correct": false,
+    "explanation": "The terms are always -1 or 1, never near 0."
+   },
+   {
+    "id": "b",
+    "text": "The limit is 1",
+    "correct": false,
+    "explanation": "Half of the terms are -1, not near 1."
+   },
+   {
+    "id": "c",
+    "text": "It does not settle near one number, so no limit",
+    "correct": true,
+    "explanation": "Correct: it alternates between -1 and 1 forever."
+   },
+   {
+    "id": "d",
+    "text": "The limit is -1",
+    "correct": false,
+    "explanation": "Half of the terms are 1, not near -1."
+   }
+  ],
+  "answer": {
+   "display": "It does not settle near one number, so no limit",
+   "canonical": "c"
+  },
+  "hints": [
+   "Do the terms get close to a single number?"
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "c_1=-1,\\ c_2=1,\\ c_3=-1,\\ c_4=1",
+     "why": "The terms alternate forever."
+    },
+    {
+     "math": "\\text{No single number is approached}",
+     "why": "So the limit does not exist."
+    }
+   ],
+   "concept": "A sequence that keeps jumping between two values has no limit."
+  },
+  "verify": "Piecewise((c, Ne((-1)**1,(-1)**2)), (a, True))",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q07",
+  "topics": [
+   "notation"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $g(x)=x^2$ for $x\\neq2$ and $g(2)=10$. True or false: $\\lim_{x\\to2}g(x)=10$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "A limit ignores the value exactly at x = 2.",
+   "What does x^2 approach near 2?"
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{Near }2,\\ g(x)=x^2",
+     "why": "Only values with $x\\neq2$ matter."
+    },
+    {
+     "math": "\\lim_{x\\to2}g(x)=4\\neq10",
+     "why": "The limit is $4$; $g(2)=10$ is a separate number."
+    }
+   ],
+   "concept": "Limit and function value at the point are different things."
+  },
+  "verify": "limit(x**2,x,2)==10",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q08",
+  "topics": [
+   "notation"
+  ],
+  "type": "explain",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In your own words, explain why $\\lim_{n\\to\\infty}\\frac1n=0$ even though $\\frac1n$ is never equal to $0$.",
+  "answer": {
+   "display": "See explanation",
+   "canonical": "The terms get closer to 0 and can be made as close to 0 as we like by taking n large; a limit describes this approach, not reaching."
+  },
+  "hints": [
+   "Think about the walking-to-the-wall story."
+  ],
+  "formulaIds": [
+   "ch09-reciprocal-sequence-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac1n>0 \\text{ for all } n",
+     "why": "So it never equals $0$."
+    },
+    {
+     "math": "\\frac1{1000}=0.001,\\ \\frac1{10^6}=0.000001",
+     "why": "The terms get as close to $0$ as we wish by choosing a bigger $n$."
+    },
+    {
+     "math": "\\text{So } 0 \\text{ is the number approached}",
+     "why": "That is exactly what the word limit means."
+    }
+   ],
+   "concept": "Limit = value approached, not necessarily reached."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q09",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Estimate $\\lim_{x\\to1}\\dfrac{x^2-1}{x-1}$ using a table (note $f(1)$ is undefined).",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Try x = 0.99 and 1.01.",
+   "Compute (x²−1)/(x−1) directly."
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(0.99)=\\frac{0.9801-1}{-0.01}=1.99",
+     "why": "A value just left of $1$."
+    },
+    {
+     "math": "f(1.01)=\\frac{1.0201-1}{0.01}=2.01",
+     "why": "A value just right of $1$."
+    },
+    {
+     "math": "\\text{Both approach } 2",
+     "why": "Even though $f(1)=\\frac00$ is undefined."
+    }
+   ],
+   "concept": "A limit can exist at a point where the function is undefined."
+  },
+  "verify": "limit((x**2-1)/(x-1),x,1)",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q10",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Estimate $\\lim_{x\\to0}\\dfrac{\\sin x}{x}$ (x in radians) from a table.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "Try x = 0.1, 0.01 with a calculator in radian mode.",
+   "sin(0.1) ≈ 0.0998334."
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{\\sin0.1}{0.1}\\approx0.998334",
+     "why": "Calculator, radian mode."
+    },
+    {
+     "math": "\\frac{\\sin0.01}{0.01}\\approx0.999983",
+     "why": "Even closer to $1$."
+    },
+    {
+     "math": "\\frac{\\sin(-0.01)}{-0.01}\\approx0.999983",
+     "why": "The left side agrees."
+    },
+    {
+     "math": "\\text{Limit}=1",
+     "why": "Values squeeze to $1$."
+    }
+   ],
+   "concept": "Table evidence for a famous limit, proved later in calculus."
+  },
+  "verify": "limit(sin(x)/x,x,0)",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q11",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "mcq",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What happens to $f(x)=\\dfrac1{x^2}$ as $x\\to0$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The limit is 0",
+    "correct": false,
+    "explanation": "Denominator near 0 makes the fraction huge, not tiny."
+   },
+   {
+    "id": "b",
+    "text": "The outputs grow without bound, so there is no finite limit",
+    "correct": true,
+    "explanation": "Correct."
+   },
+   {
+    "id": "c",
+    "text": "The limit is 1",
+    "correct": false,
+    "explanation": "No, 1/x² is far above 1 near 0."
+   },
+   {
+    "id": "d",
+    "text": "The limit is -1",
+    "correct": false,
+    "explanation": "1/x² is always positive."
+   }
+  ],
+  "answer": {
+   "display": "The outputs grow without bound, so there is no finite limit",
+   "canonical": "b"
+  },
+  "hints": [
+   "Compute f(0.1), f(0.01), f(0.001)."
+  ],
+  "formulaIds": [
+   "ch09-limit-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(0.1)=100,\\ f(0.01)=10^4,\\ f(0.001)=10^6",
+     "why": "Outputs keep growing."
+    },
+    {
+     "math": "\\text{No finite limit}",
+     "why": "They never settle near a real number."
+    }
+   ],
+   "concept": "Unbounded growth means no finite limit."
+  },
+  "verify": "Piecewise((b, Eq(limit(1/x**2,x,0),oo)), (a, True))",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q12",
+  "topics": [
+   "numerical patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{n\\to\\infty}\\dfrac{2n+1}{n}$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Split the fraction: (2n+1)/n = 2 + 1/n."
+  ],
+  "formulaIds": [
+   "ch09-reciprocal-sequence-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{2n+1}{n}=2+\\frac1n",
+     "why": "Divide each term by $n$."
+    },
+    {
+     "math": "\\frac1n\\to0",
+     "why": "Known sequence limit."
+    },
+    {
+     "math": "2+0=2",
+     "why": "So the limit is $2$."
+    }
+   ],
+   "concept": "Rewrite, then use lim 1/n = 0."
+  },
+  "verify": "limit((2*n+1)/n,n,oo)",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-introduction-and-fundamentals-of-limits-q13",
+  "topics": [
+   "numerical patterns"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\left(\\lim_{n\\to\\infty}\\left(5+\\frac1n\\right),\\ \\lim_{n\\to\\infty}\\left(3-\\frac1{n^2}\\right)\\right)$.",
+  "answer": {
+   "display": "(5, 3)",
+   "canonical": "(5, 3)"
+  },
+  "hints": [
+   "Both extra pieces shrink to 0."
+  ],
+  "formulaIds": [
+   "ch09-reciprocal-sequence-limit"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac1n\\to0 \\Rightarrow 5+\\frac1n\\to5",
+     "why": "The fixed part stays."
+    },
+    {
+     "math": "\\frac1{n^2}\\to0 \\Rightarrow 3-\\frac1{n^2}\\to3",
+     "why": "Same idea."
+    }
+   ],
+   "concept": "Terms of the form constant + small piece approach the constant."
+  },
+  "verify": "(limit(5+1/n,n,oo), limit(3-1/n**2,n,oo))",
+  "status": "auto_verified",
+  "chapter": 9,
+  "lesson": "ch09-introduction-and-fundamentals-of-limits",
+  "generatedBy": "claude"
+ }
+]

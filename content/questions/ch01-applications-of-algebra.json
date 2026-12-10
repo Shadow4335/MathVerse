@@ -42,7 +42,7 @@
    "concept": "Algebraic simplification"
   },
   "verify": "4",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
   "generatedBy": "gemini"
@@ -94,7 +94,7 @@
    "concept": "Linear equation formulation"
   },
   "verify": "9",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
   "generatedBy": "gemini"
@@ -207,7 +207,7 @@
    "concept": "Invariance"
   },
   "verify": "4951",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
   "generatedBy": "gemini",
@@ -311,7 +311,7 @@
    "concept": "Solving a system of linear equations by elimination"
   },
   "verify": "(Rational(11,4), Rational(13,8))",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
   "generatedBy": "gemini",
@@ -355,7 +355,7 @@
    "concept": "Monotonicity/Boundedness"
   },
   "verify": "Interval(0, 1)",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
   "generatedBy": "gemini"

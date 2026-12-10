@@ -1,0 +1,465 @@
+[
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q01",
+  "topics": [
+   "continuity"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: a function with an open circle (hole) at $x=a$ and no defined value there is continuous at $a$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Is $f(a)$ defined?"
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(a)\\text{ undefined}",
+     "why": "Condition 1 fails, so it is not continuous."
+    }
+   ],
+   "concept": "All three conditions are needed."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q02",
+  "topics": [
+   "conditions"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which is NOT one of the three conditions for continuity at $x=a$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$f(a)$ exists",
+    "correct": false,
+    "explanation": "This is condition 1."
+   },
+   {
+    "id": "b",
+    "text": "$\\lim_{x\\to a}f(x)$ exists",
+    "correct": false,
+    "explanation": "This is condition 2."
+   },
+   {
+    "id": "c",
+    "text": "$f$ has a slope at $a$",
+    "correct": true,
+    "explanation": "Differentiability is not required for continuity."
+   },
+   {
+    "id": "d",
+    "text": "$\\lim_{x\\to a}f(x)=f(a)$",
+    "correct": false,
+    "explanation": "This is condition 3."
+   }
+  ],
+  "answer": {
+   "display": "c",
+   "canonical": "c"
+  },
+  "hints": [
+   "Recall the checklist."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{conditions: } f(a),\\ \\lim,\\ \\lim=f(a)",
+     "why": "Slope is not on the list."
+    }
+   ],
+   "concept": "Three conditions."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q03",
+  "topics": [
+   "continuity"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=x^2+1$ is continuous everywhere. What is $\\lim_{x\\to3}f(x)$?",
+  "answer": {
+   "display": "10",
+   "canonical": "10"
+  },
+  "hints": [
+   "Continuous means limit equals $f(3)$."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(3)=9+1=10",
+     "why": "For continuous $f$, $\\lim f=f(a)$."
+    }
+   ],
+   "concept": "Limit equals value."
+  },
+  "verify": "3**2+1",
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q04",
+  "topics": [
+   "continuity"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $k$ so $g$ is continuous at $x=1$: $g(x)=kx+2$ for $x<1$, $g(1)=4$, $g(x)=x+3$ for $x>1$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "LHL is $k+2$; it must equal $4$."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "k+2=4",
+     "why": "LHL, RHL ($=4$) and $g(1)=4$ must agree."
+    },
+    {
+     "math": "k=2",
+     "why": "Solve."
+    }
+   ],
+   "concept": "Equate one-sided limits and value."
+  },
+  "verify": "solve(x+2-4,x)[0]",
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q05",
+  "topics": [
+   "continuity"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=\\dfrac{x^2-25}{x-5}$ for $x\\neq5$ and $f(5)=k$. Find $k$ for continuity at $5$.",
+  "answer": {
+   "display": "10",
+   "canonical": "10"
+  },
+  "hints": [
+   "Find the limit by factorising."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-5)(x+5)}{x-5}=x+5",
+     "why": "Cancel."
+    },
+    {
+     "math": "k=5+5=10",
+     "why": "$f(5)$ must equal the limit."
+    }
+   ],
+   "concept": "Fill a hole."
+  },
+  "verify": "limit((x**2-25)/(x-5),x,5)",
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q06",
+  "topics": [
+   "discontinuities"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What kind of discontinuity does $f(x)=\\dfrac{x^2-4}{x-2}$ have at $x=2$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Removable",
+    "correct": true,
+    "explanation": "The limit is 4 but $f(2)$ is undefined."
+   },
+   {
+    "id": "b",
+    "text": "Jump",
+    "correct": false,
+    "explanation": "Both sides give 4."
+   },
+   {
+    "id": "c",
+    "text": "Infinite",
+    "correct": false,
+    "explanation": "The function stays bounded."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Simplify to $x+2$."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x+2\\to4",
+     "why": "Limit exists, value is undefined: a hole."
+    }
+   ],
+   "concept": "Removable discontinuity."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q07",
+  "topics": [
+   "continuity"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$h(x)=3x+k$ for $x\\le2$ and $h(x)=x^2+1$ for $x>2$. Find $k$ so $h$ is continuous at $2$.",
+  "answer": {
+   "display": "-1",
+   "canonical": "-1"
+  },
+  "hints": [
+   "LHL $=h(2)=6+k$; RHL $=5$."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "6+k=5",
+     "why": "Equate the two sides."
+    },
+    {
+     "math": "k=-1",
+     "why": "Solve."
+    }
+   ],
+   "concept": "Match pieces."
+  },
+  "verify": "solve(6+x-5,x)[0]",
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q08",
+  "topics": [
+   "continuity"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=\\dfrac{\\sqrt{x+1}-1}{x}$ for $x\\neq0$ and $f(0)=k$. Find $k$ for continuity at $0$.",
+  "answer": {
+   "display": "1/2",
+   "canonical": "1/2"
+  },
+  "hints": [
+   "Multiply by the conjugate $\\sqrt{x+1}+1$."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{x}{x(\\sqrt{x+1}+1)}=\\frac1{\\sqrt{x+1}+1}",
+     "why": "Rationalise."
+    },
+    {
+     "math": "k=\\frac12",
+     "why": "Substitute $x=0$."
+    }
+   ],
+   "concept": "Rationalise to fill a hole."
+  },
+  "verify": "limit((sqrt(x+1)-1)/x,x,0)",
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q09",
+  "topics": [
+   "continuity"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=3$ for $x<1$, $f(x)=ax+b$ for $1\\le x\\le2$, $f(x)=7$ for $x>2$. Find $(a,b)$ so $f$ is continuous everywhere.",
+  "answer": {
+   "display": "(4, -1)",
+   "canonical": "(4, -1)"
+  },
+  "hints": [
+   "Continuity at $1$ gives $a+b=3$; at $2$ gives $2a+b=7$."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a+b=3,\\quad 2a+b=7",
+     "why": "Match values at $x=1$ and $x=2$."
+    },
+    {
+     "math": "a=4,\\ b=-1",
+     "why": "Subtract the equations."
+    }
+   ],
+   "concept": "Two joins, two equations."
+  },
+  "verify": "(solve([x+y-3,2*x+y-7],[x,y])[x], solve([x+y-3,2*x+y-7],[x,y])[y])",
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q10",
+  "topics": [
+   "discontinuities"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $f(x)=\\dfrac1x$ is not continuous at $x=0$, and say what kind of discontinuity it is.",
+  "answer": {
+   "display": "$f(0)$ is undefined and $f$ grows without bound near $0$, so the limit does not exist. It is an infinite discontinuity.",
+   "canonical": "f(0) undefined, limit does not exist, infinite discontinuity"
+  },
+  "hints": [
+   "Check all three conditions."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(0)\\text{ undefined};\\ |f|\\to\\infty",
+     "why": "Conditions 1 and 2 fail."
+    }
+   ],
+   "concept": "Infinite discontinuity."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-understanding-continuity-and-discontinuities-q11",
+  "topics": [
+   "discontinuities"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: a jump discontinuity at $a$ means $\\lim_{x\\to a}f(x)$ does not exist.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Jump means LHL $\\neq$ RHL."
+  ],
+  "formulaIds": [
+   "ch09-continuity-conditions",
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{LHL}\\neq\\text{RHL}",
+     "why": "So the two-sided limit does not exist."
+    }
+   ],
+   "concept": "Jump means no limit."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-understanding-continuity-and-discontinuities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

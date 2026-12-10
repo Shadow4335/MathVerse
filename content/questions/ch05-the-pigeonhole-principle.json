@@ -1,0 +1,379 @@
+[
+ {
+  "id": "ch05-the-pigeonhole-principle-q01",
+  "topics": [
+   "pigeonhole"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: among 13 people, at least two must have birthdays in the same month.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "How many months are there?"
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$13 > 12$",
+     "why": "13 people, 12 months."
+    }
+   ],
+   "concept": "Pigeonhole Principle."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q02",
+  "topics": [
+   "pigeonhole"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the minimum number of integers you must choose to be sure two have the same remainder on division by 8?",
+  "answer": {
+   "display": "9",
+   "canonical": "9"
+  },
+  "hints": [
+   "There are 8 possible remainders."
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "8 remainders = 8 holes",
+     "why": "Remainders are $0,\\dots,7$."
+    },
+    {
+     "math": "$8+1 = 9$",
+     "why": "One more than the holes forces a repeat."
+    }
+   ],
+   "concept": "n+1 objects in n boxes."
+  },
+  "verify": "8 + 1",
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q03",
+  "topics": [
+   "pigeonhole"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In the pigeonhole argument that 9 integers include two with the same remainder mod 8, what are the holes?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The 9 integers",
+    "correct": false,
+    "explanation": "These are the pigeons."
+   },
+   {
+    "id": "b",
+    "text": "The remainders 0 to 7",
+    "correct": true,
+    "explanation": "Each integer goes to its remainder box."
+   },
+   {
+    "id": "c",
+    "text": "The number 8",
+    "correct": false,
+    "explanation": "A single number is not a set of boxes."
+   }
+  ],
+  "answer": {
+   "display": "The remainders 0 to 7",
+   "canonical": "b"
+  },
+  "hints": [
+   "Holes are the categories."
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "8 remainder boxes",
+     "why": "Each integer is sorted by remainder."
+    }
+   ],
+   "concept": "Holes are categories."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q04",
+  "topics": [
+   "generalised pigeonhole"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "41 students are assigned to 8 rooms. What is the largest number $m$ such that some room must hold at least $m$ students?",
+  "answer": {
+   "display": "6",
+   "canonical": "6"
+  },
+  "hints": [
+   "Use the ceiling of $N/k$."
+  ],
+  "formulaIds": [
+   "ch05-generalised-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\lceil 41/8 \\rceil = \\lceil 5.125 \\rceil$",
+     "why": "Generalised pigeonhole."
+    },
+    {
+     "math": "$=6$",
+     "why": "Round up."
+    }
+   ],
+   "concept": "Ceiling of N/k."
+  },
+  "similarId": "ch05-the-pigeonhole-principle-q05",
+  "verify": "ceiling(Rational(41,8))",
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q05",
+  "topics": [
+   "generalised pigeonhole"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "100 balls are placed in 7 boxes. At least how many balls must some box contain?",
+  "answer": {
+   "display": "15",
+   "canonical": "15"
+  },
+  "hints": [
+   "$100/7 \\approx 14.3$."
+  ],
+  "formulaIds": [
+   "ch05-generalised-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\lceil 100/7 \\rceil$",
+     "why": "Apply the formula."
+    },
+    {
+     "math": "$=15$",
+     "why": "$14.28...$ rounds up to 15."
+    }
+   ],
+   "concept": "Ceiling guarantee."
+  },
+  "verify": "ceiling(Rational(100,7))",
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q06",
+  "topics": [
+   "pigeonhole"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many cards must be drawn from a standard 52-card deck to be sure at least two have the same suit?",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "There are 4 suits."
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4 suits = 4 holes",
+     "why": "Each card has one suit."
+    },
+    {
+     "math": "$4+1=5$",
+     "why": "Forces a repeat."
+    }
+   ],
+   "concept": "n+1 in n."
+  },
+  "verify": "4 + 1",
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q07",
+  "topics": [
+   "generalised pigeonhole"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many cards must be drawn from a 52-card deck to guarantee at least 3 of the same suit?",
+  "answer": {
+   "display": "9",
+   "canonical": "9"
+  },
+  "hints": [
+   "Worst case: 2 of each suit first."
+  ],
+  "formulaIds": [
+   "ch05-generalised-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Worst case $4\\times 2 = 8$ cards with no 3 alike",
+     "why": "Two per suit."
+    },
+    {
+     "math": "$8+1 = 9$",
+     "why": "The next card makes 3 of a suit."
+    }
+   ],
+   "concept": "k(r-1)+1."
+  },
+  "verify": "4*(3-1)+1",
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q08",
+  "topics": [
+   "pigeonhole"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many integers must be chosen from $\\{1,2,\\dots,20\\}$ to be sure two of them sum to 21?",
+  "answer": {
+   "display": "11",
+   "canonical": "11"
+  },
+  "hints": [
+   "Pair $\\{1,20\\},\\{2,19\\},\\dots$"
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "10 pairs summing to 21",
+     "why": "These are the holes."
+    },
+    {
+     "math": "$10+1=11$",
+     "why": "11 chosen numbers put two in one pair."
+    }
+   ],
+   "concept": "Pair up to build holes."
+  },
+  "verify": "10 + 1",
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-the-pigeonhole-principle-q09",
+  "topics": [
+   "pigeonhole"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why among any 5 points inside a unit square, two are at distance at most $\\sqrt{2}/2$ apart.",
+  "answer": {
+   "display": "Split the square into 4 squares of side 1/2; two points share one, and its diagonal is $\\sqrt2/2$.",
+   "canonical": "explain"
+  },
+  "hints": [
+   "Cut the square into four equal pieces."
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4 sub-squares of side $1/2$",
+     "why": "These are the holes."
+    },
+    {
+     "math": "5 points, so two share a sub-square",
+     "why": "Pigeonhole."
+    },
+    {
+     "math": "Max distance in it = diagonal $=\\sqrt2/2$",
+     "why": "Diagonal of a square of side $1/2$."
+    }
+   ],
+   "concept": "Build holes geometrically."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-the-pigeonhole-principle",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

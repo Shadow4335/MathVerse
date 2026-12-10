@@ -1,0 +1,166 @@
+{
+ "title": "Properties of Relations",
+ "topics": [
+  "reflexive",
+  "symmetric",
+  "transitive",
+  "equivalence"
+ ],
+ "prerequisites": [
+  "Foundations of Relations"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "A relation on a set $A$ is just a set of ordered pairs from $A\\times A$. Some relations behave nicely: everything relates to itself, the relation works in both directions, or it chains along. We give these behaviours names: reflexive, symmetric and transitive. A relation with all three is an equivalence relation. It groups elements that are 'the same' under some rule, like students in the same hostel block.",
+  "definitions": [
+   {
+    "term": "Reflexive",
+    "meaning": "$R$ on $A$ is reflexive if $(a,a)\\in R$ for every $a\\in A$. Every element relates to itself."
+   },
+   {
+    "term": "Symmetric",
+    "meaning": "$R$ is symmetric if $(a,b)\\in R$ implies $(b,a)\\in R$. Every arrow has a return arrow."
+   },
+   {
+    "term": "Transitive",
+    "meaning": "$R$ is transitive if $(a,b)\\in R$ and $(b,c)\\in R$ imply $(a,c)\\in R$. Two steps can be shortcut by one."
+   },
+   {
+    "term": "Equivalence relation",
+    "meaning": "A relation that is reflexive, symmetric and transitive."
+   }
+  ],
+  "properties": [
+   "To show a property holds, prove it for all elements. To show it fails, give one counterexample.",
+   "Reflexive in a diagram: every dot has a self-loop. Symmetric: every arrow has a reverse arrow.",
+   "If $A$ has $n$ elements, there are $2^{n^2}$ relations on $A$, $2^{n^2-n}$ reflexive ones and $2^{n(n+1)/2}$ symmetric ones.",
+   "'Same hostel block', 'same remainder mod $m$' and '$=$' are equivalence relations. '$\\le$' and 'is older than' are not."
+  ],
+  "formulaIds": [
+   "ch13-three-properties",
+   "ch13-count-relations"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "On $A=\\{1,2,3\\}$ let $R=\\{(1,1),(2,2),(3,3),(1,3)\\}$. Test reflexive, symmetric, transitive.",
+    "steps": [
+     {
+      "math": "$(1,1),(2,2),(3,3)\\in R$, so $R$ is reflexive.",
+      "why": "Every element of $A$ has its self pair."
+     },
+     {
+      "math": "$(1,3)\\in R$ but $(3,1)\\notin R$, so $R$ is not symmetric.",
+      "why": "One missing reverse pair is a counterexample."
+     },
+     {
+      "math": "The only chain with $a\\ne b$ is $(1,3)$ followed by $(3,3)$, which gives $(1,3)\\in R$. All other chains use self pairs and give pairs already in $R$. So $R$ is transitive.",
+      "why": "Check every pair of pairs that link up."
+     }
+    ],
+    "answer": "Reflexive yes, symmetric no, transitive yes",
+    "verify": "0",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "On $\\mathbb Z$ define $aRb$ iff $3\\mid (a-b)$. Show $R$ is an equivalence relation.",
+    "steps": [
+     {
+      "math": "$a-a=0=3\\cdot0$, so $aRa$.",
+      "why": "Reflexive: zero is divisible by 3."
+     },
+     {
+      "math": "If $a-b=3k$ then $b-a=3(-k)$, so $bRa$.",
+      "why": "Symmetric: negate the multiple."
+     },
+     {
+      "math": "If $a-b=3k$ and $b-c=3m$ then $a-c=3(k+m)$, so $aRc$.",
+      "why": "Transitive: add the two equations."
+     }
+    ],
+    "answer": "R is reflexive, symmetric and transitive, so it is an equivalence relation",
+    "verify": "(5-2)%3",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "On $\\mathbb R$ define $aRb$ iff $|a-b|\\le 1$. Which properties hold?",
+    "steps": [
+     {
+      "math": "$|a-a|=0\\le1$, so reflexive.",
+      "why": "Distance from a number to itself is 0."
+     },
+     {
+      "math": "$|a-b|=|b-a|$, so symmetric.",
+      "why": "Distance is the same both ways."
+     },
+     {
+      "math": "$0R1$ and $1R2$ but $|0-2|=2>1$, so $0\\not R\\,2$. Not transitive.",
+      "why": "One counterexample kills transitivity."
+     }
+    ],
+    "answer": "Reflexive and symmetric, not transitive, so not an equivalence relation",
+    "verify": "Abs(0-2) > 1",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Grouping students by hostel block, files by type, or integers by remainder all use equivalence relations.",
+   "In programming, equality checks and 'same hash bucket' tests are equivalence relations; sorting order '$\\le$' is not."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Checking only a few pairs and declaring a property true.",
+    "fix": "A property needs a proof for all elements; a counterexample is enough to show it fails."
+   },
+   {
+    "mistake": "Saying a relation with no pair $(a,b)$, $(b,c)$ chain is not transitive.",
+    "fix": "If no chain exists, transitivity holds vacuously."
+   },
+   {
+    "mistake": "Assuming symmetric and transitive together imply reflexive.",
+    "fix": "An element with no pairs at all breaks reflexivity, so reflexivity must be checked separately."
+   }
+  ],
+  "examTips": [
+   "Write a table with three rows: property, holds or not, evidence (proof or counterexample).",
+   "Test reflexive first: it is the fastest check."
+  ],
+  "summary": [
+   "Reflexive: every $(a,a)\\in R$.",
+   "Symmetric: $(a,b)\\in R\\Rightarrow(b,a)\\in R$.",
+   "Transitive: $(a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R$.",
+   "Equivalence relation = all three.",
+   "Counterexample disproves, proof for all elements proves."
+  ]
+ },
+ "official": [],
+ "id": "ch13-properties-of-relations",
+ "chapter": 13,
+ "sources": [
+  {
+   "resourceId": "R03",
+   "pages": [
+    8,
+    9,
+    1,
+    2,
+    10,
+    11,
+    7
+   ]
+  },
+  {
+   "resourceId": "R21",
+   "pages": [
+    5,
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

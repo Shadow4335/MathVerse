@@ -214,7 +214,7 @@
    "concept": "Completing the square converts standard form $ax^2 + bx + c$ into vertex form $a(x - h)^2 + k$, revealing the vertex $(h, k)$ directly."
   },
   "verify": "-2*(x - 3)**2 + 8",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
   "generatedBy": "gemini",

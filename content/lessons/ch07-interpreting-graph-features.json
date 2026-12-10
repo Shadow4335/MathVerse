@@ -1,0 +1,169 @@
+{
+ "title": "Interpreting Graph Features",
+ "topics": [
+  "reading values",
+  "intercepts",
+  "increasing/decreasing"
+ ],
+ "prerequisites": [
+  "Foundations of Graphing"
+ ],
+ "minutes": 50,
+ "sections": {
+  "intro": "Once a graph is drawn, we read it like a report. Heights give function values. Crossings with the axes give intercepts. Moving left to right, the curve rises on some stretches and falls on others, and it turns at peaks and valleys. Each feature answers a different question, and each must be stated with the right kind of number: an input, an output, or an interval.",
+  "definitions": [
+   {
+    "term": "Increasing on an interval",
+    "meaning": "Moving left to right, larger inputs give larger outputs, so the graph rises."
+   },
+   {
+    "term": "Decreasing on an interval",
+    "meaning": "Larger inputs give smaller outputs, so the graph falls."
+   },
+   {
+    "term": "Maximum / minimum",
+    "meaning": "An absolute maximum is the greatest output on the stated domain; an absolute minimum is the least. A local one compares only with nearby outputs."
+   },
+   {
+    "term": "Domain and range",
+    "meaning": "Domain is the set of inputs used by the graph. Range is the set of outputs it reaches."
+   },
+   {
+    "term": "Turning point",
+    "meaning": "A point where the graph changes between rising and falling."
+   }
+  ],
+  "properties": [
+   "Always read a graph from left to right when judging increasing or decreasing.",
+   "An extreme value is an output; the place where it occurs is an input. Report both when asked.",
+   "For $y=ax^2+bx+c$ the turning point is at $x=-\\dfrac{b}{2a}$.",
+   "Increasing and decreasing intervals are given in terms of $x$, never $y$."
+  ],
+  "formulaIds": [
+   "ch07-intercepts",
+   "ch07-quadratic-turning-point"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "For $f(x)=x^2-4$ find $f(-2)$, $f(0)$ and the $x$-intercepts.",
+    "steps": [
+     {
+      "math": "$f(-2)=4-4=0$",
+      "why": "Substitute $x=-2$."
+     },
+     {
+      "math": "$f(0)=0-4=-4$",
+      "why": "Substitute $x=0$; this is also the $y$-intercept."
+     },
+     {
+      "math": "$x^2=4\\Rightarrow x=\\pm2$",
+      "why": "$x$-intercepts solve $f(x)=0$."
+     }
+    ],
+    "answer": "f(0) = -4; x-intercepts at x = -2 and x = 2",
+    "verify": "0**2-4-(-4)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find where $f(x)=x^2-2x-3$ is increasing and decreasing.",
+    "steps": [
+     {
+      "math": "$x=-\\dfrac{-2}{2(1)}=1$",
+      "why": "The turning point of a quadratic is at $x=-b/(2a)$."
+     },
+     {
+      "math": "$a=1>0$",
+      "why": "The parabola opens upward, so it has a valley at $x=1$."
+     },
+     {
+      "math": "Decreasing on $(-\\infty,1)$, increasing on $(1,\\infty)$",
+      "why": "It falls into the valley and rises after it."
+     }
+    ],
+    "answer": "decreasing on (-oo, 1), increasing on (1, oo)",
+    "verify": "2*1-2",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "For $f(x)=-x^2+4x+1$ find the maximum value and where it occurs.",
+    "steps": [
+     {
+      "math": "$x=-\\dfrac{4}{2(-1)}=2$",
+      "why": "Locate the turning point; $a<0$ so it is a peak."
+     },
+     {
+      "math": "$f(2)=-4+8+1$",
+      "why": "The maximum value is the output at that input."
+     },
+     {
+      "math": "$f(2)=5$",
+      "why": "Simplify. The maximum is 5, occurring at $x=2$."
+     }
+    ],
+    "answer": "5",
+    "verify": "(-x**2+4*x+1).subs(x,2)-5",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "A distance-time graph that is flat means the object is stationary.",
+   "The peak of a height-time graph of a thrown ball gives the greatest height reached."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Giving $y$-values as the intervals of increase.",
+    "fix": "Intervals of increase or decrease are intervals of $x$."
+   },
+   {
+    "mistake": "Reporting the maximum as the input where it occurs.",
+    "fix": "The maximum value is an output; state the input separately."
+   },
+   {
+    "mistake": "Reading right to left, which reverses rising and falling.",
+    "fix": "Always read from left to right."
+   }
+  ],
+  "examTips": [
+   "Mark every intercept and turning point before answering any question about the graph.",
+   "Write both the point and the value, for example 'maximum 5 at $x=2$'."
+  ],
+  "summary": [
+   "Intercepts: set $x=0$ for the $y$-intercept, $f(x)=0$ for $x$-intercepts.",
+   "Increasing or decreasing is judged left to right over $x$-intervals.",
+   "Extreme value is an output; its location is an input.",
+   "Quadratic turning point is at $x=-b/(2a)$."
+  ]
+ },
+ "official": [],
+ "id": "ch07-interpreting-graph-features",
+ "chapter": 7,
+ "sources": [
+  {
+   "resourceId": "R14",
+   "pages": [
+    6,
+    1,
+    2,
+    15,
+    16,
+    13,
+    7,
+    9
+   ]
+  },
+  {
+   "resourceId": "R33",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

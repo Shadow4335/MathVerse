@@ -1,0 +1,409 @@
+{
+ "title": "Basics of Circle Equations",
+ "topics": [
+  "standard equation",
+  "general equation",
+  "centre and radius",
+  "completing the square"
+ ],
+ "prerequisites": [],
+ "minutes": 60,
+ "sections": {
+  "intro": "A circle is the simplest curved shape in coordinate geometry. Pick one point, call it the **centre**. Pick one distance, call it the **radius**. The circle is every point in the plane that sits exactly that distance from the centre. Nothing more.\n\nIn this lesson we turn that sentence into an equation. You will see that the equation is just the distance formula written out. Then you will learn to go both ways: from centre and radius to an equation, and from an equation back to centre and radius. The second direction needs a trick called *completing the square*, and we will go slowly through it.\n\nYou only need two earlier ideas: the distance between two points, and expanding a bracket such as $(x-3)^2$.",
+  "definitions": [
+   {
+    "term": "Circle",
+    "meaning": "The set of all points in a plane that are at one fixed distance from one fixed point."
+   },
+   {
+    "term": "Centre",
+    "meaning": "The fixed point $(h,k)$ from which every point of the circle is the same distance away."
+   },
+   {
+    "term": "Radius",
+    "meaning": "The fixed distance $r$ from the centre to any point of the circle. It is always positive."
+   },
+   {
+    "term": "Diameter",
+    "meaning": "A segment through the centre with both ends on the circle. Its length is $2r$ and its midpoint is the centre."
+   },
+   {
+    "term": "Standard (centre-radius) form",
+    "meaning": "$(x-h)^2+(y-k)^2=r^2$. You can read the centre and radius straight off it."
+   },
+   {
+    "term": "General form",
+    "meaning": "$x^2+y^2+2gx+2fy+c=0$. This is the expanded version of the standard form."
+   },
+   {
+    "term": "Completing the square",
+    "meaning": "Adding a suitable number to $x^2+bx$ so that it becomes $(x+\\tfrac b2)^2$. It converts general form to standard form."
+   }
+  ],
+  "properties": [
+   "Standard form: $(x-h)^2+(y-k)^2=r^2$ has centre $(h,k)$ and radius $r$. Note the minus signs: $(y+2)$ means $k=-2$.",
+   "General form $x^2+y^2+2gx+2fy+c=0$ has centre $(-g,-f)$ and radius $\\sqrt{g^2+f^2-c}$.",
+   "For a circle the coefficients of $x^2$ and $y^2$ must be equal and there must be no $xy$ term. Otherwise the curve is not a circle.",
+   "The equation gives a real circle only if $g^2+f^2-c>0$. If it equals $0$ the graph is one point. If it is negative there are no real points.",
+   "The centre of a circle with diameter endpoints $A,B$ is the midpoint of $AB$, and the radius is half of $AB$."
+  ],
+  "formulaIds": [
+   "ch03-distance-formula",
+   "ch03-circle-standard-equation",
+   "ch03-circle-general-equation",
+   "ch03-circle-general-centre-radius"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the distance between $A(1,2)$ and $B(4,6)$.",
+    "steps": [
+     {
+      "math": "\\text{horizontal change}=4-1=3,\\quad \\text{vertical change}=6-2=4",
+      "why": "Distance depends on how far apart the points are across and up."
+     },
+     {
+      "math": "d=\\sqrt{3^2+4^2}=\\sqrt{9+16}",
+      "why": "The distance formula is Pythagoras on the horizontal and vertical changes."
+     },
+     {
+      "math": "d=\\sqrt{25}=5",
+      "why": "Take the square root of the sum."
+     }
+    ],
+    "answer": "$d=5$",
+    "verify": "sqrt((4-1)**2+(6-2)**2)-5",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Write the equation of the circle with centre $(2,-3)$ and radius $4$.",
+    "steps": [
+     {
+      "math": "h=2,\\quad k=-3,\\quad r=4",
+      "why": "Name the three things the standard form needs."
+     },
+     {
+      "math": "(x-2)^2+(y-(-3))^2=4^2",
+      "why": "Substitute into $(x-h)^2+(y-k)^2=r^2$."
+     },
+     {
+      "math": "(x-2)^2+(y+3)^2=16",
+      "why": "$y-(-3)$ becomes $y+3$, and $4^2=16$."
+     }
+    ],
+    "answer": "$(x-2)^2+(y+3)^2=16$",
+    "verify": "expand((x-2)**2+(y+3)**2-16-(x**2+y**2-4*x+6*y-3))",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Read off the centre and radius of $(x-3)^2+(y+2)^2=25$.",
+    "steps": [
+     {
+      "math": "(x-3)^2+(y+2)^2=25 \\;\\longleftrightarrow\\; (x-h)^2+(y-k)^2=r^2",
+      "why": "Match the pattern term by term."
+     },
+     {
+      "math": "h=3,\\quad y+2=y-(-2)\\Rightarrow k=-2",
+      "why": "A plus sign inside the bracket means the centre coordinate is negative."
+     },
+     {
+      "math": "r^2=25\\Rightarrow r=5",
+      "why": "The radius is the positive square root of $r^2$."
+     }
+    ],
+    "answer": "Centre $(3,-2)$, radius $5$",
+    "verify": "sqrt(25)==5 and (-2)*(-1)==2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the circle with centre $(2,-5)$ that passes through $(5,-1)$.",
+    "steps": [
+     {
+      "math": "r=\\sqrt{(5-2)^2+(-1+5)^2}",
+      "why": "The radius is the distance from the centre to a point on the circle."
+     },
+     {
+      "math": "r^2=3^2+4^2=9+16=25",
+      "why": "We only need $r^2$ for the equation, so no square root is required."
+     },
+     {
+      "math": "(x-2)^2+(y+5)^2=25",
+      "why": "Substitute $h=2$, $k=-5$, $r^2=25$."
+     }
+    ],
+    "answer": "$(x-2)^2+(y+5)^2=25$",
+    "verify": "(5-2)**2+(-1+5)**2==25",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the circle whose diameter has endpoints $(-3,2)$ and $(5,8)$.",
+    "steps": [
+     {
+      "math": "\\text{centre}=\\left(\\tfrac{-3+5}{2},\\tfrac{2+8}{2}\\right)=(1,5)",
+      "why": "The centre of a circle is the midpoint of any diameter."
+     },
+     {
+      "math": "r^2=(5-1)^2+(8-5)^2=16+9=25",
+      "why": "The radius is the distance from the centre to an endpoint."
+     },
+     {
+      "math": "(-3-1)^2+(2-5)^2=16+9=25",
+      "why": "Check the other endpoint gives the same $r^2$. It does."
+     },
+     {
+      "math": "(x-1)^2+(y-5)^2=25",
+      "why": "Write the standard form."
+     }
+    ],
+    "answer": "$(x-1)^2+(y-5)^2=25$",
+    "verify": "Rational(-3+5,2)==1 and Rational(2+8,2)==5 and (-3-1)**2+(2-5)**2==25 and (5-1)**2+(8-5)**2==25",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Convert $(x-3)^2+(y+4)^2=36$ into general form.",
+    "steps": [
+     {
+      "math": "x^2-6x+9+y^2+8y+16=36",
+      "why": "Expand $(x-3)^2$ and $(y+4)^2$ using $(a\\pm b)^2=a^2\\pm2ab+b^2$."
+     },
+     {
+      "math": "x^2+y^2-6x+8y+25-36=0",
+      "why": "Move $36$ to the left side so the right side is $0$."
+     },
+     {
+      "math": "x^2+y^2-6x+8y-11=0",
+      "why": "Combine the constants: $25-36=-11$."
+     }
+    ],
+    "answer": "$x^2+y^2-6x+8y-11=0$",
+    "verify": "expand((x-3)**2+(y+4)**2-36-(x**2+y**2-6*x+8*y-11))",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the centre and radius of $x^2+y^2+6x-8y+9=0$.",
+    "steps": [
+     {
+      "math": "2g=6,\\; 2f=-8,\\; c=9\\Rightarrow g=3,\\; f=-4",
+      "why": "Compare with $x^2+y^2+2gx+2fy+c=0$."
+     },
+     {
+      "math": "\\text{centre}=(-g,-f)=(-3,4)",
+      "why": "Use the centre formula from the general form."
+     },
+     {
+      "math": "r=\\sqrt{g^2+f^2-c}=\\sqrt{9+16-9}=\\sqrt{16}=4",
+      "why": "Use the radius formula. The number under the root is positive, so the circle is real."
+     }
+    ],
+    "answer": "Centre $(-3,4)$, radius $4$",
+    "verify": "sqrt(3**2+(-4)**2-9)==4",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Convert $x^2+y^2-10x+4y-20=0$ into standard form by completing the square.",
+    "steps": [
+     {
+      "math": "(x^2-10x)+(y^2+4y)=20",
+      "why": "Group the $x$ terms and $y$ terms and move the constant to the right."
+     },
+     {
+      "math": "\\tfrac{-10}{2}=-5,\\;(-5)^2=25;\\quad \\tfrac42=2,\\;2^2=4",
+      "why": "To complete a square, halve the middle coefficient and square it."
+     },
+     {
+      "math": "(x^2-10x+25)+(y^2+4y+4)=20+25+4",
+      "why": "Add the same numbers to both sides so the equation stays balanced."
+     },
+     {
+      "math": "(x-5)^2+(y+2)^2=49",
+      "why": "Each bracket is now a perfect square. Centre $(5,-2)$, radius $7$."
+     }
+    ],
+    "answer": "$(x-5)^2+(y+2)^2=49$, centre $(5,-2)$, radius $7$",
+    "verify": "expand((x-5)**2+(y+2)**2-49-(x**2+y**2-10*x+4*y-20))",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Does $x^2+y^2-4x+6y+20=0$ represent a real circle?",
+    "steps": [
+     {
+      "math": "(x^2-4x+4)+(y^2+6y+9)=-20+4+9",
+      "why": "Complete both squares, adding $4$ and $9$ to both sides."
+     },
+     {
+      "math": "(x-2)^2+(y+3)^2=-7",
+      "why": "Simplify the right side."
+     },
+     {
+      "math": "\\text{a sum of two squares}\\ge 0\\neq -7",
+      "why": "Real squares are never negative, so no real point can satisfy this."
+     }
+    ],
+    "answer": "No. The equation has no real points, so it is not a real circle.",
+    "verify": "2**2+3**2-20==-7",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Circle with centre G(3,2) and radius 5",
+    "view": [
+     -4,
+     10,
+     -5,
+     9
+    ],
+    "functions": [],
+    "points": [
+     {
+      "x": 3,
+      "y": 2,
+      "label": "G (centre)"
+     },
+     {
+      "x": 6,
+      "y": 6,
+      "label": "P (3+3, 2+4)"
+     }
+    ],
+    "lines": [],
+    "circles": [
+     {
+      "h": 3,
+      "k": 2,
+      "r": 5
+     }
+    ],
+    "segments": [
+     [
+      [
+       3,
+       2
+      ],
+      [
+       6,
+       6
+      ]
+     ]
+    ]
+   },
+   {
+    "title": "Centre (5,-2), radius 7: (x-5)^2+(y+2)^2=49",
+    "view": [
+     -4,
+     14,
+     -10,
+     8
+    ],
+    "functions": [],
+    "points": [
+     {
+      "x": 5,
+      "y": -2,
+      "label": "centre (5,-2)"
+     }
+    ],
+    "lines": [],
+    "circles": [
+     {
+      "h": 5,
+      "k": -2,
+      "r": 7
+     }
+    ],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Radar, Wi-Fi and CCTV coverage: the boundary of the area a device covers is a circle around the device.",
+   "Computer graphics: a circular button or a round sprite is stored as a centre and a radius.",
+   "Engineering drawings: gears, wheels and pipes are modelled by circle equations."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Reading $(y+2)^2$ as centre $y=2$.",
+    "fix": "Write $y+2=y-(-2)$. The centre coordinate is $-2$."
+   },
+   {
+    "mistake": "Taking $r=25$ from $(x-3)^2+(y+2)^2=25$.",
+    "fix": "The right side is $r^2$. Take the square root: $r=5$."
+   },
+   {
+    "mistake": "Calling $x^2+2y^2-4x+3y=0$ a circle.",
+    "fix": "The $x^2$ and $y^2$ coefficients differ, so it is not a circle."
+   },
+   {
+    "mistake": "Adding the completing-the-square number on one side only.",
+    "fix": "Whatever you add on the left, add on the right as well."
+   }
+  ],
+  "examTips": [
+   "First check the equation really is a circle: equal $x^2,y^2$ coefficients and no $xy$ term.",
+   "For general form, a quick route is centre $(-\\tfrac{\\text{coef of }x}{2},-\\tfrac{\\text{coef of }y}{2})$.",
+   "Always compute $g^2+f^2-c$ first. If it is $\\le 0$ there is no real circle."
+  ],
+  "summary": [
+   "Circle = all points at distance $r$ from centre $(h,k)$.",
+   "Standard form: $(x-h)^2+(y-k)^2=r^2$.",
+   "General form: $x^2+y^2+2gx+2fy+c=0$, centre $(-g,-f)$, $r=\\sqrt{g^2+f^2-c}$.",
+   "Complete the square to move from general to standard form.",
+   "Diameter endpoints give the centre (midpoint) and the radius (half the length)."
+  ]
+ },
+ "official": [
+  {
+   "field": "definitions",
+   "resourceId": "R18",
+   "page": 3
+  },
+  {
+   "field": "properties",
+   "resourceId": "R18",
+   "page": 5
+  },
+  {
+   "field": "examples",
+   "resourceId": "R18",
+   "page": 11
+  }
+ ],
+ "id": "ch03-basics-of-circle-equations",
+ "chapter": 3,
+ "sources": [
+  {
+   "resourceId": "R18",
+   "pages": [
+    1,
+    2,
+    20,
+    21,
+    22,
+    12,
+    13,
+    3,
+    4,
+    5,
+    10,
+    11,
+    24
+   ]
+  },
+  {
+   "resourceId": "R36",
+   "pages": [
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

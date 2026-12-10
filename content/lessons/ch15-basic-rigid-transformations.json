@@ -1,0 +1,212 @@
+{
+ "title": "Basic Rigid Transformations",
+ "topics": [
+  "input transformations",
+  "output transformations",
+  "horizontal shifts",
+  "vertical shifts"
+ ],
+ "prerequisites": [
+  "Foundations of Parent Graphs"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Often we already know a graph and the situation changes a little. Instead of redrawing from scratch, we ask: does the change act on the **output** (the height) or on the **input** (the timing)? A shift slides the whole graph without changing its shape. Adding a number outside $f$ moves it up or down. Adding a number inside $f$ moves it left or right, and the direction is the opposite of what the sign suggests.",
+  "definitions": [
+   {
+    "term": "Transformation",
+    "meaning": "A rule that turns the graph of a known function $f$ into a new graph, for example by sliding, flipping or stretching it."
+   },
+   {
+    "term": "Vertical shift",
+    "meaning": "The graph of $y=f(x)+k$. Every output changes by $k$; the graph moves up if $k>0$ and down if $k<0$."
+   },
+   {
+    "term": "Horizontal shift",
+    "meaning": "The graph of $y=f(x-h)$. Every input is delayed by $h$; the graph moves right if $h>0$ and left if $h<0$."
+   },
+   {
+    "term": "Rigid transformation",
+    "meaning": "A change that moves a graph but keeps its shape and size exactly the same."
+   },
+   {
+    "term": "Output / input change",
+    "meaning": "An output change is made outside $f$ (after the function acts). An input change is made inside the brackets (before the function acts)."
+   }
+  ],
+  "properties": [
+   "$y=f(x)+k$ moves every point $(a,b)$ to $(a,\\,b+k)$. The domain stays the same; the range shifts by $k$.",
+   "$y=f(x-h)$ moves every point $(a,b)$ to $(a+h,\\,b)$. The range stays the same; the domain shifts by $h$.",
+   "Inside changes act opposite to the sign: $f(x+3)$ moves the graph 3 units LEFT, because we need $x=-3$ to get the old input $0$.",
+   "Combined: $y=f(x-h)+k$ moves each point $(a,b)$ to $(a+h,\\,b+k)$. The order of a pure shift in $x$ and a shift in $y$ does not matter.",
+   "A shift never changes the shape: widths, heights between features, and symmetry of the graph itself are kept."
+  ],
+  "formulaIds": [
+   "ch15-vertical-shift",
+   "ch15-horizontal-shift"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "The graph of $f(x)=x^2$ has vertex $(0,0)$. Find the vertex of $g(x)=x^2-3$.",
+    "steps": [
+     {
+      "math": "g(x)=f(x)-3",
+      "why": "The 3 is subtracted outside the function, so it is an output change."
+     },
+     {
+      "math": "k=-3",
+      "why": "Compare with $f(x)+k$; a negative $k$ means a move down."
+     },
+     {
+      "math": "(0,0)\\to(0,-3)",
+      "why": "Only the $y$-coordinate changes, by $-3$."
+     }
+    ],
+    "answer": "Vertex $(0,-3)$",
+    "verify": "(0**2-3)+3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Describe how $g(x)=(x-2)^2+1$ comes from $f(x)=x^2$ and give the new vertex.",
+    "steps": [
+     {
+      "math": "g(x)=f(x-2)+1",
+      "why": "Rewrite in terms of $f$: the $-2$ is inside, the $+1$ is outside."
+     },
+     {
+      "math": "x-2:\\ \\text{right }2",
+      "why": "An inside $x-h$ with $h=2$ moves the graph right by 2."
+     },
+     {
+      "math": "+1:\\ \\text{up }1",
+      "why": "The outside $+1$ moves the graph up by 1."
+     },
+     {
+      "math": "(0,0)\\to(2,1)",
+      "why": "Apply both moves to the vertex."
+     }
+    ],
+    "answer": "Right 2, up 1; vertex $(2,1)$",
+    "verify": "(2-2)**2+1-1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The point $(3,4)$ lies on $y=f(x)$. Find the matching point on $y=f(x+1)-2$.",
+    "steps": [
+     {
+      "math": "f(x+1)\\Rightarrow x\\to x-1",
+      "why": "Inside $+1$ means left 1, so every $x$-coordinate drops by 1."
+     },
+     {
+      "math": "-2\\Rightarrow y\\to y-2",
+      "why": "Outside $-2$ means down 2."
+     },
+     {
+      "math": "(3,4)\\to(2,2)",
+      "why": "Check: at $x=2$, $f(2+1)-2=f(3)-2=4-2=2$."
+     }
+    ],
+    "answer": "$(2,2)$",
+    "verify": "(3-1)-2",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Shifts of y = x^2",
+    "view": [
+     -5,
+     5,
+     -3,
+     8
+    ],
+    "functions": [
+     {
+      "expr": "x^2",
+      "label": "y = x^2"
+     },
+     {
+      "expr": "(x-2)^2+1",
+      "label": "y = (x-2)^2 + 1"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 0,
+      "label": "O"
+     },
+     {
+      "x": 2,
+      "y": 1,
+      "label": "(2,1)"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "A sensor reading starts at the wrong baseline: adding a constant offset is a vertical shift. A machine that starts 5 seconds late produces the same response delayed by 5, which is $f(t-5)$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Thinking $f(x+3)$ moves the graph right because of the plus sign.",
+    "fix": "Inside changes go the opposite way: $f(x+3)$ moves LEFT 3. Ask which $x$ gives the old input."
+   },
+   {
+    "mistake": "Shifting the domain when the change is outside $f$ (or the range when it is inside).",
+    "fix": "Outside $+k$ changes only outputs and the range; inside $x-h$ changes only inputs and the domain."
+   },
+   {
+    "mistake": "Reading $(x-2)^2+1$ as 'left 2'.",
+    "fix": "Rewrite as $f(x-2)+1$; $x-2$ means right 2."
+   }
+  ],
+  "examTips": [
+   "Track one key point (vertex, endpoint, intercept) through the shift and redraw the shape around it.",
+   "Say aloud: inside = $x$-direction, opposite sign; outside = $y$-direction, same sign."
+  ],
+  "summary": [
+   "$f(x)+k$: up by $k$ (down if $k<0$).",
+   "$f(x-h)$: right by $h$ (left if $h<0$).",
+   "Inside changes work on inputs with reversed direction; outside changes work on outputs.",
+   "Shifts keep the shape; only domain or range moves."
+  ]
+ },
+ "official": [],
+ "id": "ch15-basic-rigid-transformations",
+ "chapter": 15,
+ "sources": [
+  {
+   "resourceId": "R01",
+   "pages": [
+    3,
+    4,
+    1,
+    2,
+    5,
+    12,
+    13,
+    10,
+    11,
+    8,
+    9
+   ]
+  },
+  {
+   "resourceId": "R20",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

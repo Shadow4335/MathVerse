@@ -1,0 +1,373 @@
+[
+ {
+  "id": "ch07-foundations-of-graphing-q01",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $f(x)=3x-2$, find $f(5)$.",
+  "answer": {
+   "display": "13",
+   "canonical": "13"
+  },
+  "hints": [
+   "Replace $x$ by 5."
+  ],
+  "formulaIds": [
+   "ch07-point-on-graph"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$f(5)=3(5)-2=13$",
+     "why": "Substitute and simplify."
+    }
+   ],
+   "concept": "Reading a function value is substitution."
+  },
+  "similarId": "ch07-foundations-of-graphing-q04",
+  "verify": "3*5-2",
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q02",
+  "topics": [
+   "plotting points"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which point lies on the graph of $y=2x+1$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$(2, 4)$",
+    "correct": false,
+    "explanation": "At $x=2$, $y=5$, not 4."
+   },
+   {
+    "id": "b",
+    "text": "$(2, 5)$",
+    "correct": true,
+    "explanation": "$2(2)+1=5$."
+   },
+   {
+    "id": "c",
+    "text": "$(5, 2)$",
+    "correct": false,
+    "explanation": "At $x=5$, $y=11$."
+   },
+   {
+    "id": "d",
+    "text": "$(1, 2)$",
+    "correct": false,
+    "explanation": "At $x=1$, $y=3$."
+   }
+  ],
+  "answer": {
+   "display": "(2, 5)",
+   "canonical": "b"
+  },
+  "hints": [
+   "Substitute the $x$-value of each option."
+  ],
+  "formulaIds": [
+   "ch07-point-on-graph"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2(2)+1=5$",
+     "why": "Only $(2,5)$ satisfies the rule."
+    }
+   ],
+   "concept": "A point is on the graph if its coordinates satisfy the rule."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q03",
+  "topics": [
+   "plotting points"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: the point $(0, -3)$ lies on the $y$-axis.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "What is the $x$-coordinate of every point on the $y$-axis?"
+  ],
+  "formulaIds": [
+   "ch07-intercepts"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x=0$",
+     "why": "Every point on the $y$-axis has $x$-coordinate $0$."
+    }
+   ],
+   "concept": "Axis points have one coordinate zero."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q04",
+  "topics": [
+   "intercepts"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the $y$-intercept value of $y=x^2-4x+3$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Set $x=0$."
+  ],
+  "formulaIds": [
+   "ch07-intercepts"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$y(0)=3$",
+     "why": "Put $x=0$; only the constant remains."
+    }
+   ],
+   "concept": "The $y$-intercept is $f(0)$."
+  },
+  "similarId": "ch07-foundations-of-graphing-q01",
+  "verify": "(x**2-4*x+3).subs(x,0)",
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q05",
+  "topics": [
+   "intercepts"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find all $x$-intercepts (the $x$-values) of $y=x^2-5x+6$.",
+  "answer": {
+   "display": "{2, 3}",
+   "canonical": "{2, 3}"
+  },
+  "hints": [
+   "Set $y=0$ and factor."
+  ],
+  "formulaIds": [
+   "ch07-intercepts"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(x-2)(x-3)=0$",
+     "why": "Factor the quadratic set equal to zero."
+    },
+    {
+     "math": "$x=2,3$",
+     "why": "Each factor can be zero."
+    }
+   ],
+   "concept": "$x$-intercepts are roots of $f(x)=0$."
+  },
+  "verify": "solve(x**2-5*x+6,x)",
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q06",
+  "topics": [
+   "tables and graphs"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A straight line passes through $(0, 1)$ and $(2, 5)$. Write its equation as $y$ in terms of $x$ (give the right-hand side).",
+  "answer": {
+   "display": "2x+1",
+   "canonical": "2*x+1"
+  },
+  "hints": [
+   "Slope is rise over run.",
+   "The $y$-intercept is given."
+  ],
+  "formulaIds": [
+   "ch07-point-on-graph"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$m=\\frac{5-1}{2-0}=2$",
+     "why": "Slope from the two points."
+    },
+    {
+     "math": "$y=2x+1$",
+     "why": "The point $(0,1)$ gives the intercept $1$."
+    }
+   ],
+   "concept": "A line is fixed by slope and intercept."
+  },
+  "verify": "2*x+1",
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q07",
+  "topics": [
+   "plotting points"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The graphs of $y=x^2$ and $y=x+2$ meet at two points. Give the one with positive $x$.",
+  "answer": {
+   "display": "(2, 4)",
+   "canonical": "(2, 4)"
+  },
+  "hints": [
+   "Set $x^2=x+2$.",
+   "Factor $x^2-x-2$."
+  ],
+  "formulaIds": [
+   "ch07-point-on-graph"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x^2-x-2=0$",
+     "why": "At a meeting point both $y$ values are equal."
+    },
+    {
+     "math": "$(x-2)(x+1)=0$",
+     "why": "Factor."
+    },
+    {
+     "math": "$x=2,\\ y=4$",
+     "why": "Take the positive root and find $y$."
+    }
+   ],
+   "concept": "Intersections solve $f(x)=g(x)$."
+  },
+  "verify": "(2, 4)",
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q08",
+  "topics": [
+   "functions through graphs"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the domain of $f(x)=\\dfrac{\\sqrt{x-1}}{x-5}$.",
+  "answer": {
+   "display": "[1, 5) U (5, oo)",
+   "canonical": "Union(Interval.Ropen(1, 5), Interval.open(5, oo))"
+  },
+  "hints": [
+   "The root needs $x-1\\ge 0$.",
+   "The denominator cannot be zero."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x\\ge 1$",
+     "why": "The square root needs a non-negative input."
+    },
+    {
+     "math": "$x\\ne 5$",
+     "why": "Division by zero is undefined."
+    }
+   ],
+   "concept": "The graph exists only over the domain."
+  },
+  "verify": "Union(Interval.Ropen(1, 5), Interval.open(5, oo))",
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch07-foundations-of-graphing-q09",
+  "topics": [
+   "functions through graphs"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the circle $x^2+y^2=1$ is not the graph of a function of $x$.",
+  "answer": {
+   "display": "A vertical line such as $x=0$ meets the circle at two points, $(0,1)$ and $(0,-1)$, so one input has two outputs.",
+   "canonical": "fails vertical line test: one x gives two y values"
+  },
+  "hints": [
+   "Try the vertical line $x=0$."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "$y=\\pm\\sqrt{1-x^2}$",
+     "why": "Solving for $y$ gives two values for most $x$."
+    }
+   ],
+   "concept": "A function gives exactly one output per input."
+  },
+  "verify": null,
+  "chapter": 7,
+  "lesson": "ch07-foundations-of-graphing",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

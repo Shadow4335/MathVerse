@@ -1,0 +1,227 @@
+{
+ "title": "Quadratic Inequalities",
+ "topics": [
+  "quadratic inequalities",
+  "critical points",
+  "sign charts",
+  "interval testing"
+ ],
+ "prerequisites": [
+  "Solving Linear Inequalities"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Linear inequalities have one boundary point. Quadratic inequalities such as $x^2-7x+10>0$ have curved boundaries and usually two. The method is always the same. First find where the expression equals zero. These critical points cut the number line into regions. The sign of the expression cannot change inside a region, so test one value per region and keep the regions that satisfy the inequality. Roots are not the final answer. They only tell you where the sign can change.",
+  "definitions": [
+   {
+    "term": "Quadratic inequality",
+    "meaning": "An inequality like $ax^2+bx+c>0$ (or $<,\\ge,\\le$) with $a\\ne 0$."
+   },
+   {
+    "term": "Critical points",
+    "meaning": "The values of $x$ where the expression equals zero (or is undefined for fractions)."
+   },
+   {
+    "term": "Sign chart",
+    "meaning": "A number line split at the critical points, showing the sign of the expression in each region."
+   },
+   {
+    "term": "Test value",
+    "meaning": "One easy number from a region, used to find the sign of the whole region."
+   },
+   {
+    "term": "Wavy curve method",
+    "meaning": "Start with the sign in the far right region and switch sign across each root of odd multiplicity."
+   }
+  ],
+  "properties": [
+   "If $(x-p)(x-q)>0$ with $p<q$, then $x<p$ or $x>q$.",
+   "If $(x-p)(x-q)<0$ with $p<q$, then $p<x<q$.",
+   "Use square brackets at roots only for $\\le$ or $\\ge$; roots are excluded for $<$ or $>$.",
+   "A squared factor $(x-r)^2$ does not change the sign at $r$, but makes the expression zero there.",
+   "For a fraction, points that make the denominator zero are always excluded."
+  ],
+  "formulaIds": [
+   "ch08-quadratic-sign-rule",
+   "ch08-sign-chart-method"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Solve $x^2-7x+10>0$.",
+    "steps": [
+     {
+      "math": "(x-2)(x-5)>0",
+      "why": "Factor to find the critical points 2 and 5."
+     },
+     {
+      "math": "\\text{test }x=0:\\ 10>0;\\ x=3:\\ -2<0;\\ x=6:\\ 4>0",
+      "why": "One test value in each of the three regions."
+     },
+     {
+      "math": "x<2 \\text{ or } x>5",
+      "why": "Keep the regions where the expression is positive."
+     }
+    ],
+    "answer": "$(-\\infty,2)\\cup(5,\\infty)$",
+    "verify": "(2**2-7*2+10, 5**2-7*5+10, 3**2-7*3+10)==(0,0,-2)",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Solve $x^2-x-6\\le 0$.",
+    "steps": [
+     {
+      "math": "(x-3)(x+2)\\le 0",
+      "why": "Factor; critical points are $-2$ and $3$."
+     },
+     {
+      "math": "\\text{sign: }+,\\ -,\\ +",
+      "why": "The parabola opens upward, so it is negative only between the roots."
+     },
+     {
+      "math": "-2\\le x\\le 3",
+      "why": "The inequality is $\\le$, so the roots are included."
+     }
+    ],
+    "answer": "$[-2,3]$",
+    "verify": "((-2)**2-(-2)-6)+(3**2-3-6)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Battery use is $B(x)=x^2+4x$ with $0\\le x\\le 10$. Find the brightness levels with $B(x)\\le 45$.",
+    "steps": [
+     {
+      "math": "x^2+4x-45\\le 0",
+      "why": "Move 45 to the left side."
+     },
+     {
+      "math": "(x+9)(x-5)\\le 0 \\Rightarrow -9\\le x\\le 5",
+      "why": "Factor and read the region between the roots."
+     },
+     {
+      "math": "0\\le x\\le 5",
+      "why": "Intersect with the allowed range $0\\le x\\le 10$."
+     }
+    ],
+    "answer": "$0\\le x\\le 5$",
+    "verify": "5**2+4*5-45",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Solve $\\dfrac{(x-4)^2}{x+1}>0$.",
+    "steps": [
+     {
+      "math": "x=4,\\ x=-1",
+      "why": "Critical points: numerator zero at 4, denominator zero at $-1$."
+     },
+     {
+      "math": "(x-4)^2\\ge 0 \\text{ always}",
+      "why": "A square is never negative, so the sign depends only on $x+1$."
+     },
+     {
+      "math": "x>-1,\\ x\\ne 4",
+      "why": "Need $x+1>0$; at $x=4$ the value is 0, not $>0$."
+     }
+    ],
+    "answer": "$(-1,4)\\cup(4,\\infty)$",
+    "verify": "(0-4)**2/(0+1) > 0",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "y = x^2 - 7x + 10",
+    "view": [
+     -1,
+     8,
+     -4,
+     12
+    ],
+    "functions": [
+     {
+      "expr": "x^2-7*x+10",
+      "label": "y = x^2 - 7x + 10"
+     }
+    ],
+    "points": [
+     {
+      "x": 2,
+      "y": 0,
+      "label": "x = 2"
+     },
+     {
+      "x": 5,
+      "y": 0,
+      "label": "x = 5"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Keeping a quantity within a limit, such as battery use below 45 units per hour.",
+   "Finding when a projectile is above a given height."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Giving the roots as the answer.",
+    "fix": "Roots only split the line. Test each region and choose the correct ones."
+   },
+   {
+    "mistake": "Writing $x^2>9$ as $x>3$ only.",
+    "fix": "Factor: $(x-3)(x+3)>0$ gives $x<-3$ or $x>3$."
+   },
+   {
+    "mistake": "Cancelling a factor containing $x$ from both sides.",
+    "fix": "Move everything to one side and factor instead."
+   }
+  ],
+  "examTips": [
+   "Always bring all terms to one side, with 0 on the other.",
+   "Sketch the sign line and mark open or closed circles before writing the answer."
+  ],
+  "summary": [
+   "Find critical points by setting the expression to zero.",
+   "Test one value per region to get the signs.",
+   "Upward parabola: $>0$ outside the roots, $<0$ between them.",
+   "Exclude denominator zeros; include roots only for $\\le,\\ge$.",
+   "Check the answer against any context limits."
+  ]
+ },
+ "official": [],
+ "id": "ch08-quadratic-inequalities",
+ "chapter": 8,
+ "sources": [
+  {
+   "resourceId": "R13",
+   "pages": [
+    14,
+    15,
+    11,
+    12,
+    13,
+    9,
+    10,
+    3,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    1,
+    2,
+    10
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

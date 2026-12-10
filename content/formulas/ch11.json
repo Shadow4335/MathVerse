@@ -1,0 +1,196 @@
+[
+ {
+  "id": "ch11-division-algorithm",
+  "name": "Division with remainder",
+  "latex": "a = nq + r,\\quad 0\\le r<n",
+  "explanation": "Every integer $a$ splits uniquely into complete groups of $n$ plus a leftover smaller than $n$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "dividend"
+   },
+   {
+    "symbol": "n",
+    "meaning": "divisor (positive)"
+   },
+   {
+    "symbol": "q",
+    "meaning": "quotient"
+   },
+   {
+    "symbol": "r",
+    "meaning": "remainder"
+   }
+  ],
+  "conditions": [
+   "$n>0$",
+   "$0\\le r<n$"
+  ],
+  "whenToUse": "Whenever you divide and need quotient and remainder, including negative $a$.",
+  "example": {
+   "problem": "Write $36$ as $8q+r$.",
+   "steps": [
+    "$8\\times4=32$",
+    "$36-32=4$"
+   ],
+   "answer": "$q=4$, $r=4$",
+   "verify": "36 - (8*4 + 4)"
+  },
+  "mistakes": [
+   "Remainder not smaller than divisor",
+   "Negative remainder"
+  ],
+  "chapter": 11,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-modulo-definition",
+  "name": "Modulo (standard remainder)",
+  "latex": "a \\bmod n = r \\iff a = nq + r,\\ 0\\le r<n",
+  "explanation": "$a\\bmod n$ is the landing position of $a$ on a cycle of $n$ positions. Its negative representative is $r-n$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "any integer"
+   },
+   {
+    "symbol": "n",
+    "meaning": "modulus"
+   },
+   {
+    "symbol": "r",
+    "meaning": "standard remainder"
+   }
+  ],
+  "conditions": [
+   "$n>0$"
+  ],
+  "whenToUse": "To reduce any integer, including negatives, to a position in $0..n-1$.",
+  "example": {
+   "problem": "Find $-23\\bmod 7$.",
+   "steps": [
+    "$-23+28=5$"
+   ],
+   "answer": "5",
+   "verify": "Mod(-23, 7) - 5"
+  },
+  "mistakes": [
+   "Leaving a negative result as the standard remainder"
+  ],
+  "chapter": 11,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-congruence-definition",
+  "name": "Congruence modulo n",
+  "latex": "a\\equiv b \\pmod n \\iff n\\mid (a-b)",
+  "explanation": "Two integers are congruent when they leave the same remainder, equivalently when their difference is a multiple of $n$.",
+  "variables": [
+   {
+    "symbol": "a, b",
+    "meaning": "integers"
+   },
+   {
+    "symbol": "n",
+    "meaning": "modulus"
+   }
+  ],
+  "conditions": [
+   "$n>0$"
+  ],
+  "whenToUse": "To test or state that two numbers are in the same remainder family.",
+  "example": {
+   "problem": "Is $38\\equiv14\\pmod 6$?",
+   "steps": [
+    "$38-14=24$",
+    "$6\\mid24$"
+   ],
+   "answer": "Yes",
+   "verify": "Mod(38-14, 6)"
+  },
+  "mistakes": [
+   "Forgetting to check that the difference is a multiple of $n$"
+  ],
+  "chapter": 11,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-congruence-properties",
+  "name": "Congruence arithmetic rules",
+  "latex": "a\\equiv b,\\ c\\equiv d \\Rightarrow a\\pm c\\equiv b\\pm d,\\ ac\\equiv bd,\\ a^k\\equiv b^k \\pmod n",
+  "explanation": "Sums, differences, products and powers can be computed using reduced remainders.",
+  "variables": [
+   {
+    "symbol": "a,b,c,d",
+    "meaning": "integers"
+   },
+   {
+    "symbol": "k",
+    "meaning": "non-negative integer power"
+   }
+  ],
+  "conditions": [
+   "same modulus $n$ throughout",
+   "division/cancellation needs care"
+  ],
+  "whenToUse": "To simplify big sums, products and powers before taking a remainder.",
+  "example": {
+   "problem": "Remainder of $47\\times53$ mod 9.",
+   "steps": [
+    "$47\\equiv2$, $53\\equiv8$",
+    "$16\\equiv7$"
+   ],
+   "answer": "7",
+   "verify": "Mod(47*53, 9) - 7"
+  },
+  "mistakes": [
+   "Cancelling a factor that shares a factor with $n$"
+  ],
+  "chapter": 11,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-power-cycle",
+  "name": "Power cycles modulo n",
+  "latex": "a^m\\equiv1\\pmod n \\Rightarrow a^k\\equiv a^{k\\bmod m}\\pmod n",
+  "explanation": "If a power of $a$ returns to 1, powers repeat with that cycle length, so exponents reduce modulo $m$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base"
+   },
+   {
+    "symbol": "m",
+    "meaning": "cycle length with $a^m\\equiv1$"
+   },
+   {
+    "symbol": "k",
+    "meaning": "exponent"
+   }
+  ],
+  "conditions": [
+   "$a^m\\equiv1\\pmod n$"
+  ],
+  "whenToUse": "For huge powers, last digits and large remainders.",
+  "example": {
+   "problem": "Remainder of $2^{100}$ mod 7.",
+   "steps": [
+    "$2^3\\equiv1$",
+    "$100=3(33)+1$",
+    "$2^{100}\\equiv2$"
+   ],
+   "answer": "2",
+   "verify": "Mod(2**100, 7) - 2"
+  },
+  "mistakes": [
+   "Reducing the exponent modulo $n$ instead of the cycle length"
+  ],
+  "chapter": 11,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

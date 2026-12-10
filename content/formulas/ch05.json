@@ -1,0 +1,374 @@
+[
+ {
+  "id": "ch05-inclusion-exclusion-two-sets",
+  "name": "Inclusion-Exclusion for Two Sets",
+  "latex": "|A\\cup B|=|A|+|B|-|A\\cap B|",
+  "explanation": "Adding the sizes counts the overlap twice, so subtract it once.",
+  "variables": [
+   {
+    "symbol": "A, B",
+    "meaning": "finite sets"
+   },
+   {
+    "symbol": "|A\\cap B|",
+    "meaning": "number in both"
+   }
+  ],
+  "conditions": [
+   "Sets are finite"
+  ],
+  "whenToUse": "Counting elements in at least one of two overlapping groups.",
+  "example": {
+   "problem": "In a class of 60, 35 take Coding, 28 take Robotics, 12 take both. How many take at least one?",
+   "steps": [
+    "35 + 28 - 12"
+   ],
+   "answer": "51",
+   "verify": "35+28-12-51"
+  },
+  "mistakes": [
+   "Forgetting to subtract the overlap."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-inclusion-exclusion-three-sets",
+  "name": "Inclusion-Exclusion for Three Sets",
+  "latex": "|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|",
+  "explanation": "Add singles, subtract pair overlaps, add back the triple overlap.",
+  "variables": [
+   {
+    "symbol": "A, B, C",
+    "meaning": "finite sets"
+   }
+  ],
+  "conditions": [
+   "Sets are finite"
+  ],
+  "whenToUse": "Counting elements in at least one of three overlapping sets.",
+  "example": {
+   "problem": "|A|=10,|B|=8,|C|=6, each pair overlap 3, triple overlap 1. Find |A∪B∪C|.",
+   "steps": [
+    "10+8+6=24",
+    "pairs: 9",
+    "24-9+1=16"
+   ],
+   "answer": "16",
+   "verify": "10+8+6-3*3+1-16"
+  },
+  "mistakes": [
+   "Forgetting to add back the triple overlap."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-multiples-count",
+  "name": "Counting Multiples",
+  "latex": "\\left\\lfloor \\frac{N}{d}\\right\\rfloor",
+  "explanation": "The number of multiples of d from 1 to N is the floor of N/d. For 'divisible by a or b' use lcm(a,b) for the overlap.",
+  "variables": [
+   {
+    "symbol": "N",
+    "meaning": "upper limit"
+   },
+   {
+    "symbol": "d",
+    "meaning": "divisor"
+   }
+  ],
+  "conditions": [
+   "N, d positive integers"
+  ],
+  "whenToUse": "Counting integers divisible by given numbers.",
+  "example": {
+   "problem": "How many integers from 1 to 100 are divisible by 4 or 6?",
+   "steps": [
+    "floor(100/4)=25",
+    "floor(100/6)=16",
+    "lcm=12: floor(100/12)=8",
+    "25+16-8=33"
+   ],
+   "answer": "33",
+   "verify": "floor(Rational(100,4))+floor(Rational(100,6))-floor(Rational(100,12))-33"
+  },
+  "mistakes": [
+   "Using the product 24 instead of the lcm 12 for the overlap."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-complement-rule",
+  "name": "Complement Rule",
+  "latex": "|A^c|=|U|-|A|",
+  "explanation": "Count what you do not want and subtract from the total.",
+  "variables": [
+   {
+    "symbol": "U",
+    "meaning": "universe"
+   },
+   {
+    "symbol": "A^c",
+    "meaning": "elements not in A"
+   }
+  ],
+  "conditions": [
+   "A is a subset of U"
+  ],
+  "whenToUse": "When 'not' or 'at least one' is easier counted via the opposite.",
+  "example": {
+   "problem": "How many integers from 1 to 100 are not divisible by 5?",
+   "steps": [
+    "100 - 20 = 80"
+   ],
+   "answer": "80",
+   "verify": "100-20-80"
+  },
+  "mistakes": [
+   "Using the wrong universe."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-double-counting-identity",
+  "name": "Double Counting Identity",
+  "latex": "k\\binom{n}{k}=n\\binom{n-1}{k-1}",
+  "explanation": "Count committees of k with a chosen leader in two ways to get both sides.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "people"
+   },
+   {
+    "symbol": "k",
+    "meaning": "committee size"
+   }
+  ],
+  "conditions": [
+   "1 <= k <= n"
+  ],
+  "whenToUse": "Proving identities by counting one set in two ways.",
+  "example": {
+   "problem": "Check the identity for n=5, k=2.",
+   "steps": [
+    "2*C(5,2)=20",
+    "5*C(4,1)=20"
+   ],
+   "answer": "20",
+   "verify": "2*binomial(5,2)-5*binomial(4,1)"
+  },
+  "mistakes": [
+   "Counting the two sides as different sets."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-pigeonhole",
+  "name": "Pigeonhole Principle",
+  "latex": "n+1 \\text{ objects in } n \\text{ boxes} \\Rightarrow \\text{some box has} \\ge 2",
+  "explanation": "If objects outnumber boxes, some box holds two or more.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "number of boxes"
+   }
+  ],
+  "conditions": [
+   "Each object goes in exactly one box"
+  ],
+  "whenToUse": "Proving that a repeat or collision must occur.",
+  "example": {
+   "problem": "Nine integers, remainders mod 8: must two match?",
+   "steps": [
+    "8 boxes, 9 integers",
+    "9 > 8"
+   ],
+   "answer": "yes",
+   "verify": "9 > 8"
+  },
+  "mistakes": [
+   "Choosing overlapping boxes."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-generalised-pigeonhole",
+  "name": "Generalised Pigeonhole Principle",
+  "latex": "\\left\\lceil \\frac{N}{k}\\right\\rceil",
+  "explanation": "N objects in k boxes force a box with at least ceil(N/k).",
+  "variables": [
+   {
+    "symbol": "N",
+    "meaning": "objects"
+   },
+   {
+    "symbol": "k",
+    "meaning": "boxes"
+   }
+  ],
+  "conditions": [
+   "k >= 1"
+  ],
+  "whenToUse": "Guaranteeing a box with many objects.",
+  "example": {
+   "problem": "41 students, 8 rooms: least size of fullest room?",
+   "steps": [
+    "41/8 = 5.125",
+    "ceil = 6"
+   ],
+   "answer": "6",
+   "verify": "ceiling(Rational(41,8)) - 6"
+  },
+  "mistakes": [
+   "Rounding down instead of up."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-stars-and-bars",
+  "name": "Stars and Bars",
+  "latex": "\\binom{n+k-1}{k-1}",
+  "explanation": "Number of non-negative integer solutions of x_1+...+x_k=n.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "identical objects"
+   },
+   {
+    "symbol": "k",
+    "meaning": "boxes"
+   }
+  ],
+  "conditions": [
+   "Objects identical, boxes distinct"
+  ],
+  "whenToUse": "Distributing identical objects when boxes may be empty.",
+  "example": {
+   "problem": "x+y+z=5, x,y,z>=0",
+   "steps": [
+    "C(7,2)=21"
+   ],
+   "answer": "21",
+   "verify": "binomial(7,2)-21"
+  },
+  "mistakes": [
+   "Using k bars instead of k-1."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-stars-and-bars-positive",
+  "name": "Stars and Bars, Positive Solutions",
+  "latex": "\\binom{n-1}{k-1}",
+  "explanation": "Number of solutions of x_1+...+x_k=n with every x_i >= 1.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "objects"
+   },
+   {
+    "symbol": "k",
+    "meaning": "boxes"
+   }
+  ],
+  "conditions": [
+   "n >= k"
+  ],
+  "whenToUse": "Distributions where each box gets at least one.",
+  "example": {
+   "problem": "8 sweets, 3 children, one each at least",
+   "steps": [
+    "C(7,2)=21"
+   ],
+   "answer": "21",
+   "verify": "binomial(7,2)-21"
+  },
+  "mistakes": [
+   "Forgetting to give each box one first."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-stairs",
+  "name": "Stairs Recurrence",
+  "latex": "a_n=a_{n-1}+a_{n-2}",
+  "explanation": "Split on the last step (1 or 2) and add the cases.",
+  "variables": [
+   {
+    "symbol": "a_n",
+    "meaning": "ways to climb n stairs"
+   }
+  ],
+  "conditions": [
+   "a_1=1, a_2=2"
+  ],
+  "whenToUse": "Counting step, tiling, and no-adjacent-pattern problems.",
+  "example": {
+   "problem": "Ways to climb 5 stairs?",
+   "steps": [
+    "a3=3",
+    "a4=5",
+    "a5=8"
+   ],
+   "answer": "8",
+   "verify": "3+5-8"
+  },
+  "mistakes": [
+   "Missing initial conditions."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-recurrence-doubling",
+  "name": "Doubling Recurrence",
+  "latex": "P_n=2P_{n-1},\\ P_n=P_0\\cdot 2^n",
+  "explanation": "Each step multiplies the population by 2.",
+  "variables": [
+   {
+    "symbol": "P_n",
+    "meaning": "population after n hours"
+   },
+   {
+    "symbol": "P_0",
+    "meaning": "starting population"
+   }
+  ],
+  "conditions": [
+   "Exact doubling each step"
+  ],
+  "whenToUse": "Growth by a constant factor.",
+  "example": {
+   "problem": "P0=100, find P4.",
+   "steps": [
+    "100*2^4=1600"
+   ],
+   "answer": "1600",
+   "verify": "100*2**4-1600"
+  },
+  "mistakes": [
+   "Adding 2 instead of multiplying."
+  ],
+  "chapter": 5,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,425 @@
+[
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q01",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the largest prime factor of $231$?",
+  "answer": {
+   "display": "11",
+   "canonical": "11"
+  },
+  "hints": [
+   "Start by dividing by 3."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$231 = 3\\times 77$",
+     "why": "Digit sum is 6, so 3 divides it."
+    },
+    {
+     "math": "$77 = 7\\times 11$",
+     "why": "Both 7 and 11 are prime."
+    }
+   ],
+   "concept": "Factorise fully, then pick the biggest prime."
+  },
+  "similarId": "ch06-fundamental-theorem-of-arithmetic-q05",
+  "verify": "max(primefactors(231))",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q02",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: 1 is a prime number.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Count the positive factors of 1."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "Factors of 1: only 1",
+     "why": "A prime needs exactly two positive factors, and 1 has just one."
+    }
+   ],
+   "concept": "1 is neither prime nor composite."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q03",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which is the prime factorisation of $180$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$2^2\\times 3^2\\times 5$",
+    "correct": true,
+    "explanation": "4 x 9 x 5 = 180 and all factors are prime."
+   },
+   {
+    "id": "b",
+    "text": "$2\\times 3^2\\times 10$",
+    "correct": false,
+    "explanation": "10 is not prime."
+   },
+   {
+    "id": "c",
+    "text": "$2^3\\times 3\\times 5$",
+    "correct": false,
+    "explanation": "This equals 120."
+   },
+   {
+    "id": "d",
+    "text": "$4\\times 45$",
+    "correct": false,
+    "explanation": "Neither 4 nor 45 is prime."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Only primes may appear."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$180=4\\times 45=2^2\\times 3^2\\times 5$",
+     "why": "Split until all factors are prime."
+    }
+   ],
+   "concept": "Prime factorisation uses primes only."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q04",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many positive divisors does $72$ have?",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "Factorise 72 first.",
+   "Use (exponent + 1) for each prime."
+  ],
+  "formulaIds": [
+   "ch06-number-of-divisors"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$72=2^3\\times 3^2$",
+     "why": "Prime factorisation."
+    },
+    {
+     "math": "$(3+1)(2+1)=12$",
+     "why": "Divisor count formula."
+    }
+   ],
+   "concept": "Multiply (exponent + 1)."
+  },
+  "similarId": "ch06-fundamental-theorem-of-arithmetic-q08",
+  "verify": "divisor_count(72)",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q05",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the set of all prime divisors of $330$.",
+  "answer": {
+   "display": "{2, 3, 5, 11}",
+   "canonical": "{2, 3, 5, 11}"
+  },
+  "hints": [
+   "Divide out small primes one at a time."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$330=2\\times 165=2\\times 3\\times 55=2\\times3\\times5\\times11$",
+     "why": "Keep dividing by the smallest prime factor."
+    }
+   ],
+   "concept": "The primes appearing in the factorisation are the prime divisors."
+  },
+  "verify": "FiniteSet(*primefactors(330))",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q06",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the smallest positive integer $n$ such that $252n$ is a perfect square.",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "Factorise 252.",
+   "A square has all even exponents."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$252=2^2\\times3^2\\times7$",
+     "why": "Prime factorisation."
+    },
+    {
+     "math": "Only 7 has an odd exponent, so $n=7$",
+     "why": "One more 7 makes every exponent even; $252\\times7=1764=42^2$."
+    }
+   ],
+   "concept": "Fix odd exponents."
+  },
+  "verify": "min(n for n in range(1,100) if sqrt(252*n).is_integer)",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q07",
+  "topics": [
+   "Fundamental Theorem of Arithmetic"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $6^n$ can never end in the digit 5 for any positive integer $n$.",
+  "answer": {
+   "display": "6^n = 2^n 3^n has no factor 5; a number ending in 5 is divisible by 5.",
+   "canonical": "6^n has prime factorisation 2^n * 3^n, which contains no 5, so by uniqueness 5 does not divide it, but any number ending in 5 is divisible by 5."
+  },
+  "hints": [
+   "What primes divide $6^n$?",
+   "Which prime divides every number ending in 5?"
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$6^n=2^n3^n$",
+     "why": "This is a prime factorisation with only primes 2 and 3."
+    },
+    {
+     "math": "By uniqueness no factor 5 exists",
+     "why": "Another factorisation containing 5 would contradict uniqueness."
+    }
+   ],
+   "concept": "Uniqueness lets us rule out primes."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q08",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many positive divisors of $360$ are perfect squares?",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Divisors look like $2^a3^b5^c$.",
+   "Square means a, b, c all even."
+  ],
+  "formulaIds": [
+   "ch06-number-of-divisors"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$360=2^3 3^2 5$",
+     "why": "Factorise."
+    },
+    {
+     "math": "$a\\in\\{0,2\\},\\ b\\in\\{0,2\\},\\ c=0$",
+     "why": "Exponents must be even and within limits."
+    },
+    {
+     "math": "$2\\times2\\times1=4$",
+     "why": "Multiply the choices: 1, 4, 9, 36."
+    }
+   ],
+   "concept": "Even exponents in a divisor."
+  },
+  "verify": "len([d for d in divisors(360) if sqrt(d).is_integer])",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q09",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write $1800=2^a3^b5^c$ and give $(a,b,c)$.",
+  "answer": {
+   "display": "(3, 2, 2)",
+   "canonical": "(3, 2, 2)"
+  },
+  "hints": [
+   "$1800=18\\times100$."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$18=2\\cdot3^2,\\ 100=2^2\\cdot5^2$",
+     "why": "Factorise each piece."
+    },
+    {
+     "math": "$1800=2^3\\cdot3^2\\cdot5^2$",
+     "why": "Add the exponents of 2."
+    }
+   ],
+   "concept": "Combine exponents."
+  },
+  "verify": "(factorint(1800)[2], factorint(1800)[3], factorint(1800)[5])",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-fundamental-theorem-of-arithmetic-q10",
+  "topics": [
+   "prime factorisation"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "With how many zeros does $50!$ end?",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "Each zero needs a pair 2 x 5.",
+   "There are more 2s than 5s."
+  ],
+  "formulaIds": [
+   "ch06-fta-prime-factorisation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Count 5s: $\\lfloor50/5\\rfloor+\\lfloor50/25\\rfloor=10+2$",
+     "why": "Multiples of 5 give one 5; multiples of 25 give an extra one."
+    },
+    {
+     "math": "Zeros $=12$",
+     "why": "2s are plentiful, so the number of 5s decides."
+    }
+   ],
+   "concept": "Trailing zeros equal the exponent of 5."
+  },
+  "verify": "multiplicity(5, factorial(50))",
+  "chapter": 6,
+  "lesson": "ch06-fundamental-theorem-of-arithmetic",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

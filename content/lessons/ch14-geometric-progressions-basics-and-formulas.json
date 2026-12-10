@@ -1,0 +1,222 @@
+{
+ "title": "Geometric Progressions: Basics and Formulas",
+ "topics": [
+  "GP",
+  "common ratio",
+  "nth term of GP",
+  "sum of GP"
+ ],
+ "prerequisites": [
+  "Arithmetic Progressions: Basics and Formulas"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "A **geometric progression (GP)** is a list of non-zero numbers where each term is the previous one multiplied by a fixed number, the **common ratio**. For example $2, 4, 8, 16, \\dots$ doubles each time. Doubling grows very fast: the chessboard story (1 grain, then 2, 4, 8, ...) ends with more rice than a king can pay. In this lesson you learn the $n$th term and the sum formulas for a GP.",
+  "definitions": [
+   {
+    "term": "Geometric progression",
+    "meaning": "A sequence of non-zero numbers in which each term after the first equals the previous term times a fixed non-zero number."
+   },
+   {
+    "term": "Common ratio $r$",
+    "meaning": "The fixed multiplier: $r = a_{n+1}/a_n$. If $|r|<1$ terms shrink; if $r<0$ signs alternate."
+   },
+   {
+    "term": "First term $a$",
+    "meaning": "The starting number of the GP."
+   },
+   {
+    "term": "nth term $a_n$",
+    "meaning": "The term in position $n$, equal to $a r^{n-1}$."
+   },
+   {
+    "term": "Infinite GP sum",
+    "meaning": "The sum of all terms of a GP that goes on forever; it exists only when $|r|<1$."
+   }
+  ],
+  "properties": [
+   "$a_n = a\\,r^{n-1}$: multiply by $r$ exactly $n-1$ times.",
+   "$S_n = a\\dfrac{r^n - 1}{r - 1} = a\\dfrac{1-r^n}{1-r}$ for $r \\ne 1$, and $S_n = na$ if $r = 1$.",
+   "If $|r| < 1$, then $S_\\infty = \\dfrac{a}{1-r}$.",
+   "Three numbers $x, y, z$ are in GP exactly when $y^2 = xz$.",
+   "Terms equally far from the ends have the same product: $a_1 a_n = a_2 a_{n-1}$."
+  ],
+  "formulaIds": [
+   "ch14-gp-nth-term",
+   "ch14-gp-sum",
+   "ch14-gp-infinite-sum"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the 8th term of the GP $2, 4, 8, 16, \\dots$",
+    "steps": [
+     {
+      "math": "a = 2,\\quad r = 4/2 = 2",
+      "why": "Divide a term by the one before it to get the ratio."
+     },
+     {
+      "math": "a_8 = 2\\cdot 2^{7}",
+      "why": "Use $a_n = ar^{n-1}$ with $n = 8$."
+     },
+     {
+      "math": "a_8 = 2\\cdot 128 = 256",
+      "why": "Compute the power and multiply."
+     }
+    ],
+    "answer": "256",
+    "verify": "2*2**7-256",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "A sequence has $a_n = 7(3)^{n-1}$. Find the first four terms and the common ratio.",
+    "steps": [
+     {
+      "math": "a_1 = 7,\\ a_2 = 21,\\ a_3 = 63,\\ a_4 = 189",
+      "why": "Substitute $n = 1,2,3,4$."
+     },
+     {
+      "math": "r = 21/7 = 3",
+      "why": "Divide consecutive terms; the formula $ar^{n-1}$ also shows $r = 3$ directly."
+     }
+    ],
+    "answer": "7, 21, 63, 189; r = 3",
+    "verify": "7*3**3-189",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find $1 + 2 + 4 + \\dots + 512$.",
+    "steps": [
+     {
+      "math": "512 = 2^9 \\Rightarrow n = 10",
+      "why": "Terms are $2^0, 2^1, \\dots, 2^9$, which is 10 terms."
+     },
+     {
+      "math": "S_{10} = 1\\cdot\\dfrac{2^{10}-1}{2-1}",
+      "why": "Use $S_n = a\\frac{r^n-1}{r-1}$ with $a=1$, $r=2$."
+     },
+     {
+      "math": "S_{10} = 1023",
+      "why": "$2^{10} = 1024$."
+     }
+    ],
+    "answer": "1023",
+    "verify": "(2**10-1)/(2-1)-1023",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the sum to infinity of $1 + \\tfrac12 + \\tfrac14 + \\tfrac18 + \\dots$",
+    "steps": [
+     {
+      "math": "a = 1,\\quad r = \\tfrac12",
+      "why": "Each term is half the previous one."
+     },
+     {
+      "math": "|r| < 1",
+      "why": "This condition guarantees the infinite sum exists."
+     },
+     {
+      "math": "S_\\infty = \\dfrac{1}{1-\\frac12} = 2",
+      "why": "Apply $S_\\infty = a/(1-r)$."
+     }
+    ],
+    "answer": "2",
+    "verify": "1/(1-Rational(1,2))-2",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The first term of a GP is 1 and the sum of the third and fifth terms is 90. Find the possible common ratios.",
+    "steps": [
+     {
+      "math": "r^2 + r^4 = 90",
+      "why": "Third term is $r^2$ and fifth is $r^4$ since $a = 1$."
+     },
+     {
+      "math": "u = r^2:\\ u^2 + u - 90 = 0 \\Rightarrow (u-9)(u+10)=0",
+      "why": "Substitute $u=r^2$ to get a quadratic."
+     },
+     {
+      "math": "u = 9 \\text{ (since } u=r^2 \\ge 0) \\Rightarrow r = \\pm 3",
+      "why": "Reject $u=-10$; a real ratio has $r^2 \\ge 0$."
+     }
+    ],
+    "answer": "r = 3 or r = -3",
+    "verify": "(3**2+3**4-90)+((-3)**2+(-3)**4-90)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Population or investment growth by a fixed percentage per year: $P_n = P_0(1.02)^n$ is a GP with $r = 1.02$.",
+   "Compound interest and loan repayments.",
+   "Repeating decimals such as $0.333\\dots$ are infinite GPs.",
+   "Doubling processes in computing, such as the number of nodes in each level of a binary tree."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using $ar^n$ for the $n$th term.",
+    "fix": "The first term has $r^0$, so the $n$th term is $ar^{n-1}$."
+   },
+   {
+    "mistake": "Using $S_\\infty = a/(1-r)$ when $|r| \\ge 1$.",
+    "fix": "Check $|r| < 1$ first; otherwise the infinite sum does not exist."
+   },
+   {
+    "mistake": "Using the wrong sign form of $S_n$ when $r = 1$ (dividing by zero).",
+    "fix": "If $r = 1$ all terms equal $a$ and $S_n = na$."
+   }
+  ],
+  "examTips": [
+   "For three numbers in GP, write them as $a/r, a, ar$; their product is $a^3$.",
+   "Use $S_n = a(r^n-1)/(r-1)$ when $r>1$ and $a(1-r^n)/(1-r)$ when $r<1$ to avoid negatives.",
+   "If a GP condition gives an even power such as $r^4$, substitute $u=r^2$."
+  ],
+  "summary": [
+   "A GP multiplies by a fixed ratio $r$ each step.",
+   "$a_n = ar^{n-1}$.",
+   "$S_n = a\\frac{r^n-1}{r-1}$ for $r \\ne 1$.",
+   "$S_\\infty = \\frac{a}{1-r}$ only when $|r|<1$."
+  ]
+ },
+ "official": [],
+ "id": "ch14-geometric-progressions-basics-and-formulas",
+ "chapter": 14,
+ "sources": [
+  {
+   "resourceId": "R02",
+   "pages": [
+    9,
+    10,
+    25,
+    26,
+    11,
+    12,
+    15,
+    16,
+    13,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R31",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

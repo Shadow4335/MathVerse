@@ -1,0 +1,375 @@
+[
+ {
+  "id": "ch13-properties-of-relations-q01",
+  "topics": [
+   "reflexive"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $R=\\{(1,1),(2,2)\\}$ is reflexive on $A=\\{1,2,3\\}$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Reflexive needs a self pair for every element of $A$."
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$(3,3)\\notin R$",
+     "why": "Element 3 has no self pair."
+    }
+   ],
+   "concept": "Reflexive means all of $A$ relates to itself."
+  },
+  "verify": "False",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q02",
+  "topics": [
+   "reflexive"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the smallest number of ordered pairs a reflexive relation on a 5-element set can have?",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Which pairs are forced?"
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "One pair $(a,a)$ per element, so $5$.",
+     "why": "Self pairs are forced; nothing else is."
+    }
+   ],
+   "concept": "Reflexive forces the diagonal."
+  },
+  "similarId": "ch13-properties-of-relations-q08",
+  "verify": "5",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q03",
+  "topics": [
+   "symmetric"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which relation on $\\{1,2,3\\}$ is symmetric?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$\\{(1,2),(2,3)\\}$",
+    "correct": false,
+    "explanation": "$(2,1)$ is missing."
+   },
+   {
+    "id": "b",
+    "text": "$\\{(1,2),(2,1),(3,3)\\}$",
+    "correct": true,
+    "explanation": "Every pair has its reverse."
+   },
+   {
+    "id": "c",
+    "text": "$\\{(1,2),(2,3),(1,3)\\}$",
+    "correct": false,
+    "explanation": "No reverse pairs."
+   },
+   {
+    "id": "d",
+    "text": "$\\{(1,1),(1,2)\\}$",
+    "correct": false,
+    "explanation": "$(2,1)$ is missing."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Look for the reverse of each pair."
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Option b contains $(1,2),(2,1)$ and $(3,3)$, its own reverse.",
+     "why": "All reverses present."
+    }
+   ],
+   "concept": "Symmetric means every arrow has a return arrow."
+  },
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q04",
+  "topics": [
+   "symmetric"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many symmetric relations exist on $\\{1,2,3\\}$?",
+  "answer": {
+   "display": "64",
+   "canonical": "64"
+  },
+  "hints": [
+   "Choose each of the 3 self pairs freely, and each of the 3 unordered pairs $\\{a,b\\}$ together with its reverse."
+  ],
+  "formulaIds": [
+   "ch13-count-relations"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3+3=6$ independent choices",
+     "why": "3 self pairs plus 3 unordered pairs with $a\\ne b$."
+    },
+    {
+     "math": "$2^6=64$",
+     "why": "Each choice is in or out."
+    }
+   ],
+   "concept": "Symmetric relations: $2^{n(n+1)/2}$."
+  },
+  "verify": "2**6",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q05",
+  "topics": [
+   "equivalence"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $a\\,R\\,b$ iff $a\\le b$ on $\\mathbb Z$ is an equivalence relation.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Test symmetry with $1$ and $2$."
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1\\le2$ but $2\\not\\le1$",
+     "why": "Symmetry fails."
+    }
+   ],
+   "concept": "One failed property rules out equivalence."
+  },
+  "verify": "False",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q06",
+  "topics": [
+   "equivalence"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "On $\\mathbb Z$ let $aRb$ iff $4\\mid(a-b)$. How many distinct groups of mutually related integers are there?",
+  "answer": {
+   "display": "4",
+   "canonical": "4"
+  },
+  "hints": [
+   "Group integers by remainder when divided by 4."
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$aRb$ iff $a,b$ have the same remainder mod 4",
+     "why": "$4\\mid a-b$ means equal remainders."
+    },
+    {
+     "math": "Remainders $0,1,2,3$ give 4 groups",
+     "why": "Count the possible remainders."
+    }
+   ],
+   "concept": "An equivalence relation splits the set into groups."
+  },
+  "verify": "4",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q07",
+  "topics": [
+   "transitive"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "On $\\mathbb R$ define $aRb$ iff $a-b=0$ or $a-b$ is irrational. Decide whether $R$ is reflexive, symmetric and transitive, and whether it is an equivalence relation.",
+  "answer": {
+   "display": "Reflexive and symmetric, not transitive, so not an equivalence relation.",
+   "canonical": "reflexive, symmetric, not transitive"
+  },
+  "hints": [
+   "Negating an irrational number gives an irrational number.",
+   "For transitivity try $a=\\sqrt2$, $b=0$ and $c$ chosen so $a-c$ is rational and nonzero."
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$a-a=0$, and $b-a=-(a-b)$ is $0$ or irrational",
+     "why": "Reflexive and symmetric hold."
+    },
+    {
+     "math": "$a=\\sqrt2,\\ b=0,\\ c=\\sqrt2-1$: $a-b=\\sqrt2$, $b-c=1-\\sqrt2$, both irrational",
+     "why": "So $aRb$ and $bRc$."
+    },
+    {
+     "math": "$a-c=1$ is rational and nonzero, so $a\\not R\\,c$",
+     "why": "Transitivity fails."
+    }
+   ],
+   "concept": "Irrational differences can add up to a rational one."
+  },
+  "verify": null,
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q08",
+  "topics": [
+   "reflexive",
+   "symmetric"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many relations on $\\{1,2,3\\}$ are both reflexive and symmetric?",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Self pairs are forced. Count the free choices left."
+  ],
+  "formulaIds": [
+   "ch13-count-relations"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Self pairs forced; free choices are the unordered pairs $\\{1,2\\},\\{1,3\\},\\{2,3\\}$",
+     "why": "Each such pair comes with its reverse."
+    },
+    {
+     "math": "$2^3=8$",
+     "why": "Each is in or out."
+    }
+   ],
+   "concept": "Reflexive and symmetric: $2^{n(n-1)/2}$."
+  },
+  "verify": "2**3",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-properties-of-relations-q09",
+  "topics": [
+   "symmetric"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$R=\\{(1,2),(2,3)\\}$ on $\\{1,2,3\\}$. Which pairs must be added, at minimum, to make $R$ symmetric? Give the set of added pairs.",
+  "answer": {
+   "display": "{(2, 1), (3, 2)}",
+   "canonical": "{(2, 1), (3, 2)}"
+  },
+  "hints": [
+   "Add the reverse of each pair."
+  ],
+  "formulaIds": [
+   "ch13-three-properties"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Reverse of $(1,2)$ is $(2,1)$; reverse of $(2,3)$ is $(3,2)$",
+     "why": "Symmetry needs every reverse."
+    }
+   ],
+   "concept": "Symmetric closure adds reverses only."
+  },
+  "verify": "{(2,1),(3,2)}",
+  "chapter": 13,
+  "lesson": "ch13-properties-of-relations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

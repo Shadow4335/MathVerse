@@ -1,0 +1,362 @@
+[
+ {
+  "id": "ch10-understanding-logarithms-q01",
+  "topics": [
+   "logs as hidden exponents"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\log_2 32$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Which power of 2 is 32?"
+  ],
+  "formulaIds": [
+   "ch10-log-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^5=32$",
+     "why": "So the exponent is 5."
+    }
+   ],
+   "concept": "Log is an exponent."
+  },
+  "verify": "log(32,2)",
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q02",
+  "topics": [
+   "logs as hidden exponents"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\log_{10}0.001$.",
+  "answer": {
+   "display": "-3",
+   "canonical": "-3"
+  },
+  "hints": [
+   "$0.001=1/1000$."
+  ],
+  "formulaIds": [
+   "ch10-log-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$10^{-3}=0.001$",
+     "why": "Negative exponent is a reciprocal."
+    }
+   ],
+   "concept": "Negative log values for inputs below 1."
+  },
+  "verify": "log(Rational(1,1000),10)",
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q03",
+  "topics": [
+   "log laws"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $\\log_2(8+4)=\\log_2 8+\\log_2 4$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Compute both sides."
+  ],
+  "formulaIds": [
+   "ch10-log-product"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "LHS $=\\log_2 12$, RHS $=3+2=5$",
+     "why": "$2^5=32\\ne12$."
+    }
+   ],
+   "concept": "No log law for sums."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q04",
+  "topics": [
+   "log laws"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\log_6 4+\\log_6 9$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Combine into one log."
+  ],
+  "formulaIds": [
+   "ch10-log-product"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\log_6 36=2$",
+     "why": "Product law, then $6^2=36$."
+    }
+   ],
+   "concept": "Product law."
+  },
+  "verify": "log(4,6)+log(9,6)",
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q05",
+  "topics": [
+   "logs as hidden exponents"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $\\log_3 x=4$.",
+  "answer": {
+   "display": "81",
+   "canonical": "81"
+  },
+  "hints": [
+   "Convert to exponent form."
+  ],
+  "formulaIds": [
+   "ch10-log-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x=3^4=81$",
+     "why": "Base stays base."
+    }
+   ],
+   "concept": "Definition."
+  },
+  "verify": "3**4",
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q06",
+  "topics": [
+   "logs as hidden exponents"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For which $x$ is $\\log_5(x-3)$ defined?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$x>3$",
+    "correct": true,
+    "explanation": "Need $x-3>0$."
+   },
+   {
+    "id": "b",
+    "text": "$x\\ge3$",
+    "correct": false,
+    "explanation": "$x=3$ gives $\\log_5 0$, undefined."
+   },
+   {
+    "id": "c",
+    "text": "$x<3$",
+    "correct": false,
+    "explanation": "Input would be negative."
+   },
+   {
+    "id": "d",
+    "text": "all real $x$",
+    "correct": false,
+    "explanation": "Logs need positive input."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Input must be positive."
+  ],
+  "formulaIds": [
+   "ch10-log-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x-3>0\\Rightarrow x>3$",
+     "why": "Domain condition."
+    }
+   ],
+   "concept": "Domain."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q07",
+  "topics": [
+   "log laws"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $\\log_2(x-1)>3$, including the domain condition. Give the solution as an interval.",
+  "answer": {
+   "display": "(9, oo)",
+   "canonical": "Interval.open(9, oo)"
+  },
+  "hints": [
+   "$2^3=8$.",
+   "The base is above 1, so the inequality keeps its direction."
+  ],
+  "formulaIds": [
+   "ch10-log-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$x-1>2^3=8$",
+     "why": "Log with base $>1$ is increasing."
+    },
+    {
+     "math": "$x>9$",
+     "why": "This also satisfies $x-1>0$."
+    }
+   ],
+   "concept": "Log inequalities."
+  },
+  "verify": "Interval.open(9, oo)",
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q08",
+  "topics": [
+   "log laws"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Given $\\log_2 3=a$, express $\\log_8 54$ in terms of $a$.",
+  "answer": {
+   "display": "(1+3a)/3",
+   "canonical": "(1+3*a)/3"
+  },
+  "hints": [
+   "$54=2\\cdot3^3$ and $8=2^3$."
+  ],
+  "formulaIds": [
+   "ch10-log-product",
+   "ch10-log-power"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\log_2 54=1+3a$",
+     "why": "Product and power laws."
+    },
+    {
+     "math": "$\\log_8 54=\\dfrac{1+3a}{3}$",
+     "why": "Since $8=2^3$, divide by 3."
+    }
+   ],
+   "concept": "Rewrite 8 and 54 using 2 and 3."
+  },
+  "verify": "(1+3*a)/3",
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-understanding-logarithms-q09",
+  "topics": [
+   "logs as hidden exponents"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Without decimals, explain why $9<\\log_2 1000<10$.",
+  "answer": {
+   "display": "$2^9=512<1000<1024=2^{10}$, and $\\log_2$ is increasing, so the exponent lies between 9 and 10.",
+   "canonical": "explain"
+  },
+  "hints": [
+   "Compare 1000 with powers of 2."
+  ],
+  "formulaIds": [
+   "ch10-log-definition"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$512<1000<1024$",
+     "why": "These are $2^9$ and $2^{10}$."
+    }
+   ],
+   "concept": "Sandwich between powers."
+  },
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-understanding-logarithms",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

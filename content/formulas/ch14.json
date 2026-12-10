@@ -1,0 +1,451 @@
+[
+ {
+  "id": "ch14-ap-nth-term",
+  "name": "nth term of an AP",
+  "latex": "a_n = a + (n-1)d",
+  "explanation": "Start at the first term and add the common difference $n-1$ times.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "first term"
+   },
+   {
+    "symbol": "d",
+    "meaning": "common difference"
+   },
+   {
+    "symbol": "n",
+    "meaning": "position of the term"
+   }
+  ],
+  "conditions": [
+   "Sequence has a constant difference"
+  ],
+  "whenToUse": "To find a far-away term or the position of a given value.",
+  "example": {
+   "problem": "Find the 20th term of 4, 7, 10, ...",
+   "steps": [
+    "a=4, d=3",
+    "a_20 = 4 + 19*3 = 61"
+   ],
+   "answer": "61",
+   "verify": "4+19*3-61"
+  },
+  "mistakes": [
+   "Using $nd$ instead of $(n-1)d$"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-ap-sum",
+  "name": "Sum of an AP",
+  "latex": "S_n = \\frac{n}{2}(a + a_n) = \\frac{n}{2}\\big(2a+(n-1)d\\big)",
+  "explanation": "Pair first and last terms; each pair adds to $a+a_n$ and there are $n/2$ pairs.",
+  "variables": [
+   {
+    "symbol": "S_n",
+    "meaning": "sum of first n terms"
+   },
+   {
+    "symbol": "a_n",
+    "meaning": "last term"
+   }
+  ],
+  "conditions": [
+   "Terms form an AP"
+  ],
+  "whenToUse": "Adding many equally spaced numbers.",
+  "example": {
+   "problem": "Sum of 5, 8, ..., 32",
+   "steps": [
+    "n=10",
+    "S=5*(5+32)=185"
+   ],
+   "answer": "185",
+   "verify": "5*(5+32)-185"
+  },
+  "mistakes": [
+   "Using the wrong n"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-gp-nth-term",
+  "name": "nth term of a GP",
+  "latex": "a_n = a r^{n-1}",
+  "explanation": "Multiply the first term by the ratio $n-1$ times.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "first term"
+   },
+   {
+    "symbol": "r",
+    "meaning": "common ratio"
+   },
+   {
+    "symbol": "n",
+    "meaning": "position"
+   }
+  ],
+  "conditions": [
+   "Terms non-zero with constant ratio"
+  ],
+  "whenToUse": "Finding a given term of a geometric sequence.",
+  "example": {
+   "problem": "8th term of 2, 4, 8, ...",
+   "steps": [
+    "a=2, r=2",
+    "a_8=2*2^7=256"
+   ],
+   "answer": "256",
+   "verify": "2*2**7-256"
+  },
+  "mistakes": [
+   "Using $r^n$ instead of $r^{n-1}$"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-gp-sum",
+  "name": "Sum of a finite GP",
+  "latex": "S_n = a\\frac{r^n-1}{r-1}\\ (r\\ne1)",
+  "explanation": "Subtract $rS_n$ from $S_n$ so that all middle terms cancel.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "first term"
+   },
+   {
+    "symbol": "r",
+    "meaning": "common ratio"
+   },
+   {
+    "symbol": "n",
+    "meaning": "number of terms"
+   }
+  ],
+  "conditions": [
+   "r not equal to 1 (if r=1 then S_n = na)"
+  ],
+  "whenToUse": "Adding the first n terms of a GP.",
+  "example": {
+   "problem": "1+2+4+...+512",
+   "steps": [
+    "n=10, a=1, r=2",
+    "S=(2^10-1)/(2-1)=1023"
+   ],
+   "answer": "1023",
+   "verify": "(2**10-1)-1023"
+  },
+  "mistakes": [
+   "Forgetting the special case r=1"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-gp-infinite-sum",
+  "name": "Sum to infinity of a GP",
+  "latex": "S_\\infty = \\frac{a}{1-r}",
+  "explanation": "If $|r|<1$ then $r^n\\to0$ in the finite sum formula.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "first term"
+   },
+   {
+    "symbol": "r",
+    "meaning": "common ratio"
+   }
+  ],
+  "conditions": [
+   "|r| < 1"
+  ],
+  "whenToUse": "Adding an endless shrinking geometric series.",
+  "example": {
+   "problem": "1 + 1/2 + 1/4 + ...",
+   "steps": [
+    "a=1, r=1/2",
+    "S=1/(1-1/2)=2"
+   ],
+   "answer": "2",
+   "verify": "1/(1-Rational(1,2))-2"
+  },
+  "mistakes": [
+   "Using it when |r| is at least 1"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-sigma-linearity",
+  "name": "Linearity of sigma",
+  "latex": "\\sum (c f(k)+g(k)) = c\\sum f(k)+\\sum g(k),\\quad \\sum_{k=1}^n c = nc",
+  "explanation": "Constants come out of a sum and sums split over addition.",
+  "variables": [
+   {
+    "symbol": "c",
+    "meaning": "constant"
+   },
+   {
+    "symbol": "f,g",
+    "meaning": "expressions in k"
+   }
+  ],
+  "conditions": [
+   "Same limits on every sum"
+  ],
+  "whenToUse": "Breaking a complicated sum into known pieces.",
+  "example": {
+   "problem": "sum_{k=1}^{4} (k+3)",
+   "steps": [
+    "sum k = 10",
+    "sum 3 = 12",
+    "total 22"
+   ],
+   "answer": "22",
+   "verify": "10+12-22"
+  },
+  "mistakes": [
+   "Treating sum of c as c instead of nc"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-sum-powers",
+  "name": "Sums of powers of integers",
+  "latex": "\\sum k=\\frac{n(n+1)}2,\\ \\sum k^2=\\frac{n(n+1)(2n+1)}6,\\ \\sum k^3=\\left(\\frac{n(n+1)}2\\right)^2",
+  "explanation": "Standard closed forms for sums from $k=1$ to $n$.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "upper limit"
+   }
+  ],
+  "conditions": [
+   "Sums start at k=1"
+  ],
+  "whenToUse": "Evaluating polynomial sums.",
+  "example": {
+   "problem": "sum_{k=1}^{10} k^2",
+   "steps": [
+    "10*11*21/6",
+    "=385"
+   ],
+   "answer": "385",
+   "verify": "Rational(10*11*21,6)-385"
+  },
+  "mistakes": [
+   "Writing sum k^2 as (sum k)^2"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-double-sum",
+  "name": "Double summation",
+  "latex": "\\sum_{i=1}^m\\sum_{j=1}^n f(i,j)",
+  "explanation": "Do the inner sum first, treating the outer index as a constant, then sum the results.",
+  "variables": [
+   {
+    "symbol": "i,j",
+    "meaning": "indices"
+   },
+   {
+    "symbol": "m,n",
+    "meaning": "upper limits"
+   }
+  ],
+  "conditions": [
+   "For product summands f(i)g(j) the sum factors"
+  ],
+  "whenToUse": "Sums over grids or nested loops.",
+  "example": {
+   "problem": "sum_{i=1}^3 sum_{j=1}^4 (i+j)",
+   "steps": [
+    "inner = 4i+10",
+    "outer = 24+30 = 54"
+   ],
+   "answer": "54",
+   "verify": "24+30-54"
+  },
+  "mistakes": [
+   "Mixing up which index is held fixed"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-telescoping-sum",
+  "name": "Telescoping sum",
+  "latex": "\\sum_{k=1}^n [f(k)-f(k+1)] = f(1)-f(n+1)",
+  "explanation": "Consecutive terms cancel, leaving only the first and last pieces.",
+  "variables": [
+   {
+    "symbol": "f",
+    "meaning": "any function of k"
+   }
+  ],
+  "conditions": [
+   "Summand must be a difference of the same function at shifted arguments"
+  ],
+  "whenToUse": "Sums that collapse after rewriting as differences.",
+  "example": {
+   "problem": "sum_{k=1}^5 (k^2-(k+1)^2)",
+   "steps": [
+    "f(1)-f(6)=1-36",
+    "=-35"
+   ],
+   "answer": "-35",
+   "verify": "1-36+35"
+  },
+  "mistakes": [
+   "Forgetting the last surviving term"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-partial-fraction-telescoping",
+  "name": "Partial fractions for telescoping",
+  "latex": "\\frac1{k(k+d)}=\\frac1d\\left(\\frac1k-\\frac1{k+d}\\right)",
+  "explanation": "Splitting a product denominator creates a difference that telescopes.",
+  "variables": [
+   {
+    "symbol": "d",
+    "meaning": "gap between the two factors"
+   }
+  ],
+  "conditions": [
+   "d is a non-zero constant"
+  ],
+  "whenToUse": "Sums of reciprocals of products of consecutive factors.",
+  "example": {
+   "problem": "sum_{k=1}^{100} 1/(k(k+1))",
+   "steps": [
+    "1 - 1/101",
+    "=100/101"
+   ],
+   "answer": "100/101",
+   "verify": "1-Rational(1,101)-Rational(100,101)"
+  },
+  "mistakes": [
+   "Dropping the factor 1/d"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-partial-sum-definition",
+  "name": "Partial sum",
+  "latex": "S_n = a_1 + a_2 + \\dots + a_n",
+  "explanation": "The total of the first n terms of a sequence.",
+  "variables": [
+   {
+    "symbol": "S_n",
+    "meaning": "partial sum"
+   },
+   {
+    "symbol": "a_k",
+    "meaning": "kth term"
+   }
+  ],
+  "conditions": [],
+  "whenToUse": "Defining a series and its limit as n grows.",
+  "example": {
+   "problem": "S_3 for 2, 4, 6, ...",
+   "steps": [
+    "2+4+6=12"
+   ],
+   "answer": "12",
+   "verify": "2+4+6-12"
+  },
+  "mistakes": [
+   "Confusing S_n with a_n"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-nth-term-from-partial-sums",
+  "name": "nth term from partial sums",
+  "latex": "a_n = S_n - S_{n-1}\\ (n\\ge2),\\ a_1=S_1",
+  "explanation": "The nth term is the amount added when going from $S_{n-1}$ to $S_n$.",
+  "variables": [
+   {
+    "symbol": "S_n",
+    "meaning": "sum of first n terms"
+   }
+  ],
+  "conditions": [
+   "n at least 2 for the difference form"
+  ],
+  "whenToUse": "Recovering terms from a given sum formula.",
+  "example": {
+   "problem": "S_n = 3n^2+2n, find a_10",
+   "steps": [
+    "S_10=320, S_9=261",
+    "a_10=59"
+   ],
+   "answer": "59",
+   "verify": "320-261-59"
+  },
+  "mistakes": [
+   "Using the formula for n=1 without S_0"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-ap-gp-recognition-tests",
+  "name": "Recognising AP and GP",
+  "latex": "\\text{AP: } a_{n+1}-a_n=d,\\quad \\text{GP: } a_{n+1}/a_n=r",
+  "explanation": "Constant differences mean AP; constant ratios mean GP. Three terms x, y, z are in AP if 2y=x+z and in GP if y^2=xz.",
+  "variables": [
+   {
+    "symbol": "d",
+    "meaning": "common difference"
+   },
+   {
+    "symbol": "r",
+    "meaning": "common ratio"
+   }
+  ],
+  "conditions": [
+   "GP terms non-zero"
+  ],
+  "whenToUse": "Classifying a sequence before applying a formula.",
+  "example": {
+   "problem": "Classify 3, 6, 12, 24",
+   "steps": [
+    "ratios all 2",
+    "GP"
+   ],
+   "answer": "GP",
+   "verify": "6/3-12/6"
+  },
+  "mistakes": [
+   "Checking only the first two terms"
+  ],
+  "chapter": 14,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

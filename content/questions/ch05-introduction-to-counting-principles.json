@@ -1,0 +1,533 @@
+[
+ {
+  "id": "ch05-introduction-to-counting-principles-q01",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In a class of 40, 24 study Python, 18 study statistics and 10 study both. How many students study at least one of the two?",
+  "answer": {
+   "display": "32",
+   "canonical": "32"
+  },
+  "hints": [
+   "Adding 24 and 18 counts the students taking both twice.",
+   "Subtract the overlap once."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "24+18-10=32",
+     "why": "Inclusion–exclusion for two sets."
+    },
+    {
+     "math": "32\\le 40",
+     "why": "Sensible: fits in the class of 40."
+    }
+   ],
+   "concept": "Two-set inclusion–exclusion."
+  },
+  "verify": "24+18-10",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q02",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many integers from 1 to 100 are divisible by 3 or 5?",
+  "answer": {
+   "display": "47",
+   "canonical": "47"
+  },
+  "hints": [
+   "Multiples of 3: floor(100/3). Multiples of 5: floor(100/5).",
+   "Both means divisible by 15."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets",
+   "ch05-multiples-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\lfloor100/3\\rfloor=33,\\ \\lfloor100/5\\rfloor=20",
+     "why": "Count each group."
+    },
+    {
+     "math": "\\lfloor100/15\\rfloor=6",
+     "why": "Overlap: multiples of 15."
+    },
+    {
+     "math": "33+20-6=47",
+     "why": "Subtract the overlap once."
+    }
+   ],
+   "concept": "Divisibility counting with inclusion–exclusion."
+  },
+  "verify": "floor(100/3)+floor(100/5)-floor(100/15)",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q03",
+  "topics": [],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Why do we subtract $|A\\cap B|$ in $|A\\cup B|=|A|+|B|-|A\\cap B|$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Objects in both sets are counted twice in $|A|+|B|$",
+    "correct": true,
+    "explanation": "Correct: the overlap is counted once in each set."
+   },
+   {
+    "id": "b",
+    "text": "Objects in neither set are counted",
+    "correct": false,
+    "explanation": "Wrong: objects in neither set are not in $|A|$ or $|B|$ at all."
+   },
+   {
+    "id": "c",
+    "text": "The sets are always disjoint",
+    "correct": false,
+    "explanation": "Wrong: if they were disjoint nothing would need subtracting."
+   },
+   {
+    "id": "d",
+    "text": "To make the answer smaller",
+    "correct": false,
+    "explanation": "Wrong: the goal is correctness, not a smaller number."
+   }
+  ],
+  "answer": {
+   "display": "Objects in both sets are counted twice in $|A|+|B|$",
+   "canonical": "a"
+  },
+  "hints": [
+   "Think about an object that lies in both A and B.",
+   "How many times does |A|+|B| count it?"
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x\\in A\\cap B\\Rightarrow x\\text{ counted in }|A|\\text{ and in }|B|",
+     "why": "So $|A|+|B|$ counts it twice."
+    },
+    {
+     "math": "\\text{Subtract once}\\Rightarrow\\text{counted once}",
+     "why": "We want every element counted once."
+    }
+   ],
+   "concept": "Why overlaps are subtracted."
+  },
+  "verify": "Piecewise((a, Eq(24+18-10, 32)), (b, True))",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q04",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Among 100 students, 52 are in the Coding club, 48 in Robotics and 20 in both. How many are in neither club?",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Find the number in at least one club first.",
+   "Neither = total minus union."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets",
+   "ch05-complement-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "|C\\cup R|=52+48-20=80",
+     "why": "Union by inclusion–exclusion."
+    },
+    {
+     "math": "100-80=20",
+     "why": "Students outside both clubs."
+    }
+   ],
+   "concept": "Complement of a union."
+  },
+  "verify": "100-(52+48-20)",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q05",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many integers from 1 to 60 are divisible by at least one of 2, 3, 5?",
+  "answer": {
+   "display": "44",
+   "canonical": "44"
+  },
+  "hints": [
+   "Use the three-set formula with floor(60/d).",
+   "Pairs are lcm 6, 10, 15 and triple is lcm 30."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-three-sets",
+   "ch05-multiples-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "30+20+12=62",
+     "why": "Singles."
+    },
+    {
+     "math": "\\lfloor60/6\\rfloor=10,\\ \\lfloor60/10\\rfloor=6,\\ \\lfloor60/15\\rfloor=4",
+     "why": "Pairs."
+    },
+    {
+     "math": "\\lfloor60/30\\rfloor=2",
+     "why": "Triple."
+    },
+    {
+     "math": "62-20+2=44",
+     "why": "Combine."
+    }
+   ],
+   "concept": "Three-set inclusion–exclusion."
+  },
+  "verify": "floor(60/2)+floor(60/3)+floor(60/5)-floor(60/6)-floor(60/10)-floor(60/15)+floor(60/30)",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q06",
+  "topics": [],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $|A\\cup B|=|A|+|B|$ holds exactly when $A$ and $B$ have no common element.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Compare with |A∪B|=|A|+|B|-|A∩B|.",
+   "When is |A∩B|=0?"
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "|A|+|B|-|A\\cap B|=|A|+|B|\\iff|A\\cap B|=0",
+     "why": "The overlap must be empty."
+    },
+    {
+     "math": "|A\\cap B|=0\\iff A,B\\text{ disjoint}",
+     "why": "So the statement is true."
+    }
+   ],
+   "concept": "Sum rule is the disjoint case."
+  },
+  "verify": "True",
+  "status": "unverified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q07",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find how many integers from 1 to 200 are divisible by none of 2, 3, 5.",
+  "answer": {
+   "display": "54",
+   "canonical": "54"
+  },
+  "hints": [
+   "Count those divisible by at least one, then subtract from 200.",
+   "Use floor(200/d) for d=2,3,5,6,10,15,30."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-three-sets",
+   "ch05-multiples-count",
+   "ch05-complement-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "100+66+40=206",
+     "why": "Singles."
+    },
+    {
+     "math": "33+20+13=66",
+     "why": "Pairs."
+    },
+    {
+     "math": "\\lfloor200/30\\rfloor=6",
+     "why": "Triple."
+    },
+    {
+     "math": "206-66+6=146",
+     "why": "At least one."
+    },
+    {
+     "math": "200-146=54",
+     "why": "Complement."
+    }
+   ],
+   "concept": "Complement with three-set inclusion–exclusion."
+  },
+  "verify": "200-(floor(200/2)+floor(200/3)+floor(200/5)-floor(200/6)-floor(200/10)-floor(200/15)+floor(200/30))",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q08",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "15 people at a party each shake hands once with every other person. Use double counting to find the number of handshakes.",
+  "answer": {
+   "display": "105",
+   "canonical": "105"
+  },
+  "hints": [
+   "Each person shakes 14 hands. Add over all people.",
+   "Each handshake appears in two people's counts."
+  ],
+  "formulaIds": [
+   "ch05-double-counting-identity"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "15\\times14=210",
+     "why": "Counting (person, handshake) pairs: each of the 15 people takes part in 14 handshakes."
+    },
+    {
+     "math": "210/2=105",
+     "why": "Every handshake involves 2 people, so it was counted twice."
+    }
+   ],
+   "concept": "Double counting."
+  },
+  "verify": "15*14/2",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q09",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Among 200 students $|A|=110,|B|=95,|C|=80,|A\\cap B|=50,|A\\cap C|=42,|B\\cap C|=38,|A\\cap B\\cap C|=20$. How many belong to exactly two of the three groups?",
+  "answer": {
+   "display": "70",
+   "canonical": "70"
+  },
+  "hints": [
+   "Each pairwise intersection includes the people in all three.",
+   "Exactly two = sum of pairs minus 3 times the triple."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-three-sets"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "50+42+38=130",
+     "why": "Sum of pairwise intersections, in which triple members appear 3 times."
+    },
+    {
+     "math": "130-3(20)=70",
+     "why": "Remove the triple members from each pair count."
+    }
+   ],
+   "concept": "Exactly-k regions."
+  },
+  "verify": "50+42+38-3*20",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q10",
+  "topics": [],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $A=\\{n\\le 20: 4\\mid n\\}$ and $B=\\{n\\le 20: 6\\mid n\\}$. Find $A\\cap B$ as a set.",
+  "answer": {
+   "display": "{12}",
+   "canonical": "{12}"
+  },
+  "hints": [
+   "List multiples of 4 and of 6 up to 20.",
+   "Or use lcm(4,6)=12."
+  ],
+  "formulaIds": [
+   "ch05-multiples-count"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "A=\\{4,8,12,16,20\\},\\ B=\\{6,12,18\\}",
+     "why": "List both."
+    },
+    {
+     "math": "A\\cap B=\\{12\\}",
+     "why": "Only common element; matches multiples of lcm 12 up to 20."
+    }
+   ],
+   "concept": "Intersection = multiples of lcm."
+  },
+  "verify": "Intersection(FiniteSet(4,8,12,16,20), FiniteSet(6,12,18))",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q11",
+  "topics": [],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A student says: in a class of 40, 24 take Python and 18 take statistics, so 24+18 = 42 students take at least one. Explain what is wrong and how to correct it.",
+  "answer": {
+   "display": "See explanation",
+   "canonical": "See explanation"
+  },
+  "hints": [
+   "Can 42 exceed the class size?",
+   "Who is counted twice?"
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "42>40",
+     "why": "Impossible, so some students were counted twice."
+    },
+    {
+     "math": "\\text{Those taking both are in both lists}",
+     "why": "The sum counts them twice."
+    },
+    {
+     "math": "|P\\cup S|=24+18-|P\\cap S|",
+     "why": "Subtract the overlap once; if 10 take both the answer is 32."
+    }
+   ],
+   "concept": "Overlaps must be subtracted exactly once."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-introduction-to-counting-principles-q12",
+  "topics": [],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A committee of 5 is chosen from 8 students and 4 professors. How many committees contain at least two professors?",
+  "answer": {
+   "display": "456",
+   "canonical": "456"
+  },
+  "hints": [
+   "Use the complement: 0 or 1 professors.",
+   "Total is C(12,5)."
+  ],
+  "formulaIds": [
+   "ch05-complement-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\binom{12}5=792",
+     "why": "All committees."
+    },
+    {
+     "math": "\\binom85+4\\binom84=56+280=336",
+     "why": "Committees with at most one professor."
+    },
+    {
+     "math": "792-336=456",
+     "why": "Complement."
+    }
+   ],
+   "concept": "Complementary counting."
+  },
+  "verify": "binomial(12,5)-binomial(8,5)-4*binomial(8,4)",
+  "status": "auto_verified",
+  "chapter": 5,
+  "lesson": "ch05-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ }
+]

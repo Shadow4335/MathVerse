@@ -1,0 +1,196 @@
+{
+ "title": "Distribution Problems",
+ "topics": [
+  "stars and bars",
+  "distributing identical objects",
+  "restricted distributions"
+ ],
+ "prerequisites": [
+  "The Pigeonhole Principle"
+ ],
+ "minutes": 90,
+ "sections": {
+  "intro": "How many ways can 5 identical chocolates go to 3 students? Only the number each student gets matters, so we count solutions of $x_A+x_B+x_C=5$ with $x_i \\ge 0$. The **stars and bars** trick turns each solution into a row of stars (objects) and bars (dividers). Counting the rows is then just choosing where the bars go. Restrictions such as 'at least one each' are handled by handing out the minimum first.",
+  "definitions": [
+   {
+    "term": "Stars",
+    "meaning": "The identical objects, drawn as $\\star$. There are $n$ of them."
+   },
+   {
+    "term": "Bars",
+    "meaning": "Dividers between the boxes. For $k$ boxes there are $k-1$ bars."
+   },
+   {
+    "term": "Non-negative solution",
+    "meaning": "A solution of $x_1+\\dots+x_k=n$ with every $x_i \\ge 0$ an integer. A box may be empty."
+   },
+   {
+    "term": "Lower bound",
+    "meaning": "A condition like $x_i \\ge a$. Remove it by giving $a$ objects to box $i$ first."
+   }
+  ],
+  "properties": [
+   "Non-negative solutions of $x_1+\\dots+x_k=n$: $\\binom{n+k-1}{k-1}$.",
+   "Positive solutions ($x_i\\ge1$): $\\binom{n-1}{k-1}$.",
+   "With lower bounds $a_i$, subtract $\\sum a_i$ from $n$ and use the first formula.",
+   "Upper bounds: count all solutions, then subtract the bad ones (complement)."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars",
+   "ch05-stars-and-bars-positive"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Distribute 5 identical chocolates among 3 students (empty allowed). How many ways?",
+    "steps": [
+     {
+      "math": "$x_A+x_B+x_C=5$, $n=5$, $k=3$",
+      "why": "Set up the equation."
+     },
+     {
+      "math": "5 stars + 2 bars = 7 positions",
+      "why": "Three boxes need two bars."
+     },
+     {
+      "math": "$\\binom{7}{2}=21$",
+      "why": "Choose which 2 of the 7 positions are bars."
+     }
+    ],
+    "answer": "21",
+    "verify": "binomial(7,2) - 21",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Ten identical balls go into four distinct boxes (empty allowed). How many ways?",
+    "steps": [
+     {
+      "math": "$x_1+x_2+x_3+x_4=10$",
+      "why": "Model the problem."
+     },
+     {
+      "math": "10 stars + 3 bars = 13 positions",
+      "why": "Four boxes need three bars."
+     },
+     {
+      "math": "$\\binom{13}{3}=286$",
+      "why": "Choose the bar positions."
+     }
+    ],
+    "answer": "286",
+    "verify": "binomial(13,3) - 286",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Eight identical sweets go to three children, each getting at least one. How many ways?",
+    "steps": [
+     {
+      "math": "Give 1 sweet to each child",
+      "why": "This satisfies the minimum."
+     },
+     {
+      "math": "$8-3=5$ sweets remain",
+      "why": "These are shared freely."
+     },
+     {
+      "math": "$y_1+y_2+y_3=5$, $y_i\\ge0$",
+      "why": "Now empty is allowed."
+     },
+     {
+      "math": "$\\binom{7}{2}=21$",
+      "why": "Stars and bars with $n=5$, $k=3$."
+     }
+    ],
+    "answer": "21",
+    "verify": "binomial(7,2) - 21",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Count solutions of $x_1+x_2+x_3=10$ with every $x_i\\ge0$ and $x_i\\le5$.",
+    "steps": [
+     {
+      "math": "All solutions: $\\binom{12}{2}=66$",
+      "why": "Ignore the upper bound first."
+     },
+     {
+      "math": "$x_1\\ge6$: set $x_1=6+y$, so $y+x_2+x_3=4$, giving $\\binom{6}{2}=15$",
+      "why": "Count solutions that break the bound for $x_1$."
+     },
+     {
+      "math": "Same for $x_2$ and $x_3$: $3\\times15=45$. Two variables $\\ge6$ needs sum $\\ge12>10$, impossible",
+      "why": "No overlaps to correct."
+     },
+     {
+      "math": "$66-45=21$",
+      "why": "Remove the bad solutions."
+     }
+    ],
+    "answer": "21",
+    "verify": "binomial(12,2) - 3*binomial(6,2) - 21",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Sharing identical items (sweets, coins, tickets) among people.",
+   "Counting non-negative integer solutions of linear equations.",
+   "Counting multisets, e.g. choosing 5 fruits from 3 types with repeats."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using $k$ bars for $k$ boxes.",
+    "fix": "There are $k-1$ bars; three boxes need two dividers."
+   },
+   {
+    "mistake": "Forgetting to subtract the minimums before applying the formula.",
+    "fix": "Replace $n$ by $n-\\sum a_i$ first."
+   },
+   {
+    "mistake": "Using stars and bars when the objects are distinct.",
+    "fix": "Stars and bars needs identical objects."
+   }
+  ],
+  "examTips": [
+   "Write the equation $x_1+\\dots+x_k=n$ with its conditions before computing.",
+   "Check: stars $+$ bars $= n+k-1$, and you choose the $k-1$ bar spots."
+  ],
+  "summary": [
+   "Identical objects into $k$ boxes: $\\binom{n+k-1}{k-1}$.",
+   "Each box at least 1: $\\binom{n-1}{k-1}$.",
+   "Lower bounds: subtract them from $n$ first.",
+   "Upper bounds: use complement counting."
+  ]
+ },
+ "official": [],
+ "id": "ch05-distribution-problems",
+ "chapter": 5,
+ "sources": [
+  {
+   "resourceId": "R16",
+   "pages": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

@@ -1,0 +1,501 @@
+[
+ {
+  "id": "ch04-introduction-to-counting-principles-q01",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A food festival has 6 vegetarian, 5 non-vegetarian and 4 dessert stalls. A student chooses exactly one stall. How many choices are possible?",
+  "answer": {
+   "display": "15",
+   "canonical": "15"
+  },
+  "hints": [
+   "The student picks one stall, not one from each type.",
+   "Stall types are separate, non-overlapping cases."
+  ],
+  "formulaIds": [
+   "ch04-addition-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{Total} = 6 + 5 + 4",
+     "why": "One stall in total means veg OR non-veg OR dessert: separate cases, so add."
+    },
+    {
+     "math": "= 15",
+     "why": "Add the three numbers."
+    }
+   ],
+   "concept": "Choosing one item from separate groups is addition."
+  },
+  "verify": "6+5+4",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q02",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "You choose one shirt, one pair of trousers and one pair of shoes. Which principle counts the outfits?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Addition principle",
+    "correct": false,
+    "explanation": "Addition is for choosing from alternative groups, taking only one item in total."
+   },
+   {
+    "id": "b",
+    "text": "Multiplication principle",
+    "correct": true,
+    "explanation": "Correct: three stages, each must be chosen, so multiply."
+   },
+   {
+    "id": "c",
+    "text": "Neither; list all outfits",
+    "correct": false,
+    "explanation": "Listing works but the multiplication principle is exactly the shortcut."
+   },
+   {
+    "id": "d",
+    "text": "Addition, then subtract the overlap",
+    "correct": false,
+    "explanation": "There is no overlap to remove here; the choices are independent stages."
+   }
+  ],
+  "answer": {
+   "display": "Multiplication principle",
+   "canonical": "b"
+  },
+  "hints": [
+   "Do you need an item from every group, or just one item overall?"
+  ],
+  "formulaIds": [
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{shirt AND trousers AND shoes}",
+     "why": "You make a choice at each of three stages."
+    },
+    {
+     "math": "\\text{multiply the numbers of choices}",
+     "why": "Successive stages use the multiplication principle."
+    }
+   ],
+   "concept": "AND-type successive choices multiply."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q03",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A robot must pass through one of 3 security gates, one of 4 testing arenas and one of 5 charging stations, in that order. How many routes are possible?",
+  "answer": {
+   "display": "60",
+   "canonical": "60"
+  },
+  "hints": [
+   "Three stages, one after another."
+  ],
+  "formulaIds": [
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "3 \\times 4 \\times 5",
+     "why": "Gate AND arena AND station: multiply."
+    },
+    {
+     "math": "= 60",
+     "why": "Compute."
+    }
+   ],
+   "concept": "Successive stages multiply."
+  },
+  "verify": "3*4*5",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q04",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A college ID has one letter (26 possible) followed by three digits (0-9). Digits may not repeat. How many IDs are possible?",
+  "answer": {
+   "display": "18720",
+   "canonical": "18720"
+  },
+  "hints": [
+   "The letter has 26 choices regardless.",
+   "The first digit has 10 choices; each later digit has fewer."
+  ],
+  "formulaIds": [
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "26 \\times 10 \\times 9 \\times 8",
+     "why": "Letter: 26. First digit: 10. Second digit: 9 (one used). Third digit: 8 (two used)."
+    },
+    {
+     "math": "= 18720",
+     "why": "$10 \\times 9 \\times 8 = 720$ and $26 \\times 720 = 18720$."
+    }
+   ],
+   "concept": "Without repetition, each stage has one fewer option."
+  },
+  "verify": "26*10*9*8",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q05",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A pizza shop has 3 sizes and 4 toppings. A customer picks one size and one topping. True or false: the number of possible pizzas is $3+4=7$.",
+  "answer": {
+   "display": "false",
+   "canonical": "false"
+  },
+  "hints": [
+   "Does the customer pick a size AND a topping, or a size OR a topping?"
+  ],
+  "formulaIds": [
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{size AND topping}",
+     "why": "The customer chooses both, so these are successive stages."
+    },
+    {
+     "math": "3 \\times 4 = 12",
+     "why": "So the correct count is 12, not 7."
+    }
+   ],
+   "concept": "Choosing from each group means multiply."
+  },
+  "verify": "Eq(3*4,7)",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q06",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many 4-digit PINs can be formed from the digits 1, 2, 3, 4, 5, 6 if repetition is allowed?",
+  "answer": {
+   "display": "1296",
+   "canonical": "1296"
+  },
+  "hints": [
+   "Four positions; each has the same number of choices."
+  ],
+  "formulaIds": [
+   "ch04-repetition-allowed"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "6 \\times 6 \\times 6 \\times 6 = 6^4",
+     "why": "Each of the 4 positions can hold any of the 6 digits."
+    },
+    {
+     "math": "= 1296",
+     "why": "$6^2 = 36$, so $6^4 = 36^2 = 1296$."
+    }
+   ],
+   "concept": "Repetition allowed over $r$ stages with $n$ options gives $n^r$."
+  },
+  "verify": "6**4",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q07",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many 4-digit numbers (1000 to 9999) have every digit odd?",
+  "answer": {
+   "display": "625",
+   "canonical": "625"
+  },
+  "hints": [
+   "Odd digits are 1, 3, 5, 7, 9.",
+   "Zero is not odd, so the leading-zero issue disappears."
+  ],
+  "formulaIds": [
+   "ch04-repetition-allowed"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "5 \\times 5 \\times 5 \\times 5",
+     "why": "Each of the four positions may hold any of the 5 odd digits; repetition is allowed."
+    },
+    {
+     "math": "= 5^4 = 625",
+     "why": "Compute."
+    }
+   ],
+   "concept": "Repetition allowed: $n^r$."
+  },
+  "verify": "5**4",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q08",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many 3-digit even numbers can be formed from digits 0-9 with no digit repeated?",
+  "answer": {
+   "display": "328",
+   "canonical": "328"
+  },
+  "hints": [
+   "Split by whether the last digit is 0 or not.",
+   "When the last digit is non-zero, the first digit cannot be 0 or the last digit."
+  ],
+  "formulaIds": [
+   "ch04-addition-principle",
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{last digit }0:\\ 9 \\times 8 = 72",
+     "why": "First digit 9 options, middle 8."
+    },
+    {
+     "math": "\\text{last digit }2,4,6,8:\\ 4 \\times 8 \\times 8 = 256",
+     "why": "4 choices for the last, then 8 for the first (not 0, not last), 8 for the middle."
+    },
+    {
+     "math": "72+256 = 328",
+     "why": "Cases are separate, so add."
+    }
+   ],
+   "concept": "Split into cases to handle a restriction, multiply within a case, add across cases."
+  },
+  "verify": "9*8+4*8*8",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q09",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "From City A to City B there are 4 bus routes or 3 train routes. From City B to City C there are 2 flights or 5 bus routes. A trip goes A to B to C using exactly one route for each leg. How many trips are possible?",
+  "answer": {
+   "display": "49",
+   "canonical": "49"
+  },
+  "hints": [
+   "First count the options for each leg using addition.",
+   "Then combine the two legs using multiplication."
+  ],
+  "formulaIds": [
+   "ch04-addition-principle",
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "A \\to B: 4 + 3 = 7",
+     "why": "Each leg uses one route of either kind: addition inside the leg."
+    },
+    {
+     "math": "B \\to C: 2 + 5 = 7",
+     "why": "Same reasoning."
+    },
+    {
+     "math": "7 \\times 7 = 49",
+     "why": "The trip needs leg 1 AND leg 2, so multiply."
+    }
+   ],
+   "concept": "Add inside alternatives, multiply across stages."
+  },
+  "verify": "(4+3)*(2+5)",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q10",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many 3-digit numbers with all digits different are divisible by 5?",
+  "answer": {
+   "display": "136",
+   "canonical": "136"
+  },
+  "hints": [
+   "A number is divisible by 5 if it ends in 0 or 5.",
+   "Treat last digit 0 and last digit 5 as two cases."
+  ],
+  "formulaIds": [
+   "ch04-addition-principle",
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{last digit }0:\\ 9 \\times 8 = 72",
+     "why": "First digit 9 choices, middle digit 8."
+    },
+    {
+     "math": "\\text{last digit }5:\\ 8 \\times 8 = 64",
+     "why": "First digit cannot be 0 or 5: 8 choices. Middle digit: any of the 8 digits not used yet (0 allowed)."
+    },
+    {
+     "math": "72 + 64 = 136",
+     "why": "Add the two cases."
+    }
+   ],
+   "concept": "Cases for the restricted position."
+  },
+  "verify": "9*8+8*8",
+  "status": "auto_verified",
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-introduction-to-counting-principles-q11",
+  "topics": [
+   "addition principle",
+   "multiplication principle"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In your own words, explain how to decide whether to add or multiply in a counting problem, and give one example of each.",
+  "answer": {
+   "display": "Add for alternatives (OR), multiply for successive choices (AND).",
+   "canonical": "Add when choices are separate alternatives (OR); multiply when you make successive choices (AND)."
+  },
+  "hints": [
+   "Ask: do I take one thing from one group or another, or do I make a choice in every group?"
+  ],
+  "formulaIds": [
+   "ch04-addition-principle",
+   "ch04-multiplication-principle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{OR}\\Rightarrow +,\\quad \\text{AND}\\Rightarrow \\times",
+     "why": "If the situations are separate cases where only one happens, add the case sizes. If you complete several stages in a row, multiply the numbers of choices."
+    },
+    {
+     "math": "\\text{Example: bus or train } 4+3;\\ \\text{cone and flavour } 2 \\times 3",
+     "why": "One illustration of each."
+    }
+   ],
+   "concept": "Match the wording to the principle."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 4,
+  "lesson": "ch04-introduction-to-counting-principles",
+  "generatedBy": "claude"
+ }
+]

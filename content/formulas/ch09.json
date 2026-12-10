@@ -1,0 +1,238 @@
+[
+ {
+  "id": "ch09-direct-substitution",
+  "name": "Direct substitution",
+  "latex": "\\lim_{x\\to a}f(x)=f(a)",
+  "explanation": "For polynomials and other well-behaved functions, the limit at $a$ is just the value at $a$.",
+  "variables": [
+   {
+    "symbol": "f",
+    "meaning": "function"
+   },
+   {
+    "symbol": "a",
+    "meaning": "point approached"
+   }
+  ],
+  "conditions": [
+   "$f$ defined and continuous at $a$",
+   "Result must not be $\\frac00$"
+  ],
+  "whenToUse": "Always try this first.",
+  "example": {
+   "problem": "Find $\\lim_{x\\to4}(3x-7)$.",
+   "steps": [
+    "Substitute $x=4$: $12-7=5$."
+   ],
+   "answer": "5",
+   "verify": "3*4-7-5"
+  },
+  "mistakes": [
+   "Treating $\\frac00$ as an answer."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-factorisation-limit",
+  "name": "Factorise and cancel",
+  "latex": "\\lim_{x\\to a}\\frac{(x-a)\\,g(x)}{x-a}=\\lim_{x\\to a}g(x)",
+  "explanation": "A common factor $(x-a)$ can be cancelled because $x\\neq a$ in a limit.",
+  "variables": [
+   {
+    "symbol": "g",
+    "meaning": "the remaining factor"
+   },
+   {
+    "symbol": "a",
+    "meaning": "point approached"
+   }
+  ],
+  "conditions": [
+   "Substitution gives $\\frac00$"
+  ],
+  "whenToUse": "Polynomial or rational $\\frac00$ limits.",
+  "example": {
+   "problem": "Find $\\lim_{x\\to2}\\frac{x^2-4}{x-2}$.",
+   "steps": [
+    "Factorise: $(x-2)(x+2)/(x-2)=x+2$.",
+    "Substitute: $4$."
+   ],
+   "answer": "4",
+   "verify": "limit((x**2-4)/(x-2),x,2)-4"
+  },
+  "mistakes": [
+   "Cancelling terms instead of factors."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-conjugate-rationalisation",
+  "name": "Conjugate rationalisation",
+  "latex": "(\\sqrt{u}-b)(\\sqrt{u}+b)=u-b^2",
+  "explanation": "Multiplying by the conjugate removes a square root so a factor can cancel.",
+  "variables": [
+   {
+    "symbol": "u",
+    "meaning": "expression under the root"
+   },
+   {
+    "symbol": "b",
+    "meaning": "constant"
+   }
+  ],
+  "conditions": [
+   "Multiply numerator and denominator by the same conjugate"
+  ],
+  "whenToUse": "$\\frac00$ limits with square roots.",
+  "example": {
+   "problem": "Find $\\lim_{x\\to9}\\frac{\\sqrt x-3}{x-9}$.",
+   "steps": [
+    "Multiply by $\\sqrt x+3$ to get $\\frac{1}{\\sqrt x+3}$.",
+    "Substitute: $\\frac16$."
+   ],
+   "answer": "1/6",
+   "verify": "limit((sqrt(x)-3)/(x-9),x,9)-Rational(1,6)"
+  },
+  "mistakes": [
+   "Multiplying only the numerator."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limit-criterion",
+  "name": "Two-sided limit criterion",
+  "latex": "\\lim_{x\\to a}f(x)=L\\iff\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=L",
+  "explanation": "The two-sided limit exists exactly when both one-sided limits exist and agree.",
+  "variables": [
+   {
+    "symbol": "L",
+    "meaning": "common limit value"
+   }
+  ],
+  "conditions": [
+   "Both one-sided limits finite"
+  ],
+  "whenToUse": "Piecewise functions and absolute values.",
+  "example": {
+   "problem": "Find $\\lim_{x\\to0^-}\\frac{|x|}{x}$.",
+   "steps": [
+    "For $x<0$, $|x|=-x$.",
+    "So the quotient is $-1$."
+   ],
+   "answer": "-1",
+   "verify": "limit(Abs(x)/x,x,0,'-')+1"
+  },
+  "mistakes": [
+   "Using the wrong piece for the side."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-continuity-conditions",
+  "name": "Continuity at a point",
+  "latex": "\\lim_{x\\to a}f(x)=f(a)",
+  "explanation": "Continuous at $a$ means $f(a)$ exists, the limit exists, and they are equal.",
+  "variables": [
+   {
+    "symbol": "f(a)",
+    "meaning": "value at the point"
+   },
+   {
+    "symbol": "L",
+    "meaning": "limit at the point"
+   }
+  ],
+  "conditions": [
+   "$f(a)$ defined",
+   "Limit exists"
+  ],
+  "whenToUse": "Testing continuity or finding constants for piecewise functions.",
+  "example": {
+   "problem": "Find $k$ with $f(x)=\\frac{x^2-9}{x-3}$ ($x\\neq3$), $f(3)=k$ continuous.",
+   "steps": [
+    "Limit is $x+3\\to6$.",
+    "Set $k=6$."
+   ],
+   "answer": "6",
+   "verify": "limit((x**2-9)/(x-3),x,3)-6"
+  },
+  "mistakes": [
+   "Checking only the limit."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-limit-notation",
+  "name": "Limit notation",
+  "latex": "\\lim_{x\\to a}f(x)=L",
+  "explanation": "As $x$ gets close to $a$ (but not equal to $a$), $f(x)$ gets close to $L$.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "point approached"
+   },
+   {
+    "symbol": "L",
+    "meaning": "limit value"
+   }
+  ],
+  "conditions": [
+   "Depends on $x$ near $a$, not at $a$"
+  ],
+  "whenToUse": "Writing and reading limit statements.",
+  "example": {
+   "problem": "Evaluate $\\lim_{x\\to2}(x+1)$.",
+   "steps": [
+    "Substitute $x=2$: $3$."
+   ],
+   "answer": "3",
+   "verify": "limit(x+1,x,2)-3"
+  },
+  "mistakes": [
+   "Assuming the limit equals $f(a)$ always."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-reciprocal-sequence-limit",
+  "name": "Reciprocal limit at infinity",
+  "latex": "\\lim_{n\\to\\infty}\\frac1n=0",
+  "explanation": "As $n$ grows without bound, $\\frac1n$ shrinks to $0$. The same holds for $\\frac{1}{x}$ as $x\\to\\infty$.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "a growing positive integer"
+   }
+  ],
+  "conditions": [
+   "$n\\to\\infty$"
+  ],
+  "whenToUse": "Limits of sequences like $\\frac{1}{n}$ or $\\frac{c}{n}$.",
+  "example": {
+   "problem": "Find $\\lim_{n\\to\\infty}\\frac{5}{n}$.",
+   "steps": [
+    "Factor out 5: $5\\cdot\\frac1n\\to5\\cdot0=0$."
+   ],
+   "answer": "0",
+   "verify": "limit(5/x,x,oo)"
+  },
+  "mistakes": [
+   "Thinking $\\frac1n$ eventually equals $0$; it only approaches $0$."
+  ],
+  "chapter": 9,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

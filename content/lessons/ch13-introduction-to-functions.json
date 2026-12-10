@@ -1,0 +1,169 @@
+{
+ "title": "Introduction to Functions",
+ "topics": [
+  "functions",
+  "representations"
+ ],
+ "prerequisites": [
+  "Foundations of Relations"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "A function is a rule that takes each input and gives exactly one output. Think of a vending machine: press one code, get one item. A function from $A$ to $B$ is a relation where every element of $A$ is paired with exactly one element of $B$. We can show a function as a formula, a table, an arrow diagram or a graph, and the Vertical Line Test checks the graph form.",
+  "definitions": [
+   {
+    "term": "Function",
+    "meaning": "A relation $f$ from $A$ to $B$ such that each $a\\in A$ has exactly one $b\\in B$ with $(a,b)\\in f$. Written $f:A\\to B$, $b=f(a)$."
+   },
+   {
+    "term": "Domain",
+    "meaning": "The set $A$ of allowed inputs."
+   },
+   {
+    "term": "Codomain",
+    "meaning": "The set $B$ where outputs are allowed to land."
+   },
+   {
+    "term": "Range",
+    "meaning": "The set of outputs that actually occur: $\\{f(a):a\\in A\\}\\subseteq B$."
+   },
+   {
+    "term": "Vertical Line Test",
+    "meaning": "A graph is a function of $x$ if every vertical line meets it at most once."
+   }
+  ],
+  "properties": [
+   "Every input must have an output, and only one. Two inputs may share an output.",
+   "Range is always a subset of the codomain, and may be smaller.",
+   "If $|A|=m$ and $|B|=n$, the number of functions $A\\to B$ is $n^m$.",
+   "Natural domain: exclude $x$ that make a denominator $0$, a square root of a negative, or a log argument $\\le0$."
+  ],
+  "formulaIds": [
+   "ch13-function-definition",
+   "ch13-count-functions"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Let $f(x)=2x+3$ on $A=\\{1,2,3\\}$. Write $f$ as a set of pairs and state the range.",
+    "steps": [
+     {
+      "math": "$f(1)=5,\\ f(2)=7,\\ f(3)=9$",
+      "why": "Substitute each input."
+     },
+     {
+      "math": "$f=\\{(1,5),(2,7),(3,9)\\}$",
+      "why": "List input and output together."
+     },
+     {
+      "math": "Range $=\\{5,7,9\\}$",
+      "why": "Range collects the outputs that occur."
+     }
+    ],
+    "answer": "Range = {5, 7, 9}",
+    "verify": "2*3+3-9",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the domain of $f(x)=\\dfrac{\\sqrt{x-2}}{x-5}$.",
+    "steps": [
+     {
+      "math": "$x-2\\ge0\\Rightarrow x\\ge2$",
+      "why": "The square root needs a non-negative input."
+     },
+     {
+      "math": "$x-5\\ne0\\Rightarrow x\\ne5$",
+      "why": "The denominator cannot be zero."
+     },
+     {
+      "math": "Domain $=[2,5)\\cup(5,\\infty)$",
+      "why": "Combine both conditions."
+     }
+    ],
+    "answer": "Union(Interval.Ropen(2, 5), Interval.open(5, oo))",
+    "verify": "solve(x-5,x)[0]-5",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{\\lfloor x\\rfloor^2-\\lfloor x\\rfloor-6}}$.",
+    "steps": [
+     {
+      "math": "Need $n^2-n-6>0$ with $n=\\lfloor x\\rfloor$, i.e. $(n-3)(n+2)>0$",
+      "why": "Root must be defined and the denominator non-zero, so strictly positive."
+     },
+     {
+      "math": "$n>3$ or $n<-2$, so integer $n\\ge4$ or $n\\le-3$",
+      "why": "$n$ is an integer."
+     },
+     {
+      "math": "$\\lfloor x\\rfloor\\ge4\\Rightarrow x\\ge4$; $\\lfloor x\\rfloor\\le-3\\Rightarrow x<-2$",
+      "why": "Translate floor conditions back to $x$."
+     }
+    ],
+    "answer": "Union(Interval.open(-oo, -2), Interval(4, oo))",
+    "verify": "4**2-4-6>0",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Programs are functions: each input gives one output, and the domain says which inputs are valid.",
+   "Graphs of measured data are read as functions of time using the Vertical Line Test."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Saying a rule is not a function because two inputs give the same output.",
+    "fix": "That is allowed. Not allowed: one input with two outputs, or an input with no output."
+   },
+   {
+    "mistake": "Taking range and codomain to be the same set.",
+    "fix": "Range is only what is actually hit; codomain is the target set."
+   },
+   {
+    "mistake": "Forgetting to exclude points where a denominator is zero.",
+    "fix": "List every restriction first, then intersect them."
+   }
+  ],
+  "examTips": [
+   "For domains, write each restriction on its own line before combining.",
+   "To disprove a function, find one input with two outputs."
+  ],
+  "summary": [
+   "A function gives exactly one output for each input.",
+   "Domain: inputs; codomain: target; range: outputs actually reached.",
+   "Number of functions $A\\to B$ is $|B|^{|A|}$.",
+   "Vertical Line Test checks graphs.",
+   "Natural domain avoids zero denominators, negative roots and non-positive log arguments."
+  ]
+ },
+ "official": [],
+ "id": "ch13-introduction-to-functions",
+ "chapter": 13,
+ "sources": [
+  {
+   "resourceId": "R03",
+   "pages": [
+    1,
+    2,
+    14,
+    15,
+    24,
+    13,
+    25,
+    23,
+    16
+   ]
+  },
+  {
+   "resourceId": "R33",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

@@ -1,0 +1,391 @@
+[
+ {
+  "id": "ch02-understanding-line-slopes-q01",
+  "topics": [
+   "slope"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the slope of the line through $(0,1)$ and $(3,7)$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Rise over run."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "m=\\frac{7-1}{3-0}=2",
+     "why": "Apply the slope formula."
+    }
+   ],
+   "concept": "Slope = rise/run."
+  },
+  "similarId": "ch02-understanding-line-slopes-q04",
+  "verify": "Rational(7-1,3-0)",
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q02",
+  "topics": [
+   "slope"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the slope of the vertical line $x=4$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "0",
+    "correct": false,
+    "explanation": "0 is for horizontal lines."
+   },
+   {
+    "id": "b",
+    "text": "4",
+    "correct": false,
+    "explanation": "4 is the x-value, not a slope."
+   },
+   {
+    "id": "c",
+    "text": "Undefined",
+    "correct": true,
+    "explanation": "The run is 0, so you would divide by 0."
+   },
+   {
+    "id": "d",
+    "text": "1",
+    "correct": false,
+    "explanation": "1 is the slope of $y=x$."
+   }
+  ],
+  "answer": {
+   "display": "c",
+   "canonical": "c"
+  },
+  "hints": [
+   "What is the run on a vertical line?"
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\Delta x=0",
+     "why": "All points have the same x."
+    }
+   ],
+   "concept": "Division by zero is undefined."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q03",
+  "topics": [
+   "slope"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: a line that falls from left to right has negative slope.",
+  "answer": {
+   "display": "true",
+   "canonical": "true"
+  },
+  "hints": [
+   "Falling means the rise is negative."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\Delta y<0,\\ \\Delta x>0",
+     "why": "Moving right, y decreases."
+    }
+   ],
+   "concept": "Sign of slope shows direction."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q04",
+  "topics": [
+   "slope"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the slope through $(-2,5)$ and $(4,-1)$.",
+  "answer": {
+   "display": "-1",
+   "canonical": "-1"
+  },
+  "hints": [
+   "Keep the same order of subtraction."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "m=\\frac{-1-5}{4+2}=-1",
+     "why": "Substitute and simplify."
+    }
+   ],
+   "concept": "Careful signs."
+  },
+  "verify": "Rational(-1-5,4+2)",
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q05",
+  "topics": [
+   "slope"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The line through $(2,3)$ and $(6,k)$ has slope $\\tfrac12$. Find $k$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Set $\\frac{k-3}{4}=\\frac12$."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{k-3}{4}=\\frac12",
+     "why": "Use the slope formula."
+    },
+    {
+     "math": "k=5",
+     "why": "Solve."
+    }
+   ],
+   "concept": "Solve for a missing coordinate."
+  },
+  "verify": "solve((k-3)/4-Rational(1,2),k)[0]",
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q06",
+  "topics": [
+   "slope"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which line is steepest?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$m=2$",
+    "correct": false,
+    "explanation": "$|2|<3$."
+   },
+   {
+    "id": "b",
+    "text": "$m=-3$",
+    "correct": true,
+    "explanation": "Largest $|m|=3$."
+   },
+   {
+    "id": "c",
+    "text": "$m=1$",
+    "correct": false,
+    "explanation": "Smaller $|m|$."
+   },
+   {
+    "id": "d",
+    "text": "$m=0$",
+    "correct": false,
+    "explanation": "Flat."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Compare $|m|$."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "|-3|=3>2>1>0",
+     "why": "Steepness is the absolute value."
+    }
+   ],
+   "concept": "Steepness = $|m|$."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q07",
+  "topics": [
+   "slope"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Points $(1,1)$, $(4,7)$ and $(6,k)$ are collinear. Find $k$.",
+  "answer": {
+   "display": "11",
+   "canonical": "11"
+  },
+  "hints": [
+   "Slope of first two is 2."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "m=\\frac{7-1}{4-1}=2",
+     "why": "First slope."
+    },
+    {
+     "math": "\\frac{k-7}{6-4}=2\\Rightarrow k=11",
+     "why": "Same slope for the next pair."
+    }
+   ],
+   "concept": "Collinear means equal slopes."
+  },
+  "verify": "solve((k-7)/2-2,k)[0]",
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q08",
+  "topics": [
+   "slope"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The line through $(1,2)$ and $(k,5)$ has slope with absolute value $3$. Find all possible $k$.",
+  "answer": {
+   "display": "{0, 2}",
+   "canonical": "{0, 2}"
+  },
+  "hints": [
+   "Slope is $\\pm3$: $\\frac{3}{k-1}=\\pm3$."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{3}{k-1}=3\\Rightarrow k=2",
+     "why": "Slope $+3$."
+    },
+    {
+     "math": "\\frac{3}{k-1}=-3\\Rightarrow k=0",
+     "why": "Slope $-3$."
+    }
+   ],
+   "concept": "Absolute value gives two cases."
+  },
+  "verify": "FiniteSet(*solve(3/(k-1)-3,k), *solve(3/(k-1)+3,k))",
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch02-understanding-line-slopes-q09",
+  "topics": [
+   "slope"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Why does any pair of points on a line give the same slope?",
+  "answer": {
+   "display": "Similar right triangles: rise and run scale together, so the ratio stays constant.",
+   "canonical": "similar triangles, constant ratio"
+  },
+  "hints": [
+   "Draw two right triangles under the line."
+  ],
+  "formulaIds": [
+   "ch02-slope-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{\\Delta y}{\\Delta x}=\\text{const}",
+     "why": "The triangles are similar."
+    }
+   ],
+   "concept": "Constant rate of change."
+  },
+  "verify": null,
+  "chapter": 2,
+  "lesson": "ch02-understanding-line-slopes",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

@@ -1,0 +1,417 @@
+[
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q01",
+  "topics": [
+   "division algorithm"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "When $95$ is divided by $12$, what is the quotient?",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "How many full 12s fit in 95?"
+  ],
+  "formulaIds": [
+   "ch06-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$95=12(7)+11$",
+     "why": "84 is the largest multiple of 12 not exceeding 95."
+    }
+   ],
+   "concept": "Quotient counts full groups."
+  },
+  "verify": "95//12",
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q02",
+  "topics": [
+   "division algorithm"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is the remainder when $43$ is divided by $6$?",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "Find the largest multiple of 6 not above 43."
+  ],
+  "formulaIds": [
+   "ch06-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$43=6(7)+1$",
+     "why": "$6\\times7=42$, leftover 1."
+    }
+   ],
+   "concept": "Remainder is below the divisor."
+  },
+  "verify": "43%6",
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q03",
+  "topics": [
+   "division algorithm"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which equation is the division algorithm result for $23$ divided by $5$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$23=5(4)+3$",
+    "correct": true,
+    "explanation": "Remainder 3 satisfies $0\\le3<5$."
+   },
+   {
+    "id": "b",
+    "text": "$23=5(3)+8$",
+    "correct": false,
+    "explanation": "8 is not less than 5."
+   },
+   {
+    "id": "c",
+    "text": "$23=5(2)+13$",
+    "correct": false,
+    "explanation": "13 is not less than 5."
+   },
+   {
+    "id": "d",
+    "text": "$23=5(5)-2$",
+    "correct": false,
+    "explanation": "Remainder must not be negative."
+   }
+  ],
+  "answer": {
+   "display": "a",
+   "canonical": "a"
+  },
+  "hints": [
+   "Remainder must satisfy $0\\le r<5$."
+  ],
+  "formulaIds": [
+   "ch06-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$0\\le r<5$",
+     "why": "Only option a meets the rule."
+    }
+   ],
+   "concept": "Remainder less than divisor."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q04",
+  "topics": [
+   "Euclidean algorithm"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Use the Euclidean algorithm to find $\\gcd(252,105)$.",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "$252=105(2)+42$."
+  ],
+  "formulaIds": [
+   "ch06-euclidean-step"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$252=105(2)+42$",
+     "why": "First division."
+    },
+    {
+     "math": "$105=42(2)+21$",
+     "why": "Second division."
+    },
+    {
+     "math": "$42=21(2)+0$",
+     "why": "Last nonzero remainder is 21."
+    }
+   ],
+   "concept": "Repeat until remainder 0."
+  },
+  "verify": "gcd(252,105)",
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q05",
+  "topics": [
+   "division algorithm"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the set of all possible remainders when a positive integer is divided by $5$.",
+  "answer": {
+   "display": "{0, 1, 2, 3, 4}",
+   "canonical": "{0, 1, 2, 3, 4}"
+  },
+  "hints": [
+   "The remainder satisfies $0\\le r<5$."
+  ],
+  "formulaIds": [
+   "ch06-division-algorithm"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$0\\le r<5$",
+     "why": "Integers in this range are 0 to 4, and each occurs."
+    }
+   ],
+   "concept": "Possible remainders are 0 to b-1."
+  },
+  "verify": "FiniteSet(*range(5))",
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q06",
+  "topics": [
+   "Euclidean algorithm"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: since $90=24(3)+18$, we have $\\gcd(90,24)=\\gcd(24,18)$.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Both equal 6."
+  ],
+  "formulaIds": [
+   "ch06-euclidean-step"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\gcd(24,18)=6=\\gcd(90,24)$",
+     "why": "The Euclidean step replaces (a,b) with (b,r)."
+    }
+   ],
+   "concept": "gcd(a,b)=gcd(b,r)."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q07",
+  "topics": [
+   "Euclidean algorithm"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\gcd(1071,462)$.",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "$1071=462(2)+147$."
+  ],
+  "formulaIds": [
+   "ch06-euclidean-step"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1071=462(2)+147$",
+     "why": "First step."
+    },
+    {
+     "math": "$462=147(3)+21$",
+     "why": "Second step."
+    },
+    {
+     "math": "$147=21(7)+0$",
+     "why": "Stop; GCD is 21."
+    }
+   ],
+   "concept": "Euclidean algorithm."
+  },
+  "verify": "gcd(1071,462)",
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q08",
+  "topics": [
+   "Euclidean algorithm"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many division steps (including the final one with remainder 0) does the Euclidean algorithm need for $\\gcd(55,34)$?",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Consecutive Fibonacci numbers shrink slowly: each quotient is 1."
+  ],
+  "formulaIds": [
+   "ch06-euclidean-step"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "55,34 -> 34,21 -> 21,13 -> 13,8 -> 8,5 -> 5,3 -> 3,2 -> 2,1",
+     "why": "Each of these 7 steps has quotient 1 and remainder equal to the next Fibonacci number."
+    },
+    {
+     "math": "$2=1(2)+0$",
+     "why": "The 8th step gives remainder 0, so the GCD is 1."
+    }
+   ],
+   "concept": "Count the steps carefully."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q09",
+  "topics": [
+   "Euclidean algorithm"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A board has 24 pegs. For how many gaps $g$ with $1\\le g\\le 23$ does the thread visit every peg? (This happens exactly when $\\gcd(24,g)=1$.)",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Count $g$ with no factor 2 or 3."
+  ],
+  "formulaIds": [
+   "ch06-euclidean-step"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$g\\in\\{1,5,7,11,13,17,19,23\\}$",
+     "why": "These are the numbers below 24 not divisible by 2 or 3."
+    },
+    {
+     "math": "Count $=8$",
+     "why": "Eight values of g."
+    }
+   ],
+   "concept": "Coprime to 24."
+  },
+  "verify": "totient(24)",
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-division-and-euclidean-algorithm-q10",
+  "topics": [
+   "Euclidean algorithm"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $a=bq+r$, explain why every common divisor of $a$ and $b$ also divides $r$, and why this makes $\\gcd(a,b)=\\gcd(b,r)$.",
+  "answer": {
+   "display": "r = a - bq, so any d dividing a and b divides r; similarly any d dividing b and r divides a.",
+   "canonical": "If d divides a and b then d divides a - bq = r. Conversely if d divides b and r then d divides bq + r = a. So the pairs (a,b) and (b,r) have the same common divisors, hence the same greatest one."
+  },
+  "hints": [
+   "Write $r=a-bq$.",
+   "Then go the other direction using $a=bq+r$."
+  ],
+  "formulaIds": [
+   "ch06-euclidean-step"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$r=a-bq$",
+     "why": "If $d\\mid a$ and $d\\mid b$ then $d\\mid r$."
+    },
+    {
+     "math": "$a=bq+r$",
+     "why": "If $d\\mid b$ and $d\\mid r$ then $d\\mid a$."
+    }
+   ],
+   "concept": "Same common divisors means same GCD."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-division-and-euclidean-algorithm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

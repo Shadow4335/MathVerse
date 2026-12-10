@@ -1,0 +1,160 @@
+{
+ "title": "Analytical Methods for Evaluating Limits",
+ "topics": [
+  "direct substitution",
+  "factorisation",
+  "rationalisation"
+ ],
+ "prerequisites": [
+  "Introduction and Fundamentals of Limits"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "To find $\\lim_{x\\to a} f(x)$ we first try the easiest thing: put $x=a$ into $f$. If we get a proper number, we are done. If we get $\\frac{0}{0}$, that is not an answer. It only says substitution failed. Then we simplify the expression, by factorising or by multiplying by a conjugate, and try again.",
+  "definitions": [
+   {
+    "term": "Direct substitution",
+    "meaning": "Evaluating $f(a)$ to get $\\lim_{x\\to a} f(x)$. It works when $f$ is a polynomial or is defined and well-behaved at $a$."
+   },
+   {
+    "term": "Indeterminate form $\\frac{0}{0}$",
+    "meaning": "What you get when both numerator and denominator become $0$ on substitution. The limit may still exist, so we must simplify first."
+   },
+   {
+    "term": "Factorisation method",
+    "meaning": "Factor the numerator (and denominator), cancel the common factor $(x-a)$, then substitute."
+   },
+   {
+    "term": "Conjugate",
+    "meaning": "For $\\sqrt{x}-3$ the conjugate is $\\sqrt{x}+3$. Their product $(\\sqrt{x}-3)(\\sqrt{x}+3)=x-9$ has no square root."
+   },
+   {
+    "term": "Rationalisation",
+    "meaning": "Multiplying top and bottom by the conjugate to remove a square root, then cancelling."
+   }
+  ],
+  "properties": [
+   "A limit only cares about $x$ near $a$, not at $a$. So cancelling $(x-a)$ is allowed because $x\\neq a$ in the limit.",
+   "Limits of sums, products and quotients (denominator limit $\\neq 0$) are the sums, products and quotients of the limits.",
+   "If substitution gives $\\frac{k}{0}$ with $k\\neq 0$, simplifying will not help. The limit does not exist as a finite number.",
+   "Always check the final answer by substituting into the simplified expression."
+  ],
+  "formulaIds": [
+   "ch09-direct-substitution",
+   "ch09-factorisation-limit",
+   "ch09-conjugate-rationalisation"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find $\\lim_{x\\to 4}(3x-7)$.",
+    "steps": [
+     {
+      "math": "3(4)-7",
+      "why": "A polynomial is well-behaved everywhere, so substitute $x=4$."
+     },
+     {
+      "math": "=12-7=5",
+      "why": "We got a number, not $\\frac00$, so we are finished."
+     }
+    ],
+    "answer": "5",
+    "verify": "3*4-7-5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find $\\lim_{x\\to 2}\\dfrac{x^2-4}{x-2}$.",
+    "steps": [
+     {
+      "math": "\\frac{2^2-4}{2-2}=\\frac00",
+      "why": "Direct substitution fails, so simplify first."
+     },
+     {
+      "math": "\\frac{(x-2)(x+2)}{x-2}=x+2\\quad (x\\neq 2)",
+      "why": "Factorise the numerator as a difference of squares and cancel $x-2$."
+     },
+     {
+      "math": "\\lim_{x\\to2}(x+2)=4",
+      "why": "The simplified expression is a polynomial, so substitute."
+     }
+    ],
+    "answer": "4",
+    "verify": "limit((x**2-4)/(x-2),x,2)-4",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $\\lim_{x\\to 9}\\dfrac{\\sqrt{x}-3}{x-9}$.",
+    "steps": [
+     {
+      "math": "\\frac{\\sqrt9-3}{9-9}=\\frac00",
+      "why": "Substitution fails; there is a square root, so use the conjugate."
+     },
+     {
+      "math": "\\frac{\\sqrt{x}-3}{x-9}\\cdot\\frac{\\sqrt{x}+3}{\\sqrt{x}+3}=\\frac{x-9}{(x-9)(\\sqrt{x}+3)}",
+      "why": "$(\\sqrt x-3)(\\sqrt x+3)=x-9$ removes the root from the numerator."
+     },
+     {
+      "math": "=\\frac{1}{\\sqrt{x}+3}\\quad(x\\neq9)",
+      "why": "Cancel $x-9$."
+     },
+     {
+      "math": "\\lim_{x\\to9}\\frac1{\\sqrt x+3}=\\frac16",
+      "why": "Now substitution works: $\\sqrt9+3=6$."
+     }
+    ],
+    "answer": "1/6",
+    "verify": "limit((sqrt(x)-3)/(x-9),x,9)-Rational(1,6)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Instantaneous speed and slope of a tangent are limits of the form $\\frac00$. The derivative is found by exactly these simplification steps."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing that the limit is $0$ or does not exist when substitution gives $\\frac00$.",
+    "fix": "$\\frac00$ is indeterminate. Simplify and try again."
+   },
+   {
+    "mistake": "Cancelling terms instead of factors, for example $\\frac{x^2-4}{x-2}\\to x^2-2$.",
+    "fix": "Factorise first. Only common factors cancel."
+   },
+   {
+    "mistake": "Multiplying the top by the conjugate but not the bottom.",
+    "fix": "Multiply both top and bottom by the same conjugate."
+   }
+  ],
+  "examTips": [
+   "Always try substitution first and show it. Write the $\\frac00$ clearly.",
+   "Square root in a $\\frac00$ limit: think conjugate. Polynomial: think factorise."
+  ],
+  "summary": [
+   "Try direct substitution first.",
+   "$\\frac00$ means simplify, not stop.",
+   "Factorise and cancel $(x-a)$ for polynomials.",
+   "Use the conjugate to remove square roots.",
+   "Substitute again after simplifying."
+  ]
+ },
+ "official": [],
+ "id": "ch09-analytical-methods-for-evaluating-limits",
+ "chapter": 9,
+ "sources": [
+  {
+   "resourceId": "R12",
+   "pages": [
+    9,
+    1,
+    2,
+    7,
+    8,
+    6
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

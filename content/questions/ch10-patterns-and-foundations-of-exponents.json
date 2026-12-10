@@ -1,0 +1,535 @@
+[
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q01",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $4^3$.",
+  "answer": {
+   "display": "64",
+   "canonical": "64"
+  },
+  "hints": [
+   "$4^3$ means three copies of 4 multiplied."
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$4^3=4\\times4\\times4$",
+     "why": "The exponent 3 gives three copies."
+    },
+    {
+     "math": "$16\\times4=64$",
+     "why": "Multiply step by step."
+    }
+   ],
+   "concept": "Exponent = number of copies of the base."
+  },
+  "verify": "4**3",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q02",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which list is a **multiplicative** pattern?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$2,4,6,8$",
+    "correct": false,
+    "explanation": "Gaps are all 2, so it is additive."
+   },
+   {
+    "id": "b",
+    "text": "$2,4,8,16$",
+    "correct": true,
+    "explanation": "Each term is 2 times the previous: multiplicative."
+   },
+   {
+    "id": "c",
+    "text": "$1,2,4,7$",
+    "correct": false,
+    "explanation": "Neither the gaps (1,2,3) nor the ratios are constant."
+   },
+   {
+    "id": "d",
+    "text": "$10,7,4,1$",
+    "correct": false,
+    "explanation": "Gaps are all -3, so it is additive."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Check the gap and the ratio between neighbours."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2,4,8,16$: ratios $2,2,2$",
+     "why": "The ratio is constant, so it is multiplicative."
+    },
+    {
+     "math": "$2,4,6,8$: gaps $2,2,2$",
+     "why": "This is additive, not multiplicative."
+    }
+   ],
+   "concept": "Constant ratio means multiplicative; constant difference means additive."
+  },
+  "verify": "'b'",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q03",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "One bacterium triples every minute. How many bacteria are there after $5$ minutes?",
+  "answer": {
+   "display": "243",
+   "canonical": "243"
+  },
+  "hints": [
+   "Final size is $3^t$ when you start from 1."
+  ],
+  "formulaIds": [
+   "ch10-growth-model"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$N(5)=3^5$",
+     "why": "Start 1, factor 3, 5 steps."
+    },
+    {
+     "math": "$3^5=3\\cdot3\\cdot3\\cdot3\\cdot3=243$",
+     "why": "Multiply: 3, 9, 27, 81, 243."
+    }
+   ],
+   "concept": "$N(t)=b^t$ for one initial unit."
+  },
+  "verify": "3**5",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q04",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the last digit of $3^{50}$.",
+  "answer": {
+   "display": "9",
+   "canonical": "9"
+  },
+  "hints": [
+   "List last digits of $3^1,3^2,3^3,3^4,3^5$.",
+   "The cycle has length 4."
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Last digits: $3,9,7,1,3,\\dots$",
+     "why": "The cycle repeats every 4 steps."
+    },
+    {
+     "math": "$50=4\\times12+2$",
+     "why": "Remainder 2 tells the position in the cycle."
+    },
+    {
+     "math": "Position 2 is $9$",
+     "why": "The second entry of the cycle 3, 9, 7, 1 is 9."
+    }
+   ],
+   "concept": "Cycles of last digits."
+  },
+  "verify": "Mod(3**50,10)",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q05",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A culture starts with $500$ cells and the number gets multiplied by $4$ every hour. Write the number of cells $N$ after $t$ hours (in terms of $t$).",
+  "answer": {
+   "display": "500*4^t",
+   "canonical": "500*4**t"
+  },
+  "hints": [
+   "Use $P_0b^t$."
+  ],
+  "formulaIds": [
+   "ch10-growth-model"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$P_0=500,\\ b=4$",
+     "why": "Starting value and factor."
+    },
+    {
+     "math": "$N(t)=500\\cdot4^t$",
+     "why": "Substitute into $P_0b^t$."
+    }
+   ],
+   "concept": "Initial amount times factor to the power of time."
+  },
+  "verify": "500*4**t",
+  "status": "unverified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q06",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $2^5=10$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Count copies, do not multiply the base by the exponent."
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^5=32\\ne10$",
+     "why": "Five copies of 2 multiplied give 32; $2\times5$ would be repeated addition."
+    }
+   ],
+   "concept": "Exponent is repeated multiplication, not multiplication."
+  },
+  "verify": "2**5==10",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q07",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write $10^4\\times10^6$ as $10^k$. Find $k$.",
+  "answer": {
+   "display": "10",
+   "canonical": "10"
+  },
+  "hints": [
+   "Count total copies of 10."
+  ],
+  "formulaIds": [
+   "ch10-product-rule"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$10^4\\cdot10^6=10^{4+6}$",
+     "why": "Total copies of 10 is 4 + 6."
+    },
+    {
+     "math": "$k=10$",
+     "why": "Add the exponents."
+    }
+   ],
+   "concept": "Same base: add exponents."
+  },
+  "verify": "log(10**4*10**6,10)",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q08",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_adapted",
+   "resourceId": "R07",
+   "page": 2,
+   "label": "Adapted from the college Module 2 worksheet, Problem 1"
+  },
+  "prompt": "A machine shows only the last digit of a number. What does it show for $7^{77}$?",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "Compute last digits of $7^1,\\dots,7^5$ and find the cycle."
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$7,9,3,1,7,\\dots$",
+     "why": "The cycle of last digits has length 4."
+    },
+    {
+     "math": "$77\\bmod4=1$",
+     "why": "77 = 4*19 + 1."
+    },
+    {
+     "math": "Last digit $=7$",
+     "why": "Remainder 1 is the first entry of the cycle."
+    }
+   ],
+   "concept": "Find the cycle, reduce the exponent modulo the cycle length."
+  },
+  "verify": "Mod(7**77,10)",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q09",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A patch quadruples every day and fully covers a pond on day $20$. On which day was exactly $1/16$ of the pond covered?",
+  "answer": {
+   "display": "18",
+   "canonical": "18"
+  },
+  "hints": [
+   "Going back one day divides the area by 4."
+  ],
+  "formulaIds": [
+   "ch10-growth-model"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\tfrac1{16}=\\tfrac1{4^2}$",
+     "why": "Express 16 as a power of 4."
+    },
+    {
+     "math": "Two days before day 20",
+     "why": "Each step back divides by 4, so two steps back give 1/16."
+    },
+    {
+     "math": "Day $18$",
+     "why": "20 - 2 = 18."
+    }
+   ],
+   "concept": "Reverse growth by dividing by the factor."
+  },
+  "verify": "20-log(16,4)",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q10",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "List the set of all possible last digits of $7^n$ for $n=1,2,3,\\dots$",
+  "answer": {
+   "display": "{1, 3, 7, 9}",
+   "canonical": "{1, 3, 7, 9}"
+  },
+  "hints": [
+   "Compute $7^1,7^2,7^3,7^4$ and look at the last digit; then it repeats."
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$7,49,343,2401$",
+     "why": "Last digits: 7, 9, 3, 1."
+    },
+    {
+     "math": "$7^5$ ends in $7$ again",
+     "why": "The cycle repeats, so no new digits ever appear."
+    }
+   ],
+   "concept": "Cycle of last digits."
+  },
+  "verify": "FiniteSet(Mod(7,10),Mod(49,10),Mod(343,10),Mod(2401,10))",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q11",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A population of $1000$ triples every hour. What is the smallest whole number of hours $t$ after which it exceeds $1{,}000{,}000$?",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "You need $3^t>1000$.",
+   "$3^6=729$."
+  ],
+  "formulaIds": [
+   "ch10-growth-model"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1000\\cdot3^t>10^6\\iff3^t>1000$",
+     "why": "Divide by 1000."
+    },
+    {
+     "math": "$3^6=729<1000$ and $3^7=2187>1000$",
+     "why": "Try powers of 3."
+    },
+    {
+     "math": "$t=7$",
+     "why": "The first whole number that works."
+    }
+   ],
+   "concept": "Solve growth inequalities by testing powers."
+  },
+  "verify": "ceiling(log(1000,3))",
+  "status": "auto_verified",
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-patterns-and-foundations-of-exponents-q12",
+  "topics": [
+   "exponents",
+   "patterns"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain in your own words why $2^5\\ne2\\times5$, and why a growth factor of $2$ means a $100\\%$ increase.",
+  "answer": {
+   "display": "$2^5$ is five copies of 2 multiplied together, giving 32. A factor of 2 means the new amount is old + 100% of old.",
+   "canonical": "See explanation"
+  },
+  "hints": [
+   "Think: what does the exponent count?"
+  ],
+  "formulaIds": [
+   "ch10-repeated-multiplication"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^5=2\\cdot2\\cdot2\\cdot2\\cdot2=32$ but $2\\times5=10$",
+     "why": "Exponent counts multiplication steps, multiplication counts addition steps."
+    },
+    {
+     "math": "Factor $2$: new $=2\\times$ old $=$ old $+100\\%$ of old",
+     "why": "Doubling adds as much as you already had."
+    }
+   ],
+   "concept": "Exponent = repeated multiplication; factor vs rate."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 10,
+  "lesson": "ch10-patterns-and-foundations-of-exponents",
+  "generatedBy": "claude"
+ }
+]

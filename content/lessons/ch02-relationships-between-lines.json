@@ -1,0 +1,195 @@
+{
+ "title": "Relationships Between Lines",
+ "topics": [
+  "parallel",
+  "perpendicular",
+  "intersecting lines"
+ ],
+ "prerequisites": [
+  "Equations of Lines"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Two lines in a plane either never meet (parallel), meet at one point (intersecting), or are the same line. Slopes tell you which. Parallel lines have equal slopes. Perpendicular lines have slopes whose product is $-1$. To find where two lines meet, solve their equations together.",
+  "definitions": [
+   {
+    "term": "Parallel lines",
+    "meaning": "Lines with the same slope, $m_1=m_2$, and different intercepts. Vertical lines are parallel to each other."
+   },
+   {
+    "term": "Perpendicular lines",
+    "meaning": "Lines meeting at a right angle. Slopes satisfy $m_1m_2=-1$, i.e. $m_2=-1/m_1$. A horizontal and a vertical line are also perpendicular."
+   },
+   {
+    "term": "Intersecting lines",
+    "meaning": "Lines with different slopes. They meet in exactly one point."
+   },
+   {
+    "term": "Point of intersection",
+    "meaning": "The one point $(x,y)$ satisfying both equations."
+   }
+  ],
+  "properties": [
+   "Same slope and a common point means the lines are identical.",
+   "Negative reciprocal: flip the fraction and change the sign. $\\tfrac23\\to-\\tfrac32$.",
+   "For $ax+by+c=0$, a parallel line keeps $a,b$ and changes $c$. A perpendicular line swaps to $bx-ay+c'=0$.",
+   "To intersect: set the $y$ expressions equal, solve for $x$, then find $y$."
+  ],
+  "formulaIds": [
+   "ch02-parallel-lines-slope",
+   "ch02-perpendicular-lines-slope"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the line through $(0,5)$ parallel to $y=2x+1$.",
+    "steps": [
+     {
+      "math": "m=2",
+      "why": "Parallel lines share the slope."
+     },
+     {
+      "math": "y=2x+5",
+      "why": "The y-intercept is 5."
+     }
+    ],
+    "answer": "y = 2*x + 5",
+    "verify": "(2*0+5)-5",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the line through $(4,3)$ perpendicular to $y=2x+1$.",
+    "steps": [
+     {
+      "math": "m=-\\tfrac12",
+      "why": "Negative reciprocal of 2."
+     },
+     {
+      "math": "y-3=-\\tfrac12(x-4)",
+      "why": "Point-slope form."
+     },
+     {
+      "math": "y=-\\tfrac12x+5",
+      "why": "Expand."
+     }
+    ],
+    "answer": "y = -x/2 + 5",
+    "verify": "(-Rational(1,2)*4+5)-3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the intersection of $y=2x+5$ and $y=x+1$.",
+    "steps": [
+     {
+      "math": "2x+5=x+1",
+      "why": "Both equal $y$, so set them equal."
+     },
+     {
+      "math": "x=-4",
+      "why": "Solve."
+     },
+     {
+      "math": "y=-4+1=-3",
+      "why": "Substitute into either line."
+     }
+    ],
+    "answer": "(-4, -3)",
+    "verify": "(2*(-4)+5)-(-4+1)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $k$ so that $kx+2y=3$ is perpendicular to $2x-y=5$.",
+    "steps": [
+     {
+      "math": "m_1=-\\tfrac k2,\\ m_2=2",
+      "why": "Slope is $-a/b$ for each."
+     },
+     {
+      "math": "-\\tfrac k2\\cdot2=-1",
+      "why": "Perpendicular: product of slopes is $-1$."
+     },
+     {
+      "math": "k=1",
+      "why": "Solve."
+     }
+    ],
+    "answer": "1",
+    "verify": "solve(-k+1,k)[0]-1",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Perpendicular lines give shortest paths and right-angle corners in design and graphics.",
+   "Intersection points solve pairs of linear equations, for example break-even in costs."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using the reciprocal without changing sign for perpendicular slopes.",
+    "fix": "Use the negative reciprocal. Check $m_1m_2=-1$."
+   },
+   {
+    "mistake": "Declaring lines parallel by comparing only the $x$-coefficients in $ax+by=c$.",
+    "fix": "Compare slopes $-a/b$, or the ratio $a:b$."
+   },
+   {
+    "mistake": "Finding $x$ at the intersection and forgetting $y$.",
+    "fix": "Substitute back to get the full point."
+   }
+  ],
+  "examTips": [
+   "Write both lines as $y=mx+c$ first.",
+   "Verify an intersection by plugging it into both equations."
+  ],
+  "summary": [
+   "Parallel: $m_1=m_2$.",
+   "Perpendicular: $m_1m_2=-1$.",
+   "Different slopes: lines intersect at one point.",
+   "Solve the two equations together to find it."
+  ]
+ },
+ "official": [],
+ "id": "ch02-relationships-between-lines",
+ "chapter": 2,
+ "sources": [
+  {
+   "resourceId": "R11",
+   "pages": [
+    1,
+    2,
+    16,
+    17,
+    13,
+    14,
+    15,
+    12
+   ]
+  },
+  {
+   "resourceId": "R27",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "resourceId": "R36",
+   "pages": [
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    3
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

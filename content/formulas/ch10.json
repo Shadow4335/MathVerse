@@ -1,0 +1,502 @@
+[
+ {
+  "id": "ch10-product-rule",
+  "name": "Product rule",
+  "latex": "a^m\\cdot a^n=a^{m+n}",
+  "explanation": "Same base: add exponents.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base"
+   },
+   {
+    "symbol": "m, n",
+    "meaning": "exponents"
+   }
+  ],
+  "conditions": [
+   "Same base"
+  ],
+  "whenToUse": "Multiplying powers of the same base.",
+  "example": {
+   "problem": "Simplify $2^3\\cdot2^4$.",
+   "steps": [
+    "$2^{3+4}=2^7$",
+    "$=128$"
+   ],
+   "answer": "128",
+   "verify": "2**3*2**4 - 128"
+  },
+  "mistakes": [
+   "Multiplying the exponents instead of adding."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-quotient-rule",
+  "name": "Quotient rule",
+  "latex": "\\dfrac{a^m}{a^n}=a^{m-n}",
+  "explanation": "Same base: subtract exponents.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base, nonzero"
+   },
+   {
+    "symbol": "m, n",
+    "meaning": "exponents"
+   }
+  ],
+  "conditions": [
+   "a != 0",
+   "Same base"
+  ],
+  "whenToUse": "Dividing powers of the same base.",
+  "example": {
+   "problem": "Simplify $x^{10}/x^3$.",
+   "steps": [
+    "$x^{10-3}=x^7$"
+   ],
+   "answer": "x^7",
+   "verify": "x**10/x**3 - x**7"
+  },
+  "mistakes": [
+   "Subtracting in the wrong order."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-power-of-power",
+  "name": "Power of a power",
+  "latex": "(a^m)^n=a^{mn}",
+  "explanation": "Multiply the exponents.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base"
+   },
+   {
+    "symbol": "m, n",
+    "meaning": "exponents"
+   }
+  ],
+  "conditions": [
+   "None for integer exponents"
+  ],
+  "whenToUse": "A power raised to another power.",
+  "example": {
+   "problem": "Evaluate $(2^3)^2$.",
+   "steps": [
+    "$2^{3\\cdot2}=2^6$",
+    "$=64$"
+   ],
+   "answer": "64",
+   "verify": "(2**3)**2 - 64"
+  },
+  "mistakes": [
+   "Adding instead of multiplying exponents."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-zero-negative",
+  "name": "Zero and negative exponents",
+  "latex": "a^0=1,\\quad a^{-n}=\\dfrac1{a^n}",
+  "explanation": "Zero steps leave 1; negative exponent means reciprocal.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base, nonzero"
+   },
+   {
+    "symbol": "n",
+    "meaning": "exponent"
+   }
+  ],
+  "conditions": [
+   "a != 0"
+  ],
+  "whenToUse": "Removing zero or negative exponents.",
+  "example": {
+   "problem": "Evaluate $2^{-3}$.",
+   "steps": [
+    "$1/2^3=1/8$"
+   ],
+   "answer": "1/8",
+   "verify": "2**(-3) - Rational(1,8)"
+  },
+  "mistakes": [
+   "Thinking a negative exponent gives a negative number."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-fractional-exponent",
+  "name": "Fractional exponent",
+  "latex": "a^{m/n}=\\left(\\sqrt[n]{a}\\right)^m",
+  "explanation": "Take the nth root, then the m-th power.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base"
+   },
+   {
+    "symbol": "m/n",
+    "meaning": "fractional exponent"
+   }
+  ],
+  "conditions": [
+   "a > 0 for general n"
+  ],
+  "whenToUse": "Rewriting roots as powers and back.",
+  "example": {
+   "problem": "Evaluate $27^{2/3}$.",
+   "steps": [
+    "$27^{1/3}=3$",
+    "$3^2=9$"
+   ],
+   "answer": "9",
+   "verify": "27**Rational(2,3) - 9"
+  },
+  "mistakes": [
+   "Applying the power but forgetting the root."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-log-definition",
+  "name": "Definition of a logarithm",
+  "latex": "\\log_b y=x\\iff b^x=y",
+  "explanation": "The log is the exponent that takes b to y.",
+  "variables": [
+   {
+    "symbol": "b",
+    "meaning": "base"
+   },
+   {
+    "symbol": "y",
+    "meaning": "input"
+   },
+   {
+    "symbol": "x",
+    "meaning": "the exponent"
+   }
+  ],
+  "conditions": [
+   "b>0",
+   "b != 1",
+   "y>0"
+  ],
+  "whenToUse": "Converting between log and exponent form.",
+  "example": {
+   "problem": "Evaluate $\\log_2 64$.",
+   "steps": [
+    "$2^x=64$",
+    "$x=6$"
+   ],
+   "answer": "6",
+   "verify": "log(64,2) - 6"
+  },
+  "mistakes": [
+   "Taking the log of a non-positive number."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-log-product",
+  "name": "Product law",
+  "latex": "\\log_b(MN)=\\log_b M+\\log_b N",
+  "explanation": "Log turns products into sums.",
+  "variables": [
+   {
+    "symbol": "M, N",
+    "meaning": "positive numbers"
+   }
+  ],
+  "conditions": [
+   "M>0",
+   "N>0"
+  ],
+  "whenToUse": "Combining or splitting logs of products.",
+  "example": {
+   "problem": "Simplify $\\log_6 4+\\log_6 9$.",
+   "steps": [
+    "$\\log_6 36$",
+    "$=2$"
+   ],
+   "answer": "2",
+   "verify": "log(4,6)+log(9,6) - 2"
+  },
+  "mistakes": [
+   "Applying it to log(M+N)."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-log-quotient",
+  "name": "Quotient law",
+  "latex": "\\log_b\\dfrac MN=\\log_b M-\\log_b N",
+  "explanation": "Log turns quotients into differences.",
+  "variables": [
+   {
+    "symbol": "M, N",
+    "meaning": "positive numbers"
+   }
+  ],
+  "conditions": [
+   "M>0",
+   "N>0"
+  ],
+  "whenToUse": "Combining or splitting logs of quotients.",
+  "example": {
+   "problem": "Simplify $\\log_2 40-\\log_2 5$.",
+   "steps": [
+    "$\\log_2 8$",
+    "$=3$"
+   ],
+   "answer": "3",
+   "verify": "log(40,2)-log(5,2) - 3"
+  },
+  "mistakes": [
+   "Subtracting in the wrong order."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-log-power",
+  "name": "Power law",
+  "latex": "\\log_b(M^r)=r\\log_b M",
+  "explanation": "The exponent comes down as a multiplier.",
+  "variables": [
+   {
+    "symbol": "M",
+    "meaning": "positive number"
+   },
+   {
+    "symbol": "r",
+    "meaning": "any real exponent"
+   }
+  ],
+  "conditions": [
+   "M>0"
+  ],
+  "whenToUse": "Moving an exponent out of a log.",
+  "example": {
+   "problem": "Evaluate $\\log_2(8^4)$.",
+   "steps": [
+    "$4\\log_2 8$",
+    "$=12$"
+   ],
+   "answer": "12",
+   "verify": "log(8**4,2) - 12"
+  },
+  "mistakes": [
+   "Moving the exponent onto only part of an expression."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-change-of-base",
+  "name": "Change of base",
+  "latex": "\\log_b x=\\dfrac{\\log_c x}{\\log_c b}",
+  "explanation": "Convert a log to any convenient base.",
+  "variables": [
+   {
+    "symbol": "b",
+    "meaning": "original base"
+   },
+   {
+    "symbol": "c",
+    "meaning": "new base"
+   },
+   {
+    "symbol": "x",
+    "meaning": "input"
+   }
+  ],
+  "conditions": [
+   "b, c>0 and != 1",
+   "x>0"
+  ],
+  "whenToUse": "Evaluating or comparing logs in awkward bases.",
+  "example": {
+   "problem": "Evaluate $\\log_4 8$.",
+   "steps": [
+    "$\\log_2 8/\\log_2 4$",
+    "$=3/2$"
+   ],
+   "answer": "3/2",
+   "verify": "log(8,4) - Rational(3,2)"
+  },
+  "mistakes": [
+   "Subtracting the logs instead of dividing."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-log-inequality",
+  "name": "Log inequalities",
+  "latex": "b>1:\\ \\log_b x>\\log_b y\\iff x>y;\\quad 0<b<1:\\ \\iff x<y",
+  "explanation": "Base above 1 keeps order; base below 1 reverses it.",
+  "variables": [
+   {
+    "symbol": "b",
+    "meaning": "base"
+   },
+   {
+    "symbol": "x, y",
+    "meaning": "positive inputs"
+   }
+  ],
+  "conditions": [
+   "x>0",
+   "y>0"
+  ],
+  "whenToUse": "Solving inequalities with logs.",
+  "example": {
+   "problem": "Solve $\\log_3(x+1)<2$.",
+   "steps": [
+    "$0<x+1<9$",
+    "$-1<x<8$"
+   ],
+   "answer": "(-1, 8)",
+   "verify": "log(9,3) - 2"
+  },
+  "mistakes": [
+   "Forgetting the domain or the reversal for 0<b<1."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-binary-search-steps",
+  "name": "Binary search steps",
+  "latex": "n=\\lceil\\log_2 N\\rceil",
+  "explanation": "Halving N items down to 1 takes about log2 N decisions.",
+  "variables": [
+   {
+    "symbol": "N",
+    "meaning": "number of sorted items"
+   },
+   {
+    "symbol": "n",
+    "meaning": "decisions"
+   }
+  ],
+  "conditions": [
+   "N>=1"
+  ],
+  "whenToUse": "Counting halving steps.",
+  "example": {
+   "problem": "Decisions for 4096 items?",
+   "steps": [
+    "$\\log_2 4096=12$"
+   ],
+   "answer": "12",
+   "verify": "log(4096,2) - 12"
+  },
+  "mistakes": [
+   "Using N instead of log2 N."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-growth-model",
+  "name": "Exponential growth model",
+  "latex": "A=A_0\\,b^{t}",
+  "explanation": "Quantity multiplies by b each time step.",
+  "variables": [
+   {
+    "symbol": "A_0",
+    "meaning": "starting amount"
+   },
+   {
+    "symbol": "b",
+    "meaning": "growth factor"
+   },
+   {
+    "symbol": "t",
+    "meaning": "number of steps"
+   },
+   {
+    "symbol": "A",
+    "meaning": "final amount"
+   }
+  ],
+  "conditions": [
+   "b>0"
+  ],
+  "whenToUse": "Repeated multiplicative growth.",
+  "example": {
+   "problem": "Population triples hourly from 1. Size after 3 hours?",
+   "steps": [
+    "$3^3=27$"
+   ],
+   "answer": "27",
+   "verify": "3**3 - 27"
+  },
+  "mistakes": [
+   "Adding the growth instead of multiplying."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch10-repeated-multiplication",
+  "name": "Repeated multiplication",
+  "latex": "a^n=\\underbrace{a\\cdot a\\cdots a}_{n\\text{ times}}",
+  "explanation": "An exponent counts how many copies are multiplied.",
+  "variables": [
+   {
+    "symbol": "a",
+    "meaning": "base"
+   },
+   {
+    "symbol": "n",
+    "meaning": "positive integer count"
+   }
+  ],
+  "conditions": [
+   "n is a positive integer"
+  ],
+  "whenToUse": "Reading or expanding a power.",
+  "example": {
+   "problem": "Expand $2^4$.",
+   "steps": [
+    "$2\\cdot2\\cdot2\\cdot2=16$"
+   ],
+   "answer": "16",
+   "verify": "2**4 - 16"
+  },
+  "mistakes": [
+   "Computing $2\\cdot4$ instead."
+  ],
+  "chapter": 10,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

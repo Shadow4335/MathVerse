@@ -58,7 +58,7 @@
    "concept": "Constants vs Variables"
   },
   "verify": "0",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"
@@ -95,7 +95,7 @@
    "concept": "Domain of a Variable"
   },
   "verify": "False",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"
@@ -133,7 +133,7 @@
    "concept": "Algebraic translation"
   },
   "verify": "n + 5",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"
@@ -175,7 +175,7 @@
    "concept": "Terms and coefficients"
   },
   "verify": "(5, -3, 7)",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"
@@ -217,7 +217,7 @@
    "concept": "Collecting like terms"
   },
   "verify": "5*a + b",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"
@@ -304,7 +304,7 @@
    "concept": "Binomial expansion"
   },
   "verify": "4*k**2 + 4*k + 1",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"
@@ -351,7 +351,7 @@
    "concept": "Variable constraints"
   },
   "verify": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini"

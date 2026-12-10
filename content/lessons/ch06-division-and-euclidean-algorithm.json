@@ -1,0 +1,182 @@
+{
+ "title": "Division and Euclidean Algorithm",
+ "topics": [
+  "division algorithm",
+  "Euclidean algorithm"
+ ],
+ "prerequisites": [
+  "GCD/HCF"
+ ],
+ "minutes": 50,
+ "sections": {
+  "intro": "If 23 objects are packed into groups of 5, the equations $23=5\\cdot4+3$, $23=5\\cdot3+8$ and $23=5\\cdot2+13$ are all true. Only the first describes making as many full groups as possible, because its leftover is smaller than 5. This rule gives the Division Algorithm. Euclid noticed that a full block of the smaller number adds nothing new to the common divisors, so only the leftover matters. Repeating this idea shrinks the problem step by step and gives a fast way to find the GCD without factorising.",
+  "definitions": [
+   {
+    "term": "Division Algorithm",
+    "meaning": "For integer $a$ and positive integer $b$ there are unique integers $q,r$ with $a=bq+r$ and $0\\le r<b$."
+   },
+   {
+    "term": "Quotient and remainder",
+    "meaning": "$q$ is how many full groups of $b$ fit in $a$; $r$ is what is left over."
+   },
+   {
+    "term": "Euclidean Algorithm",
+    "meaning": "Repeatedly replace $(a,b)$ by $(b,r)$, where $r$ is the remainder of $a$ divided by $b$, until the remainder is 0. The last nonzero remainder is the GCD."
+   },
+   {
+    "term": "Relatively prime",
+    "meaning": "Numbers $a,b$ with $\\gcd(a,b)=1$."
+   }
+  ],
+  "properties": [
+   "The condition $0\\le r<b$ makes the quotient and remainder unique.",
+   "Key step: $\\gcd(a,b)=\\gcd(b,r)$ when $a=bq+r$.",
+   "The algorithm always stops, because remainders strictly decrease and stay at least 0.",
+   "The last nonzero remainder is $\\gcd(a,b)$.",
+   "A thread on a board of $n$ pegs with gap $g$ visits every peg exactly when $\\gcd(n,g)=1$."
+  ],
+  "formulaIds": [
+   "ch06-division-algorithm",
+   "ch06-euclidean-step"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Write $95$ in the form $12q+r$ with $0\\le r<12$.",
+    "steps": [
+     {
+      "math": "$12\\times7=84\\le95<96=12\\times8$",
+      "why": "Find the largest multiple of 12 not exceeding 95."
+     },
+     {
+      "math": "$r=95-84=11$",
+      "why": "The remainder is what is left over."
+     },
+     {
+      "math": "$95=12(7)+11$",
+      "why": "Write the result; 11 is less than 12 so it is valid."
+     }
+    ],
+    "answer": "$95=12(7)+11$",
+    "verify": "12*7+11-95",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Use the Euclidean algorithm to find $\\gcd(30,18)$.",
+    "steps": [
+     {
+      "math": "$30=18(1)+12$",
+      "why": "Divide the larger by the smaller. So $\\gcd(30,18)=\\gcd(18,12)$."
+     },
+     {
+      "math": "$18=12(1)+6$",
+      "why": "Repeat with 18 and 12. So $\\gcd(18,12)=\\gcd(12,6)$."
+     },
+     {
+      "math": "$12=6(2)+0$",
+      "why": "Remainder 0 means we stop; the last nonzero remainder is 6."
+     }
+    ],
+    "answer": "6",
+    "verify": "gcd(30,18)-6",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find $\\gcd(1071,462)$ with the Euclidean algorithm.",
+    "steps": [
+     {
+      "math": "$1071=462(2)+147$",
+      "why": "$462\\times2=924$ and $1071-924=147$."
+     },
+     {
+      "math": "$462=147(3)+21$",
+      "why": "$147\\times3=441$ and $462-441=21$."
+     },
+     {
+      "math": "$147=21(7)+0$",
+      "why": "21 divides 147 exactly, so the process ends."
+     },
+     {
+      "math": "$\\gcd=21$",
+      "why": "The last nonzero remainder is the GCD."
+     }
+    ],
+    "answer": "21",
+    "verify": "gcd(1071,462)-21",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Finding GCD of large numbers where prime factorisation is hard.",
+   "Cutting a rectangle into squares repeatedly: the final square side is the GCD of the sides.",
+   "Deciding which step sizes visit every peg on a circular board."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using a remainder that is not smaller than the divisor, like $23=5(3)+8$.",
+    "fix": "Always check $0\\le r<b$."
+   },
+   {
+    "mistake": "Answering with the last remainder, which is 0.",
+    "fix": "The GCD is the last nonzero remainder."
+   },
+   {
+    "mistake": "Dividing the smaller number by the larger at the first step.",
+    "fix": "Divide the larger by the smaller; if you swap by mistake it only wastes a step."
+   }
+  ],
+  "examTips": [
+   "Write each step as $a=bq+r$ so you can check the arithmetic.",
+   "Check the final GCD divides both original numbers."
+  ],
+  "summary": [
+   "$a=bq+r$ with $0\\le r<b$ is the division algorithm.",
+   "$\\gcd(a,b)=\\gcd(b,r)$.",
+   "Repeat until remainder is 0.",
+   "The last nonzero remainder is the GCD.",
+   "Coprime means GCD equals 1."
+  ]
+ },
+ "official": [],
+ "id": "ch06-division-and-euclidean-algorithm",
+ "chapter": 6,
+ "sources": [
+  {
+   "resourceId": "R15",
+   "pages": [
+    1,
+    2,
+    11,
+    12,
+    10,
+    13
+   ]
+  },
+  {
+   "resourceId": "R38",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "resourceId": "R29",
+   "pages": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "resourceId": "R41",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

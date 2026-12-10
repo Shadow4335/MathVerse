@@ -1,0 +1,174 @@
+{
+ "title": "Advanced Techniques in Counting",
+ "topics": [
+  "complementary counting",
+  "restricted arrangements"
+ ],
+ "prerequisites": [
+  "Combinations and Repeated Objects"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Some counting questions are hard to count directly but easy from the other side. 'At least one' is a good example: it is easier to count all outcomes and subtract the ones with none. This is complementary counting. Restricted arrangements add rules, such as two people who must sit together or must not sit together. Two tools handle most of them: glue objects into a block, or count everything and subtract the bad cases.",
+  "definitions": [
+   {
+    "term": "Complementary counting",
+    "meaning": "Count the cases you want as (total cases) minus (cases you do not want)."
+   },
+   {
+    "term": "Block method",
+    "meaning": "Treat objects that must stay together as a single object, then arrange the block's insides separately."
+   },
+   {
+    "term": "Restriction",
+    "meaning": "A condition that limits the choices, such as 'first digit not 0' or 'A not next to B'."
+   },
+   {
+    "term": "Gap method",
+    "meaning": "Arrange some objects first, then place others in the gaps between them so that they are never adjacent."
+   }
+  ],
+  "properties": [
+   "Wanted $=$ Total $-$ Unwanted.",
+   "'At least one' has the complement 'none'.",
+   "Together: (items after gluing)! $\\times$ (inner arrangements).",
+   "Not together $=$ Total $-$ Together.",
+   "Handle the most restricted position first, then fill the rest."
+  ],
+  "formulaIds": [
+   "ch04-complementary-counting",
+   "ch04-block-method"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A 4-digit PIN uses digits 0 to 9 and digits may repeat. How many PINs contain at least one 7?",
+    "steps": [
+     {
+      "math": "Total PINs $=10^4=10000$",
+      "why": "Each of 4 places has 10 choices."
+     },
+     {
+      "math": "PINs with no 7 $=9^4=6561$",
+      "why": "Each place now has 9 choices."
+     },
+     {
+      "math": "$10000-6561=3439$",
+      "why": "At least one 7 is the complement of no 7."
+     }
+    ],
+    "answer": "3439",
+    "verify": "10**4-9**4-3439",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "5 boys and 3 girls stand in a row. In how many ways can they stand if all 3 girls are together?",
+    "steps": [
+     {
+      "math": "Glue the girls into one block: items are 5 boys + 1 block $=6$",
+      "why": "This enforces togetherness."
+     },
+     {
+      "math": "Arrange the 6 items: $6!=720$",
+      "why": "All items are distinct."
+     },
+     {
+      "math": "Arrange the girls inside the block: $3!=6$",
+      "why": "The girls can reorder within the block."
+     },
+     {
+      "math": "$720\\times6=4320$",
+      "why": "Multiply the independent stages."
+     }
+    ],
+    "answer": "4320",
+    "verify": "factorial(6)*factorial(3)-4320",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "6 people stand in a row. In how many ways can they stand if two particular people A and B are not next to each other?",
+    "steps": [
+     {
+      "math": "Total $=6!=720$",
+      "why": "All unrestricted lineups."
+     },
+     {
+      "math": "A and B together: $5!\\times2!=240$",
+      "why": "Block method: 5 items, 2 inner orders."
+     },
+     {
+      "math": "$720-240=480$",
+      "why": "Not together is the complement of together."
+     }
+    ],
+    "answer": "480",
+    "verify": "factorial(6)-factorial(5)*2-480",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Probability: P(at least one) $=1-$ P(none).",
+   "Seating plans with feuding or inseparable guests.",
+   "Security: counting passwords that must contain a digit or symbol."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Forgetting the inner arrangements of a block.",
+    "fix": "Multiply by the factorial of the number of objects inside the block."
+   },
+   {
+    "mistake": "Taking the complement of 'at least one' as 'exactly one'.",
+    "fix": "The complement of 'at least one' is 'none'."
+   },
+   {
+    "mistake": "Counting the restricted position last.",
+    "fix": "Fill the most restricted position first, so later counts are correct."
+   }
+  ],
+  "examTips": [
+   "Spot the words 'at least', 'not', 'together', 'never' and choose complement or block.",
+   "Compute the total first. It is needed in almost every restricted problem.",
+   "Check with a small case, like 3 people, when unsure."
+  ],
+  "summary": [
+   "Wanted = Total - Unwanted.",
+   "'At least one' pairs with 'none'.",
+   "Together: block, then multiply by inner arrangements.",
+   "Not together: total minus together.",
+   "Fill restricted places first."
+  ]
+ },
+ "official": [],
+ "id": "ch04-advanced-techniques-in-counting",
+ "chapter": 4,
+ "sources": [
+  {
+   "resourceId": "R17",
+   "pages": [
+    1,
+    2,
+    13,
+    10,
+    11,
+    5,
+    6,
+    14,
+    15
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

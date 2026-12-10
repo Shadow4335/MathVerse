@@ -1,0 +1,197 @@
+{
+ "title": "Patterns and Advanced Calculations",
+ "topics": [
+  "cyclic patterns",
+  "large calculations"
+ ],
+ "prerequisites": [
+  "Introduction to Congruence"
+ ],
+ "minutes": 90,
+ "sections": {
+  "intro": "Powers of a number modulo $n$ repeat in a cycle. For example, $2^1,2^2,2^3,\\dots$ modulo $7$ gives $2,4,1,2,4,1,\\dots$, a cycle of length 3. Once you know the cycle, a huge power such as $2^{100}$ reduces to a tiny calculation: only the exponent's remainder modulo the cycle length matters. Combined with congruence rules, this handles last digits, large remainders and divisibility.",
+  "definitions": [
+   {
+    "term": "Cycle length",
+    "meaning": "The number of steps after which the pattern of $a^k \\bmod n$ starts repeating."
+   },
+   {
+    "term": "Last digit",
+    "meaning": "The last digit of $N$ is $N \\bmod 10$."
+   },
+   {
+    "term": "Reduction of a power",
+    "meaning": "Replace $a^k$ by $r^{k}$ where $r\\equiv a$, then use the cycle to shrink $k$."
+   },
+   {
+    "term": "Useful remainders",
+    "meaning": "$10\\equiv1 \\pmod 9$ and $\\pmod 3$, $10\\equiv0 \\pmod 2,5$, $10\\equiv -1 \\pmod{11}$."
+   }
+  ],
+  "properties": [
+   "If $a^m\\equiv1 \\pmod n$, then $a^{k}\\equiv a^{k \\bmod m}\\pmod n$.",
+   "Powers of $1$ stay $1$; powers of $-1$ alternate $1,-1$.",
+   "A number is congruent to its digit sum modulo $9$ (and $3$).",
+   "Writing $a\\equiv -1$ often gives a quick pattern: $a^k\\equiv(-1)^k$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle",
+   "ch11-congruence-properties"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Find the pattern of $3^k \\bmod 10$ and the last digit of $3^{4}$.",
+    "steps": [
+     {
+      "math": "$3,9,7,1,3,\\dots$",
+      "why": "Multiply by 3 and keep the last digit."
+     },
+     {
+      "math": "$3^4\\equiv1$",
+      "why": "The fourth term is 1."
+     }
+    ],
+    "answer": "Cycle length 4; last digit of $3^4$ is $1$.",
+    "verify": "Mod(3**4, 10) - 1",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the remainder when $2^{100}$ is divided by $7$.",
+    "steps": [
+     {
+      "math": "$2^3=8\\equiv1 \\pmod 7$",
+      "why": "The cycle length is 3."
+     },
+     {
+      "math": "$100 = 3(33)+1$",
+      "why": "Only the exponent mod 3 matters."
+     },
+     {
+      "math": "$2^{100}\\equiv 2^1=2$",
+      "why": "Drop the full cycles."
+     }
+    ],
+    "answer": "$2$",
+    "verify": "Mod(2**100, 7) - 2",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the last digit of $7^{2025}$.",
+    "steps": [
+     {
+      "math": "$7,9,3,1$ repeat",
+      "why": "Powers of 7 mod 10 cycle with length 4."
+     },
+     {
+      "math": "$2025 = 4(506)+1$",
+      "why": "Find the position in the cycle."
+     },
+     {
+      "math": "$7^{2025}\\equiv 7$",
+      "why": "Position 1 is 7."
+     }
+    ],
+    "answer": "$7$",
+    "verify": "Mod(7**2025, 10) - 7",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the remainder when $5^{50}+ 6^{50}$ is divided by $11$.",
+    "steps": [
+     {
+      "math": "$5^5=3125=11(284)+1$",
+      "why": "So $5^5\\equiv1$, cycle length divides 5."
+     },
+     {
+      "math": "$5^{50}=(5^5)^{10}\\equiv1$",
+      "why": "Powers of 1 stay 1."
+     },
+     {
+      "math": "$6^{10}\\equiv1 \\pmod{11}$ gives $6^{50}\\equiv1$",
+      "why": "$6^5=7776=11(706)+10\\equiv-1$, so $6^{10}\\equiv1$ and $6^{50}=(6^{10})^5\\equiv1$."
+     },
+     {
+      "math": "$1+1=2$",
+      "why": "Add the remainders."
+     }
+    ],
+    "answer": "$2$",
+    "verify": "Mod(5**50 + 6**50, 11) - 2",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Last-digit questions in exams and puzzles.",
+   "Cryptography uses huge powers modulo $n$, reduced step by step in the same way."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using the exponent itself as the remainder, e.g. $2^{100}\\equiv 2^{100 \\bmod 7}$.",
+    "fix": "The exponent is reduced modulo the cycle length ($3$ here), not modulo $n$."
+   },
+   {
+    "mistake": "Taking position $0$ of the cycle as the first term.",
+    "fix": "If $k\\bmod m=0$, use the last term of the cycle (the term equal to 1 when $a^m\\equiv1$)."
+   }
+  ],
+  "examTips": [
+   "Write out the first few powers mod $n$ until you see 1 or a repeat.",
+   "Use $a\\equiv -1$ whenever possible."
+  ],
+  "summary": [
+   "Powers modulo $n$ repeat in cycles.",
+   "Find the cycle length $m$ with $a^m\\equiv1$.",
+   "Reduce the exponent modulo $m$.",
+   "Combine with sum/product rules for large expressions."
+  ]
+ },
+ "official": [],
+ "id": "ch11-patterns-and-advanced-calculations",
+ "chapter": 11,
+ "sources": [
+  {
+   "resourceId": "R09",
+   "pages": [
+    1,
+    2,
+    7,
+    8,
+    14
+   ]
+  },
+  {
+   "resourceId": "R07",
+   "pages": [
+    1,
+    2,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "resourceId": "R26",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "resourceId": "R08",
+   "pages": [
+    5,
+    6,
+    7,
+    1,
+    2,
+    10
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

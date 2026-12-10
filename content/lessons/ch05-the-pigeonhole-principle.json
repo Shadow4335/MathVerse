@@ -1,0 +1,189 @@
+{
+ "title": "The Pigeonhole Principle",
+ "topics": [
+  "pigeonhole",
+  "generalised pigeonhole"
+ ],
+ "prerequisites": [
+  "Introduction to Counting Principles"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "If you put more pigeons than holes, some hole must hold at least two pigeons. This looks too obvious to be useful, yet it proves surprising facts: among 13 people two share a birth month, and among any 8 integers two leave the same remainder mod 7. The trick is always the same: decide what the **pigeons** are, what the **holes** are, and how each pigeon goes to a hole. Then count.",
+  "definitions": [
+   {
+    "term": "Pigeons and holes",
+    "meaning": "The objects being placed (pigeons) and the categories they fall into (holes). Choosing them well is the whole skill."
+   },
+   {
+    "term": "Pigeonhole Principle",
+    "meaning": "If $n+1$ or more objects go into $n$ boxes, some box has at least 2 objects."
+   },
+   {
+    "term": "Generalised Pigeonhole Principle",
+    "meaning": "If $N$ objects go into $k$ boxes, some box has at least $\\lceil N/k \\rceil$ objects."
+   },
+   {
+    "term": "Ceiling",
+    "meaning": "$\\lceil x \\rceil$ is the smallest integer that is $\\ge x$, e.g. $\\lceil 5.1 \\rceil = 6$."
+   }
+  ],
+  "properties": [
+   "The principle only says some box has many objects; it does not say which box.",
+   "Generalised form: $N = km + 1$ objects in $k$ boxes force a box with at least $m+1$ objects.",
+   "To guarantee $r$ objects in one box you need at least $k(r-1)+1$ objects.",
+   "Remainders on division by $m$ give exactly $m$ boxes: $0,1,\\dots,m-1$."
+  ],
+  "formulaIds": [
+   "ch05-pigeonhole",
+   "ch05-generalised-pigeonhole"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Show that among 13 students, at least two have birthdays in the same month.",
+    "steps": [
+     {
+      "math": "Pigeons = 13 students; holes = 12 months",
+      "why": "Each student goes to the month of their birthday."
+     },
+     {
+      "math": "$13 > 12$",
+      "why": "More pigeons than holes."
+     },
+     {
+      "math": "Some month holds at least 2 students",
+      "why": "This is the Pigeonhole Principle."
+     }
+    ],
+    "answer": "At least two students share a birth month.",
+    "verify": "13 > 12",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "A hostel has 8 rooms and 41 students. Show some room has at least 6 students.",
+    "steps": [
+     {
+      "math": "$\\lceil 41/8 \\rceil$",
+      "why": "Generalised pigeonhole with $N=41$, $k=8$."
+     },
+     {
+      "math": "$41/8 = 5.125$",
+      "why": "Divide to see the size."
+     },
+     {
+      "math": "$\\lceil 5.125 \\rceil = 6$",
+      "why": "Round up to the next integer."
+     }
+    ],
+    "answer": "6",
+    "verify": "ceiling(Rational(41,8)) - 6",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Show that among any 8 integers, two leave the same remainder when divided by 7.",
+    "steps": [
+     {
+      "math": "Holes: remainders $0,1,\\dots,6$ (7 holes)",
+      "why": "Division by 7 leaves only 7 possible remainders."
+     },
+     {
+      "math": "Pigeons: 8 integers",
+      "why": "Each integer goes into the hole of its remainder."
+     },
+     {
+      "math": "$8 > 7$",
+      "why": "So two integers share a hole, hence the same remainder."
+     }
+    ],
+    "answer": "Two of the integers have equal remainders mod 7.",
+    "verify": "8 > 7",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "How many integers must be chosen from $\\{1,2,\\dots,100\\}$ to be sure two of them are consecutive?",
+    "steps": [
+     {
+      "math": "Pair up: $\\{1,2\\},\\{3,4\\},\\dots,\\{99,100\\}$",
+      "why": "Each pair has consecutive numbers, giving 50 holes."
+     },
+     {
+      "math": "Choosing 51 numbers puts two in one pair",
+      "why": "51 pigeons in 50 holes."
+     },
+     {
+      "math": "Choosing 50 can fail: take all odd numbers",
+      "why": "No two odd numbers are consecutive, so 50 is not enough."
+     }
+    ],
+    "answer": "51",
+    "verify": "50 + 1 - 51",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Hashing: with more keys than table slots, collisions must happen.",
+   "Scheduling and assignment: forcing a minimum load on some resource.",
+   "Number theory proofs about remainders and divisibility."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Using the plain principle when 'at least 3' is asked.",
+    "fix": "Use $\\lceil N/k \\rceil$ and check the number."
+   },
+   {
+    "mistake": "Rounding $N/k$ down instead of up.",
+    "fix": "The guarantee is the ceiling, e.g. $\\lceil 41/8 \\rceil = 6$, not 5."
+   },
+   {
+    "mistake": "Picking holes that overlap or miss some pigeons.",
+    "fix": "Every pigeon must land in exactly one hole."
+   }
+  ],
+  "examTips": [
+   "Write 'pigeons = ..., holes = ...' first, then compare counts.",
+   "For a guarantee question, compute worst case $k(r-1)$ and add 1."
+  ],
+  "summary": [
+   "More objects than boxes means some box has two or more.",
+   "$N$ objects in $k$ boxes give a box with at least $\\lceil N/k \\rceil$.",
+   "Remainders mod $m$ give $m$ boxes.",
+   "Worst case plus one gives the guarantee: $k(r-1)+1$."
+  ]
+ },
+ "official": [],
+ "id": "ch05-the-pigeonhole-principle",
+ "chapter": 5,
+ "sources": [
+  {
+   "resourceId": "R16",
+   "pages": [
+    1,
+    2,
+    12,
+    13,
+    4,
+    5
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

@@ -1,0 +1,321 @@
+[
+ {
+  "id": "ch04-addition-principle",
+  "name": "Addition Principle",
+  "latex": "n(A\\text{ or }B)=n(A)+n(B)",
+  "explanation": "If two tasks cannot happen together, the ways to do either one are the sum of the ways for each.",
+  "variables": [
+   {
+    "symbol": "n(A)",
+    "meaning": "Ways to do task A"
+   },
+   {
+    "symbol": "n(B)",
+    "meaning": "Ways to do task B"
+   }
+  ],
+  "conditions": [
+   "A and B are mutually exclusive (no overlap)"
+  ],
+  "whenToUse": "Choosing one thing from separate groups ('or').",
+  "example": {
+   "problem": "Choose one book from 4 maths books or 3 physics books. How many choices?",
+   "steps": [
+    "Tasks are exclusive.",
+    "Add: 4 + 3."
+   ],
+   "answer": "7",
+   "verify": "4+3-7"
+  },
+  "mistakes": [
+   "Multiplying instead of adding for 'or'.",
+   "Ignoring overlap when the groups share items."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-multiplication-principle",
+  "name": "Multiplication Principle",
+  "latex": "N=n_1\\times n_2\\times\\cdots\\times n_k",
+  "explanation": "If a task has k stages with n_i choices each, total ways is the product.",
+  "variables": [
+   {
+    "symbol": "n_i",
+    "meaning": "Number of choices at stage i"
+   },
+   {
+    "symbol": "N",
+    "meaning": "Total ways"
+   }
+  ],
+  "conditions": [
+   "Stages are done one after another",
+   "Choices at a stage are counted after earlier stages are fixed"
+  ],
+  "whenToUse": "Sequential choices ('and').",
+  "example": {
+   "problem": "3 shirts and 4 trousers. How many outfits?",
+   "steps": [
+    "Two stages.",
+    "Multiply: 3 x 4."
+   ],
+   "answer": "12",
+   "verify": "3*4-12"
+  },
+  "mistakes": [
+   "Adding instead of multiplying for 'and'."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-repetition-allowed",
+  "name": "Choices with Repetition Allowed",
+  "latex": "n^r",
+  "explanation": "Filling r places, each from n options that can be reused, gives n to the power r.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "Options per place"
+   },
+   {
+    "symbol": "r",
+    "meaning": "Number of places"
+   }
+  ],
+  "conditions": [
+   "Reuse is allowed",
+   "Each place has the same options"
+  ],
+  "whenToUse": "Codes, PINs, strings where symbols may repeat.",
+  "example": {
+   "problem": "How many 3-digit codes from digits 0 to 9, repeats allowed?",
+   "steps": [
+    "Each place has 10 choices.",
+    "10^3 = 1000."
+   ],
+   "answer": "1000",
+   "verify": "10**3-1000"
+  },
+  "mistakes": [
+   "Using n! or nPr when repeats are allowed."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-factorial",
+  "name": "Factorial",
+  "latex": "n!=n(n-1)(n-2)\\cdots2\\cdot1,\\quad 0!=1",
+  "explanation": "The number of ways to arrange n distinct objects in a row.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "Number of distinct objects (whole number)"
+   }
+  ],
+  "conditions": [
+   "n is a non-negative integer"
+  ],
+  "whenToUse": "Arranging all objects in order.",
+  "example": {
+   "problem": "Arrange 5 different books in a row.",
+   "steps": [
+    "5 x 4 x 3 x 2 x 1",
+    "= 120"
+   ],
+   "answer": "120",
+   "verify": "factorial(5)-120"
+  },
+  "mistakes": [
+   "Saying 0! = 0.",
+   "Stopping the product early."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-permutation-formula",
+  "name": "Permutations",
+  "latex": "{}^nP_r=\\dfrac{n!}{(n-r)!}",
+  "explanation": "Ways to choose and arrange r objects from n distinct objects, order matters.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "Total distinct objects"
+   },
+   {
+    "symbol": "r",
+    "meaning": "Objects chosen and arranged"
+   }
+  ],
+  "conditions": [
+   "0 <= r <= n",
+   "No repetition"
+  ],
+  "whenToUse": "Ordered selections such as roles, ranks, codes with no repeats.",
+  "example": {
+   "problem": "Find 7P3.",
+   "steps": [
+    "7 x 6 x 5",
+    "= 210"
+   ],
+   "answer": "210",
+   "verify": "factorial(7)/factorial(4)-210"
+  },
+  "mistakes": [
+   "Dividing by r! instead of (n-r)!."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combination-formula",
+  "name": "Combinations",
+  "latex": "\\binom{n}{r}=\\dfrac{n!}{r!\\,(n-r)!}",
+  "explanation": "Ways to choose r objects from n distinct objects when order does not matter.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "Total distinct objects"
+   },
+   {
+    "symbol": "r",
+    "meaning": "Objects chosen"
+   }
+  ],
+  "conditions": [
+   "0 <= r <= n"
+  ],
+  "whenToUse": "Choosing groups, committees, hands.",
+  "example": {
+   "problem": "Choose 3 people from 10.",
+   "steps": [
+    "10*9*8 / 3!",
+    "= 120"
+   ],
+   "answer": "120",
+   "verify": "binomial(10,3)-120"
+  },
+  "mistakes": [
+   "Using permutations when order is irrelevant."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-repeated-arrangements",
+  "name": "Arrangements with Identical Objects",
+  "latex": "\\dfrac{n!}{n_1!\\,n_2!\\cdots n_k!}",
+  "explanation": "Arrangements of n objects where n_i are identical of kind i.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "Total objects"
+   },
+   {
+    "symbol": "n_i",
+    "meaning": "Count of identical objects of kind i"
+   }
+  ],
+  "conditions": [
+   "n_1 + n_2 + ... + n_k = n"
+  ],
+  "whenToUse": "Rearranging letters of words with repeats.",
+  "example": {
+   "problem": "Arrangements of BANANA.",
+   "steps": [
+    "6!/(3! 2!)",
+    "= 60"
+   ],
+   "answer": "60",
+   "verify": "factorial(6)/(factorial(3)*factorial(2))-60"
+  },
+  "mistakes": [
+   "Forgetting to divide for repeats."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-complementary-counting",
+  "name": "Complementary Counting",
+  "latex": "\\text{Wanted}=\\text{Total}-\\text{Unwanted}",
+  "explanation": "Count what you do not want and subtract it from all possibilities.",
+  "variables": [
+   {
+    "symbol": "Total",
+    "meaning": "All cases"
+   },
+   {
+    "symbol": "Unwanted",
+    "meaning": "Cases that break the condition"
+   }
+  ],
+  "conditions": [
+   "Wanted and unwanted cases cover everything with no overlap"
+  ],
+  "whenToUse": "'At least one' and 'not together' problems.",
+  "example": {
+   "problem": "3-digit codes (0-9, repeats allowed) with at least one 5.",
+   "steps": [
+    "Total 1000",
+    "None: 9^3 = 729",
+    "1000 - 729 = 271"
+   ],
+   "answer": "271",
+   "verify": "10**3-9**3-271"
+  },
+  "mistakes": [
+   "Taking the complement of 'at least one' as 'exactly one'."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-block-method",
+  "name": "Block Method for Together Conditions",
+  "latex": "(n-k+1)!\\times k!",
+  "explanation": "To keep k particular objects together among n, glue them into one block, arrange n-k+1 items, then arrange the k inside.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "Total objects"
+   },
+   {
+    "symbol": "k",
+    "meaning": "Objects that must stay together"
+   }
+  ],
+  "conditions": [
+   "The k objects are distinct",
+   "The block's inner order is counted"
+  ],
+  "whenToUse": "'Must sit together' conditions.",
+  "example": {
+   "problem": "5 people in a row, A and B together.",
+   "steps": [
+    "Block: 4! = 24",
+    "Inside: 2",
+    "24 x 2 = 48"
+   ],
+   "answer": "48",
+   "verify": "factorial(4)*2-48"
+  },
+  "mistakes": [
+   "Forgetting the inner arrangements of the block."
+  ],
+  "chapter": 4,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

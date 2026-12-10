@@ -1,0 +1,480 @@
+[
+ {
+  "id": "ch04-combinations-and-repeated-objects-q01",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\binom{6}{2}$.",
+  "answer": {
+   "display": "15",
+   "canonical": "15"
+  },
+  "hints": [
+   "$\\frac{6\\cdot5}{2\\cdot1}$."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{6}{2}=\\dfrac{6\\cdot5}{2}=15$",
+     "why": "Two factors on top, $2!$ below."
+    }
+   ],
+   "concept": "Combination formula."
+  },
+  "verify": "binomial(6,2)",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q02",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "In how many ways can a committee of 3 be chosen from 10 people?",
+  "answer": {
+   "display": "120",
+   "canonical": "120"
+  },
+  "hints": [
+   "Order in a committee does not matter."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{10}{3}=\\dfrac{10\\cdot9\\cdot8}{6}=120$",
+     "why": "Choose 3 of 10, no order."
+    }
+   ],
+   "concept": "Selection without order."
+  },
+  "verify": "binomial(10,3)",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q03",
+  "topics": [
+   "combinations"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $\\binom{9}{2}=\\binom{9}{7}$.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Compare $r$ and $n-r$."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$9-2=7$, so $\\binom{9}{2}=\\binom{9}{7}=36$",
+     "why": "Symmetry of combinations."
+    }
+   ],
+   "concept": "$\\binom{n}{r}=\\binom{n}{n-r}$."
+  },
+  "verify": null,
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q04",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\binom{7}{0}+\\binom{7}{7}$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Choosing none or all can be done in one way."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$1+1=2$",
+     "why": "$\\binom{n}{0}=\\binom{n}{n}=1$."
+    }
+   ],
+   "concept": "Edge cases of combinations."
+  },
+  "verify": "binomial(7,0)+binomial(7,7)",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q05",
+  "topics": [
+   "repeated objects"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many distinct arrangements are there of the letters of LEVEL?",
+  "options": [
+   {
+    "id": "a",
+    "text": "120",
+    "correct": false,
+    "explanation": "That ignores repeated letters."
+   },
+   {
+    "id": "b",
+    "text": "60",
+    "correct": false,
+    "explanation": "Only one repeat was divided out."
+   },
+   {
+    "id": "c",
+    "text": "30",
+    "correct": true,
+    "explanation": "$5!/(2!\\,2!)=30$, with L twice and E twice."
+   },
+   {
+    "id": "d",
+    "text": "24",
+    "correct": false,
+    "explanation": "Not the correct divisor."
+   }
+  ],
+  "answer": {
+   "display": "30",
+   "canonical": "c"
+  },
+  "hints": [
+   "L appears twice and E appears twice."
+  ],
+  "formulaIds": [
+   "ch04-repeated-arrangements"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\dfrac{5!}{2!\\,2!}=\\dfrac{120}{4}=30$",
+     "why": "Divide by the factorial of each repeat."
+    }
+   ],
+   "concept": "Repeated objects."
+  },
+  "verify": "'c'",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q06",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "From 5 men and 4 women, a committee of 4 with exactly 2 women is formed. How many committees are possible?",
+  "answer": {
+   "display": "60",
+   "canonical": "60"
+  },
+  "hints": [
+   "Choose the women, then the men."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{4}{2}\\binom{5}{2}=6\\cdot10=60$",
+     "why": "2 women and 2 men; multiply the independent choices."
+    }
+   ],
+   "concept": "Product of combinations."
+  },
+  "verify": "binomial(4,2)*binomial(5,2)",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q07",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $\\binom{n}{2}=28$, find $n$.",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "$\\binom{n}{2}=\\frac{n(n-1)}{2}$."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$n(n-1)=56$, so $n^2-n-56=0$",
+     "why": "Multiply by 2."
+    },
+    {
+     "math": "$(n-8)(n+7)=0$, so $n=8$",
+     "why": "$n$ is positive."
+    }
+   ],
+   "concept": "Solve a combination equation."
+  },
+  "verify": "max(solve(x*(x-1)/2-28,x))",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q08",
+  "topics": [
+   "combinations"
+  ],
+  "type": "expression",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write $\\binom{n}{2}$ as a polynomial in $n$.",
+  "answer": {
+   "display": "n(n-1)/2",
+   "canonical": "x*(x-1)/2"
+  },
+  "hints": [
+   "Expand $\\frac{n!}{2!(n-2)!}$."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\dfrac{n(n-1)(n-2)!}{2\\,(n-2)!}=\\dfrac{n(n-1)}{2}$",
+     "why": "Cancel $(n-2)!$."
+    }
+   ],
+   "concept": "Cancel factorial tails."
+  },
+  "verify": "x*(x-1)/2",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q09",
+  "topics": [
+   "combinations"
+  ],
+  "type": "explain",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $\\binom{n}{r}=\\dfrac{^nP_r}{r!}$.",
+  "answer": {
+   "display": "Each chosen group of $r$ objects appears in $^nP_r$ exactly $r!$ times (once for each ordering), so dividing by $r!$ counts each group once.",
+   "canonical": "each group counted r! times"
+  },
+  "hints": [
+   "How many orderings does one group have?"
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$^nP_r=r!\\times\\binom{n}{r}$",
+     "why": "Every group has $r!$ orderings."
+    }
+   ],
+   "concept": "Order removal by division."
+  },
+  "verify": null,
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q10",
+  "topics": [
+   "repeated objects"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many distinct arrangements are there of the letters of MATHEMATICS?",
+  "answer": {
+   "display": "4989600",
+   "canonical": "4989600"
+  },
+  "hints": [
+   "M, A, T each appear twice; 11 letters."
+  ],
+  "formulaIds": [
+   "ch04-repeated-arrangements"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\dfrac{11!}{2!\\,2!\\,2!}$",
+     "why": "Three letters repeat twice each."
+    },
+    {
+     "math": "$=\\dfrac{39916800}{8}=4989600$",
+     "why": "Evaluate."
+    }
+   ],
+   "concept": "Repeated objects."
+  },
+  "verify": "factorial(11)/8",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q11",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A team of 3 is chosen from 5 men and 4 women. How many teams have at least one woman?",
+  "answer": {
+   "display": "74",
+   "canonical": "74"
+  },
+  "hints": [
+   "Total minus teams with no women."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Total $=\\binom{9}{3}=84$",
+     "why": "All teams."
+    },
+    {
+     "math": "No women $=\\binom{5}{3}=10$",
+     "why": "All-men teams."
+    },
+    {
+     "math": "$84-10=74$",
+     "why": "Complementary counting."
+    }
+   ],
+   "concept": "At least one: use the complement."
+  },
+  "verify": "binomial(9,3)-binomial(5,3)",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch04-combinations-and-repeated-objects-q12",
+  "topics": [
+   "combinations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many diagonals does a regular octagon have?",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Count all pairs of vertices, then remove the sides."
+  ],
+  "formulaIds": [
+   "ch04-combination-formula"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{8}{2}=28$ segments",
+     "why": "Each pair of vertices gives a segment."
+    },
+    {
+     "math": "$28-8=20$",
+     "why": "The 8 sides are not diagonals."
+    }
+   ],
+   "concept": "Pairs minus sides."
+  },
+  "verify": "binomial(8,2)-8",
+  "chapter": 4,
+  "lesson": "ch04-combinations-and-repeated-objects",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

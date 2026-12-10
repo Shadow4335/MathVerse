@@ -1,0 +1,421 @@
+[
+ {
+  "id": "ch08-solving-linear-inequalities-q01",
+  "topics": [
+   "linear inequalities"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the smallest integer $x$ with $2x+1>9$.",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "Solve for $x$ first."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "2x>8 \\Rightarrow x>4",
+     "why": "Subtract 1, divide by 2."
+    },
+    {
+     "math": "x=5",
+     "why": "Smallest integer strictly greater than 4."
+    }
+   ],
+   "concept": "Strict inequality excludes the boundary."
+  },
+  "verify": "floor(4)+1",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q02",
+  "topics": [
+   "reversing the sign"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $-4x<12$.",
+  "options": [
+   {
+    "id": "a",
+    "text": "$x<-3$",
+    "correct": false,
+    "explanation": "The sign was not flipped."
+   },
+   {
+    "id": "b",
+    "text": "$x>-3$",
+    "correct": true,
+    "explanation": "Dividing by $-4$ flips $<$ to $>$."
+   },
+   {
+    "id": "c",
+    "text": "$x>3$",
+    "correct": false,
+    "explanation": "$12/(-4)=-3$, not 3."
+   },
+   {
+    "id": "d",
+    "text": "$x<3$",
+    "correct": false,
+    "explanation": "Wrong sign on both counts."
+   }
+  ],
+  "answer": {
+   "display": "$x>-3$",
+   "canonical": "b"
+  },
+  "hints": [
+   "Divide by a negative number."
+  ],
+  "formulaIds": [
+   "ch08-inequality-negative-flip"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x>\\frac{12}{-4}=-3",
+     "why": "Dividing by a negative flips the sign."
+    }
+   ],
+   "concept": "Negative multiplier reverses order."
+  },
+  "verify": null,
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q03",
+  "topics": [
+   "reversing the sign"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: if $a>b$, then $-a>-b$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Try $a=5,b=2$."
+  ],
+  "formulaIds": [
+   "ch08-inequality-negative-flip"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "5>2 \\text{ but } -5<-2",
+     "why": "Negating reverses the order."
+    }
+   ],
+   "concept": "Multiplying by $-1$ flips the inequality."
+  },
+  "verify": null,
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q04",
+  "topics": [
+   "solving"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $5-2x\\le 11$ and write the answer as an interval.",
+  "answer": {
+   "display": "$[-3,\\infty)$",
+   "canonical": "Interval(-3, oo)"
+  },
+  "hints": [
+   "Subtract 5 first.",
+   "Dividing by $-2$ flips the sign."
+  ],
+  "formulaIds": [
+   "ch08-inequality-negative-flip"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-2x\\le 6",
+     "why": "Subtract 5."
+    },
+    {
+     "math": "x\\ge -3",
+     "why": "Divide by $-2$, flip the sign."
+    }
+   ],
+   "concept": "Flip on negative division."
+  },
+  "verify": "Interval(-3, oo)",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q05",
+  "topics": [
+   "solving"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the largest integer $x$ satisfying $3(x-2)<2x+5$.",
+  "answer": {
+   "display": "10",
+   "canonical": "10"
+  },
+  "hints": [
+   "Expand the bracket and collect $x$ terms."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "3x-6<2x+5",
+     "why": "Expand."
+    },
+    {
+     "math": "x<11",
+     "why": "Subtract $2x$ and add 6."
+    },
+    {
+     "math": "x=10",
+     "why": "Largest integer below 11."
+    }
+   ],
+   "concept": "Strict bound excludes 11."
+  },
+  "verify": "ceiling(11)-1",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q06",
+  "topics": [
+   "compound inequalities"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "List all integers $x$ with $-2\\le 3x+1<10$.",
+  "answer": {
+   "display": "$\\{-1,0,1,2\\}$",
+   "canonical": "{-1, 0, 1, 2}"
+  },
+  "hints": [
+   "Subtract 1, then divide by 3, in all three parts."
+  ],
+  "formulaIds": [
+   "ch08-compound-inequality"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-3\\le 3x<9",
+     "why": "Subtract 1 from all parts."
+    },
+    {
+     "math": "-1\\le x<3",
+     "why": "Divide by 3."
+    }
+   ],
+   "concept": "Integers from $-1$ up to but not including 3."
+  },
+  "verify": "FiniteSet(-1, 0, 1, 2)",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q07",
+  "topics": [
+   "solving"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $\\dfrac{x-1}{2}-\\dfrac{x+2}{3}\\ge 1$.",
+  "answer": {
+   "display": "$[13,\\infty)$",
+   "canonical": "Interval(13, oo)"
+  },
+  "hints": [
+   "Multiply by 6 to clear fractions."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "3(x-1)-2(x+2)\\ge 6",
+     "why": "Multiply by 6 (positive)."
+    },
+    {
+     "math": "x-7\\ge 6",
+     "why": "Expand and simplify."
+    },
+    {
+     "math": "x\\ge 13",
+     "why": "Add 7."
+    }
+   ],
+   "concept": "Clear fractions with a positive multiplier."
+  },
+  "verify": "Interval(13, oo)",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q08",
+  "topics": [
+   "linear inequalities"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A student scored 72, 85 and 78 in three tests. What is the minimum score on the fourth test to have an average of at least 80?",
+  "answer": {
+   "display": "85",
+   "canonical": "85"
+  },
+  "hints": [
+   "Average of four is the sum divided by 4."
+  ],
+  "formulaIds": [],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{72+85+78+s}{4}\\ge 80",
+     "why": "Average condition."
+    },
+    {
+     "math": "235+s\\ge 320",
+     "why": "Multiply by 4."
+    },
+    {
+     "math": "s\\ge 85",
+     "why": "Subtract 235."
+    }
+   ],
+   "concept": "Model a target as an inequality."
+  },
+  "verify": "320-72-85-78",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q09",
+  "topics": [
+   "compound inequalities"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Solve $1<2x-3<7$.",
+  "answer": {
+   "display": "$(2,5)$",
+   "canonical": "Interval.open(2, 5)"
+  },
+  "hints": [
+   "Add 3 to every part."
+  ],
+  "formulaIds": [
+   "ch08-compound-inequality"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4<2x<10",
+     "why": "Add 3 to all parts."
+    },
+    {
+     "math": "2<x<5",
+     "why": "Divide by 2."
+    }
+   ],
+   "concept": "Operate on all parts."
+  },
+  "verify": "Interval.open(2, 5)",
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-solving-linear-inequalities-q10",
+  "topics": [
+   "reversing the sign"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain in your own words why the inequality sign flips when we multiply both sides by a negative number.",
+  "answer": {
+   "display": "Multiplying by a negative reflects the number line, so the larger number becomes the smaller one.",
+   "canonical": "reflection reverses order"
+  },
+  "hints": [
+   "Compare $2<5$ with $-2$ and $-5$."
+  ],
+  "formulaIds": [
+   "ch08-inequality-negative-flip"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2<5 \\Rightarrow -2>-5",
+     "why": "Negatives of larger numbers lie farther left."
+    }
+   ],
+   "concept": "Multiplying by $-1$ reflects the line about 0."
+  },
+  "verify": null,
+  "chapter": 8,
+  "lesson": "ch08-solving-linear-inequalities",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

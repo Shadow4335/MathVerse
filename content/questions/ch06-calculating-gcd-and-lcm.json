@@ -1,0 +1,423 @@
+[
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q01",
+  "topics": [
+   "GCD/HCF"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\gcd(36,48)$.",
+  "answer": {
+   "display": "12",
+   "canonical": "12"
+  },
+  "hints": [
+   "List the factors of both numbers."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$36=2^2 3^2,\\ 48=2^4 3$",
+     "why": "Prime factorisations."
+    },
+    {
+     "math": "$2^2\\cdot3=12$",
+     "why": "Take the minimum exponents."
+    }
+   ],
+   "concept": "GCD uses min exponents."
+  },
+  "similarId": "ch06-calculating-gcd-and-lcm-q05",
+  "verify": "gcd(36,48)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q02",
+  "topics": [
+   "LCM"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\operatorname{lcm}(6,8)$.",
+  "answer": {
+   "display": "24",
+   "canonical": "24"
+  },
+  "hints": [
+   "List multiples of 8 and check which ones 6 divides."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$6=2\\cdot3,\\ 8=2^3$",
+     "why": "Prime factorisations."
+    },
+    {
+     "math": "$2^3\\cdot3=24$",
+     "why": "Take the maximum exponents."
+    }
+   ],
+   "concept": "LCM uses max exponents."
+  },
+  "verify": "lcm(6,8)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q03",
+  "topics": [
+   "GCD/HCF"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "What is $\\gcd(24,90)$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "2",
+    "correct": false,
+    "explanation": "2 divides both but it is not the largest."
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "correct": false,
+    "explanation": "3 divides both but 6 is larger."
+   },
+   {
+    "id": "c",
+    "text": "6",
+    "correct": true,
+    "explanation": "$24=2^3\\cdot3$ and $90=2\\cdot3^2\\cdot5$ share $2\\cdot3$."
+   },
+   {
+    "id": "d",
+    "text": "12",
+    "correct": false,
+    "explanation": "12 does not divide 90."
+   }
+  ],
+  "answer": {
+   "display": "c",
+   "canonical": "c"
+  },
+  "hints": [
+   "Find the common prime blocks."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\min$ exponents give $2\\cdot3=6$",
+     "why": "Shared prime blocks."
+    }
+   ],
+   "concept": "GCD from shared primes."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q04",
+  "topics": [
+   "LCM"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\operatorname{lcm}(24,90)$.",
+  "answer": {
+   "display": "360",
+   "canonical": "360"
+  },
+  "hints": [
+   "Use $\\gcd\\times\\operatorname{lcm}=ab$ with gcd 6."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-product"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\gcd(24,90)=6$",
+     "why": "Shared blocks."
+    },
+    {
+     "math": "$\\operatorname{lcm}=24\\cdot90/6=360$",
+     "why": "Use the product identity."
+    }
+   ],
+   "concept": "gcd x lcm = ab."
+  },
+  "verify": "lcm(24,90)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q05",
+  "topics": [
+   "GCD/HCF"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $a=2^3\\cdot3^2\\cdot5$ and $b=2^2\\cdot3^4\\cdot7$. Find $\\gcd(a,b)$.",
+  "answer": {
+   "display": "36",
+   "canonical": "36"
+  },
+  "hints": [
+   "Compare exponent of each prime. Primes 5 and 7 appear in only one number."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^{\\min(3,2)}3^{\\min(2,4)}=2^2\\cdot3^2$",
+     "why": "Minimum exponents; 5 and 7 have minimum 0."
+    },
+    {
+     "math": "$=36$",
+     "why": "Multiply out."
+    }
+   ],
+   "concept": "Min exponent for each prime."
+  },
+  "verify": "gcd(2**3*3**2*5, 2**2*3**4*7)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q06",
+  "topics": [
+   "GCD-LCM relationship"
+  ],
+  "type": "true_false",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: for any two positive integers $a,b$, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Test with 6 and 8: gcd 2, lcm 24."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-product"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\min(x,y)+\\max(x,y)=x+y$",
+     "why": "Exponent by exponent, this gives the identity."
+    }
+   ],
+   "concept": "Min plus max equals sum."
+  },
+  "verify": null,
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q07",
+  "topics": [
+   "GCD-LCM relationship"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Two positive integers have GCD 4 and LCM 120. One is 24. What is the other?",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "Product of the two numbers equals gcd times lcm."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-product"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$ab=4\\cdot120=480$",
+     "why": "Product identity."
+    },
+    {
+     "math": "$b=480/24=20$",
+     "why": "Divide by the known number."
+    }
+   ],
+   "concept": "Use gcd x lcm = ab."
+  },
+  "verify": "Rational(4*120,24)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q08",
+  "topics": [
+   "LCM"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Three lights blink every 12, 18 and 30 seconds. They blink together now. After how many seconds will they next blink together?",
+  "answer": {
+   "display": "180",
+   "canonical": "180"
+  },
+  "hints": [
+   "You need the LCM of all three."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$12=2^2 3,\\ 18=2\\cdot3^2,\\ 30=2\\cdot3\\cdot5$",
+     "why": "Prime factorisations."
+    },
+    {
+     "math": "$2^2\\cdot3^2\\cdot5=180$",
+     "why": "Maximum exponents."
+    }
+   ],
+   "concept": "Repeating events meet at the LCM."
+  },
+  "verify": "lcm(lcm(12,18),30)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q09",
+  "topics": [
+   "GCD/HCF"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A floor is 168 cm by 126 cm. What is the side, in cm, of the largest square tile that fits exactly with no cutting?",
+  "answer": {
+   "display": "42",
+   "canonical": "42"
+  },
+  "hints": [
+   "The side must divide both lengths."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$168=2^3\\cdot3\\cdot7,\\ 126=2\\cdot3^2\\cdot7$",
+     "why": "Prime factorisations."
+    },
+    {
+     "math": "$2\\cdot3\\cdot7=42$",
+     "why": "Minimum exponents."
+    }
+   ],
+   "concept": "Largest equal piece is the GCD."
+  },
+  "verify": "gcd(168,126)",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch06-calculating-gcd-and-lcm-q10",
+  "topics": [
+   "GCD/HCF",
+   "LCM"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Give $(\\gcd(150,225),\\ \\operatorname{lcm}(150,225))$.",
+  "answer": {
+   "display": "(75, 450)",
+   "canonical": "(75, 450)"
+  },
+  "hints": [
+   "$150=2\\cdot3\\cdot5^2$ and $225=3^2\\cdot5^2$."
+  ],
+  "formulaIds": [
+   "ch06-gcd-lcm-prime-method",
+   "ch06-gcd-lcm-product"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\gcd=3\\cdot5^2=75$",
+     "why": "Minimum exponents."
+    },
+    {
+     "math": "$\\operatorname{lcm}=2\\cdot3^2\\cdot5^2=450$",
+     "why": "Maximum exponents; check $75\\cdot450=150\\cdot225$."
+    }
+   ],
+   "concept": "Min and max exponents."
+  },
+  "verify": "(gcd(150,225), lcm(150,225))",
+  "chapter": 6,
+  "lesson": "ch06-calculating-gcd-and-lcm",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

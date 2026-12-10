@@ -1,0 +1,371 @@
+[
+ {
+  "id": "ch15-basic-rigid-transformations-q01",
+  "topics": [
+   "vertical shifts"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The graph of $f$ passes through $(2,5)$. What is the $y$-coordinate of the matching point on $y=f(x)+3$?",
+  "answer": {
+   "display": "8",
+   "canonical": "8"
+  },
+  "hints": [
+   "Adding 3 outside moves the graph up 3."
+  ],
+  "formulaIds": [
+   "ch15-vertical-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "5+3=8",
+     "why": "Outside $+3$ adds 3 to every output."
+    }
+   ],
+   "concept": "Vertical shift adds $k$ to $y$."
+  },
+  "similarId": "ch15-basic-rigid-transformations-q04",
+  "verify": "5+3",
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q02",
+  "topics": [
+   "horizontal shifts"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How is the graph of $g(x)=(x+2)^2$ obtained from $f(x)=x^2$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Left 2",
+    "correct": true,
+    "explanation": "$x+2$ inside moves the graph left 2."
+   },
+   {
+    "id": "b",
+    "text": "Right 2",
+    "correct": false,
+    "explanation": "Inside plus signs move left, not right."
+   },
+   {
+    "id": "c",
+    "text": "Up 2",
+    "correct": false,
+    "explanation": "Up would need $+2$ outside."
+   },
+   {
+    "id": "d",
+    "text": "Down 2",
+    "correct": false,
+    "explanation": "Down would need $-2$ outside."
+   }
+  ],
+  "answer": {
+   "display": "Left 2",
+   "canonical": "a"
+  },
+  "hints": [
+   "Which $x$ makes the bracket 0?"
+  ],
+  "formulaIds": [
+   "ch15-horizontal-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x+2=0\\Rightarrow x=-2",
+     "why": "The vertex moves to $x=-2$, left of 0."
+    }
+   ],
+   "concept": "Inside shifts are reversed."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q03",
+  "topics": [
+   "vertical shifts"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: a vertical shift does not change the domain of a function.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Inputs are untouched by an outside change."
+  ],
+  "formulaIds": [
+   "ch15-vertical-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(x)+k",
+     "why": "Only outputs change, so the allowed inputs stay the same."
+    }
+   ],
+   "concept": "Outside changes affect the range only."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q04",
+  "topics": [
+   "vertical shifts"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The graph of $f$ has a maximum value of 4. What is the maximum value of $g(x)=f(x)-2$?",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Subtracting 2 outside lowers every output by 2."
+  ],
+  "formulaIds": [
+   "ch15-vertical-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "4-2=2",
+     "why": "Every output, including the maximum, drops by 2."
+    }
+   ],
+   "concept": "Vertical shift moves the range."
+  },
+  "verify": "4-2",
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q05",
+  "topics": [
+   "horizontal shifts",
+   "vertical shifts"
+  ],
+  "type": "tuple",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The vertex of $y=x^2$ is $(0,0)$. Find the vertex of $y=(x+4)^2-5$.",
+  "answer": {
+   "display": "(-4, -5)",
+   "canonical": "(-4, -5)"
+  },
+  "hints": [
+   "Inside $+4$ means left 4.",
+   "Outside $-5$ means down 5."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-shift",
+   "ch15-vertical-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x+4=0\\Rightarrow x=-4",
+     "why": "Left 4."
+    },
+    {
+     "math": "y=-5",
+     "why": "Down 5."
+    }
+   ],
+   "concept": "Combine inside and outside shifts."
+  },
+  "verify": "(-4, -5)",
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q06",
+  "topics": [
+   "horizontal shifts"
+  ],
+  "type": "interval",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f$ has domain $[0,5]$. Find the domain of $g(x)=f(x-3)$.",
+  "answer": {
+   "display": "[3, 8]",
+   "canonical": "Interval(3, 8)"
+  },
+  "hints": [
+   "Need $0\\le x-3\\le5$."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "0\\le x-3\\le 5",
+     "why": "The bracket must lie in the domain of $f$."
+    },
+    {
+     "math": "3\\le x\\le 8",
+     "why": "Add 3 to all parts."
+    }
+   ],
+   "concept": "Domain shifts right by $h$."
+  },
+  "verify": "Interval(3, 8)",
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q07",
+  "topics": [
+   "input transformations",
+   "output transformations"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "A response $f(t)$ starts 5 seconds later and every reading is then raised by 2. Write the new function with $f(x)$ notation in $x$ for $f=x^2$ (give the expression).",
+  "answer": {
+   "display": "(x-5)^2+2",
+   "canonical": "(x-5)**2+2"
+  },
+  "hints": [
+   "Delay is an inside change $x-5$.",
+   "Raising is outside $+2$."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-shift",
+   "ch15-vertical-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "f(x-5)+2",
+     "why": "Delay inside, raise outside."
+    },
+    {
+     "math": "(x-5)^2+2",
+     "why": "Substitute $f(x)=x^2$."
+    }
+   ],
+   "concept": "Build transformations one stage at a time."
+  },
+  "verify": "(x-5)**2+2",
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q08",
+  "topics": [
+   "horizontal shifts"
+  ],
+  "type": "set",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=x^2-4$ has zeros at $-2$ and $2$. Find the zeros of $g(x)=f(x-1)$.",
+  "answer": {
+   "display": "{-1, 3}",
+   "canonical": "{-1, 3}"
+  },
+  "hints": [
+   "Each zero moves right 1."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-2+1=-1,\\ 2+1=3",
+     "why": "Right shift adds 1 to each $x$."
+    }
+   ],
+   "concept": "Zeros shift with the graph."
+  },
+  "verify": "solve((x-1)**2-4,x)",
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch15-basic-rigid-transformations-q09",
+  "topics": [
+   "input transformations"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $f(x+3)$ moves the graph of $f$ to the left even though we add 3.",
+  "answer": {
+   "display": "The old input value $a$ now appears when $x+3=a$, i.e. at $x=a-3$, 3 units to the left.",
+   "canonical": "The old input a now occurs at x=a-3, so each point moves 3 left."
+  },
+  "hints": [
+   "Find which $x$ gives the bracket value 0."
+  ],
+  "formulaIds": [
+   "ch15-horizontal-shift"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x+3=a\\Rightarrow x=a-3",
+     "why": "The output that $f$ gave at $a$ now appears at $a-3$."
+    }
+   ],
+   "concept": "Inside changes act on inputs and reverse direction."
+  },
+  "verify": null,
+  "chapter": 15,
+  "lesson": "ch15-basic-rigid-transformations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

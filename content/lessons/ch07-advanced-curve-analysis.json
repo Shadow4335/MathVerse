@@ -1,0 +1,163 @@
+{
+ "title": "Advanced Curve Analysis",
+ "topics": [
+  "maxima and minima",
+  "asymptotes",
+  "parent graphs",
+  "interpretation"
+ ],
+ "prerequisites": [
+  "Interpreting Graph Features"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Some curves never touch a certain line, however far we go. These lines are asymptotes. The reciprocal $y=\\frac{1}{x}$ is the standard example: it blows up near $x=0$ and flattens toward $y=0$. Knowing the parent graphs ($x$, $x^2$, $x^3$, $\\sqrt{x}$, $|x|$, $\\frac1x$) lets us sketch shifted versions quickly, and test whether a graph agrees with its rule or a real-world model.",
+  "definitions": [
+   {
+    "term": "Vertical asymptote",
+    "meaning": "A line $x=a$ that the graph approaches as $x\\to a$ while the outputs grow without bound."
+   },
+   {
+    "term": "Horizontal asymptote",
+    "meaning": "A line $y=L$ that the graph approaches as $x$ becomes very large or very negative."
+   },
+   {
+    "term": "Parent graph",
+    "meaning": "The simplest member of a family, such as $y=x^2$; others are shifts or stretches of it."
+   },
+   {
+    "term": "Shift",
+    "meaning": "$y=f(x-h)+k$ moves the graph $h$ units right and $k$ units up."
+   },
+   {
+    "term": "Range",
+    "meaning": "The set of all outputs the graph reaches."
+   }
+  ],
+  "properties": [
+   "A vertical asymptote of a fraction occurs where the denominator is zero and the numerator is not.",
+   "For $y=\\frac{ax+b}{cx+d}$ the horizontal asymptote is $y=\\frac{a}{c}$.",
+   "The graph of $y=\\frac{1}{x-h}+k$ has asymptotes $x=h$ and $y=k$.",
+   "A graph may cross a horizontal asymptote, but it can never cross a vertical asymptote."
+  ],
+  "formulaIds": [
+   "ch07-reciprocal-asymptotes",
+   "ch07-shift-rule",
+   "ch07-quadratic-turning-point"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A vehicle covers a 12 km route, so $T(v)=\\dfrac{12}{v}$ hours. Find $T(4)$.",
+    "steps": [
+     {
+      "math": "$T(4)=\\dfrac{12}{4}$",
+      "why": "Substitute $v=4$."
+     },
+     {
+      "math": "$T(4)=3$",
+      "why": "Divide. The trip takes 3 hours."
+     }
+    ],
+    "answer": "3",
+    "verify": "12/4-3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the asymptotes of $f(x)=\\dfrac{1}{x-2}+3$.",
+    "steps": [
+     {
+      "math": "$x-2=0\\Rightarrow x=2$",
+      "why": "The denominator is zero there, giving the vertical asymptote."
+     },
+     {
+      "math": "$\\dfrac{1}{x-2}\\to0$ as $|x|\\to\\infty$",
+      "why": "A fixed number divided by a huge one is near zero."
+     },
+     {
+      "math": "$f(x)\\to 3$, so $y=3$",
+      "why": "What remains is the added constant."
+     }
+    ],
+    "answer": "x = 2 and y = 3",
+    "verify": "(x-2).subs(x,2)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Find the horizontal asymptote of $f(x)=\\dfrac{2x+1}{x-3}$.",
+    "steps": [
+     {
+      "math": "$f(x)=\\dfrac{2+\\frac1x}{1-\\frac3x}$",
+      "why": "Divide numerator and denominator by $x$."
+     },
+     {
+      "math": "$\\frac1x,\\ \\frac3x\\to0$",
+      "why": "These terms vanish for large $|x|$."
+     },
+     {
+      "math": "$f(x)\\to\\dfrac{2}{1}=2$",
+      "why": "Only the leading coefficients are left, so $y=2$."
+     }
+    ],
+    "answer": "2",
+    "verify": "limit((2*x+1)/(x-3),x,oo)-2",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Travel time $T=\\frac{d}{v}$ has an asymptote at $v=0$: slower speeds need far longer times.",
+   "Cooling or saturation models level off toward a horizontal asymptote."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Saying $y=\\frac1x$ crosses the axes.",
+    "fix": "It never meets either axis: $x=0$ is undefined and $\\frac1x$ is never $0$."
+   },
+   {
+    "mistake": "Placing the asymptote of $\\frac{1}{x-2}$ at $x=-2$.",
+    "fix": "Set the denominator to zero: $x-2=0$ gives $x=2$."
+   },
+   {
+    "mistake": "Treating an asymptote as part of the graph.",
+    "fix": "It is a guide line; draw it dashed."
+   }
+  ],
+  "examTips": [
+   "Find asymptotes first, then plot a few points on each side.",
+   "Check a sketch against the rule at one or two test inputs."
+  ],
+  "summary": [
+   "Vertical asymptotes occur where the denominator is zero.",
+   "Horizontal asymptotes describe behaviour for very large $|x|$.",
+   "$y=\\frac{1}{x-h}+k$ has asymptotes $x=h$, $y=k$.",
+   "Shifts and parent graphs speed up sketching.",
+   "Test a sketch against the rule or model."
+  ]
+ },
+ "official": [],
+ "id": "ch07-advanced-curve-analysis",
+ "chapter": 7,
+ "sources": [
+  {
+   "resourceId": "R14",
+   "pages": [
+    1,
+    2,
+    6,
+    7,
+    11,
+    12,
+    13,
+    15,
+    16,
+    8,
+    9
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

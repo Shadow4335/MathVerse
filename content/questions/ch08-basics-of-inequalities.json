@@ -1,0 +1,507 @@
+[
+ {
+  "id": "ch08-basics-of-inequalities-q01",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which symbol represents the phrase 'a bag may weigh at most 15 kg' (weight $w$)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$w<15$",
+    "correct": false,
+    "explanation": "This excludes exactly 15 kg, but a bag of exactly 15 kg is allowed."
+   },
+   {
+    "id": "B",
+    "text": "$w\\le 15$",
+    "correct": true,
+    "explanation": "Correct: 15 or less."
+   },
+   {
+    "id": "C",
+    "text": "$w\\ge 15$",
+    "correct": false,
+    "explanation": "This says at least 15, the opposite direction."
+   },
+   {
+    "id": "D",
+    "text": "$w>15$",
+    "correct": false,
+    "explanation": "This says more than 15 kg, which breaks the limit."
+   }
+  ],
+  "answer": {
+   "display": "$w\\le 15$",
+   "canonical": "B"
+  },
+  "hints": [
+   "'At most' means 15 is the largest allowed value.",
+   "Can the weight be exactly 15?"
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\text{at most 15} \\Rightarrow w \\text{ can be } 15 \\text{ or smaller}",
+     "why": "The upper limit 15 is itself allowed."
+    },
+    {
+     "math": "w\\le 15",
+     "why": "Allowed boundary means the non-strict sign $\\le$."
+    }
+   ],
+   "concept": "'At most' is $\\le$; 'at least' is $\\ge$."
+  },
+  "verify": "'B'",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q02",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $-7>-3$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Draw -7 and -3 on a number line. Which is farther right?"
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-7 \\text{ lies to the left of } -3",
+     "why": "Negative numbers get smaller as they move away from 0."
+    },
+    {
+     "math": "-7<-3",
+     "why": "Left means smaller, so the statement $-7>-3$ is false."
+    }
+   ],
+   "concept": "Greater means farther right."
+  },
+  "verify": "-7 > -3",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q03",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "interval",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write $-2\\le x<4$ in interval notation.",
+  "answer": {
+   "display": "$[-2,4)$",
+   "canonical": "Interval.Ropen(-2, 4)"
+  },
+  "hints": [
+   "$\\le$ includes the end: square bracket. $<$ excludes it: round bracket."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x\\ge -2 \\Rightarrow [-2",
+     "why": "Left end is included, square bracket."
+    },
+    {
+     "math": "x<4 \\Rightarrow 4)",
+     "why": "Right end is excluded, round bracket."
+    },
+    {
+     "math": "[-2,4)",
+     "why": "Combine the two ends."
+    }
+   ],
+   "concept": "Square includes, round excludes."
+  },
+  "verify": "Interval.Ropen(-2,4)",
+  "status": "unverified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q04",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many integers $x$ satisfy $-3\\le x<2$?",
+  "answer": {
+   "display": "5",
+   "canonical": "5"
+  },
+  "hints": [
+   "List the integers starting at -3 and stop before 2."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "-3,-2,-1,0,1",
+     "why": "-3 is included; 2 is not, so the last integer is 1."
+    },
+    {
+     "math": "5 \\text{ integers}",
+     "why": "Count them."
+    }
+   ],
+   "concept": "Check whether each end is included when listing integers."
+  },
+  "verify": "len(Range(-3,2))",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q05",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "If $a<b$ and $c<0$, which statement is always true?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$ac<bc$",
+    "correct": false,
+    "explanation": "This is the rule for positive $c$."
+   },
+   {
+    "id": "B",
+    "text": "$ac=bc$",
+    "correct": false,
+    "explanation": "Only true if $c=0$ or $a=b$."
+   },
+   {
+    "id": "C",
+    "text": "$ac>bc$",
+    "correct": true,
+    "explanation": "Correct: negative multiplier flips the sign."
+   },
+   {
+    "id": "D",
+    "text": "$a+c>b+c$",
+    "correct": false,
+    "explanation": "Adding keeps the order, so this is false."
+   }
+  ],
+  "answer": {
+   "display": "$ac>bc$",
+   "canonical": "C"
+  },
+  "hints": [
+   "Try $a=1,b=2,c=-1$."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1<2,\\; c=-1: ac=-1,\\; bc=-2",
+     "why": "A quick numerical test."
+    },
+    {
+     "math": "-1>-2 \\Rightarrow ac>bc",
+     "why": "Multiplying by a negative reverses the sign."
+    }
+   ],
+   "concept": "Multiplying by a negative number reverses an inequality."
+  },
+  "verify": "'C'",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q06",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "set",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "List all integers $x$ with $-2<x\\le 3$ as a set.",
+  "answer": {
+   "display": "$\\{-1,0,1,2,3\\}$",
+   "canonical": "{-1, 0, 1, 2, 3}"
+  },
+  "hints": [
+   "-2 is excluded; 3 is included."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x>-2 \\Rightarrow x\\ge -1 \\text{ for integers}",
+     "why": "The first integer above -2 is -1."
+    },
+    {
+     "math": "x\\le 3",
+     "why": "3 is allowed."
+    },
+    {
+     "math": "\\{-1,0,1,2,3\\}",
+     "why": "List every integer from -1 to 3."
+    }
+   ],
+   "concept": "Strict versus non-strict ends decide which boundary integers count."
+  },
+  "verify": "FiniteSet(*Range(-1,4))",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q07",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Write the set of real numbers NOT in $[-1,3)$ as an interval (use a union).",
+  "answer": {
+   "display": "$(-\\infty,-1)\\cup[3,\\infty)$",
+   "canonical": "Union(Interval.open(-oo,-1), Interval(3,oo))"
+  },
+  "hints": [
+   "Everything to the left of -1, and everything from 3 rightwards.",
+   "-1 is in the original set, so it is out of the answer."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x<-1",
+     "why": "Numbers left of the set; -1 itself belongs to the set, so strict."
+    },
+    {
+     "math": "x\\ge 3",
+     "why": "3 is not in $[-1,3)$, so it belongs to the complement."
+    },
+    {
+     "math": "(-\\infty,-1)\\cup[3,\\infty)",
+     "why": "Join the two pieces with a union."
+    }
+   ],
+   "concept": "Complement flips round and square brackets at the shared ends."
+  },
+  "verify": "Complement(S.Reals, Interval.Ropen(-1,3))",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q08",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: if $a<b$ then $a^2<b^2$ for all real $a,b$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Try a negative $a$ such as $-3$ and $b=2$."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "a=-3,b=2:\\ -3<2",
+     "why": "A valid pair."
+    },
+    {
+     "math": "a^2=9>4=b^2",
+     "why": "The square flips the order, so the claim fails."
+    }
+   ],
+   "concept": "Squaring preserves order only for non-negative numbers."
+  },
+  "verify": "(-3)**2 < 2**2",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q09",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "interval",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the numbers satisfying both $x\\ge -2$ and $x<5$ and $x>0$, as an interval.",
+  "answer": {
+   "display": "$(0,5)$",
+   "canonical": "Interval.open(0, 5)"
+  },
+  "hints": [
+   "'And' means intersection: keep only numbers meeting all three.",
+   "Which lower bound is the strongest?"
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x>0",
+     "why": "This beats $x\\ge -2$, since every $x>0$ is also $\\ge -2$."
+    },
+    {
+     "math": "x<5",
+     "why": "Upper bound."
+    },
+    {
+     "math": "(0,5)",
+     "why": "Both ends excluded."
+    }
+   ],
+   "concept": "Intersection keeps the tighter bound at each side."
+  },
+  "verify": "Intersection(Interval(-2,oo), Interval.open(-oo,5), Interval.open(0,oo))",
+  "status": "auto_verified",
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch08-basics-of-inequalities-q10",
+  "topics": [
+   "notation",
+   "number line",
+   "interval notation"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain, using the number line or the idea of 'adding the same number to both sides', why multiplying both sides of an inequality by $-1$ reverses the sign.",
+  "answer": {
+   "display": "See solution",
+   "canonical": "See solution"
+  },
+  "hints": [
+   "Think of reflecting the number line about 0."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2<5 \\;\\text{and}\\; -2>-5",
+     "why": "A concrete case: 2 is left of 5, but -2 is right of -5."
+    },
+    {
+     "math": "\\text{Multiplying by } -1 \\text{ is a reflection about } 0",
+     "why": "The reflection swaps left and right, so the smaller number becomes the larger one."
+    },
+    {
+     "math": "a>b \\Rightarrow a+(-a-b)>b+(-a-b) \\Rightarrow -b>-a",
+     "why": "Algebraic proof: adding $-a-b$ gives $-b>-a$, i.e. $-a<-b$."
+    }
+   ],
+   "concept": "Negation reflects the number line, so order reverses."
+  },
+  "status": "unverified",
+  "verify": null,
+  "chapter": 8,
+  "lesson": "ch08-basics-of-inequalities",
+  "generatedBy": "claude"
+ }
+]

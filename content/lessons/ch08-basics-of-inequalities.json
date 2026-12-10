@@ -1,0 +1,295 @@
+{
+ "title": "Basics of Inequalities",
+ "topics": [
+  "notation",
+  "properties",
+  "number line",
+  "interval notation"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "An equation such as $x=5$ names one exact number. An inequality names a whole range of allowed numbers, for example 'score at least 90' or 'speed below 80 km/h'. This lesson builds the language of inequalities from scratch: the four symbols, how to show a range on the number line, how to write it in interval notation, and the few rules that tell you what you may do to both sides without breaking the statement. Everything in the next two lessons stands on this.",
+  "definitions": [
+   {
+    "term": "Inequality",
+    "meaning": "A statement comparing two quantities with $<,>,\\le,\\ge$ instead of $=$, such as $x+2>5$."
+   },
+   {
+    "term": "The four symbols",
+    "meaning": "$>$ greater than; $<$ less than; $\\ge$ greater than or equal to ('at least'); $\\le$ less than or equal to ('at most'). The small end of $<$ or $>$ points to the smaller number."
+   },
+   {
+    "term": "Strict and non-strict",
+    "meaning": "$<$ and $>$ are strict: the boundary value is NOT allowed. $\\le$ and $\\ge$ are non-strict: the boundary IS allowed."
+   },
+   {
+    "term": "Solution set",
+    "meaning": "The collection of all numbers that make the inequality true. Unlike an equation it usually has infinitely many members."
+   },
+   {
+    "term": "Number line picture",
+    "meaning": "Greater means farther right. Open circle for a boundary that is excluded ($<,>$), closed (filled) circle for one that is included ($\\le,\\ge$)."
+   },
+   {
+    "term": "Interval notation",
+    "meaning": "Short way to write a range. $(a,b)$ excludes both ends, $[a,b]$ includes both, $[a,b)$ includes $a$ only. $\\infty$ and $-\\infty$ always take a round bracket because they are not numbers."
+   },
+   {
+    "term": "Union and intersection",
+    "meaning": "$A\\cup B$: numbers in $A$ or $B$ (or both). $A\\cap B$: numbers in both. 'And' gives intersection, 'or' gives union."
+   },
+   {
+    "term": "Compound inequality",
+    "meaning": "Two conditions chained, such as $-3\\le x<4$, meaning $x\\ge -3$ and $x<4$ together."
+   }
+  ],
+  "properties": [
+   "Transitivity: if $a<b$ and $b<c$ then $a<c$.",
+   "Add or subtract the same number on both sides: the sign stays. $a<b \\Rightarrow a+c<b+c$.",
+   "Multiply or divide both sides by a POSITIVE number: the sign stays. $a<b,\\ c>0 \\Rightarrow ac<bc$.",
+   "Multiply or divide both sides by a NEGATIVE number: the sign REVERSES. $a<b,\\ c<0 \\Rightarrow ac>bc$.",
+   "Taking negatives reverses order: $a<b \\Rightarrow -a>-b$.",
+   "For positive numbers, taking reciprocals reverses order: $0<a<b \\Rightarrow \\frac1a>\\frac1b$.",
+   "For any real $x$, $x^2\\ge 0$. Squaring preserves order only when both numbers are non-negative."
+  ],
+  "formulaIds": [
+   "ch08-inequality-order-rules",
+   "ch08-interval-notation"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Is $x=4$ a solution of $2x+1<9$? Is $x=3$?",
+    "steps": [
+     {
+      "math": "x=4:\\; 2(4)+1 = 9",
+      "why": "Put the number in place of $x$ and work out the left side."
+     },
+     {
+      "math": "9<9 \\text{ is false}",
+      "why": "$<$ means strictly less. 9 is equal to 9, not less, so $x=4$ fails."
+     },
+     {
+      "math": "x=3:\\; 2(3)+1=7,\\quad 7<9 \\text{ is true}",
+      "why": "Now 7 really is less than 9, so $x=3$ works."
+     }
+    ],
+    "answer": "$x=4$ is not a solution; $x=3$ is.",
+    "verify": "Not(2*4+1<9) and (2*3+1<9)",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "A bag may weigh at most 15 kg. Write this as an inequality for the weight $w$ (in kg) and as an interval, given that a weight cannot be negative.",
+    "steps": [
+     {
+      "math": "w \\le 15",
+      "why": "'At most' means the weight can be 15 or smaller, so the boundary 15 is included: use $\\le$."
+     },
+     {
+      "math": "w \\ge 0",
+      "why": "A weight cannot be negative, so we also need $w\\ge 0$."
+     },
+     {
+      "math": "0\\le w\\le 15 \\;\\Longleftrightarrow\\; w\\in[0,15]",
+      "why": "Both ends are included, so both brackets are square."
+     }
+    ],
+    "answer": "$0\\le w\\le 15$, i.e. $[0,15]$.",
+    "verify": "Interval(0,15).contains(0) and Interval(0,15).contains(15) and Not(Interval(0,15).contains(16))",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Start with the true statement $3<7$. Multiply both sides by $-3$ and decide whether the sign is kept or reversed.",
+    "steps": [
+     {
+      "math": "3(-3)=-9,\\quad 7(-3)=-21",
+      "why": "Multiply each side separately by $-3$."
+     },
+     {
+      "math": "-9 \\;?\\; -21",
+      "why": "On the number line, -9 is to the right of -21."
+     },
+     {
+      "math": "-9>-21",
+      "why": "Farther right means greater. The original had $3<7$, so the sign has reversed."
+     }
+    ],
+    "answer": "$-9>-21$: multiplying by a negative number reverses the inequality.",
+    "verify": "(-9 > -21) and (3*(-3) > 7*(-3))",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Given $a>b$, prove that $-a<-b$ by adding, without memorising any rule.",
+    "steps": [
+     {
+      "math": "a>b",
+      "why": "Our starting assumption."
+     },
+     {
+      "math": "a+(-a-b) > b+(-a-b)",
+      "why": "Adding the same number $(-a-b)$ to both sides never changes the order."
+     },
+     {
+      "math": "-b > -a",
+      "why": "Simplify: left side $a-a-b=-b$, right side $b-a-b=-a$."
+     },
+     {
+      "math": "-a<-b",
+      "why": "Read $-b>-a$ from the other end: $-a$ is smaller than $-b$."
+     }
+    ],
+    "answer": "$-a<-b$. Taking negatives flips the order.",
+    "verify": "(-a-b+a) - (-b) == 0 and (b-a-b) - (-a) == 0",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Write $x<-1$ or $x\\ge 3$ in interval notation. Then write the numbers that are NOT allowed, also as an interval.",
+    "steps": [
+     {
+      "math": "(-\\infty,-1)",
+      "why": "$x<-1$ has no left end and excludes $-1$, so a round bracket at $-1$. Infinity always gets a round bracket."
+     },
+     {
+      "math": "[3,\\infty)",
+      "why": "$x\\ge 3$ includes 3, so a square bracket at 3."
+     },
+     {
+      "math": "(-\\infty,-1)\\cup[3,\\infty)",
+      "why": "'Or' means union: put the two pieces together."
+     },
+     {
+      "math": "\\text{Not allowed: } -1\\le x<3 = [-1,3)",
+      "why": "The leftover numbers are exactly those between, with $-1$ included (it was excluded above) and 3 excluded (it was included above)."
+     }
+    ],
+    "answer": "Allowed: $(-\\infty,-1)\\cup[3,\\infty)$; not allowed: $[-1,3)$.",
+    "verify": "Complement(S.Reals, Union(Interval.open(-oo,-1),Interval(3,oo))).symmetric_difference(Interval.Ropen(-1,3)).is_empty",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Show with an example that $a<b$ does NOT always give $a^2<b^2$, and find when it does.",
+    "steps": [
+     {
+      "math": "a=-3,\\; b=2:\\; -3<2 \\text{ is true}",
+      "why": "Choose a negative $a$ with a larger size than $b$."
+     },
+     {
+      "math": "a^2=9,\\; b^2=4,\\; 9>4",
+      "why": "Squaring removed the minus sign, and the order flipped."
+     },
+     {
+      "math": "0\\le a<b \\Rightarrow a^2<b^2",
+      "why": "If both are non-negative, squaring keeps the order, because both sit on the right of 0 where bigger numbers have bigger squares."
+     }
+    ],
+    "answer": "Counterexample: $-3<2$ but $9>4$. Squaring keeps order only for non-negative numbers.",
+    "verify": "(-3<2) and Not((-3)**2 < 2**2) and (2**2<5**2)",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Where is 2x+1 less than 9?",
+    "view": [
+     -4,
+     8,
+     -2,
+     14
+    ],
+    "functions": [
+     {
+      "expr": "2*x+1",
+      "label": "y = 2x + 1"
+     },
+     {
+      "expr": "9",
+      "label": "y = 9"
+     }
+    ],
+    "points": [
+     {
+      "x": 4,
+      "y": 9,
+      "label": "boundary x = 4"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Speed limits, age limits, weight limits and budgets are all inequalities: 'at most', 'at least', 'below', 'exceed'.",
+   "Programmers write conditions such as `if score >= 40` all the time; each is an inequality with a boundary.",
+   "Engineering tolerances: a part is acceptable when its length lies in an interval such as $[9.98,10.02]$ mm."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Putting a square bracket next to $\\infty$, e.g. $[3,\\infty]$.",
+    "fix": "Infinity is not a number you can reach, so it always gets a round bracket: $[3,\\infty)$."
+   },
+   {
+    "mistake": "Using a closed circle for $x>2$.",
+    "fix": "Strict signs exclude the boundary: open circle. Only $\\le$ and $\\ge$ get a closed circle."
+   },
+   {
+    "mistake": "Thinking $-5>-2$ because 5 is bigger than 2.",
+    "fix": "On the number line -2 is to the right of -5, so $-2>-5$. Negatives flip the order of sizes."
+   },
+   {
+    "mistake": "Reading $a<x\\le b$ as two unrelated facts.",
+    "fix": "It means $x>a$ and $x\\le b$ at the same time: an intersection, written $(a,b]$."
+   }
+  ],
+  "examTips": [
+   "When unsure about a sign, test one number from your answer in the original inequality.",
+   "Write a quick number line before the interval; brackets then become easy to decide.",
+   "'At least' means $\\ge$, 'at most' means $\\le$, 'more than' means $>$, 'less than' means $<$."
+  ],
+  "summary": [
+   "Inequality gives a range of allowed values; equation gives exact ones.",
+   "Strict signs exclude the boundary, non-strict include it.",
+   "Greater means farther right on the number line.",
+   "Add/subtract anything and multiply/divide by positives: sign stays. Multiply/divide by a negative: sign flips.",
+   "Interval notation: round bracket excludes, square includes, $\\infty$ always round."
+  ]
+ },
+ "official": [],
+ "id": "ch08-basics-of-inequalities",
+ "chapter": 8,
+ "sources": [
+  {
+   "resourceId": "R13",
+   "pages": [
+    7,
+    8,
+    14,
+    15,
+    11,
+    12,
+    13,
+    5,
+    6,
+    2,
+    3,
+    10,
+    4
+   ]
+  },
+  {
+   "resourceId": "R30",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

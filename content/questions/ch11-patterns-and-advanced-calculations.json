@@ -1,0 +1,367 @@
+[
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q01",
+  "topics": [
+   "cyclic patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the last digit of $3^4$.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "$3^4=81$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3^4=81$",
+     "why": "Last digit is 1."
+    }
+   ],
+   "concept": "Last digit is mod 10."
+  },
+  "verify": "Mod(3**4, 10)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q02",
+  "topics": [
+   "cyclic patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder of $2^3$ divided by $7$.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "$2^3=8$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$8=7+1$",
+     "why": "Remainder 1."
+    }
+   ],
+   "concept": "The cycle length of 2 mod 7 is 3."
+  },
+  "verify": "Mod(2**3, 7)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q03",
+  "topics": [
+   "cyclic patterns"
+  ],
+  "type": "mcq",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The powers of $2$ modulo $7$ are $2,4,1,2,4,1,\\dots$ What is the cycle length?",
+  "options": [
+   {
+    "id": "a",
+    "text": "2",
+    "correct": false,
+    "explanation": "The pattern 2,4 does not repeat alone."
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "correct": true,
+    "explanation": "2,4,1 then repeats."
+   },
+   {
+    "id": "c",
+    "text": "6",
+    "correct": false,
+    "explanation": "6 is a multiple, not the shortest."
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "correct": false,
+    "explanation": "The cycle repeats sooner."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Find when the sequence returns to 2."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2,4,1,2,\\dots$",
+     "why": "It repeats after 3 terms."
+    }
+   ],
+   "concept": "Cycle length is the shortest repeat."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q04",
+  "topics": [
+   "large calculations"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $2^{100}$ is divided by $7$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "$2^3\\equiv1$.",
+   "$100=3(33)+1$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2^{100}=(2^3)^{33}\\cdot2\\equiv2$",
+     "why": "$2^3\\equiv1$."
+    }
+   ],
+   "concept": "Reduce using the cycle."
+  },
+  "similarId": "ch11-patterns-and-advanced-calculations-q07",
+  "verify": "Mod(2**100, 7)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q05",
+  "topics": [
+   "cyclic patterns"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the last digit of $7^{2025}$.",
+  "answer": {
+   "display": "7",
+   "canonical": "7"
+  },
+  "hints": [
+   "Powers of 7 end in $7,9,3,1$ repeatedly."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$2025\\equiv1\\pmod 4$",
+     "why": "Position in the length-4 cycle."
+    },
+    {
+     "math": "$7^{2025}\\equiv 7$",
+     "why": "First term."
+    }
+   ],
+   "concept": "Cycle length 4."
+  },
+  "verify": "Mod(7**2025, 10)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q06",
+  "topics": [
+   "large calculations"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $10^{15}$ is divided by $9$.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "$10\\equiv1\\pmod9$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$10^{15}\\equiv1^{15}=1$",
+     "why": "Powers of 1 stay 1."
+    }
+   ],
+   "concept": "Use $a\\equiv1$."
+  },
+  "verify": "Mod(10**15, 9)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q07",
+  "topics": [
+   "large calculations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $3^{101}$ is divided by $4$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "$3\\equiv-1\\pmod 4$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$3^{101}\\equiv(-1)^{101}=-1$",
+     "why": "Odd power of $-1$."
+    },
+    {
+     "math": "$-1\\equiv3$",
+     "why": "Standard remainder."
+    }
+   ],
+   "concept": "Use the negative representative."
+  },
+  "similarId": "ch11-patterns-and-advanced-calculations-q04",
+  "verify": "Mod(3**101, 4)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q08",
+  "topics": [
+   "large calculations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find the remainder when $5^{50}+6^{50}$ is divided by $11$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "$5^5\\equiv1$ and $6^{10}\\equiv1\\pmod{11}$."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$5^{50}\\equiv1$, $6^{50}\\equiv1$",
+     "why": "Both cycles divide 50."
+    },
+    {
+     "math": "$1+1=2$",
+     "why": "Add."
+    }
+   ],
+   "concept": "Reduce each power then add."
+  },
+  "verify": "Mod(5**50 + 6**50, 11)",
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch11-patterns-and-advanced-calculations-q09",
+  "topics": [
+   "cyclic patterns"
+  ],
+  "type": "true_false",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $2^{100}\\equiv 2^{100 \\bmod 7}\\pmod 7$.",
+  "answer": {
+   "display": "false",
+   "canonical": "false"
+  },
+  "hints": [
+   "The exponent reduces by the cycle length 3, not by 7."
+  ],
+  "formulaIds": [
+   "ch11-power-cycle"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$100\\bmod 7=2$, so the claim gives $2^2=4$",
+     "why": "But the true value is $2$."
+    }
+   ],
+   "concept": "Reduce exponents by the cycle length."
+  },
+  "verify": null,
+  "chapter": 11,
+  "lesson": "ch11-patterns-and-advanced-calculations",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

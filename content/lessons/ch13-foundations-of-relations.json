@@ -1,0 +1,307 @@
+{
+ "title": "Foundations of Relations",
+ "topics": [
+  "ordered pairs",
+  "Cartesian products",
+  "relations",
+  "domain, codomain, range"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "official": [],
+ "sections": {
+  "intro": "Many everyday things link two collections: students and the clubs they join, vehicles and their state codes, numbers and their squares. Maths needs one clean way to record such links. We first learn the ordered pair, then collect all possible pairs (the Cartesian product), and finally pick the pairs that really satisfy a rule. That chosen collection is a relation.",
+  "definitions": [
+   {
+    "term": "Ordered pair",
+    "meaning": "A pair $(a,b)$ where position matters. $(a,b)=(c,d)$ only when $a=c$ and $b=d$. So $(1,2)\\neq(2,1)$."
+   },
+   {
+    "term": "Cartesian product",
+    "meaning": "$A\\times B=\\{(a,b):a\\in A,\\ b\\in B\\}$, all ordered pairs with first entry from $A$ and second from $B$."
+   },
+   {
+    "term": "Relation from A to B",
+    "meaning": "Any subset $R\\subseteq A\\times B$. We write $aRb$ when $(a,b)\\in R$."
+   },
+   {
+    "term": "Domain",
+    "meaning": "$\\text{Dom}(R)=\\{a\\in A:(a,b)\\in R\\text{ for some }b\\}$, the set of first entries that actually appear."
+   },
+   {
+    "term": "Codomain",
+    "meaning": "The set $B$ that the second entries are allowed to come from."
+   },
+   {
+    "term": "Range",
+    "meaning": "$\\text{Range}(R)=\\{b\\in B:(a,b)\\in R\\text{ for some }a\\}$, the second entries that actually appear. Range $\\subseteq$ codomain."
+   },
+   {
+    "term": "Relation on A",
+    "meaning": "A relation from $A$ to $A$ itself, i.e. a subset of $A\\times A$."
+   }
+  ],
+  "properties": [
+   "$n(A\\times B)=n(A)\\cdot n(B)$.",
+   "If $A$ or $B$ is empty then $A\\times B=\\varnothing$.",
+   "$A\\times B\\neq B\\times A$ in general; they are equal if $A=B$ or one is empty, though their sizes are always equal.",
+   "A relation is any subset of $A\\times B$, so there are $2^{n(A)n(B)}$ relations from $A$ to $B$.",
+   "$\\text{Dom}(R)\\subseteq A$ and $\\text{Range}(R)\\subseteq B$; they may be proper subsets."
+  ],
+  "formulaIds": [
+   "ch13-cartesian-product-count",
+   "ch13-relation-count",
+   "ch13-domain-range"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Let $A=\\{1,2,3\\}$ and $B=\\{p,q\\}$. Write $A\\times B$ and find $n(A\\times B)$.",
+    "steps": [
+     {
+      "math": "A\\times B=\\{(a,b):a\\in A,\\ b\\in B\\}",
+      "why": "We pick the first entry from $A$ and the second from $B$, in that order."
+     },
+     {
+      "math": "(1,p),(1,q),\\ (2,p),(2,q),\\ (3,p),(3,q)",
+      "why": "Take each element of $A$ and pair it with every element of $B$."
+     },
+     {
+      "math": "n(A)\\cdot n(B)=3\\cdot 2=6",
+      "why": "Counting rule check: the list above indeed has 6 pairs."
+     }
+    ],
+    "answer": "$A\\times B=\\{(1,p),(1,q),(2,p),(2,q),(3,p),(3,q)\\}$, so $n(A\\times B)=6$.",
+    "verify": "len(ProductSet(FiniteSet(1,2,3),FiniteSet(p,q)))==6",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "Let $A=\\{1,2,3,4\\}$, $B=\\{1,2,3,4,5\\}$ and $aRb$ iff $b=a+1$. List $R$, $\\text{Dom}(R)$ and $\\text{Range}(R)$.",
+    "steps": [
+     {
+      "math": "a=1\\Rightarrow b=2;\\ a=2\\Rightarrow b=3;\\ a=3\\Rightarrow b=4;\\ a=4\\Rightarrow b=5",
+      "why": "For each $a$ we compute $b=a+1$ and check $b$ is in $B$. All of them are."
+     },
+     {
+      "math": "R=\\{(1,2),(2,3),(3,4),(4,5)\\}",
+      "why": "R is the set of pairs that satisfy the rule."
+     },
+     {
+      "math": "\\text{Dom}(R)=\\{1,2,3,4\\}",
+      "why": "Domain = set of first entries."
+     },
+     {
+      "math": "\\text{Range}(R)=\\{2,3,4,5\\}",
+      "why": "Range = set of second entries. Note $1\\in B$ is not in the range."
+     }
+    ],
+    "answer": "$R=\\{(1,2),(2,3),(3,4),(4,5)\\}$, Dom $=\\{1,2,3,4\\}$, Range $=\\{2,3,4,5\\}$.",
+    "verify": "FiniteSet(2,3,4,5)==imageset(Lambda(a,a+1),FiniteSet(1,2,3,4))",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "Let $A=\\{1,2,3,4\\}$, $B=\\{2,4,6\\}$ and $aRb$ iff $b=2a$. Find $R$, the domain, the range and the codomain.",
+    "steps": [
+     {
+      "math": "a=1\\to 2,\\ a=2\\to 4,\\ a=3\\to 6,\\ a=4\\to 8",
+      "why": "Compute $2a$ for each $a\\in A$."
+     },
+     {
+      "math": "8\\notin B",
+      "why": "So $a=4$ has no partner in $B$ and gives no pair."
+     },
+     {
+      "math": "R=\\{(1,2),(2,4),(3,6)\\}",
+      "why": "Keep only pairs whose second entry lies in $B$."
+     },
+     {
+      "math": "\\text{Dom}(R)=\\{1,2,3\\},\\ \\text{Range}(R)=\\{2,4,6\\},\\ \\text{Codomain}=B=\\{2,4,6\\}",
+      "why": "The domain can be smaller than $A$. The codomain is the whole set $B$ we agreed to pair into."
+     }
+    ],
+    "answer": "$R=\\{(1,2),(2,4),(3,6)\\}$; Dom $=\\{1,2,3\\}$; Range $=\\{2,4,6\\}$; codomain $=\\{2,4,6\\}$.",
+    "verify": "FiniteSet(1,2,3)==imageset(Lambda(b,b/2),FiniteSet(2,4,6))",
+    "verified": false
+   },
+   {
+    "level": "intermediate",
+    "problem": "If $n(A)=3$ and $n(B)=2$, how many relations are there from $A$ to $B$?",
+    "steps": [
+     {
+      "math": "n(A\\times B)=3\\cdot 2=6",
+      "why": "A relation is any subset of $A\\times B$, so first count the pairs available."
+     },
+     {
+      "math": "\\text{each of 6 pairs: in or out}\\Rightarrow 2^6",
+      "why": "For every pair we choose independently: put it in $R$ or leave it out."
+     },
+     {
+      "math": "2^6=64",
+      "why": "Compute the power."
+     }
+    ],
+    "answer": "64 relations (this includes the empty relation and $A\\times B$ itself).",
+    "verify": "len(FiniteSet(1,2,3,4,5,6).powerset())==2**(3*2)",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "$A=\\{-2,-1,0,1,2\\}$, $B=\\{0,1,2,3,4\\}$ and $R=\\{(x,y):y=x^2\\}$ from $A$ to $B$. Find $\\text{Dom}(R)$, $\\text{Range}(R)$ and the number of pairs.",
+    "steps": [
+     {
+      "math": "x=-2,-1,0,1,2\\Rightarrow y=4,1,0,1,4",
+      "why": "Square each $x$."
+     },
+     {
+      "math": "\\text{all of }0,1,4\\in B",
+      "why": "Every square lands inside $B$, so no $x$ is dropped."
+     },
+     {
+      "math": "R=\\{(-2,4),(-1,1),(0,0),(1,1),(2,4)\\}",
+      "why": "One pair for each $x$. Different $x$ may share a $y$."
+     },
+     {
+      "math": "\\text{Dom}(R)=A,\\ \\text{Range}(R)=\\{0,1,4\\}",
+      "why": "$2,3\\in B$ are never reached, so range is smaller than codomain."
+     },
+     {
+      "math": "n(R)=5",
+      "why": "Five distinct pairs."
+     }
+    ],
+    "answer": "Dom $=\\{-2,-1,0,1,2\\}$, Range $=\\{0,1,4\\}$, 5 pairs.",
+    "verify": "FiniteSet(0,1,4)==imageset(Lambda(x,x**2),FiniteSet(-2,-1,0,1,2))",
+    "verified": false
+   },
+   {
+    "level": "advanced",
+    "problem": "$n(A)=3$ and $n(A\\times B)=12$. Find $n(B)$ and the number of relations from $B$ to $A$.",
+    "steps": [
+     {
+      "math": "3\\cdot n(B)=12\\Rightarrow n(B)=4",
+      "why": "Use $n(A\\times B)=n(A)n(B)$."
+     },
+     {
+      "math": "n(B\\times A)=4\\cdot 3=12",
+      "why": "Order of the product does not change the count."
+     },
+     {
+      "math": "2^{12}=4096",
+      "why": "Relations from $B$ to $A$ are subsets of $B\\times A$, each of 12 pairs is in or out."
+     }
+    ],
+    "answer": "$n(B)=4$ and there are $4096$ relations from $B$ to $A$.",
+    "verify": "all([solve(3*x-12,x)==[4], 2**(4*3)==4096])",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Relation y = x^2 on {-2,...,2} drawn as points",
+    "view": [
+     -3,
+     -3,
+     3,
+     5
+    ],
+    "functions": [],
+    "points": [
+     {
+      "x": -2,
+      "y": 4,
+      "label": "(-2,4)"
+     },
+     {
+      "x": -1,
+      "y": 1,
+      "label": "(-1,1)"
+     },
+     {
+      "x": 0,
+      "y": 0,
+      "label": "(0,0)"
+     },
+     {
+      "x": 1,
+      "y": 1,
+      "label": "(1,1)"
+     },
+     {
+      "x": 2,
+      "y": 4,
+      "label": "(2,4)"
+     }
+    ],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Databases: a table of (student, course) rows is a relation.",
+   "Maps and graphs: edges between nodes are ordered pairs.",
+   "Cybersecurity or networks: which user can reach which server is a relation between two sets.",
+   "Coordinates $(x,y)$ in the plane are ordered pairs from $\\mathbb R\\times\\mathbb R$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Treating $(a,b)$ and $(b,a)$ as the same pair.",
+    "fix": "Order matters. Equal only if both entries match in position."
+   },
+   {
+    "mistake": "Adding sizes: $n(A\\times B)=n(A)+n(B)$.",
+    "fix": "Multiply: every element of $A$ pairs with every element of $B$."
+   },
+   {
+    "mistake": "Confusing range with codomain.",
+    "fix": "Codomain is the allowed set; range is only the values actually hit."
+   },
+   {
+    "mistake": "Forgetting that a relation may use only some pairs, even none.",
+    "fix": "Any subset of $A\\times B$ counts, including the empty set."
+   }
+  ],
+  "examTips": [
+   "List $A\\times B$ systematically: first element 1 with all of $B$, then 2, and so on.",
+   "When asked for domain and range, first write all pairs of $R$, then read off first and second entries.",
+   "For counting relations, first compute $n(A\\times B)$ then raise 2 to it."
+  ],
+  "summary": [
+   "Ordered pair: order matters.",
+   "$A\\times B$ has $n(A)n(B)$ pairs.",
+   "Relation = subset of $A\\times B$.",
+   "Domain = first entries used; range = second entries used; codomain = target set.",
+   "Number of relations from $A$ to $B$ is $2^{n(A)n(B)}$."
+  ]
+ },
+ "id": "ch13-foundations-of-relations",
+ "chapter": 13,
+ "sources": [
+  {
+   "resourceId": "R03",
+   "pages": [
+    1,
+    2,
+    5,
+    6,
+    3,
+    4,
+    21,
+    22,
+    13,
+    14
+   ]
+  },
+  {
+   "resourceId": "R21",
+   "pages": [
+    4,
+    1
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

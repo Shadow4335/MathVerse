@@ -1,0 +1,368 @@
+[
+ {
+  "id": "ch13-cartesian-product-count",
+  "name": "Size of a Cartesian product",
+  "latex": "n(A\\times B)=n(A)\\cdot n(B)",
+  "explanation": "Every element of $A$ pairs with every element of $B$.",
+  "variables": [
+   {
+    "symbol": "n(A)",
+    "meaning": "number of elements of A"
+   },
+   {
+    "symbol": "n(B)",
+    "meaning": "number of elements of B"
+   }
+  ],
+  "conditions": [
+   "A and B are finite sets"
+  ],
+  "whenToUse": "Counting all ordered pairs.",
+  "example": {
+   "problem": "$n(A)=3$, $n(B)=4$. Find $n(A\\times B)$.",
+   "steps": [
+    "$3\\cdot4=12$"
+   ],
+   "answer": "12",
+   "verify": "3*4-12"
+  },
+  "mistakes": [
+   "Adding instead of multiplying."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-relation-count",
+  "name": "Number of relations from A to B",
+  "latex": "2^{n(A)\\,n(B)}",
+  "explanation": "A relation is any subset of $A\\times B$, and a set with $k$ elements has $2^k$ subsets.",
+  "variables": [
+   {
+    "symbol": "n(A),n(B)",
+    "meaning": "sizes of the sets"
+   }
+  ],
+  "conditions": [
+   "finite sets"
+  ],
+  "whenToUse": "Counting all possible relations.",
+  "example": {
+   "problem": "Relations from a 2-element set to a 3-element set.",
+   "steps": [
+    "$n(A\\times B)=6$",
+    "$2^6=64$"
+   ],
+   "answer": "64",
+   "verify": "2**6-64"
+  },
+  "mistakes": [
+   "Using $n(A)n(B)$ instead of $2^{n(A)n(B)}$."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-three-properties",
+  "name": "Reflexive, symmetric, transitive",
+  "latex": "\\text{Ref: }(a,a)\\in R;\\ \\text{Sym: }(a,b)\\in R\\Rightarrow(b,a)\\in R;\\ \\text{Trans: }(a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R",
+  "explanation": "Three tests for a relation on a set. All three together define an equivalence relation.",
+  "variables": [
+   {
+    "symbol": "R",
+    "meaning": "relation on A"
+   },
+   {
+    "symbol": "a,b,c",
+    "meaning": "elements of A"
+   }
+  ],
+  "conditions": [
+   "R is a relation on A"
+  ],
+  "whenToUse": "Classifying a relation.",
+  "example": {
+   "problem": "$aRb$ iff $3\\mid(a-b)$ on $\\mathbb Z$: is $aRa$?",
+   "steps": [
+    "$a-a=0$, divisible by 3"
+   ],
+   "answer": "Yes, reflexive",
+   "verify": "Mod(0,3)"
+  },
+  "mistakes": [
+   "Proving by examples; a counterexample is needed to disprove, a general argument to prove."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-count-relations",
+  "name": "Counting relations on a set",
+  "latex": "2^{n^2},\\quad 2^{n^2-n}\\ (\\text{reflexive}),\\quad 2^{n(n+1)/2}\\ (\\text{symmetric})",
+  "explanation": "Count free choices of ordered pairs; forced pairs and mirrored pairs reduce them.",
+  "variables": [
+   {
+    "symbol": "n",
+    "meaning": "size of the set"
+   }
+  ],
+  "conditions": [
+   "finite set"
+  ],
+  "whenToUse": "Counting relations with given properties.",
+  "example": {
+   "problem": "Symmetric relations on a 3-element set.",
+   "steps": [
+    "$3\\cdot4/2=6$",
+    "$2^6=64$"
+   ],
+   "answer": "64",
+   "verify": "2**6-64"
+  },
+  "mistakes": [
+   "Forgetting the diagonal pairs in the symmetric count."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-function-definition",
+  "name": "Definition of a function",
+  "latex": "f:A\\to B,\\ \\forall a\\in A\\ \\exists!\\,b\\in B:\\ b=f(a)",
+  "explanation": "Every input has exactly one output.",
+  "variables": [
+   {
+    "symbol": "A",
+    "meaning": "domain"
+   },
+   {
+    "symbol": "B",
+    "meaning": "codomain"
+   }
+  ],
+  "conditions": [
+   "each element of A used once as an input"
+  ],
+  "whenToUse": "Deciding whether a rule, table, diagram or graph is a function.",
+  "example": {
+   "problem": "$f(x)=3x-1$; find $f(4)$.",
+   "steps": [
+    "$3(4)-1=11$"
+   ],
+   "answer": "11",
+   "verify": "3*4-1-11"
+  },
+  "mistakes": [
+   "Rejecting a rule because two inputs share an output."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-count-functions",
+  "name": "Number of functions A to B",
+  "latex": "n(B)^{\\,n(A)}",
+  "explanation": "Each input independently picks one of $n(B)$ outputs.",
+  "variables": [
+   {
+    "symbol": "n(A)",
+    "meaning": "inputs"
+   },
+   {
+    "symbol": "n(B)",
+    "meaning": "possible outputs"
+   }
+  ],
+  "conditions": [
+   "finite sets"
+  ],
+  "whenToUse": "Counting functions.",
+  "example": {
+   "problem": "Functions from 3 elements to 2 elements.",
+   "steps": [
+    "$2^3=8$"
+   ],
+   "answer": "8",
+   "verify": "2**3-8"
+  },
+  "mistakes": [
+   "Swapping base and exponent."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-domain-range",
+  "name": "Domain and range",
+  "latex": "\\text{Dom}(f)=\\{x: f(x)\\text{ defined}\\},\\ \\text{Range}(f)=\\{f(x)\\}",
+  "explanation": "Domain is allowed inputs; range is outputs actually reached.",
+  "variables": [
+   {
+    "symbol": "f",
+    "meaning": "function"
+   }
+  ],
+  "conditions": [
+   "real-valued function"
+  ],
+  "whenToUse": "Describing a function's input and output sets.",
+  "example": {
+   "problem": "Domain of $\\sqrt{x-2}$.",
+   "steps": [
+    "$x-2\\ge0$",
+    "$x\\ge2$"
+   ],
+   "answer": "[2, oo)",
+   "verify": "Interval(2, oo)"
+  },
+  "mistakes": [
+   "Confusing range with codomain."
+  ],
+  "chapter": 13,
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-domain-rules",
+  "name": "Natural domain rules",
+  "latex": "\\frac{1}{g}:\\ g\\ne0;\\quad \\sqrt{g}:\\ g\\ge0;\\quad \\log_b g:\\ g>0,\\ b>0,\\ b\\ne1",
+  "explanation": "Exclude inputs that break a denominator, root or logarithm, then intersect.",
+  "variables": [
+   {
+    "symbol": "g",
+    "meaning": "expression in x"
+   },
+   {
+    "symbol": "b",
+    "meaning": "log base"
+   }
+  ],
+  "conditions": [
+   "real numbers"
+  ],
+  "whenToUse": "Finding domains.",
+  "example": {
+   "problem": "Domain of $\\sqrt{6-2x}$.",
+   "steps": [
+    "$6-2x\\ge0$",
+    "$x\\le3$"
+   ],
+   "answer": "(-oo, 3]",
+   "verify": "Interval(-oo, 3)"
+  },
+  "mistakes": [
+   "Forgetting the base restrictions of a logarithm."
+  ],
+  "chapter": 13,
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-one-one-test",
+  "name": "One-one and onto tests",
+  "latex": "\\text{one-one: }f(a_1)=f(a_2)\\Rightarrow a_1=a_2;\\quad \\text{onto: }\\text{Range}=B",
+  "explanation": "One-one means no shared outputs; onto means every codomain element is reached; both give a bijection.",
+  "variables": [
+   {
+    "symbol": "a_1,a_2",
+    "meaning": "inputs"
+   },
+   {
+    "symbol": "B",
+    "meaning": "codomain"
+   }
+  ],
+  "conditions": [
+   "function $f:A\\to B$"
+  ],
+  "whenToUse": "Classifying functions.",
+  "example": {
+   "problem": "Is $f(x)=2x+1$ on $\\mathbb R$ one-one?",
+   "steps": [
+    "$2a+1=2b+1\\Rightarrow a=b$"
+   ],
+   "answer": "Yes",
+   "verify": "solve(2*x+1-(2*3+1),x)[0]-3"
+  },
+  "mistakes": [
+   "Ignoring the stated codomain when testing onto."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-count-injective",
+  "name": "Number of one-one functions",
+  "latex": "n(n-1)\\cdots(n-m+1)",
+  "explanation": "For $|A|=m\\le|B|=n$, each input needs a fresh output. If $m=n$ this is $n!$.",
+  "variables": [
+   {
+    "symbol": "m",
+    "meaning": "size of A"
+   },
+   {
+    "symbol": "n",
+    "meaning": "size of B"
+   }
+  ],
+  "conditions": [
+   "$m\\le n$, else 0"
+  ],
+  "whenToUse": "Counting injections or bijections.",
+  "example": {
+   "problem": "One-one functions from 3 elements to 5.",
+   "steps": [
+    "$5\\cdot4\\cdot3=60$"
+   ],
+   "answer": "60",
+   "verify": "5*4*3-60"
+  },
+  "mistakes": [
+   "Using $n^m$, which counts all functions."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch13-count-onto",
+  "name": "Number of onto functions",
+  "latex": "\\sum_{k=0}^{n}(-1)^k\\binom nk (n-k)^m",
+  "explanation": "Inclusion-exclusion: remove functions that miss $k$ chosen outputs.",
+  "variables": [
+   {
+    "symbol": "m",
+    "meaning": "size of A"
+   },
+   {
+    "symbol": "n",
+    "meaning": "size of B"
+   }
+  ],
+  "conditions": [
+   "finite sets"
+  ],
+  "whenToUse": "Counting surjections.",
+  "example": {
+   "problem": "Onto functions from 3 elements to 2.",
+   "steps": [
+    "$2^3-2\\cdot1^3=6$"
+   ],
+   "answer": "6",
+   "verify": "2**3-2-6"
+  },
+  "mistakes": [
+   "Subtracting too little: constants must be removed."
+  ],
+  "chapter": 13,
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ }
+]

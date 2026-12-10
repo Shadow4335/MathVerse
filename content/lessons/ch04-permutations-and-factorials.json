@@ -1,0 +1,175 @@
+{
+ "title": "Permutations and Factorials",
+ "topics": [
+  "factorials",
+  "permutations"
+ ],
+ "prerequisites": [
+  "Introduction to Counting Principles"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Suppose you line up 3 friends for a photo. Any of 3 can stand first, then 2 are left for the second spot, then 1 for the last. That gives $3\\times2\\times1=6$ lineups. This product-of-shrinking-numbers pattern is called a factorial. When we pick *and arrange* some objects from a bigger group, we get a permutation. Order matters in a permutation: ABC and CBA are different.",
+  "definitions": [
+   {
+    "term": "Factorial",
+    "meaning": "For a whole number $n\\ge1$, $n!=n(n-1)(n-2)\\cdots2\\cdot1$. We also define $0!=1$."
+   },
+   {
+    "term": "Permutation",
+    "meaning": "An arrangement of objects in a definite order."
+   },
+   {
+    "term": "$^nP_r$",
+    "meaning": "The number of ways to choose and arrange $r$ objects from $n$ distinct objects."
+   },
+   {
+    "term": "Distinct objects",
+    "meaning": "Objects that can be told apart, so swapping two of them gives a new arrangement."
+   }
+  ],
+  "properties": [
+   "$n!=n\\cdot(n-1)!$, so $6!=6\\cdot5!$.",
+   "$^nP_r=n(n-1)\\cdots(n-r+1)=\\dfrac{n!}{(n-r)!}$, with $0\\le r\\le n$.",
+   "$^nP_n=n!$ and $^nP_1=n$.",
+   "$^nP_0=1$: there is exactly one way to arrange nothing.",
+   "Factorials grow very fast: $5!=120$, but $10!=3628800$."
+  ],
+  "formulaIds": [
+   "ch04-factorial",
+   "ch04-permutation-formula"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "In how many ways can 5 different books be arranged in a row on a shelf?",
+    "steps": [
+     {
+      "math": "Positions: 5 choices, then 4, 3, 2, 1",
+      "why": "Each placed book reduces the books left by one."
+     },
+     {
+      "math": "$5\\times4\\times3\\times2\\times1=5!$",
+      "why": "This product is the factorial of 5."
+     },
+     {
+      "math": "$5!=120$",
+      "why": "Multiply the numbers out."
+     }
+    ],
+    "answer": "120",
+    "verify": "factorial(5)-120",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "From 7 students, a class chooses a captain, a vice-captain and a secretary. One student cannot hold two roles. How many assignments are possible?",
+    "steps": [
+     {
+      "math": "Captain: 7 choices",
+      "why": "Anyone can be captain."
+     },
+     {
+      "math": "Vice-captain: 6 choices; secretary: 5 choices",
+      "why": "The students already chosen cannot be picked again."
+     },
+     {
+      "math": "$7\\times6\\times5=210$",
+      "why": "Multiplication principle. Order matters because the roles differ, so this is $^7P_3$."
+     }
+    ],
+    "answer": "210",
+    "verify": "factorial(7)/factorial(4)-210",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "5 people A, B, C, D, E sit in a row. In how many ways can they sit if A and B must sit next to each other?",
+    "steps": [
+     {
+      "math": "Treat AB as one block. Blocks: [AB], C, D, E",
+      "why": "Gluing A and B turns the problem into arranging 4 items."
+     },
+     {
+      "math": "$4!=24$ arrangements of the blocks",
+      "why": "4 distinct items in a row."
+     },
+     {
+      "math": "Inside the block: AB or BA, so $2$ ways",
+      "why": "A and B can swap places within the block."
+     },
+     {
+      "math": "$24\\times2=48$",
+      "why": "Multiply the independent choices."
+     }
+    ],
+    "answer": "48",
+    "verify": "2*factorial(4)-48",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Seating plans, race podium results, and passwords with no repeated character all use permutations.",
+   "Computer science: the number of orderings of $n$ items to sort is $n!$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Writing $5!=5\\times4$ or stopping the product early.",
+    "fix": "Multiply all the way down to 1: $5\\times4\\times3\\times2\\times1$."
+   },
+   {
+    "mistake": "Saying $0!=0$.",
+    "fix": "$0!=1$. This keeps $^nP_n=n!/0!=n!$ correct."
+   },
+   {
+    "mistake": "Using $^nP_r=n!/r!$.",
+    "fix": "Divide by $(n-r)!$, not $r!$."
+   }
+  ],
+  "examTips": [
+   "Ask first: does order matter? If yes, use permutations.",
+   "For 'must be together', glue them into a block, then multiply by the inner arrangements.",
+   "For 'not together', use total minus together."
+  ],
+  "summary": [
+   "$n!$ counts arrangements of $n$ distinct objects.",
+   "$^nP_r=\\dfrac{n!}{(n-r)!}$ counts ordered selections of $r$ from $n$.",
+   "$0!=1$.",
+   "Together: use a block. Not together: total minus together."
+  ]
+ },
+ "official": [],
+ "id": "ch04-permutations-and-factorials",
+ "chapter": 4,
+ "sources": [
+  {
+   "resourceId": "R17",
+   "pages": [
+    6,
+    7,
+    1,
+    2,
+    9,
+    8,
+    13
+   ]
+  },
+  {
+   "resourceId": "R24",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

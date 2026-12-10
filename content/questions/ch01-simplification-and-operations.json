@@ -34,7 +34,7 @@
    "concept": "Like terms are those that contain the exact same variables raised to the same power. To simplify, we combine these terms by adding or subtracting their coefficients."
   },
   "verify": "3*x + 7*y - 6*z",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
   "generatedBy": "gemini"
@@ -177,7 +177,7 @@
    "concept": "Distributive law a(b+c) = ab + ac is used to remove brackets before simplifying."
   },
   "verify": "-a + 9*b",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
   "generatedBy": "gemini"
@@ -220,7 +220,7 @@
    "concept": "Multiplying binomials involves distributing each term of the first binomial to each term of the second."
   },
   "verify": "x**2 + 7*x + 10",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
   "generatedBy": "gemini"
@@ -295,7 +295,7 @@
    "concept": "The binomial theorem (or specific identities for squares and cubes) allows for rapid expansion of powers of binomials."
   },
   "verify": "x**3 - 9*x**2 + 27*x - 27",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
   "generatedBy": "gemini"
@@ -338,7 +338,7 @@
    "concept": "Solving polynomial equations often involves factoring to find the roots where the expression equals zero."
   },
   "verify": "{-2, 2}",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
   "generatedBy": "gemini"

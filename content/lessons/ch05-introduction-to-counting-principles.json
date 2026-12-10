@@ -1,0 +1,363 @@
+{
+ "title": "Introduction to Counting Principles",
+ "topics": [
+  "inclusion–exclusion",
+  "double counting"
+ ],
+ "prerequisites": [],
+ "minutes": 60,
+ "sections": {
+  "intro": "Counting sounds easy until the things you count **overlap**. Suppose 24 students study Python and 18 study statistics in a class of 40. Adding gives 42, which is more than the whole class. Something was counted twice. This lesson gives you the tools to count each object **exactly once**:\n\n- the **inclusion–exclusion principle** (fix overlaps by subtracting what was counted twice),\n- **complementary counting** (count what you do *not* want, then subtract from the total),\n- **double counting** (count one collection in two different ways and equate the answers).\n\nEverything below uses only addition, subtraction and the idea of a set. Take it slowly; the pictures in your head (Venn diagrams) matter more than the formulas.",
+  "definitions": [
+   {
+    "term": "Set",
+    "meaning": "A collection of distinct objects, e.g. $P=\\{\\text{students who study Python}\\}$."
+   },
+   {
+    "term": "Cardinality $|A|$",
+    "meaning": "The number of objects in the set $A$."
+   },
+   {
+    "term": "Union $A\\cup B$",
+    "meaning": "Objects that are in $A$, or in $B$, or in both ('at least one')."
+   },
+   {
+    "term": "Intersection $A\\cap B$",
+    "meaning": "Objects that are in both $A$ and $B$ (the overlap)."
+   },
+   {
+    "term": "Complement $A^c$",
+    "meaning": "Objects of the whole collection $U$ that are not in $A$. So $|A^c|=|U|-|A|$."
+   },
+   {
+    "term": "Disjoint sets",
+    "meaning": "Sets with no common object, $A\\cap B=\\varnothing$. Then nothing is double counted."
+   },
+   {
+    "term": "Double counting",
+    "meaning": "Counting the same collection in two different ways; both answers must agree, which gives an identity."
+   }
+  ],
+  "properties": [
+   "If $A$ and $B$ are disjoint then $|A\\cup B|=|A|+|B|$ (the sum rule). Inclusion–exclusion is the sum rule with a correction for overlap.",
+   "Two sets: $|A\\cup B|=|A|+|B|-|A\\cap B|$. Each object in the overlap is counted twice by $|A|+|B|$, so subtract once.",
+   "Three sets: $|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|$. Objects in all three are counted 3 times, removed 3 times, so add back once.",
+   "The number of integers from $1$ to $n$ divisible by $d$ is $\\lfloor n/d\\rfloor$. Divisible by both $a$ and $b$ means divisible by $\\operatorname{lcm}(a,b)$.",
+   "Neither $A$ nor $B$ (outside both) $=|U|-|A\\cup B|$.",
+   "Exactly one of three sets $=\\sum|A|-2\\sum|A\\cap B|+3|A\\cap B\\cap C|$; exactly two $=\\sum|A\\cap B|-3|A\\cap B\\cap C|$.",
+   "Double counting: if two correct methods count the same thing, their answers are equal. Example: $k\\binom{n}{k}=n\\binom{n-1}{k-1}$."
+  ],
+  "formulaIds": [
+   "ch05-inclusion-exclusion-two-sets",
+   "ch05-inclusion-exclusion-three-sets",
+   "ch05-multiples-count",
+   "ch05-complement-rule",
+   "ch05-double-counting-identity"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "In a class of 60 students, 35 study mathematics, 28 study programming and 15 study both. How many study at least one of the two subjects?",
+    "steps": [
+     {
+      "math": "|M|=35,\\ |P|=28,\\ |M\\cap P|=15",
+      "why": "Write down what is given using set notation."
+     },
+     {
+      "math": "|M|+|P|=35+28=63",
+      "why": "Adding counts the 15 students who study both twice, so 63 is too big."
+     },
+     {
+      "math": "|M\\cup P|=63-15=48",
+      "why": "Subtract the overlap once so each student is counted exactly once."
+     }
+    ],
+    "answer": "48",
+    "verify": "35+28-15==48",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "How many integers from 1 to 60 are divisible by 2 or 3?",
+    "steps": [
+     {
+      "math": "A=\\{\\text{multiples of }2\\},\\ B=\\{\\text{multiples of }3\\}",
+      "why": "Name the two groups."
+     },
+     {
+      "math": "|A|=\\lfloor 60/2\\rfloor=30,\\quad |B|=\\lfloor 60/3\\rfloor=20",
+      "why": "Counting multiples of $d$ up to $n$ is $\\lfloor n/d\\rfloor$."
+     },
+     {
+      "math": "A\\cap B=\\{\\text{multiples of }6\\},\\ |A\\cap B|=\\lfloor 60/6\\rfloor=10",
+      "why": "Divisible by both 2 and 3 means divisible by lcm $=6$. These are the doubly counted numbers."
+     },
+     {
+      "math": "|A\\cup B|=30+20-10=40",
+      "why": "Apply inclusion–exclusion."
+     }
+    ],
+    "answer": "40",
+    "verify": "floor(60/2)+floor(60/3)-floor(60/6)==40",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "How many integers from 1 to 100 are divisible by 4 or 6?",
+    "steps": [
+     {
+      "math": "|A|=\\lfloor100/4\\rfloor=25,\\quad |B|=\\lfloor100/6\\rfloor=16",
+      "why": "Count multiples of 4 and of 6 separately."
+     },
+     {
+      "math": "\\operatorname{lcm}(4,6)=12,\\quad |A\\cap B|=\\lfloor100/12\\rfloor=8",
+      "why": "The overlap is multiples of 12, NOT of 24 (that would be the product, not the lcm)."
+     },
+     {
+      "math": "25+16-8=33",
+      "why": "Subtract overlap once."
+     }
+    ],
+    "answer": "33",
+    "verify": "floor(100/4)+floor(100/6)-floor(100/12)==33",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "In a group, $|A|=25,\\ |B|=20,\\ |C|=18,\\ |A\\cap B|=8,\\ |A\\cap C|=7,\\ |B\\cap C|=6,\\ |A\\cap B\\cap C|=3$. Find $|A\\cup B\\cup C|$.",
+    "steps": [
+     {
+      "math": "|A|+|B|+|C|=25+20+18=63",
+      "why": "First pass: people in 2 or 3 groups are overcounted."
+     },
+     {
+      "math": "63-8-7-6=42",
+      "why": "Subtract each pairwise overlap. Now the 3 people in all groups were counted 3 times and removed 3 times, so they are counted 0 times."
+     },
+     {
+      "math": "42+3=45",
+      "why": "Add back the triple intersection once."
+     }
+    ],
+    "answer": "45",
+    "verify": "25+20+18-8-7-6+3==45",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "How many integers from 1 to 1000 are divisible by at least one of 2, 3, 5?",
+    "steps": [
+     {
+      "math": "|A_2|=500,\\ |A_3|=333,\\ |A_5|=200",
+      "why": "Use $\\lfloor 1000/d\\rfloor$ for $d=2,3,5$."
+     },
+     {
+      "math": "|A_2\\cap A_3|=\\lfloor1000/6\\rfloor=166,\\ |A_2\\cap A_5|=100,\\ |A_3\\cap A_5|=\\lfloor1000/15\\rfloor=66",
+      "why": "Pairs: lcm is the product since 2, 3, 5 are pairwise coprime."
+     },
+     {
+      "math": "|A_2\\cap A_3\\cap A_5|=\\lfloor1000/30\\rfloor=33",
+      "why": "Triple overlap: multiples of 30."
+     },
+     {
+      "math": "500+333+200-166-100-66+33=734",
+      "why": "Plug into the three-set formula."
+     }
+    ],
+    "answer": "734",
+    "verify": "floor(1000/2)+floor(1000/3)+floor(1000/5)-floor(1000/6)-floor(1000/10)-floor(1000/15)+floor(1000/30)==734",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Among 200 students, $|A|=110,|B|=95,|C|=80,|A\\cap B|=50,|A\\cap C|=42,|B\\cap C|=38,|A\\cap B\\cap C|=20$. How many belong to exactly one of the three groups?",
+    "steps": [
+     {
+      "math": "\\text{Only }A=110-50-42+20=38",
+      "why": "People only in $A$: remove those also in $B$ or $C$; the triple overlap was removed twice, so add it back once."
+     },
+     {
+      "math": "\\text{Only }B=95-50-38+20=27,\\quad \\text{Only }C=80-42-38+20=20",
+      "why": "Same reasoning for $B$ and $C$."
+     },
+     {
+      "math": "38+27+20=85",
+      "why": "Add the three disjoint 'only' regions."
+     },
+     {
+      "math": "\\text{Check: }285-2(130)+3(20)=85",
+      "why": "The shortcut formula $\\sum|A|-2\\sum|A\\cap B|+3|A\\cap B\\cap C|$ agrees."
+     }
+    ],
+    "answer": "85",
+    "verify": "(110-50-42+20)+(95-50-38+20)+(80-42-38+20)==85 and 285-2*130+3*20==85",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A committee of 5 is chosen from 8 students and 4 professors. How many committees contain at least two professors?",
+    "steps": [
+     {
+      "math": "\\binom{12}{5}=792",
+      "why": "Total committees with no restriction."
+     },
+     {
+      "math": "\\text{0 professors: }\\binom85=56;\\ \\text{1 professor: }4\\binom84=280",
+      "why": "The complement of 'at least 2' is 'at most 1', which is short to count."
+     },
+     {
+      "math": "792-56-280=456",
+      "why": "Complementary counting: total minus unwanted."
+     }
+    ],
+    "answer": "456",
+    "verify": "binomial(12,5)-binomial(8,5)-4*binomial(8,4)==456",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Using double counting, show $k\\binom{n}{k}=n\\binom{n-1}{k-1}$ and check it for $n=8,k=3$.",
+    "steps": [
+     {
+      "math": "\\text{Count pairs (committee of }k,\\text{ chair from it)}",
+      "why": "Count the same set of pairs in two ways."
+     },
+     {
+      "math": "\\text{Way 1: choose committee, then chair}=\\binom nk\\cdot k",
+      "why": "$\\binom nk$ committees, $k$ choices of chair each."
+     },
+     {
+      "math": "\\text{Way 2: choose chair, then the other }k-1\\text{ members}=n\\binom{n-1}{k-1}",
+      "why": "$n$ choices for the chair, then fill $k-1$ seats from the remaining $n-1$ people."
+     },
+     {
+      "math": "3\\binom83=3\\cdot56=168,\\quad 8\\binom72=8\\cdot21=168",
+      "why": "Both counts equal the same quantity, so they agree numerically."
+     }
+    ],
+    "answer": "Both sides equal 168 for n=8, k=3",
+    "verify": "3*binomial(8,3)==8*binomial(7,2)",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Two overlapping groups: Python (24) and Statistics (18), overlap 10",
+    "view": [
+     -4,
+     4,
+     -3,
+     3
+    ],
+    "functions": [],
+    "points": [
+     {
+      "x": -1.2,
+      "y": 0,
+      "label": "only P: 14"
+     },
+     {
+      "x": 0,
+      "y": 0,
+      "label": "both: 10"
+     },
+     {
+      "x": 1.2,
+      "y": 0,
+      "label": "only S: 8"
+     }
+    ],
+    "lines": [],
+    "circles": [
+     {
+      "h": -0.75,
+      "k": 0,
+      "r": 1.8
+     },
+     {
+      "h": 0.75,
+      "k": 0,
+      "r": 1.8
+     }
+    ],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Database queries: records matching condition A or B (union) without double counting.",
+   "Probability: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ is the same principle.",
+   "Counting integers with divisibility conditions in number theory and cryptography.",
+   "Handshake counting and network links via double counting: $n$ people, each shakes $n-1$ hands, every handshake counted twice, so $n(n-1)/2$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Subtracting the overlap when the sets are disjoint, or adding sizes of overlapping sets without subtracting.",
+    "fix": "Ask: could one object be in both? If yes, subtract the overlap once."
+   },
+   {
+    "mistake": "Using the product instead of the lcm for 'divisible by both' (e.g. 4 and 6 gives 24).",
+    "fix": "Use $\\operatorname{lcm}$: lcm(4,6)=12."
+   },
+   {
+    "mistake": "Forgetting to add back the triple intersection in the three-set formula.",
+    "fix": "Signs alternate: + singles, - pairs, + triple."
+   },
+   {
+    "mistake": "Rounding up in $\\lfloor 100/6\\rfloor$, writing 17.",
+    "fix": "Round down: 100/6=16.67, so 16."
+   },
+   {
+    "mistake": "Counting 'at least one' directly when it is long.",
+    "fix": "Use the complement: total minus 'none'."
+   }
+  ],
+  "examTips": [
+   "Draw a Venn diagram and fill from the innermost region outwards.",
+   "'Neither' = total minus union.",
+   "Sanity check: a union can never exceed the total or be smaller than the largest single set.",
+   "'At least' problems: try the complement first."
+  ],
+  "summary": [
+   "$|A\\cup B|=|A|+|B|-|A\\cap B|$.",
+   "Three sets: add singles, subtract pairs, add triple.",
+   "Multiples of $d$ in $1..n$: $\\lfloor n/d\\rfloor$; both $a,b$: lcm.",
+   "Complement: $|A|=|U|-|A^c|$.",
+   "Double counting: two ways of counting the same thing give equal answers."
+  ]
+ },
+ "official": [],
+ "id": "ch05-introduction-to-counting-principles",
+ "chapter": 5,
+ "sources": [
+  {
+   "resourceId": "R16",
+   "pages": [
+    1,
+    2,
+    12,
+    13,
+    3,
+    4,
+    10,
+    8,
+    9
+   ]
+  },
+  {
+   "resourceId": "R35",
+   "pages": [
+    5,
+    6
+   ]
+  },
+  {
+   "resourceId": "R05",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

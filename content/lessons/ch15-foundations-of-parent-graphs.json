@@ -1,0 +1,348 @@
+{
+ "title": "Foundations of Parent Graphs",
+ "topics": [
+  "parent graphs",
+  "domain/range changes",
+  "graph verification"
+ ],
+ "prerequisites": [],
+ "minutes": 45,
+ "sections": {
+  "intro": "A parent graph is the simplest, standard graph of a family of functions, like $y=x^2$ or $y=\\sqrt{x}$. Once you know these shapes by heart, every other graph in the chapter is just a parent graph that has been moved, flipped or stretched. We start by learning the parents: how each looks, what inputs are allowed (domain), what outputs appear (range), and how to test a sketch with a few points.",
+  "definitions": [
+   {
+    "term": "Parent graph",
+    "meaning": "The basic graph of a function family with no shifts, stretches or flips, for example $y=x$, $y=x^2$, $y=x^3$, $y=|x|$, $y=\\sqrt{x}$, $y=1/x$, $y=e^x$, $y=\\ln x$."
+   },
+   {
+    "term": "Domain",
+    "meaning": "The set of all inputs $x$ the function accepts."
+   },
+   {
+    "term": "Range",
+    "meaning": "The set of all outputs $y$ the function produces."
+   },
+   {
+    "term": "Asymptote",
+    "meaning": "A line the graph gets closer and closer to without touching it (far away or near a forbidden input)."
+   },
+   {
+    "term": "Intercept",
+    "meaning": "A point where the graph meets an axis: x-intercept has $y=0$, y-intercept has $x=0$."
+   }
+  ],
+  "properties": [
+   "$y=x^2$: domain $\\mathbb R$, range $[0,\\infty)$, symmetric about the y-axis.",
+   "$y=x^3$: domain and range $\\mathbb R$, passes through the origin, symmetric about the origin.",
+   "$y=|x|$: V shape, domain $\\mathbb R$, range $[0,\\infty)$.",
+   "$y=\\sqrt{x}$: domain and range $[0,\\infty)$, starts at the origin.",
+   "$y=1/x$: domain and range $\\mathbb R\\setminus\\{0\\}$, asymptotes $x=0$ and $y=0$.",
+   "$y=b^x$ with $b>1$ rises; with $0<b<1$ it falls. Always passes through $(0,1)$ and has horizontal asymptote $y=0$; range $(0,\\infty)$.",
+   "$y=e^x$: domain $\\mathbb R$, range $(0,\\infty)$, y-intercept 1, no x-intercept. $y=\\ln x$: domain $(0,\\infty)$, range $\\mathbb R$, x-intercept 1, vertical asymptote $x=0$. Their graphs are mirror images in $y=x$."
+  ],
+  "formulaIds": [
+   "ch15-parent-domain-range",
+   "ch15-parent-exponential-log"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "Make a table of $f(x)=x^2$ for $x=-2,-1,0,1,2$ and say what shape the points make.",
+    "steps": [
+     {
+      "math": "f(-2)=4,\\ f(-1)=1,\\ f(0)=0,\\ f(1)=1,\\ f(2)=4",
+      "why": "Put each x into the rule: square it. Squaring removes the minus sign."
+     },
+     {
+      "math": "(-2,4),(-1,1),(0,0),(1,1),(2,4)",
+      "why": "Each pair (x, f(x)) is one point on the graph."
+     },
+     {
+      "math": "\\text{Left side mirrors right side}",
+      "why": "Equal outputs at $x$ and $-x$ means symmetry about the y-axis: a U-shaped parabola with lowest point $(0,0)$."
+     }
+    ],
+    "answer": "Points (-2,4),(-1,1),(0,0),(1,1),(2,4): a U-shaped parabola symmetric about the y-axis.",
+    "verify": "(-2)**2==4 and (-1)**2==1 and 0**2==0 and 1**2==1 and 2**2==4",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "State the domain and range of $f(x)=\\sqrt{x}$.",
+    "steps": [
+     {
+      "math": "x\\ge 0",
+      "why": "You cannot take the square root of a negative number in real numbers, so inputs must be 0 or more."
+     },
+     {
+      "math": "\\sqrt{x}\\ge 0",
+      "why": "The square root symbol gives the non-negative root, so outputs are never negative."
+     },
+     {
+      "math": "\\text{Domain }[0,\\infty),\\ \\text{Range }[0,\\infty)",
+      "why": "Every non-negative number y is reached by x = y squared."
+     }
+    ],
+    "answer": "Domain $[0,\\infty)$, range $[0,\\infty)$.",
+    "verify": "Eq(solveset(x>=0,x,Reals),Interval(0,oo)) and Eq(imageset(Lambda(x,sqrt(x)),Interval(0,oo)),Interval(0,oo))",
+    "verified": true
+   },
+   {
+    "level": "beginner",
+    "problem": "State the domain, range and asymptotes of $f(x)=\\dfrac1x$.",
+    "steps": [
+     {
+      "math": "x\\ne 0",
+      "why": "We cannot divide by zero, so $x=0$ is removed from the domain."
+     },
+     {
+      "math": "\\dfrac1x \\ne 0\\ \\text{for every }x",
+      "why": "A fraction with numerator 1 is never 0, so $y=0$ is never reached."
+     },
+     {
+      "math": "\\text{Domain }(-\\infty,0)\\cup(0,\\infty),\\ \\text{Range }(-\\infty,0)\\cup(0,\\infty)",
+      "why": "Remove only the single value from each."
+     },
+     {
+      "math": "x=0\\text{ vertical},\\ y=0\\text{ horizontal}",
+      "why": "Near $x=0$ the output blows up; for huge $|x|$ the output goes to 0."
+     }
+    ],
+    "answer": "Domain and range both $\\mathbb R\\setminus\\{0\\}$; vertical asymptote $x=0$, horizontal asymptote $y=0$.",
+    "verify": "limit(1/x,x,oo)==0 and Eq(limit(1/x,x,0,\"+\"),oo)",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Start with $f(x)=\\dfrac1x$. For $g(x)=\\dfrac{2}{x-3}$ describe the transformations and state domain, range, vertical and horizontal asymptote.",
+    "steps": [
+     {
+      "math": "g(x)=2\\cdot f(x-3)",
+      "why": "Write $g$ using $f$: replace $x$ by $x-3$ inside, multiply the output by 2."
+     },
+     {
+      "math": "\\text{shift right 3, stretch vertically by 2}",
+      "why": "$x-3$ moves the graph right 3 units; the factor 2 doubles every height."
+     },
+     {
+      "math": "x-3=0\\Rightarrow x=3",
+      "why": "The vertical asymptote moves with the shift. Domain: all reals except 3."
+     },
+     {
+      "math": "y=0",
+      "why": "Shifting right does not change heights, and stretching 0 gives 0, so the horizontal asymptote stays $y=0$. Range: all reals except 0."
+     }
+    ],
+    "answer": "Right 3, vertical stretch 2. Domain $x\\ne3$, range $y\\ne0$, vertical asymptote $x=3$, horizontal asymptote $y=0$.",
+    "verify": "solve(Eq(x-3,0),x)[0]==3 and limit(2/(x-3),x,oo)==0 and simplify(2/(x-3)-2*(1/(x-3)))==0",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Find the domain of $g(x)=\\ln(x-5)$ using the parent graph $y=\\ln x$.",
+    "steps": [
+     {
+      "math": "\\ln x\\text{ needs }x>0",
+      "why": "The log parent only accepts positive inputs."
+     },
+     {
+      "math": "x-5>0",
+      "why": "The input of ln in $g$ is $x-5$, so that must be positive."
+     },
+     {
+      "math": "x>5",
+      "why": "Add 5 on both sides."
+     }
+    ],
+    "answer": "Domain $(5,\\infty)$.",
+    "verify": "Eq(solveset(x-5>0,x,Reals),Interval.open(5,oo))",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Sketch-by-reasoning: $f(x)=x^2$ if $x\\le1$, and $2x-1$ if $x>1$. Find its range.",
+    "steps": [
+     {
+      "math": "x\\le 1:\\ x^2",
+      "why": "On $(-\\infty,1]$ the parabola is used. It reaches its minimum 0 at $x=0$ and grows to infinity as $x\\to-\\infty$."
+     },
+     {
+      "math": "\\text{range of first piece }[0,\\infty)",
+      "why": "Left arm of the parabola goes up without limit, so all values from 0 up appear."
+     },
+     {
+      "math": "x>1:\\ 2x-1>1",
+      "why": "The line at $x$ just above 1 is just above 1 and keeps rising. Range of the second piece is $(1,\\infty)$."
+     },
+     {
+      "math": "[0,\\infty)\\cup(1,\\infty)=[0,\\infty)",
+      "why": "The second range is already inside the first."
+     }
+    ],
+    "answer": "Range $[0,\\infty)$ (domain all reals).",
+    "verify": "Eq(Union(imageset(Lambda(x,x**2),Interval(-oo,1)),imageset(Lambda(x,2*x-1),Interval.open(1,oo))),Interval(0,oo))",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "Show that the graph of $y=\\ln x$ is the mirror image of $y=e^x$ in the line $y=x$, using the point $(2,e^2)$.",
+    "steps": [
+     {
+      "math": "(2,e^2)\\text{ is on }y=e^x",
+      "why": "Check: $e^2=e^2$."
+     },
+     {
+      "math": "(e^2,2)\\text{ is the swapped point}",
+      "why": "A mirror in $y=x$ swaps the coordinates."
+     },
+     {
+      "math": "\\ln(e^2)=2",
+      "why": "So the swapped point lies on $y=\\ln x$. Since $\\ln$ undoes $e^x$ this works for every point."
+     }
+    ],
+    "answer": "Swapped point $(e^2,2)$ lies on $y=\\ln x$; the graphs are mirror images in $y=x$.",
+    "verify": "log(exp(2))==2",
+    "verified": true
+   }
+  ],
+  "visuals": [
+   {
+    "title": "Polynomial parents",
+    "view": [
+     -4,
+     4,
+     -4,
+     6
+    ],
+    "functions": [
+     {
+      "expr": "x",
+      "label": "y=x"
+     },
+     {
+      "expr": "x^2",
+      "label": "y=x^2"
+     },
+     {
+      "expr": "x^3",
+      "label": "y=x^3"
+     }
+    ],
+    "points": [],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   },
+   {
+    "title": "Reciprocal parent",
+    "view": [
+     -5,
+     5,
+     -5,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "1/x",
+      "label": "y=1/x"
+     }
+    ],
+    "points": [],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   },
+   {
+    "title": "e^x, ln x and the mirror line y=x",
+    "view": [
+     -3,
+     5,
+     -3,
+     5
+    ],
+    "functions": [
+     {
+      "expr": "exp(x)",
+      "label": "y=e^x"
+     },
+     {
+      "expr": "log(x)",
+      "label": "y=ln x"
+     },
+     {
+      "expr": "x",
+      "label": "y=x"
+     }
+    ],
+    "points": [],
+    "lines": [],
+    "circles": [],
+    "segments": []
+   }
+  ],
+  "applications": [
+   "Reciprocal graphs model quantities like speed against travel time for a fixed distance.",
+   "Exponential graphs model growth and decay: money, population, cooling.",
+   "Square root graphs appear in pendulum period and speed formulas."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Saying the range of $y=x^2$ is all real numbers.",
+    "fix": "Squares are never negative, so the range is $[0,\\infty)$."
+   },
+   {
+    "mistake": "Letting the graph of $1/x$ touch the axes.",
+    "fix": "It only approaches the asymptotes $x=0$ and $y=0$; neither is ever reached."
+   },
+   {
+    "mistake": "Mixing up the domain of $\\ln x$ and $e^x$.",
+    "fix": "$e^x$ accepts every x but gives only positive outputs; $\\ln x$ accepts only positive x but gives every output."
+   }
+  ],
+  "examTips": [
+   "Always test a sketch with 3 points: an easy x such as 0, 1 and -1.",
+   "When asked for domain, first look for division by zero, even roots of negatives and logs of non-positives."
+  ],
+  "summary": [
+   "Learn the shapes of the 8 parent graphs.",
+   "Domain = allowed inputs, range = produced outputs.",
+   "Check any sketch with a few points, intercepts and asymptotes.",
+   "$\\ln x$ and $e^x$ are mirror images in $y=x$."
+  ]
+ },
+ "official": [],
+ "id": "ch15-foundations-of-parent-graphs",
+ "chapter": 15,
+ "sources": [
+  {
+   "resourceId": "R20",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    1,
+    6
+   ]
+  },
+  {
+   "resourceId": "R01",
+   "pages": [
+    13,
+    14,
+    7,
+    16,
+    17
+   ]
+  },
+  {
+   "resourceId": "R33",
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

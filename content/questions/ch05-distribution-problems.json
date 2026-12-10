@@ -1,0 +1,379 @@
+[
+ {
+  "id": "ch05-distribution-problems-q01",
+  "topics": [
+   "stars and bars"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many non-negative integer solutions does $x_A+x_B+x_C=5$ have?",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "5 stars and 2 bars."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{5+3-1}{3-1}=\\binom{7}{2}$",
+     "why": "Stars and bars."
+    },
+    {
+     "math": "$=21$",
+     "why": "Evaluate."
+    }
+   ],
+   "concept": "Choose bar positions."
+  },
+  "verify": "binomial(7,2)",
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q02",
+  "topics": [
+   "stars and bars"
+  ],
+  "type": "tuple",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "The diagram $\\star\\star\\star|\\star|\\star$ shows a distribution among three boxes. Give $(x_A,x_B,x_C)$.",
+  "answer": {
+   "display": "(3, 1, 1)",
+   "canonical": "(3, 1, 1)"
+  },
+  "hints": [
+   "Count stars in each gap between bars."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "3 stars, bar, 1 star, bar, 1 star",
+     "why": "Read left to right."
+    }
+   ],
+   "concept": "Bars separate boxes."
+  },
+  "verify": "(3, 1, 1)",
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q03",
+  "topics": [
+   "stars and bars"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: distributing identical objects into 6 boxes uses 6 bars.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "Dividers sit between boxes."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$k-1=5$ bars",
+     "why": "6 boxes need 5 dividers."
+    }
+   ],
+   "concept": "k boxes, k-1 bars."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q04",
+  "topics": [
+   "stars and bars"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Ten identical balls are placed in four distinct boxes, boxes may be empty. How many ways?",
+  "answer": {
+   "display": "286",
+   "canonical": "286"
+  },
+  "hints": [
+   "Positions: 10 + 3."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{13}{3}$",
+     "why": "$n=10,k=4$."
+    },
+    {
+     "math": "$=286$",
+     "why": "Evaluate."
+    }
+   ],
+   "concept": "Stars and bars."
+  },
+  "similarId": "ch05-distribution-problems-q01",
+  "verify": "binomial(13,3)",
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q05",
+  "topics": [
+   "restricted distributions"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Eight identical sweets are given to three children, each child getting at least one. How many ways?",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "Give one to each first."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars-positive"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$8-3=5$ left",
+     "why": "After one each."
+    },
+    {
+     "math": "$\\binom{7}{2}=21$",
+     "why": "Free distribution of 5 among 3."
+    }
+   ],
+   "concept": "Subtract minimums."
+  },
+  "verify": "binomial(7,2)",
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q06",
+  "topics": [
+   "stars and bars"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many non-negative integer solutions has $x+y+z+w=7$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "84",
+    "correct": false,
+    "explanation": "That is $\\binom{9}{3}$, which uses the wrong total."
+   },
+   {
+    "id": "b",
+    "text": "120",
+    "correct": true,
+    "explanation": "$\\binom{10}{3}=120$."
+   },
+   {
+    "id": "c",
+    "text": "210",
+    "correct": false,
+    "explanation": "That is $\\binom{10}{4}$, wrong bar count."
+   }
+  ],
+  "answer": {
+   "display": "120",
+   "canonical": "b"
+  },
+  "hints": [
+   "$n+k-1=10$."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$\\binom{7+4-1}{3}=\\binom{10}{3}=120$",
+     "why": "Stars and bars."
+    }
+   ],
+   "concept": "Formula."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q07",
+  "topics": [
+   "restricted distributions"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many integer solutions has $x_1+x_2+x_3=12$ with $x_1\\ge2$, $x_2\\ge3$, $x_3\\ge0$?",
+  "answer": {
+   "display": "36",
+   "canonical": "36"
+  },
+  "hints": [
+   "Subtract $2+3$ from 12."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "$12-2-3=7$",
+     "why": "Pay the minimums first."
+    },
+    {
+     "math": "$\\binom{9}{2}=36$",
+     "why": "Free distribution of 7 among 3."
+    }
+   ],
+   "concept": "Lower bounds."
+  },
+  "verify": "binomial(9,2)",
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q08",
+  "topics": [
+   "restricted distributions"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "How many solutions has $x_1+x_2+x_3=10$ with $0\\le x_i\\le5$ for each $i$?",
+  "answer": {
+   "display": "21",
+   "canonical": "21"
+  },
+  "hints": [
+   "Subtract those with some $x_i\\ge6$."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Total $\\binom{12}{2}=66$",
+     "why": "No upper bound."
+    },
+    {
+     "math": "Each $x_i\\ge6$: $\\binom{6}{2}=15$, times 3 is 45",
+     "why": "Bad cases; overlaps impossible."
+    },
+    {
+     "math": "$66-45=21$",
+     "why": "Complement."
+    }
+   ],
+   "concept": "Complement counting."
+  },
+  "verify": "binomial(12,2) - 3*binomial(6,2)",
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch05-distribution-problems-q09",
+  "topics": [
+   "stars and bars"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why the number of positive integer solutions of $x_1+\\dots+x_k=n$ is $\\binom{n-1}{k-1}$.",
+  "answer": {
+   "display": "Give each variable 1 first, leaving $n-k$; then $\\binom{n-k+k-1}{k-1}=\\binom{n-1}{k-1}$.",
+   "canonical": "explain"
+  },
+  "hints": [
+   "Reduce to the non-negative case."
+  ],
+  "formulaIds": [
+   "ch05-stars-and-bars-positive"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "Set $y_i=x_i-1\\ge0$",
+     "why": "Removes the minimum."
+    },
+    {
+     "math": "$\\sum y_i=n-k$",
+     "why": "Subtract $k$."
+    },
+    {
+     "math": "$\\binom{n-k+k-1}{k-1}=\\binom{n-1}{k-1}$",
+     "why": "Apply stars and bars."
+    }
+   ],
+   "concept": "Shift variables."
+  },
+  "verify": null,
+  "chapter": 5,
+  "lesson": "ch05-distribution-problems",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

@@ -194,7 +194,7 @@
    "concept": "Formulating quadratic equations from verbal descriptions of consecutive numbers."
   },
   "verify": "x**2 + x - 156",
-  "status": "auto_verified",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
   "generatedBy": "gemini",
@@ -253,7 +253,7 @@
   },
   "similarId": "ch12-applications-and-quadratic-word-problems-q01",
   "verify": "-2 + 2*sqrt(6)",
-  "status": "official_key",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
   "generatedBy": "gemini",
@@ -375,7 +375,7 @@
    "concept": "Apply the quadratic formula to solve projectile motion equations for time."
   },
   "verify": "2 + sqrt(110)/5",
-  "status": "official_key",
+  "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
   "generatedBy": "gemini",

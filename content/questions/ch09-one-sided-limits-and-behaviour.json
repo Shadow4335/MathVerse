@@ -1,0 +1,435 @@
+[
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q01",
+  "topics": [
+   "left-hand limits"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $g(x)=x+1$ for $x<2$ and $g(x)=x+4$ for $x>2$. Find $\\lim_{x\\to2^-}g(x)$.",
+  "answer": {
+   "display": "3",
+   "canonical": "3"
+  },
+  "hints": [
+   "Use the rule valid for $x<2$."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2+1=3",
+     "why": "Left of 2 the rule is $x+1$."
+    }
+   ],
+   "concept": "Left-hand limit uses the left piece."
+  },
+  "similarId": "ch09-one-sided-limits-and-behaviour-q02",
+  "verify": "2+1",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q02",
+  "topics": [
+   "right-hand limits"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "For the same $g$ as before ($x+1$ for $x<2$, $x+4$ for $x>2$), find $\\lim_{x\\to2^+}g(x)$.",
+  "answer": {
+   "display": "6",
+   "canonical": "6"
+  },
+  "hints": [
+   "Use the rule valid for $x>2$."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2+4=6",
+     "why": "Right of 2 the rule is $x+4$."
+    }
+   ],
+   "concept": "Right-hand limit uses the right piece."
+  },
+  "verify": "2+4",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q03",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: if $\\lim_{x\\to a^-}f(x)=3$ and $\\lim_{x\\to a^+}f(x)=5$, then $\\lim_{x\\to a}f(x)$ does not exist.",
+  "answer": {
+   "display": "True",
+   "canonical": "true"
+  },
+  "hints": [
+   "Compare the two sides."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "3\\neq5",
+     "why": "Different one-sided limits mean no two-sided limit."
+    }
+   ],
+   "concept": "LHL must equal RHL."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q04",
+  "topics": [
+   "right-hand limits"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to0^+}\\dfrac{|x|}{x}$.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "For $x>0$, $|x|=x$."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{x}{x}=1",
+     "why": "On the right of 0, $|x|=x$."
+    }
+   ],
+   "concept": "Resolve the absolute value by side."
+  },
+  "verify": "limit(Abs(x)/x,x,0,'+')",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q05",
+  "topics": [
+   "left-hand limits"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $\\lim_{x\\to2^-}\\dfrac{x^2-4}{|x-2|}$.",
+  "answer": {
+   "display": "-4",
+   "canonical": "-4"
+  },
+  "hints": [
+   "For $x<2$, $|x-2|=2-x$."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-2)(x+2)}{-(x-2)}=-(x+2)",
+     "why": "For $x<2$, $|x-2|=-(x-2)$."
+    },
+    {
+     "math": "-(2+2)=-4",
+     "why": "Substitute."
+    }
+   ],
+   "concept": "Absolute value flips sign on the left."
+  },
+  "verify": "limit((x**2-4)/Abs(x-2),x,2,'-')",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q06",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=\\dfrac{x^2-1}{x-1}$ is undefined at $x=1$. What is $\\lim_{x\\to1}f(x)$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Does not exist, since $f(1)$ is undefined",
+    "correct": false,
+    "explanation": "The limit ignores $f(1)$."
+   },
+   {
+    "id": "b",
+    "text": "$2$",
+    "correct": true,
+    "explanation": "$f(x)=x+1$ for $x\\neq1$, both sides approach 2."
+   },
+   {
+    "id": "c",
+    "text": "$0$",
+    "correct": false,
+    "explanation": "That is the $\\frac00$ numerator only."
+   }
+  ],
+  "answer": {
+   "display": "b",
+   "canonical": "b"
+  },
+  "hints": [
+   "Simplify for $x\\neq1$."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{(x-1)(x+1)}{x-1}=x+1\\to2",
+     "why": "Both sides give 2."
+    }
+   ],
+   "concept": "A limit can exist where $f$ is undefined."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q07",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find $k$ so $\\lim_{x\\to1}f(x)$ exists, where $f(x)=2x+k$ for $x<1$ and $f(x)=x^2+3$ for $x>1$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "Set LHL = RHL."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2+k=4",
+     "why": "LHL is $2+k$, RHL is $4$; they must be equal."
+    },
+    {
+     "math": "k=2",
+     "why": "Solve."
+    }
+   ],
+   "concept": "Match one-sided limits."
+  },
+  "verify": "solve(2+x-4,x)[0]",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q08",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Let $f(x)=3x-1$ for $x\\le 2$ and $f(x)=x^2+c$ for $x>2$. Find $c$ so that $\\lim_{x\\to2}f(x)$ exists.",
+  "answer": {
+   "display": "1",
+   "canonical": "1"
+  },
+  "hints": [
+   "LHL is $5$. RHL is $4+c$."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "3(2)-1=5,\\quad 4+c",
+     "why": "Compute both one-sided limits."
+    },
+    {
+     "math": "4+c=5\\Rightarrow c=1",
+     "why": "Equate."
+    }
+   ],
+   "concept": "Match one-sided limits."
+  },
+  "verify": "solve(4+x-5,x)[0]",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q09",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "tuple",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Give $\\left(\\lim_{x\\to1^-}\\dfrac{|x-1|}{x-1},\\ \\lim_{x\\to1^+}\\dfrac{|x-1|}{x-1}\\right)$.",
+  "answer": {
+   "display": "(-1, 1)",
+   "canonical": "(-1, 1)"
+  },
+  "hints": [
+   "The sign of $x-1$ differs on each side."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x<1:\\ \\frac{-(x-1)}{x-1}=-1",
+     "why": "Left side."
+    },
+    {
+     "math": "x>1:\\ \\frac{x-1}{x-1}=1",
+     "why": "Right side. They differ, so no two-sided limit."
+    }
+   ],
+   "concept": "Absolute value gives a jump."
+  },
+  "verify": "(limit(Abs(x-1)/(x-1),x,1,'-'), limit(Abs(x-1)/(x-1),x,1,'+'))",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q10",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "$f(x)=\\dfrac{x^2-1}{x-1}$ for $x\\neq1$ and $f(1)=5$. Find $\\lim_{x\\to1}f(x)$.",
+  "answer": {
+   "display": "2",
+   "canonical": "2"
+  },
+  "hints": [
+   "The value $f(1)$ is irrelevant."
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x+1\\to2",
+     "why": "For $x\\neq1$, $f(x)=x+1$. The value $f(1)=5$ is ignored."
+    }
+   ],
+   "concept": "Limit ignores $f(a)$."
+  },
+  "verify": "limit((x**2-1)/(x-1),x,1)",
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch09-one-sided-limits-and-behaviour-q11",
+  "topics": [
+   "one-sided behaviour"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $\\lim_{x\\to a}f(x)$ can exist even when $f(a)$ is undefined.",
+  "answer": {
+   "display": "The limit depends only on values of $f$ near $a$, not at $a$. If both sides approach the same number, the limit exists.",
+   "canonical": "limit uses nearby values only, not f(a)"
+  },
+  "hints": [
+   "What values of $x$ does a limit use?"
+  ],
+  "formulaIds": [
+   "ch09-one-sided-limit-criterion"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "x\\to a,\\ x\\neq a",
+     "why": "The limit never uses $x=a$."
+    }
+   ],
+   "concept": "Limits describe nearby behaviour."
+  },
+  "verify": null,
+  "chapter": 9,
+  "lesson": "ch09-one-sided-limits-and-behaviour",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

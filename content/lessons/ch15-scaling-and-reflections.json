@@ -1,0 +1,162 @@
+{
+ "title": "Scaling and Reflections",
+ "topics": [
+  "reflections",
+  "scaling"
+ ],
+ "prerequisites": [
+  "Basic Rigid Transformations"
+ ],
+ "minutes": 60,
+ "sections": {
+  "intro": "Shifts slide a graph. Reflections flip it across an axis, and scalings stretch or shrink it. The same rule of thumb as before works: a change made **outside** $f$ acts on outputs ($y$) in the same way as written, and a change made **inside** $f$ acts on inputs ($x$) in the reverse way. A minus sign gives a mirror image; a number bigger than 1 stretches, a number between 0 and 1 shrinks.",
+  "definitions": [
+   {
+    "term": "Reflection across the x-axis",
+    "meaning": "The graph of $y=-f(x)$. Each point $(a,b)$ goes to $(a,-b)$."
+   },
+   {
+    "term": "Reflection across the y-axis",
+    "meaning": "The graph of $y=f(-x)$. Each point $(a,b)$ goes to $(-a,b)$."
+   },
+   {
+    "term": "Vertical scaling",
+    "meaning": "The graph of $y=a\\,f(x)$. Outputs are multiplied by $a$: stretch if $|a|>1$, shrink if $0<|a|<1$."
+   },
+   {
+    "term": "Horizontal scaling",
+    "meaning": "The graph of $y=f(bx)$. Inputs are divided by $b$: the graph is compressed if $|b|>1$ and stretched if $0<|b|<1$."
+   },
+   {
+    "term": "Fixed point",
+    "meaning": "A point that does not move under a transformation, such as an $x$-intercept under vertical scaling."
+   }
+  ],
+  "properties": [
+   "$y=a f(x)$ sends $(p,q)$ to $(p,\\,aq)$. The $x$-intercepts stay put; if $a<0$ the graph is also flipped over the $x$-axis.",
+   "$y=f(bx)$ sends $(p,q)$ to $\\left(\\frac{p}{b},\\,q\\right)$. The $y$-intercept stays put; if $b<0$ the graph is also flipped over the $y$-axis.",
+   "$y=-f(x)$ and $y=f(-x)$ are different: the first flips up/down, the second flips left/right.",
+   "Reflections keep shape and distance from the mirror line; scalings change widths or heights.",
+   "With several steps, work from the inside outward on inputs, then apply the outside changes to outputs."
+  ],
+  "formulaIds": [
+   "ch15-reflection",
+   "ch15-vertical-scaling",
+   "ch15-horizontal-scaling"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "The point $(2,3)$ is on the graph of $f$. Find its image on $y=-f(x)$.",
+    "steps": [
+     {
+      "math": "y=-f(x)",
+      "why": "A minus sign outside the function flips the outputs, so this is a reflection across the $x$-axis."
+     },
+     {
+      "math": "(2,3)\\to(2,-3)",
+      "why": "The $x$-coordinate stays; the $y$-coordinate changes sign."
+     }
+    ],
+    "answer": "$(2,-3)$",
+    "verify": "-3+3",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Starting from $f(x)=x^2$, the point $(4,16)$ is on $f$. Find the matching point on $g(x)=\\tfrac12 f(x)$ and say whether $g$ is wider or narrower.",
+    "steps": [
+     {
+      "math": "g(4)=\\tfrac12\\cdot16",
+      "why": "The factor $\\tfrac12$ is outside, so it multiplies the output."
+     },
+     {
+      "math": "g(4)=8",
+      "why": "Compute the new height."
+     },
+     {
+      "math": "(4,16)\\to(4,8)",
+      "why": "Heights are halved at the same $x$, so the parabola is vertically shrunk and looks wider. The vertex $(0,0)$ stays fixed."
+     }
+    ],
+    "answer": "$(4,8)$; wider",
+    "verify": "Rational(1,2)*16-8",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "The point $(6,-2)$ is on $y=f(x)$. Find its image on $y=-3f\\!\\left(\\tfrac{x}{2}\\right)$.",
+    "steps": [
+     {
+      "math": "f\\!\\left(\\tfrac{x}{2}\\right)",
+      "why": "Inside, $b=\\tfrac12$, so $x$-coordinates are divided by $\\tfrac12$, i.e. doubled: $6\\to12$."
+     },
+     {
+      "math": "-3f(\\cdot)",
+      "why": "Outside, the output is multiplied by $-3$ (stretch by 3 and flip)."
+     },
+     {
+      "math": "-3\\cdot(-2)=6",
+      "why": "Apply it to $y=-2$."
+     },
+     {
+      "math": "(6,-2)\\to(12,6)",
+      "why": "Check: at $x=12$, $f(12/2)=f(6)=-2$, so $-3\\cdot(-2)=6$."
+     }
+    ],
+    "answer": "$(12,6)$",
+    "verify": "-3*(-2)-6",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "An amplifier that triples every reading is $3f(t)$. Replaying an event four times as fast is $f(4t)$: all timings are divided by 4. Reporting only the size of each reading is $|f(t)|$."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Confusing $-f(x)$ with $f(-x)$.",
+    "fix": "Minus outside flips up/down (across the $x$-axis). Minus inside flips left/right (across the $y$-axis)."
+   },
+   {
+    "mistake": "Thinking $f(2x)$ stretches the graph horizontally by 2.",
+    "fix": "Inside factors act in reverse: $f(2x)$ halves the $x$-coordinates, so it compresses."
+   },
+   {
+    "mistake": "Multiplying $x$-coordinates by $a$ in $y=af(x)$.",
+    "fix": "The outside factor $a$ only multiplies $y$-values."
+   }
+  ],
+  "examTips": [
+   "Test with one point: substitute its coordinates and see where it lands.",
+   "For $y=af(bx)$ write the image of $(p,q)$ as $(p/b,\\,aq)$."
+  ],
+  "summary": [
+   "$-f(x)$ reflects across the $x$-axis; $f(-x)$ across the $y$-axis.",
+   "$af(x)$ scales heights by $a$; $x$-intercepts are fixed.",
+   "$f(bx)$ divides $x$-coordinates by $b$; the $y$-intercept is fixed.",
+   "Outside changes act directly on $y$; inside changes act on $x$ in the reverse way."
+  ]
+ },
+ "official": [],
+ "id": "ch15-scaling-and-reflections",
+ "chapter": 15,
+ "sources": [
+  {
+   "resourceId": "R01",
+   "pages": [
+    1,
+    2,
+    9,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

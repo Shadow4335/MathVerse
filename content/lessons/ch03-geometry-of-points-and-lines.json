@@ -1,0 +1,185 @@
+{
+ "title": "Geometry of Points and Lines",
+ "topics": [
+  "position of a point",
+  "line–circle intersection"
+ ],
+ "prerequisites": [
+  "Basics of Circle Equations"
+ ],
+ "minutes": 45,
+ "sections": {
+  "intro": "A circle splits the plane into three parts: inside, on the circle, and outside. To find where a point sits, compare its distance from the centre with the radius. A line can meet a circle in two points, one point, or none. To decide which, compare the distance from the centre to the line with the radius. No heavy algebra is needed for the decision.",
+  "definitions": [
+   {
+    "term": "Inside / on / outside",
+    "meaning": "For circle with centre $C$ and radius $r$, a point $P$ is inside if $CP<r$, on the circle if $CP=r$, outside if $CP>r$."
+   },
+   {
+    "term": "Secant",
+    "meaning": "A line that cuts the circle at two points."
+   },
+   {
+    "term": "Tangent",
+    "meaning": "A line that touches the circle at exactly one point."
+   },
+   {
+    "term": "Chord",
+    "meaning": "The segment of a secant that lies inside the circle."
+   },
+   {
+    "term": "Perpendicular distance",
+    "meaning": "Shortest distance from a point $(x_0,y_0)$ to the line $ax+by+c=0$: $\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$."
+   }
+  ],
+  "properties": [
+   "For $(x-h)^2+(y-k)^2=r^2$, evaluate $S=(x_1-h)^2+(y_1-k)^2-r^2$ at the point: $S<0$ inside, $S=0$ on, $S>0$ outside.",
+   "Let $d$ be the distance from the centre to the line. $d<r$: secant (2 points). $d=r$: tangent (1 point). $d>r$: no intersection.",
+   "The foot of the perpendicular from the centre to a chord is the midpoint of the chord.",
+   "Chord length $=2\\sqrt{r^2-d^2}$.",
+   "Algebraically: substitute the line into the circle; the discriminant of the resulting quadratic tells 2, 1 or 0 points."
+  ],
+  "formulaIds": [
+   "ch03-point-position",
+   "ch03-line-circle-distance",
+   "ch03-chord-length"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "A Wi-Fi router is at $R=(4,2)$ with range 8 m. Is a laptop at $(9,7)$ within coverage?",
+    "steps": [
+     {
+      "math": "$d^2=(9-4)^2+(7-2)^2=25+25=50$",
+      "why": "Squared distance from the centre; avoids a square root."
+     },
+     {
+      "math": "$r^2=64$",
+      "why": "Compare with the squared radius."
+     },
+     {
+      "math": "$50<64$",
+      "why": "Distance is less than the radius, so the point is inside."
+     }
+    ],
+    "answer": "Yes, the laptop is inside coverage.",
+    "verify": "(9-4)**2+(7-2)**2 < 64",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "How many points satisfy both $14x-48y+49=0$ and $x^2+y^2=1$?",
+    "steps": [
+     {
+      "math": "Centre $(0,0)$, $r=1$",
+      "why": "Read from the circle equation."
+     },
+     {
+      "math": "$d=\\dfrac{|49|}{\\sqrt{14^2+48^2}}=\\dfrac{49}{\\sqrt{2500}}=\\dfrac{49}{50}$",
+      "why": "Use the distance formula from the centre to the line."
+     },
+     {
+      "math": "$\\dfrac{49}{50}<1$",
+      "why": "$d<r$, so the line is a secant: two common points."
+     }
+    ],
+    "answer": "2",
+    "verify": "Rational(49,50) < 1",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A radar at $S=(10,5)$ has range 12 km. A drone flies along $y=x-1$. Find the length of its path inside the radar region.",
+    "steps": [
+     {
+      "math": "Line: $x-y-1=0$",
+      "why": "Write in $ax+by+c=0$ form."
+     },
+     {
+      "math": "$d=\\dfrac{|10-5-1|}{\\sqrt2}=\\dfrac{4}{\\sqrt2}=2\\sqrt2$",
+      "why": "Distance from the radar to the path."
+     },
+     {
+      "math": "$d=2\\sqrt2<12$",
+      "why": "The path does enter the region (secant)."
+     },
+     {
+      "math": "Length $=2\\sqrt{144-8}=2\\sqrt{136}=4\\sqrt{34}$",
+      "why": "Chord length $2\\sqrt{r^2-d^2}$."
+     }
+    ],
+    "answer": "$4\\sqrt{34}$ km",
+    "verify": "2*sqrt(144-8)-4*sqrt(34)",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "Coverage problems: a Wi-Fi router, radar or CCTV camera covers a disc. Checking a laptop or drone path is exactly a point or line versus circle test."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Comparing $d$ with $r^2$ or $d^2$ with $r$.",
+    "fix": "Compare like with like: $d$ with $r$, or $d^2$ with $r^2$."
+   },
+   {
+    "mistake": "Forgetting to use the centre $(h,k)$ and using $(0,0)$ always.",
+    "fix": "Subtract $h$ and $k$ first: $(x_1-h)$, $(y_1-k)$."
+   },
+   {
+    "mistake": "Using the line in $y=mx+c$ form directly in the distance formula.",
+    "fix": "Rewrite as $ax+by+c=0$ first."
+   }
+  ],
+  "examTips": [
+   "Predict secant, tangent or outside using $d$ vs $r$ before solving any equations.",
+   "Use $d^2$ and $r^2$ to avoid square roots when only comparing."
+  ],
+  "summary": [
+   "Point position: compare distance to centre with $r$.",
+   "Line position: compare $d$ (centre to line) with $r$.",
+   "$d<r$ two points, $d=r$ one point, $d>r$ none.",
+   "Chord length is $2\\sqrt{r^2-d^2}$."
+  ]
+ },
+ "official": [],
+ "id": "ch03-geometry-of-points-and-lines",
+ "chapter": 3,
+ "sources": [
+  {
+   "resourceId": "R18",
+   "pages": [
+    1,
+    2,
+    15,
+    16,
+    17,
+    23,
+    24,
+    13,
+    14
+   ]
+  },
+  {
+   "resourceId": "R36",
+   "pages": [
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "resourceId": "R06",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}

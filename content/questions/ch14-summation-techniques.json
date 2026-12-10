@@ -1,0 +1,362 @@
+[
+ {
+  "id": "ch14-summation-techniques-q01",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{i=1}^{5} i$.",
+  "answer": {
+   "display": "15",
+   "canonical": "15"
+  },
+  "hints": [
+   "Write out $1+2+3+4+5$."
+  ],
+  "formulaIds": [
+   "ch14-sum-powers"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1+2+3+4+5=15",
+     "why": "Add the terms."
+    }
+   ],
+   "concept": "Sigma means repeated addition."
+  },
+  "verify": "summation(i,(i,1,5))",
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q02",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "numeric",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=2}^{6} k$.",
+  "answer": {
+   "display": "20",
+   "canonical": "20"
+  },
+  "hints": [
+   "The index starts at 2, not 1."
+  ],
+  "formulaIds": [
+   "ch14-sigma-linearity"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "2+3+4+5+6=20",
+     "why": "Include both end values."
+    }
+   ],
+   "concept": "There are $6-2+1=5$ terms."
+  },
+  "verify": "summation(k,(k,2,6))",
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q03",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "true_false",
+  "difficulty": "beginner",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "True or false: $\\sum_{k=1}^{4} 3 = 3$.",
+  "answer": {
+   "display": "False",
+   "canonical": "false"
+  },
+  "hints": [
+   "The constant is added once per value of $k$."
+  ],
+  "formulaIds": [
+   "ch14-sigma-linearity"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "3+3+3+3=12",
+     "why": "Four terms each equal to 3."
+    }
+   ],
+   "concept": "$\\sum_{k=1}^n c=nc$."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q04",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=1}^{12} k$.",
+  "answer": {
+   "display": "78",
+   "canonical": "78"
+  },
+  "hints": [
+   "Use $n(n+1)/2$."
+  ],
+  "formulaIds": [
+   "ch14-sum-powers"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\dfrac{12\\cdot13}{2}=78",
+     "why": "Standard formula."
+    }
+   ],
+   "concept": "Sum of first $n$ integers."
+  },
+  "verify": "Rational(12*13,2)",
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q05",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "numeric",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{k=1}^{6} k^3$.",
+  "answer": {
+   "display": "441",
+   "canonical": "441"
+  },
+  "hints": [
+   "The sum of cubes equals $(n(n+1)/2)^2$."
+  ],
+  "formulaIds": [
+   "ch14-sum-powers"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\left(\\dfrac{6\\cdot7}{2}\\right)^2=21^2=441",
+     "why": "Apply the formula."
+    }
+   ],
+   "concept": "Sum of cubes is the square of the sum of integers."
+  },
+  "verify": "21**2",
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q06",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "mcq",
+  "difficulty": "intermediate",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Which expression equals $\\sum_{k=1}^{n}(3k-2)$?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$\\dfrac{n(3n-1)}{2}$",
+    "correct": true,
+    "explanation": "$3\\frac{n(n+1)}2-2n=\\frac{3n^2+3n-4n}{2}=\\frac{n(3n-1)}2$."
+   },
+   {
+    "id": "b",
+    "text": "$\\dfrac{3n(n+1)}{2}$",
+    "correct": false,
+    "explanation": "This forgets to subtract $2n$."
+   },
+   {
+    "id": "c",
+    "text": "$\\dfrac{n(3n+1)}{2}$",
+    "correct": false,
+    "explanation": "Sign slip when combining $3n-4n$."
+   },
+   {
+    "id": "d",
+    "text": "$3n-2$",
+    "correct": false,
+    "explanation": "This is just the last term."
+   }
+  ],
+  "answer": {
+   "display": "n(3n-1)/2",
+   "canonical": "a"
+  },
+  "hints": [
+   "Split into $3\\sum k - 2\\sum 1$."
+  ],
+  "formulaIds": [
+   "ch14-sigma-linearity",
+   "ch14-sum-powers"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "3\\cdot\\frac{n(n+1)}2-2n=\\frac{n(3n-1)}2",
+     "why": "Linearity plus standard sums."
+    }
+   ],
+   "concept": "Split the summand."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q07",
+  "topics": [
+   "double summations"
+  ],
+  "type": "numeric",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Evaluate $\\sum_{i=1}^{3}\\sum_{j=1}^{3} ij$.",
+  "answer": {
+   "display": "36",
+   "canonical": "36"
+  },
+  "hints": [
+   "The summand is a product, so the sum factors."
+  ],
+  "formulaIds": [
+   "ch14-double-sum"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\left(\\sum_{i=1}^3 i\\right)\\left(\\sum_{j=1}^3 j\\right)=6\\cdot6",
+     "why": "Product of independent sums."
+    },
+    {
+     "math": "=36",
+     "why": "Multiply."
+    }
+   ],
+   "concept": "Factor when the summand separates."
+  },
+  "verify": "summation(summation(i*j,(j,1,3)),(i,1,3))",
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "auto_verified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q08",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "expression",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Find a closed form in $n$ for $\\sum_{k=1}^{n} k(k+1)$.",
+  "answer": {
+   "display": "n(n+1)(n+2)/3",
+   "canonical": "n*(n+1)*(n+2)/3"
+  },
+  "hints": [
+   "Expand to $k^2+k$.",
+   "Use the standard sums."
+  ],
+  "formulaIds": [
+   "ch14-sum-powers"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "\\frac{n(n+1)(2n+1)}6+\\frac{n(n+1)}2",
+     "why": "$\\sum k^2+\\sum k$."
+    },
+    {
+     "math": "=\\frac{n(n+1)(2n+1+3)}{6}=\\frac{n(n+1)(n+2)}3",
+     "why": "Factor $n(n+1)/6$."
+    }
+   ],
+   "concept": "Expand, then use standard sums."
+  },
+  "verify": "simplify(summation(k*(k+1),(k,1,n))-n*(n+1)*(n+2)/3)",
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "unverified",
+  "generatedBy": "claude"
+ },
+ {
+  "id": "ch14-summation-techniques-q09",
+  "topics": [
+   "sigma notation"
+  ],
+  "type": "explain",
+  "difficulty": "advanced",
+  "source": {
+   "kind": "ai_generated"
+  },
+  "prompt": "Explain why $\\sum_{k=1}^{n} k^2 \\ne \\left(\\sum_{k=1}^{n} k\\right)^2$ in general, using $n=2$.",
+  "answer": {
+   "display": "For $n=2$: $1+4=5$ but $(1+2)^2=9$.",
+   "canonical": "For n=2: 1+4=5 but (1+2)^2=9."
+  },
+  "hints": [
+   "Compute both sides for $n=2$."
+  ],
+  "formulaIds": [
+   "ch14-sum-powers"
+  ],
+  "solution": {
+   "steps": [
+    {
+     "math": "1^2+2^2=5,\\ (1+2)^2=9",
+     "why": "Different values, so no such rule."
+    }
+   ],
+   "concept": "Sums do not commute with squaring; squaring the sum creates cross terms."
+  },
+  "verify": null,
+  "chapter": 14,
+  "lesson": "ch14-summation-techniques",
+  "status": "unverified",
+  "generatedBy": "claude"
+ }
+]

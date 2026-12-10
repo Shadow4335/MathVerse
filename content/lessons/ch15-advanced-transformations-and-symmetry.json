@@ -1,0 +1,181 @@
+{
+ "title": "Advanced Transformations and Symmetry",
+ "topics": [
+  "combined",
+  "absolute value",
+  "symmetry"
+ ],
+ "prerequisites": [
+  "Scaling and Reflections"
+ ],
+ "minutes": 75,
+ "sections": {
+  "intro": "Real situations usually combine several changes: delay a signal, shrink it, then raise the baseline. Build such a transformation **one stage at a time**, and write the function after each stage. Absolute value gives two more tools. $|f(x)|$ shows only the size of the output, so negative parts fold upward. $f(|x|)$ treats $x$ and $-x$ the same, so the right-hand part is mirrored to the left and the graph becomes symmetric.",
+  "definitions": [
+   {
+    "term": "Combined transformation",
+    "meaning": "A graph change made of several steps, such as $y=a\\,f(x-h)+k$, applied in a clear order."
+   },
+   {
+    "term": "Absolute value of output",
+    "meaning": "$y=|f(x)|$: parts of the graph on or above the $x$-axis stay; parts below it are reflected upward."
+   },
+   {
+    "term": "Absolute value of input",
+    "meaning": "$y=f(|x|)$: the part for $x\\ge0$ is kept and reflected across the $y$-axis."
+   },
+   {
+    "term": "Even function",
+    "meaning": "A function with $f(-x)=f(x)$ for all $x$; its graph is symmetric about the $y$-axis."
+   },
+   {
+    "term": "Odd function",
+    "meaning": "A function with $f(-x)=-f(x)$ for all $x$; its graph is symmetric about the origin."
+   }
+  ],
+  "properties": [
+   "For $y=a\\,f(x-h)+k$: first the inside step $x\\to x-h$ (shift right $h$), then multiply outputs by $a$, then add $k$.",
+   "A point $(p,q)$ on $f$ goes to $(p+h,\\,aq+k)$ on $y=a f(x-h)+k$. Domain shifts by $h$; range is scaled by $a$ then shifted by $k$.",
+   "$|f(x)|$ keeps the zeros of $f$ and never goes below the $x$-axis; its range is nonnegative.",
+   "$f(|x|)$ is always even, whatever $f$ is, and uses only the values of $f$ for $x\\ge0$.",
+   "If $f$ is odd then $-f(x)=f(-x)$; if $f$ is even then $f(-x)=f(x)$. Otherwise $-f(x)$ and $f(-x)$ differ."
+  ],
+  "formulaIds": [
+   "ch15-combined-transformation",
+   "ch15-abs-output",
+   "ch15-abs-input",
+   "ch15-even-odd"
+  ],
+  "examples": [
+   {
+    "level": "beginner",
+    "problem": "For $f(x)=x^2-4$, find the value of $|f(0)|$ and say where the graph of $y=|f(x)|$ differs from that of $f$.",
+    "steps": [
+     {
+      "math": "f(0)=-4",
+      "why": "Evaluate $f$ first; the point $(0,-4)$ is below the $x$-axis."
+     },
+     {
+      "math": "|f(0)|=4",
+      "why": "Absolute value turns the negative output into a positive one: the point is folded up to $(0,4)$."
+     },
+     {
+      "math": "-2<x<2",
+      "why": "This is where $f(x)<0$, so only that part is folded upward; the zeros at $\\pm2$ stay."
+     }
+    ],
+    "answer": "$|f(0)|=4$; the part for $-2<x<2$ is folded up",
+    "verify": "abs(0**2-4)-4",
+    "verified": true
+   },
+   {
+    "level": "intermediate",
+    "problem": "Let $f(x)=x-1$. Find the value of $f(|x|)$ at $x=-3$.",
+    "steps": [
+     {
+      "math": "|{-3}|=3",
+      "why": "The absolute value acts on the input first."
+     },
+     {
+      "math": "f(3)=3-1",
+      "why": "Now apply $f$ to the result."
+     },
+     {
+      "math": "=2",
+      "why": "So $f(|{-3}|)=2$, the same as at $x=3$: the graph is symmetric about the $y$-axis."
+     }
+    ],
+    "answer": "$2$",
+    "verify": "abs(-3)-1-2",
+    "verified": true
+   },
+   {
+    "level": "advanced",
+    "problem": "A load pattern $L(t)$ has domain $[0,6]$ and range $[0,8]$. A dashboard starts it 1 second later, shows it at half amplitude and adds a baseline of 2. Write the final function and its domain and range.",
+    "steps": [
+     {
+      "math": "L_1(t)=L(t-1)",
+      "why": "Delay is an inside change; the domain becomes $[1,7]$."
+     },
+     {
+      "math": "L_2(t)=\\tfrac12 L(t-1)",
+      "why": "Half amplitude multiplies outputs by $\\tfrac12$; the range becomes $[0,4]$."
+     },
+     {
+      "math": "L_3(t)=\\tfrac12 L(t-1)+2",
+      "why": "The baseline adds 2 to every output; the range becomes $[2,6]$."
+     },
+     {
+      "math": "\\text{max: }\\tfrac12\\cdot8+2=6",
+      "why": "Check the top of the range using the old maximum 8."
+     }
+    ],
+    "answer": "$\\tfrac12 L(t-1)+2$, domain $[1,7]$, range $[2,6]$",
+    "verify": "Rational(1,2)*8+2-6",
+    "verified": true
+   }
+  ],
+  "visuals": [],
+  "applications": [
+   "A monitor that shows only the size of a deviation uses $|f(t)|$. A system that must respond the same way to inputs $x$ and $-x$ uses $f(|x|)$. A dashboard pipeline that delays, scales and offsets a standard pattern is a combined transformation."
+  ],
+  "mistakes": [
+   {
+    "mistake": "Jumping straight to the final expression in a multi-step change.",
+    "fix": "Write one function after each stage and check domain and range at every stage."
+   },
+   {
+    "mistake": "Assuming $|f(x)|$ and $f(|x|)$ are the same.",
+    "fix": "$|f(x)|$ folds negative outputs up; $f(|x|)$ mirrors the right half to the left."
+   },
+   {
+    "mistake": "Applying outside multiplication before an inside shift on inputs, mixing up the order.",
+    "fix": "Inside changes only move $x$-coordinates; outside changes only move $y$-coordinates, so track $x$ and $y$ separately."
+   }
+  ],
+  "examTips": [
+   "Test with one or two key points after every stage and again at the end.",
+   "Always check the final domain and range against the pipeline."
+  ],
+  "summary": [
+   "$y=af(x-h)+k$ sends $(p,q)$ to $(p+h,\\,aq+k)$.",
+   "$|f(x)|$ folds the negative part upward; zeros stay.",
+   "$f(|x|)$ copies the right half onto the left and is always even.",
+   "Even: $f(-x)=f(x)$. Odd: $f(-x)=-f(x)$."
+  ]
+ },
+ "official": [],
+ "id": "ch15-advanced-transformations-and-symmetry",
+ "chapter": 15,
+ "sources": [
+  {
+   "resourceId": "R01",
+   "pages": [
+    1,
+    2,
+    14,
+    15,
+    16,
+    17,
+    3
+   ]
+  },
+  {
+   "resourceId": "R27",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "resourceId": "R33",
+   "pages": [
+    2,
+    3,
+    4,
+    1
+   ]
+  }
+ ],
+ "generatedBy": "claude",
+ "model": "claude-sonnet-5-5"
+}
