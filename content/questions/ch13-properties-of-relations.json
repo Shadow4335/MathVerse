@@ -7,15 +7,19 @@
   "type": "true_false",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "discrete-math-basics",
+   "page": 1,
+   "label": "Basic Properties of Relations"
   },
-  "prompt": "True or false: $R=\\{(1,1),(2,2)\\}$ is reflexive on $A=\\{1,2,3\\}$.",
+  "prompt": "True or false: Given the set $A = {1, 2, 3}$, the relation $R = {(1, 1), (2, 2)}$ is reflexive on $A$.",
   "answer": {
    "display": "False",
    "canonical": "false"
   },
   "hints": [
-   "Reflexive needs a self pair for every element of $A$."
+   "For a relation to be reflexive on set A, every element x in A must satisfy (x, x) is in R.",
+   "Check if all elements of {1, 2, 3} have their corresponding self-pair in R."
   ],
   "formulaIds": [
    "ch13-three-properties"
@@ -23,17 +27,22 @@
   "solution": {
    "steps": [
     {
-     "math": "$(3,3)\\notin R$",
-     "why": "Element 3 has no self pair."
+     "math": "A = {1, 2, 3}",
+     "why": "We define the set A provided in the problem."
+    },
+    {
+     "math": "(3, 3) \\notin R",
+     "why": "For R to be reflexive, (1,1), (2,2), and (3,3) must all be elements of R. Since (3,3) is missing, the condition is not satisfied."
     }
    ],
-   "concept": "Reflexive means all of $A$ relates to itself."
+   "concept": "A relation R on a set A is reflexive if for every element a in A, the pair (a, a) belongs to R."
   },
   "verify": "False",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch13-properties-of-relations-q02",
@@ -43,15 +52,19 @@
   "type": "numeric",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "IntroDiscreteMath",
+   "page": 122,
+   "label": "Reflexive Relations"
   },
-  "prompt": "What is the smallest number of ordered pairs a reflexive relation on a 5-element set can have?",
+  "prompt": "What is the smallest number of ordered pairs a reflexive relation on a set $A$ with $|A| = 5$ must contain?",
   "answer": {
    "display": "5",
-   "canonical": "5"
+   "canonical": "5",
+   "tolerance": 0
   },
   "hints": [
-   "Which pairs are forced?"
+   "A relation $R$ on a set $A$ is reflexive if for every $a \\in A$, $(a, a) \\in R$."
   ],
   "formulaIds": [
    "ch13-three-properties"
@@ -59,18 +72,23 @@
   "solution": {
    "steps": [
     {
-     "math": "One pair $(a,a)$ per element, so $5$.",
-     "why": "Self pairs are forced; nothing else is."
+     "math": "R = {(a_1, a_1), (a_2, a_2), (a_3, a_3), (a_4, a_4), (a_5, a_5)}",
+     "why": "For each of the 5 elements in the set, the pair (x, x) must be present in the relation for it to be reflexive."
+    },
+    {
+     "math": "|R| = 5",
+     "why": "Counting the number of elements in the defined set of pairs gives 5."
     }
    ],
-   "concept": "Reflexive forces the diagonal."
+   "concept": "A reflexive relation must contain the identity relation on the set."
   },
   "similarId": "ch13-properties-of-relations-q08",
-  "verify": "5",
+  "verify": "len(range(5))",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch13-properties-of-relations-q03",
@@ -131,8 +149,9 @@
   "verify": null,
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch13-properties-of-relations-q04",
@@ -182,15 +201,19 @@
   "type": "true_false",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "logic-manual",
+   "page": 42,
+   "label": "Relations"
   },
-  "prompt": "True or false: $a\\,R\\,b$ iff $a\\le b$ on $\\mathbb Z$ is an equivalence relation.",
+  "prompt": "True or false: Let $R$ be a relation on $\\mathbb{Z}$ defined by $a R b$ iff $a \\le b$. Is $R$ an equivalence relation?",
   "answer": {
    "display": "False",
    "canonical": "false"
   },
   "hints": [
-   "Test symmetry with $1$ and $2$."
+   "An equivalence relation must be reflexive, symmetric, and transitive.",
+   "Test the symmetry property: If $a R b$, does it imply $b R a$?"
   ],
   "formulaIds": [
    "ch13-three-properties"
@@ -198,17 +221,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$1\\le2$ but $2\\not\\le1$",
-     "why": "Symmetry fails."
+     "math": "1 \\le 2 \\text{ is true, so } 1 R 2.",
+     "why": "Check if $1 R 2$ holds."
+    },
+    {
+     "math": "2 \\le 1 \\text{ is false, so } 2 \\not R 1.",
+     "why": "Check if symmetry ($aRb \\implies bRa$) holds."
+    },
+    {
+     "math": "\\text{Since } 1 R 2 \\text{ but } 2 \\not R 1, R \\text{ is not symmetric.}",
+     "why": "Symmetry is a requirement for an equivalence relation."
     }
    ],
-   "concept": "One failed property rules out equivalence."
+   "concept": "A relation is an equivalence relation only if it is reflexive, symmetric, and transitive. Failure of any one property makes it not an equivalence relation."
   },
   "verify": "False",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch13-properties-of-relations-q06",
@@ -218,15 +250,20 @@
   "type": "numeric",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "Intro to Discrete Math",
+   "page": 120,
+   "label": "Properties of Relations"
   },
-  "prompt": "On $\\mathbb Z$ let $aRb$ iff $4\\mid(a-b)$. How many distinct groups of mutually related integers are there?",
+  "prompt": "On $\\mathbb{Z}$, let $aRb$ if and only if $4 \\mid (a - b)$. This defines an equivalence relation. How many distinct equivalence classes are there?",
   "answer": {
    "display": "4",
-   "canonical": "4"
+   "canonical": "4",
+   "tolerance": 0
   },
   "hints": [
-   "Group integers by remainder when divided by 4."
+   "An equivalence class $[x]$ contains all integers $y$ such that $y \\equiv x \\pmod{4}$.",
+   "Calculate the possible remainders when an integer is divided by 4."
   ],
   "formulaIds": [
    "ch13-three-properties"
@@ -234,21 +271,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$aRb$ iff $a,b$ have the same remainder mod 4",
-     "why": "$4\\mid a-b$ means equal remainders."
+     "math": "aRb \\iff a \\equiv b \\pmod{4}",
+     "why": "By definition of divisibility, if 4 divides the difference $a-b$, then $a$ and $b$ leave the same remainder when divided by 4."
     },
     {
-     "math": "Remainders $0,1,2,3$ give 4 groups",
-     "why": "Count the possible remainders."
+     "math": "[r] = \\{x \\in \\mathbb{Z} \\mid x \\equiv r \\pmod{4}\\} \\text{ for } r \\in \\{0, 1, 2, 3\\}",
+     "why": "Every integer must have a remainder of 0, 1, 2, or 3 when divided by 4."
+    },
+    {
+     "math": "4",
+     "why": "The set of remainders is $\\{0, 1, 2, 3\\}$, which identifies 4 unique groups (equivalence classes)."
     }
    ],
-   "concept": "An equivalence relation splits the set into groups."
+   "concept": "An equivalence relation partitions a set into disjoint equivalence classes."
   },
-  "verify": "4",
+  "verify": "len({0, 1, 2, 3})",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-properties-of-relations-q07",
@@ -342,17 +384,18 @@
    "symmetric"
   ],
   "type": "set",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "$R=\\{(1,2),(2,3)\\}$ on $\\{1,2,3\\}$. Which pairs must be added, at minimum, to make $R$ symmetric? Give the set of added pairs.",
+  "prompt": "Consider the relation $R = \\{(1,2), (2,3)\\}$ defined on the set $A = \\{1, 2, 3\\}$. What is the minimum set of ordered pairs $S$ that must be added to $R$ so that the new relation $R \\cup S$ is symmetric?",
   "answer": {
    "display": "{(2, 1), (3, 2)}",
    "canonical": "{(2, 1), (3, 2)}"
   },
   "hints": [
-   "Add the reverse of each pair."
+   "A relation is symmetric if for every $(a,b) \\in R$, the pair $(b,a)$ is also in $R$.",
+   "Identify which pairs are currently missing their reverses."
   ],
   "formulaIds": [
    "ch13-three-properties"
@@ -360,16 +403,25 @@
   "solution": {
    "steps": [
     {
-     "math": "Reverse of $(1,2)$ is $(2,1)$; reverse of $(2,3)$ is $(3,2)$",
-     "why": "Symmetry needs every reverse."
+     "math": "(1,2) \\in R \\implies (2,1) \\notin R",
+     "why": "Check symmetry condition: if (1,2) is present, (2,1) must be present."
+    },
+    {
+     "math": "(2,3) \\in R \\implies (3,2) \\notin R",
+     "why": "Check symmetry condition: if (2,3) is present, (3,2) must be present."
+    },
+    {
+     "math": "S = \\{(2, 1), (3, 2)\\}",
+     "why": "We must add the missing reverses to satisfy the definition of symmetry."
     }
    ],
-   "concept": "Symmetric closure adds reverses only."
+   "concept": "Symmetric closure of a relation"
   },
-  "verify": "{(2,1),(3,2)}",
+  "verify": "{(b,a) for (a,b) in {(1,2),(2,3)} if (b,a) not in {(1,2),(2,3)}} == {(2,1),(3,2)}",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  }
 ]

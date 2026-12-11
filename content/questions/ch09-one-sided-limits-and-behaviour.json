@@ -105,8 +105,9 @@
   "verify": null,
   "chapter": 9,
   "lesson": "ch09-one-sided-limits-and-behaviour",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch09-one-sided-limits-and-behaviour-q04",
@@ -237,8 +238,9 @@
   "verify": null,
   "chapter": 9,
   "lesson": "ch09-one-sided-limits-and-behaviour",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch09-one-sided-limits-and-behaviour-q07",

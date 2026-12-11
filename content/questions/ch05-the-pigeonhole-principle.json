@@ -32,8 +32,9 @@
   "verify": null,
   "chapter": 5,
   "lesson": "ch05-the-pigeonhole-principle",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch05-the-pigeonhole-principle-q02",
@@ -128,8 +129,9 @@
   "verify": null,
   "chapter": 5,
   "lesson": "ch05-the-pigeonhole-principle",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch05-the-pigeonhole-principle-q04",

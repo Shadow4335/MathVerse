@@ -184,11 +184,12 @@
    ],
    "concept": "Centre from general form."
   },
-  "verify": "(-Rational(-10,2), -Rational(4,2))",
-  "status": "unverified",
+  "verify": "(solve(diff(x**2+y**2-10*x+4*y-20, x), x)[0], solve(diff(x**2+y**2-10*x+4*y-20, y), y)[0])",
+  "status": "auto_verified",
   "chapter": 3,
   "lesson": "ch03-basics-of-circle-equations",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch03-basics-of-circle-equations-q05",

@@ -110,8 +110,9 @@
   "verify": null,
   "chapter": 14,
   "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch14-arithmetic-progressions-basics-and-formulas-q04",
@@ -253,8 +254,9 @@
   "verify": null,
   "chapter": 14,
   "lesson": "ch14-arithmetic-progressions-basics-and-formulas",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch14-arithmetic-progressions-basics-and-formulas-q07",

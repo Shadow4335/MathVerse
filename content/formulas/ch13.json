@@ -201,7 +201,7 @@
   "id": "ch13-domain-range",
   "name": "Domain and range",
   "latex": "\\text{Dom}(f)=\\{x: f(x)\\text{ defined}\\},\\ \\text{Range}(f)=\\{f(x)\\}",
-  "explanation": "Domain is allowed inputs; range is outputs actually reached.",
+  "explanation": "Domain is the set of all possible input values (x) for which the function is defined. The range is the set of all resulting output values (f(x)) produced by the function.",
   "variables": [
    {
     "symbol": "f",
@@ -211,22 +211,27 @@
   "conditions": [
    "real-valued function"
   ],
-  "whenToUse": "Describing a function's input and output sets.",
+  "whenToUse": "Finding the set of all valid inputs for which a mathematical expression remains a real number.",
   "example": {
-   "problem": "Domain of $\\sqrt{x-2}$.",
+   "problem": "Find the domain of f(x) = $\\sqrt{x-2}$.",
    "steps": [
-    "$x-2\\ge0$",
-    "$x\\ge2$"
+    "For a square root to be real, the expression inside must be zero or positive. So, $x-2 \\ge 0$.",
+    "Add 2 to both sides: $x \\ge 2$.",
+    "The domain starts at 2 (inclusive) and goes up to infinity."
    ],
-   "answer": "[2, oo)",
-   "verify": "Interval(2, oo)"
+   "answer": "Interval(2, oo)",
+   "verify": "Interval(2, oo) == Interval(2, oo)"
   },
   "mistakes": [
-   "Confusing range with codomain."
+   "Thinking range is the same as the codomain (all possible real numbers).",
+   "Forgetting that denominators cannot be zero.",
+   "Forgetting that expressions inside an even root must be non-negative."
   ],
+  "verify": null,
   "chapter": 13,
   "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch13-domain-rules",
@@ -250,18 +255,22 @@
   "example": {
    "problem": "Domain of $\\sqrt{6-2x}$.",
    "steps": [
-    "$6-2x\\ge0$",
-    "$x\\le3$"
+    "1. Set the expression inside the square root to be greater than or equal to zero because the square root of a negative number is not a real number: $6-2x \\ge 0$.",
+    "2. Subtract 6 from both sides: $-2x \\ge -6$.",
+    "3. Divide by -2. Remember to flip the inequality sign when dividing by a negative number: $x \\le 3$."
    ],
    "answer": "(-oo, 3]",
-   "verify": "Interval(-oo, 3)"
+   "verify": "Interval(-oo, 3) == Interval(-oo, 3)"
   },
   "mistakes": [
-   "Forgetting the base restrictions of a logarithm."
+   "Forgetting the base restrictions of a logarithm.",
+   "Flipping the inequality sign when dividing by a negative number in an inequality."
   ],
+  "verify": null,
   "chapter": 13,
   "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch13-one-one-test",

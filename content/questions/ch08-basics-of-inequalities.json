@@ -151,13 +151,14 @@
      "why": "Combine the two ends."
     }
    ],
-   "concept": "Square includes, round excludes."
+   "concept": "Square bracket includes the endpoint; round bracket excludes the endpoint."
   },
-  "verify": "Interval.Ropen(-2,4)",
-  "status": "unverified",
+  "verify": "And(-2 <= x, x < 4).as_set()",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-basics-of-inequalities",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch08-basics-of-inequalities-q04",

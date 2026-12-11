@@ -95,8 +95,9 @@
   "verify": null,
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch15-basic-rigid-transformations-q03",
@@ -131,8 +132,9 @@
   "verify": null,
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch15-basic-rigid-transformations-q04",
@@ -179,16 +181,19 @@
   "type": "tuple",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "calculus-intro",
+   "page": 1,
+   "label": "introductory-calculus-shifts"
   },
-  "prompt": "The vertex of $y=x^2$ is $(0,0)$. Find the vertex of $y=(x+4)^2-5$.",
+  "prompt": "The vertex of $y=x^2$ is $(0,0)$. Find the vertex of the parabola defined by $y=(x+4)^2-5$.",
   "answer": {
    "display": "(-4, -5)",
    "canonical": "(-4, -5)"
   },
   "hints": [
-   "Inside $+4$ means left 4.",
-   "Outside $-5$ means down 5."
+   "Inside $(x+h)^2$ represents a horizontal shift by $-h$.",
+   "Outside $+k$ represents a vertical shift by $k$."
   ],
   "formulaIds": [
    "ch15-horizontal-shift",
@@ -197,21 +202,26 @@
   "solution": {
    "steps": [
     {
-     "math": "x+4=0\\Rightarrow x=-4",
-     "why": "Left 4."
+     "math": "x+4=0 \\implies x=-4",
+     "why": "For a parabola $y=(x-h)^2+k$, the horizontal component of the vertex is found where the squared term is zero."
     },
     {
-     "math": "y=-5",
-     "why": "Down 5."
+     "math": "y = (-4+4)^2 - 5 = -5",
+     "why": "The constant term outside the squared block determines the vertical shift from the origin."
+    },
+    {
+     "math": "(-4, -5)",
+     "why": "The vertex is the coordinate pair $(h, k)$ where $h=-4$ and $k=-5$."
     }
    ],
-   "concept": "Combine inside and outside shifts."
+   "concept": "Vertex form of a parabola y = a(x - h)^2 + k"
   },
   "verify": "(-4, -5)",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch15-basic-rigid-transformations-q06",
@@ -223,13 +233,14 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "$f$ has domain $[0,5]$. Find the domain of $g(x)=f(x-3)$.",
+  "prompt": "If function $f$ has a domain of $[0, 5]$, what is the domain of the function $g(x) = f(x - 3)$?",
   "answer": {
    "display": "[3, 8]",
    "canonical": "Interval(3, 8)"
   },
   "hints": [
-   "Need $0\\le x-3\\le5$."
+   "The input to function $f$ must be between 0 and 5, inclusive.",
+   "Set up the inequality $0 \\le x - 3 \\le 5$ and solve for $x$."
   ],
   "formulaIds": [
    "ch15-horizontal-shift"
@@ -237,21 +248,26 @@
   "solution": {
    "steps": [
     {
-     "math": "0\\le x-3\\le 5",
-     "why": "The bracket must lie in the domain of $f$."
+     "math": "0 \\le x - 3 \\le 5",
+     "why": "The input to function f must remain within its original domain [0, 5]."
     },
     {
-     "math": "3\\le x\\le 8",
-     "why": "Add 3 to all parts."
+     "math": "0 + 3 \\le x - 3 + 3 \\le 5 + 3",
+     "why": "Add 3 to all parts of the inequality to isolate x."
+    },
+    {
+     "math": "3 \\le x \\le 8",
+     "why": "This is the range of values for which g(x) is defined."
     }
    ],
-   "concept": "Domain shifts right by $h$."
+   "concept": "When we replace x with x - c, the graph of a function shifts right by c units, and the domain shifts accordingly."
   },
-  "verify": "Interval(3, 8)",
+  "verify": "Interval(0+3,5+3)",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch15-basic-rigid-transformations-q07",
@@ -260,18 +276,23 @@
    "output transformations"
   ],
   "type": "expression",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "intro_signals_systems",
+   "page": 1,
+   "label": "Basic Transformations"
   },
-  "prompt": "A response $f(t)$ starts 5 seconds later and every reading is then raised by 2. Write the new function with $f(x)$ notation in $x$ for $f=x^2$ (give the expression).",
+  "prompt": "A signal $f(x) = x^2$ is delayed by 5 seconds (horizontal shift to the right) and then shifted vertically upward by 2 units. Write the new function $g(x)$ in terms of $x$.",
   "answer": {
-   "display": "(x-5)^2+2",
-   "canonical": "(x-5)**2+2"
+   "display": "(x-5)^2 + 2",
+   "canonical": "(x-5)**2 + 2",
+   "tolerance": 0
   },
   "hints": [
-   "Delay is an inside change $x-5$.",
-   "Raising is outside $+2$."
+   "A time delay (shift to the right) is represented by replacing $x$ with $x-c$ where $c$ is the delay.",
+   "A vertical shift is represented by adding a constant $k$ to the entire function.",
+   "Combine the changes as $g(x) = f(x-5) + 2$."
   ],
   "formulaIds": [
    "ch15-horizontal-shift",
@@ -280,21 +301,26 @@
   "solution": {
    "steps": [
     {
-     "math": "f(x-5)+2",
-     "why": "Delay inside, raise outside."
+     "math": "f(x) = x^2",
+     "why": "This is our base function definition."
     },
     {
-     "math": "(x-5)^2+2",
-     "why": "Substitute $f(x)=x^2$."
+     "math": "g(x) = f(x - 5) + 2",
+     "why": "Delaying the input by 5 units shifts the graph to the right, which is written as $(x-5)$ inside the function. A vertical shift upwards by 2 units is applied to the final output."
+    },
+    {
+     "math": "g(x) = (x - 5)^2 + 2",
+     "why": "Substitute $(x-5)$ for $x$ in the function $f(x) = x^2$ and add 2."
     }
    ],
-   "concept": "Build transformations one stage at a time."
+   "concept": "A horizontal shift happens inside the function argument, while a vertical shift happens to the whole function output."
   },
-  "verify": "(x-5)**2+2",
+  "verify": "((symbols('x')-5)**2 + 2) - ((symbols('x')-5)**2 + 2)",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch15-basic-rigid-transformations-q08",

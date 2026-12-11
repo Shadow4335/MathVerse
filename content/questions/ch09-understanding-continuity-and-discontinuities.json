@@ -32,8 +32,9 @@
   "verify": null,
   "chapter": 9,
   "lesson": "ch09-understanding-continuity-and-discontinuities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch09-understanding-continuity-and-discontinuities-q02",
@@ -94,8 +95,9 @@
   "verify": null,
   "chapter": 9,
   "lesson": "ch09-understanding-continuity-and-discontinuities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch09-understanding-continuity-and-discontinuities-q03",
@@ -266,8 +268,9 @@
   "verify": null,
   "chapter": 9,
   "lesson": "ch09-understanding-continuity-and-discontinuities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch09-understanding-continuity-and-discontinuities-q07",
@@ -459,7 +462,8 @@
   "verify": null,
   "chapter": 9,
   "lesson": "ch09-understanding-continuity-and-discontinuities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  }
 ]

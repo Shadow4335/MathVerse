@@ -95,8 +95,9 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-understanding-line-slopes",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch02-understanding-line-slopes-q03",
@@ -131,8 +132,9 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-understanding-line-slopes",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch02-understanding-line-slopes-q04",
@@ -269,8 +271,9 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-understanding-line-slopes",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch02-understanding-line-slopes-q07",

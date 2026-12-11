@@ -15,7 +15,8 @@
    "canonical": "3*x - 2"
   },
   "hints": [
-   "Use $y=mx+c$."
+   "The slope-intercept form of a linear equation is $y = mx + c$, where $m$ is the slope and $c$ is the $y$-intercept.",
+   "Substitute $m = 3$ and $c = -2$ into $y = mx + c$."
   ],
   "formulaIds": [
    "ch02-slope-intercept-form"
@@ -23,17 +24,26 @@
   "solution": {
    "steps": [
     {
-     "math": "y=3x-2",
-     "why": "Substitute $m=3,c=-2$."
+     "math": "y = mx + c",
+     "why": "This is the general slope-intercept form of a straight line."
+    },
+    {
+     "math": "y = 3x + (-2)",
+     "why": "Substitute the given slope $m = 3$ and $y$-intercept $c = -2$ into the equation."
+    },
+    {
+     "math": "y = 3x - 2",
+     "why": "Simplify the expression."
     }
    ],
-   "concept": "Slope-intercept form."
+   "concept": "Slope-intercept form of a line equation"
   },
-  "verify": "3*x-2",
+  "verify": "solve(y - (-2) - 3*(x - 0), y)[0]",
+  "status": "auto_verified",
   "chapter": 2,
   "lesson": "ch02-equations-of-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch02-equations-of-lines-q02",
@@ -131,8 +141,9 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-equations-of-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch02-equations-of-lines-q04",
@@ -150,7 +161,9 @@
    "canonical": "-2*x + 7"
   },
   "hints": [
-   "$y-5=-2(x-1)$."
+   "Use the point-slope form $y - y_1 = m(x - x_1)$ with $m = -2$, $x_1 = 1$, and $y_1 = 5$.",
+   "Substitute the given values into the formula: $y - 5 = -2(x - 1)$.",
+   "Expand the right side and solve for $y$: $y = -2x + 2 + 5 = -2x + 7$."
   ],
   "formulaIds": [
    "ch02-point-slope-form"
@@ -158,21 +171,30 @@
   "solution": {
    "steps": [
     {
-     "math": "y-5=-2(x-1)",
-     "why": "Point-slope."
+     "math": "y - y_1 = m(x - x_1)",
+     "why": "Write down the standard point-slope equation of a line."
     },
     {
-     "math": "y=-2x+7",
-     "why": "Expand."
+     "math": "y - 5 = -2(x - 1)",
+     "why": "Substitute the slope $m = -2$ and the point $(x_1, y_1) = (1, 5)$."
+    },
+    {
+     "math": "y - 5 = -2x + 2",
+     "why": "Distribute $-2$ across the terms inside the parentheses."
+    },
+    {
+     "math": "y = -2x + 7",
+     "why": "Add $5$ to both sides to get $y$ explicitly in terms of $x$."
     }
    ],
-   "concept": "Point-slope form."
+   "concept": "Finding the equation of a straight line given its slope and a point on it using the point-slope form."
   },
-  "verify": "-2*x+7",
+  "verify": "expand(-2*(x - 1) + 5)",
+  "status": "auto_verified",
   "chapter": 2,
   "lesson": "ch02-equations-of-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch02-equations-of-lines-q05",
@@ -220,13 +242,15 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Find the line through $(-2,7)$ and $(4,-5)$, as $y=\\dots$",
+  "prompt": "Find the equation of the line passing through $(-2,7)$ and $(4,-5)$, in the form $y = \\dots$",
   "answer": {
-   "display": "-2*x + 3",
+   "display": "-2x + 3",
    "canonical": "-2*x + 3"
   },
   "hints": [
-   "Slope is $-2$."
+   "Find the slope $m$ using the formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+   "Substitute the slope and one of the points into the point-slope form $y - y_1 = m(x - x_1)$.",
+   "Simplify the equation to express $y$ in terms of $x$."
   ],
   "formulaIds": [
    "ch02-two-point-form"
@@ -234,21 +258,26 @@
   "solution": {
    "steps": [
     {
-     "math": "m=\\frac{-5-7}{4+2}=-2",
-     "why": "Slope."
+     "math": "m = \\frac{-5 - 7}{4 - (-2)} = \\frac{-12}{6} = -2",
+     "why": "Calculate the slope $m$ using $m = \\frac{y_2 - y_1}{x_2 - x_1}$."
     },
     {
-     "math": "y-7=-2(x+2)\\Rightarrow y=-2x+3",
-     "why": "Point-slope then expand."
+     "math": "y - 7 = -2(x - (-2))",
+     "why": "Substitute the slope $m = -2$ and point $(-2,7)$ into the point-slope form $y - y_1 = m(x - x_1)$."
+    },
+    {
+     "math": "y - 7 = -2x - 4 \\implies y = -2x + 3",
+     "why": "Expand the right-hand side and add $7$ to both sides to solve for $y$."
     }
    ],
-   "concept": "Two-point form."
+   "concept": "Two-point form of a straight line"
   },
-  "verify": "-2*x+3",
+  "verify": "7 + Rational(-5 - 7, 4 - (-2)) * (x - (-2))",
+  "status": "auto_verified",
   "chapter": 2,
   "lesson": "ch02-equations-of-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch02-equations-of-lines-q07",
@@ -256,7 +285,7 @@
    "intercept form"
   ],
   "type": "numeric",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
    "kind": "ai_generated"
   },
@@ -266,7 +295,8 @@
    "canonical": "3/2"
   },
   "hints": [
-   "Slope = rise/run between $(-4,0)$ and $(0,6)$."
+   "The $x$-intercept $-4$ corresponds to the point $(-4, 0)$ and the $y$-intercept $6$ corresponds to $(0, 6)$.",
+   "Use the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$ for the two points."
   ],
   "formulaIds": [
    "ch02-intercept-form"
@@ -274,17 +304,26 @@
   "solution": {
    "steps": [
     {
-     "math": "m=\\frac{6-0}{0-(-4)}=\\frac32",
-     "why": "Use the intercept points."
+     "math": "x\\text{-intercept } = -4 \\implies (x_1, y_1) = (-4, 0)",
+     "why": "An $x$-intercept is where the line crosses the $x$-axis, so $y = 0$."
+    },
+    {
+     "math": "y\\text{-intercept } = 6 \\implies (x_2, y_2) = (0, 6)",
+     "why": "A $y$-intercept is where the line crosses the $y$-axis, so $x = 0$."
+    },
+    {
+     "math": "m = \\frac{6 - 0}{0 - (-4)} = \\frac{6}{4} = \\frac{3}{2}",
+     "why": "Apply the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$ and reduce the fraction to lowest terms."
     }
    ],
-   "concept": "Intercepts are two points."
+   "concept": "The slope of a line passing through points $(x_1, y_1)$ and $(x_2, y_2)$ is given by $m = \\frac{y_2 - y_1}{x_2 - x_1}$."
   },
-  "verify": "Rational(6,4)",
+  "verify": "(6 - 0) / Rational(0 - (-4))",
+  "status": "auto_verified",
   "chapter": 2,
   "lesson": "ch02-equations-of-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch02-equations-of-lines-q08",
@@ -359,7 +398,8 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-equations-of-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  }
 ]

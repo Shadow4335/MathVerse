@@ -2,21 +2,23 @@
  {
   "id": "ch03-tangents-to-circles-q01",
   "topics": [
-   "tangents"
+   "Circle Tangents",
+   "Differentiation"
   ],
   "type": "numeric",
   "difficulty": "beginner",
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Find the slope of the tangent to $x^2+y^2=25$ at $(3,4)$.",
+  "prompt": "Find the slope of the tangent to the circle $x^2+y^2=25$ at the point $(3,4)$.",
   "answer": {
    "display": "-3/4",
    "canonical": "-3/4"
   },
   "hints": [
-   "Find the radius slope first.",
-   "Tangent slope is its negative reciprocal."
+   "Identify the center of the circle $x^2 + y^2 = 25$.",
+   "Find the slope of the radius connecting the center $(0,0)$ to the point $(3,4)$.",
+   "The tangent line is perpendicular to the radius at the point of contact ($m_1 \\cdot m_2 = -1$)."
   ],
   "formulaIds": [
    "ch03-tangent-at-point"
@@ -24,22 +26,27 @@
   "solution": {
    "steps": [
     {
-     "math": "Radius slope $=4/3$",
-     "why": "Joins $(0,0)$ and $(3,4)$."
+     "math": "x^2 + y^2 = 25 \\implies \\text{Center} = (0,0)",
+     "why": "The equation of a circle in the form $x^2 + y^2 = r^2$ always has its center at the origin $(0,0)$."
     },
     {
-     "math": "Tangent slope $=-3/4$",
-     "why": "Perpendicular."
+     "math": "m_{\\text{radius}} = \\frac{4 - 0}{3 - 0} = \\frac{4}{3}",
+     "why": "The slope $m$ between the center $(0,0)$ and the point $(3,4)$ is found using the formula $(y_2 - y_1) / (x_2 - x_1)$."
+    },
+    {
+     "math": "m_{\\text{tangent}} \\cdot m_{\\text{radius}} = -1 \\implies m_{\\text{tangent}} = -\\frac{1}{4/3} = -\\frac{3}{4}",
+     "why": "Since the tangent is perpendicular to the radius, the tangent slope is the negative reciprocal of the radius slope."
     }
    ],
-   "concept": "Tangent is perpendicular to radius."
+   "concept": "The slope of a tangent to a circle at a given point is the negative reciprocal of the slope of the radius at that point."
   },
   "similarId": "ch03-tangents-to-circles-q04",
-  "verify": "Rational(-3,4)",
+  "verify": "diff(sqrt(25 - x**2), x).subs(x, 3)",
+  "status": "auto_verified",
   "chapter": 3,
   "lesson": "ch03-tangents-to-circles",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch03-tangents-to-circles-q02",
@@ -74,8 +81,9 @@
   "verify": null,
   "chapter": 3,
   "lesson": "ch03-tangents-to-circles",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch03-tangents-to-circles-q03",
@@ -176,8 +184,9 @@
   "verify": null,
   "chapter": 3,
   "lesson": "ch03-tangents-to-circles",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch03-tangents-to-circles-q05",

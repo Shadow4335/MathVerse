@@ -23,21 +23,22 @@
   "solution": {
    "steps": [
     {
-     "math": "(5x - 2x) + (3y + 4y) - 6z",
+     "math": "(5*x - 2*x) + (3*y + 4*y) - 6*z",
      "why": "Grouping like terms together makes addition/subtraction easier."
     },
     {
-     "math": "3x + 7y - 6z",
+     "math": "3*x + 7*y - 6*z",
      "why": "Combining the coefficients (5-2=3, 3+4=7) gives the final simplified result."
     }
    ],
    "concept": "Like terms are those that contain the exact same variables raised to the same power. To simplify, we combine these terms by adding or subtracting their coefficients."
   },
-  "verify": "3*x + 7*y - 6*z",
-  "status": "unverified",
+  "verify": "5*x + 3*y - 2*x + 4*y - 6*z",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-simplification-and-operations-q02",
@@ -176,11 +177,12 @@
    ],
    "concept": "Distributive law a(b+c) = ab + ac is used to remove brackets before simplifying."
   },
-  "verify": "-a + 9*b",
-  "status": "unverified",
+  "verify": "2*(a+3*b)-3*(a-b)",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-simplification-and-operations-q05",
@@ -219,11 +221,12 @@
    ],
    "concept": "Multiplying binomials involves distributing each term of the first binomial to each term of the second."
   },
-  "verify": "x**2 + 7*x + 10",
-  "status": "unverified",
+  "verify": "expand((x+2)*(x+5))",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-simplification-and-operations-q06",
@@ -294,11 +297,12 @@
    ],
    "concept": "The binomial theorem (or specific identities for squares and cubes) allows for rapid expansion of powers of binomials."
   },
-  "verify": "x**3 - 9*x**2 + 27*x - 27",
-  "status": "unverified",
+  "verify": "expand((x-3)**3)",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-simplification-and-operations-q08",
@@ -337,11 +341,12 @@
    ],
    "concept": "Solving polynomial equations often involves factoring to find the roots where the expression equals zero."
   },
-  "verify": "{-2, 2}",
-  "status": "unverified",
+  "verify": "set(solve(x**2-4, x))",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-simplification-and-operations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-simplification-and-operations-q09",

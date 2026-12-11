@@ -4,7 +4,7 @@
   "topics": [
    "variables and constants"
   ],
-  "type": "mcq",
+  "type": "numeric",
   "difficulty": "beginner",
   "source": {
    "kind": "ai_generated",
@@ -12,56 +12,39 @@
    "page": 4,
    "label": "Practice Time"
   },
-  "prompt": "Identify which of the following quantities is a constant.",
-  "options": [
-   {
-    "id": "0",
-    "text": "The number of hours in a day",
-    "correct": true,
-    "explanation": "This value is fixed and never changes."
-   },
-   {
-    "id": "1",
-    "text": "The outdoor temperature",
-    "correct": false,
-    "explanation": "Temperature changes constantly."
-   },
-   {
-    "id": "2",
-    "text": "A student's test score",
-    "correct": false,
-    "explanation": "Scores depend on individual performance."
-   },
-   {
-    "id": "3",
-    "text": "The speed of a bus",
-    "correct": false,
-    "explanation": "The bus changes speed depending on traffic and location."
-   }
-  ],
+  "prompt": "Identify the constant term in the algebraic expression $5x^2 - 3x + 8$.",
   "answer": {
-   "display": "The number of hours in a day",
-   "canonical": "0"
+   "display": "8",
+   "canonical": "8"
   },
   "hints": [
-   "A constant is a value that does not change regardless of the situation.",
-   "Think if the number of hours in a single day varies based on the person or the weather."
+   "A constant term in an algebraic expression is a fixed numerical value that does not involve any variable.",
+   "In $5x^2 - 3x + 8$, locate the term that does not contain $x$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
-     "math": "24",
-     "why": "The number of hours in a day is fixed and universal, hence a constant."
+     "math": "5x^2 - 3x + 8",
+     "why": "Write down the given algebraic expression."
+    },
+    {
+     "math": "5x^2, -3x",
+     "why": "Identify the variable terms that change as $x$ varies."
+    },
+    {
+     "math": "8",
+     "why": "Identify the term without any variable factor, which remains constant."
     }
    ],
-   "concept": "Constants vs Variables"
+   "concept": "A constant term is a term in an algebraic expression that has a fixed numerical value and does not contain any variables."
   },
-  "verify": "0",
-  "status": "unverified",
+  "verify": "(5*Symbol('x')**2 - 3*Symbol('x') + 8).subs(Symbol('x'), 0)",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q02",
@@ -94,11 +77,12 @@
    ],
    "concept": "Domain of a Variable"
   },
-  "verify": "False",
-  "status": "unverified",
+  "verify": "Rational(1,2).is_integer",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q03",
@@ -113,30 +97,31 @@
    "page": 1,
    "label": "1a"
   },
-  "prompt": "Write an algebraic expression for 'Five more than a number n'.",
+  "prompt": "Write an algebraic expression for 'Five more than a number $n$'.",
   "answer": {
-   "display": "n + 5",
+   "display": "$n + 5$",
    "canonical": "n + 5"
   },
   "hints": [
-   "'More than' suggests addition.",
-   "Start with n and add 5."
+   "'More than' indicates the addition operation.",
+   "Start with $n$ and add $5$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
      "math": "n + 5",
-     "why": "Translating the words 'more than' into the plus operation."
+     "why": "'Five more than $n$' means starting with the variable $n$ and adding $5$ to it."
     }
    ],
    "concept": "Algebraic translation"
   },
-  "verify": "n + 5",
-  "status": "unverified",
+  "verify": "Symbol('n') + 5",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q04",
@@ -151,34 +136,35 @@
    "page": 1,
    "label": "2"
   },
-  "prompt": "For the expression 5x - 3y + 7, identify the (coefficient of x, coefficient of y, constant term).",
+  "prompt": "For the expression $5x - 3y + 7$, identify the tuple $(\\text{coefficient of } x, \\text{coefficient of } y, \\text{constant term})$.",
   "answer": {
    "display": "(5, -3, 7)",
    "canonical": "(5, -3, 7)"
   },
   "hints": [
-   "The coefficient is the number multiplied by the variable.",
-   "The constant term is the number without a variable."
+   "The coefficient is the numerical factor multiplied by the variable in a term.",
+   "The constant term is the term that does not contain any variables."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
-     "math": "5x - 3y + 7",
-     "why": "Coefficients are the multipliers. The term 7 stands alone as a constant."
+     "math": "5x - 3y + 7 = 5 \\cdot x + (-3) \\cdot y + 7",
+     "why": "Rewrite the expression to explicitly show the multiplier for each variable."
     },
     {
      "math": "(5, -3, 7)",
-     "why": "The coefficient of x is 5, the coefficient of y is -3, and the constant is 7."
+     "why": "Extract the coefficient of $x$ as $5$, the coefficient of $y$ as $-3$, and the constant term as $7$."
     }
    ],
    "concept": "Terms and coefficients"
   },
-  "verify": "(5, -3, 7)",
-  "status": "unverified",
+  "verify": "((5*Symbol('x') - 3*Symbol('y') + 7).coeff(Symbol('x')), (5*Symbol('x') - 3*Symbol('y') + 7).coeff(Symbol('y')), (5*Symbol('x') - 3*Symbol('y') + 7).subs({Symbol('x'): 0, Symbol('y'): 0}))",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q05",
@@ -216,11 +202,12 @@
    ],
    "concept": "Collecting like terms"
   },
-  "verify": "5*a + b",
-  "status": "unverified",
+  "verify": "simplify(4*a - 3*b + 2*a + 5*b - a - b)",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q06",
@@ -303,11 +290,12 @@
    ],
    "concept": "Binomial expansion"
   },
-  "verify": "4*k**2 + 4*k + 1",
-  "status": "unverified",
+  "verify": "expand((2*k+1)**2)",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q08",
@@ -336,25 +324,30 @@
   "solution": {
    "steps": [
     {
-     "math": "5y \\ge 10 \\implies 10x + 5y = 100 \\implies 10x \\le 100 - 10",
-     "why": "Using the constraint on y to find the bound for x."
+     "math": "y \\ge 2 \\implies 5y \\ge 10",
+     "why": "Multiplying both sides of the constraint by 5."
+    },
+    {
+     "math": "10x + 5y = 100 \\implies 10x = 100 - 5y \\le 100 - 10 = 90",
+     "why": "Substituting the upper bound for 5y."
     },
     {
      "math": "10x \\le 90 \\implies x \\le 9",
-     "why": "Solving the inequality for x."
+     "why": "Dividing both sides by 10."
     },
     {
      "math": "x \\in \\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}",
-     "why": "Since x must be a non-negative count of apples."
+     "why": "Since x must be a non-negative integer representing a count of apples."
     }
    ],
    "concept": "Variable constraints"
   },
-  "verify": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+  "verify": "FiniteSet(0,1,2,3,4,5,6,7,8,9)",
   "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch01-introduction-to-algebraic-foundations-q09",

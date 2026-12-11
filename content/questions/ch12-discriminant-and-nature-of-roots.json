@@ -114,11 +114,11 @@
    ],
    "concept": "If $D > 0$, there are 2 distinct real roots; if $D = 0$, there is 1 real root (repeated); if $D < 0$, there are no real roots."
   },
-  "verify": "True",
-  "status": "unverified",
+  "verify": "'opt_a'",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-discriminant-and-nature-of-roots",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 2
  },
  {

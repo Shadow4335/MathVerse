@@ -16,25 +16,25 @@
     "id": "a",
     "text": "Quadrant I",
     "correct": false,
-    "explanation": "Quadrant I needs both coordinates positive."
+    "explanation": "Quadrant I requires both coordinates to be positive ($x > 0, y > 0$)."
    },
    {
     "id": "b",
     "text": "Quadrant II",
     "correct": false,
-    "explanation": "Quadrant II is (-,+): x negative but y positive."
+    "explanation": "Quadrant II requires $x < 0$ and $y > 0$."
    },
    {
     "id": "c",
     "text": "Quadrant III",
     "correct": true,
-    "explanation": "Both coordinates negative gives bottom-left."
+    "explanation": "Quadrant III contains points where both coordinates are negative ($x < 0, y < 0$)."
    },
    {
     "id": "d",
     "text": "Quadrant IV",
     "correct": false,
-    "explanation": "Quadrant IV is (+,-): x positive, y negative."
+    "explanation": "Quadrant IV requires $x > 0$ and $y < 0$."
    }
   ],
   "answer": {
@@ -42,8 +42,8 @@
    "canonical": "c"
   },
   "hints": [
-   "Look at the sign of each coordinate.",
-   "Both negative means left of and below the origin."
+   "Look at the sign of each coordinate in the point $(-5,-2)$.",
+   "A negative $x$-coordinate means moving left of the origin, and a negative $y$-coordinate means moving below the origin."
   ],
   "formulaIds": [
    "ch02-coordinate-displacement"
@@ -51,21 +51,22 @@
   "solution": {
    "steps": [
     {
-     "math": "x=-5<0,\\ y=-2<0",
-     "why": "Read both signs."
+     "math": "x = -5 < 0, \\quad y = -2 < 0",
+     "why": "Identify the signs of the $x$ and $y$ coordinates."
     },
     {
-     "math": "(-,-) \\Rightarrow \\text{Quadrant III}",
-     "why": "Bottom-left is quadrant III."
+     "math": "(-,-) \\implies \\text{Quadrant III}",
+     "why": "When both coordinates are negative, the point lies in Quadrant III."
     }
    ],
-   "concept": "Quadrant sign patterns: I (+,+), II (-,+), III (-,-), IV (+,-)."
+   "concept": "The Cartesian plane is divided into four quadrants based on signs: Quadrant I $(+,+)$, Quadrant II $(-,+)$, Quadrant III $(-,-)$, and Quadrant IV $(+,-)$."
   },
-  "verify": "c",
-  "status": "unverified",
+  "verify": "Piecewise((Symbol('a'), (Symbol('x') > 0) & (Symbol('y') > 0)), (Symbol('b'), (Symbol('x') < 0) & (Symbol('y') > 0)), (Symbol('c'), (Symbol('x') < 0) & (Symbol('y') < 0)), (Symbol('d'), (Symbol('x') > 0) & (Symbol('y') < 0))).subs({Symbol('x'): -5, Symbol('y'): -2})",
+  "status": "auto_verified",
   "chapter": 2,
   "lesson": "ch02-introduction-to-the-cartesian-plane",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch02-introduction-to-the-cartesian-plane-q02",

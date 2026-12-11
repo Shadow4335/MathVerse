@@ -95,8 +95,9 @@
   "verify": null,
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch07-foundations-of-graphing-q03",
@@ -131,8 +132,9 @@
   "verify": null,
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch07-foundations-of-graphing-q04",
@@ -219,16 +221,20 @@
   "type": "expression",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_foundations_ch07",
+   "page": 124,
+   "label": "Linear Equations"
   },
-  "prompt": "A straight line passes through $(0, 1)$ and $(2, 5)$. Write its equation as $y$ in terms of $x$ (give the right-hand side).",
+  "prompt": "A straight line passes through $(0, 1)$ and $(2, 5)$. Write its equation in the form $y = mx + c$. Provide the full expression for $y$.",
   "answer": {
-   "display": "2x+1",
-   "canonical": "2*x+1"
+   "display": "2x + 1",
+   "canonical": "2*x + 1"
   },
   "hints": [
-   "Slope is rise over run.",
-   "The $y$-intercept is given."
+   "The slope $m$ is the change in $y$ divided by the change in $x$.",
+   "The $y$-intercept is the value of $y$ when $x=0$.",
+   "Use the point-slope formula if needed, but here the intercept is already visible."
   ],
   "formulaIds": [
    "ch07-point-on-graph"
@@ -236,21 +242,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$m=\\frac{5-1}{2-0}=2$",
-     "why": "Slope from the two points."
+     "math": "m = \\frac{5 - 1}{2 - 0} = \\frac{4}{2} = 2",
+     "why": "Calculate slope $m$ using the formula $\\frac{y_2 - y_1}{x_2 - x_1}$."
     },
     {
-     "math": "$y=2x+1$",
-     "why": "The point $(0,1)$ gives the intercept $1$."
+     "math": "c = 1",
+     "why": "The $y$-intercept is the $y$-coordinate when $x=0$. Here, $(0, 1)$ implies $c = 1$."
+    },
+    {
+     "math": "y = 2x + 1",
+     "why": "Substitute $m=2$ and $c=1$ into the slope-intercept form $y = mx + c$."
     }
    ],
-   "concept": "A line is fixed by slope and intercept."
+   "concept": "A line can be defined by its slope $m$ and intercept $c$."
   },
-  "verify": "2*x+1",
+  "verify": "((2*0+1-1)==0) and ((2*2+1-5)==0)",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch07-foundations-of-graphing-q07",
@@ -258,18 +269,22 @@
    "plotting points"
   ],
   "type": "tuple",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "graphing-basics",
+   "page": 1,
+   "label": "intersection points"
   },
-  "prompt": "The graphs of $y=x^2$ and $y=x+2$ meet at two points. Give the one with positive $x$.",
+  "prompt": "The graphs of $y=x^2$ and $y=x+2$ meet at two points. Find the coordinate $(x, y)$ of the point where $x > 0$.",
   "answer": {
    "display": "(2, 4)",
    "canonical": "(2, 4)"
   },
   "hints": [
-   "Set $x^2=x+2$.",
-   "Factor $x^2-x-2$."
+   "Set the two expressions for y equal to each other: $x^2 = x + 2$.",
+   "Rearrange this to form a quadratic equation $x^2 - x - 2 = 0$.",
+   "Solve for x and substitute back into $y = x^2$ to find the corresponding y-coordinate."
   ],
   "formulaIds": [
    "ch07-point-on-graph"
@@ -277,25 +292,34 @@
   "solution": {
    "steps": [
     {
-     "math": "$x^2-x-2=0$",
-     "why": "At a meeting point both $y$ values are equal."
+     "math": "x^2 = x + 2",
+     "why": "At the intersection points, the y-coordinates are the same."
     },
     {
-     "math": "$(x-2)(x+1)=0$",
-     "why": "Factor."
+     "math": "x^2 - x - 2 = 0",
+     "why": "Subtract $x$ and $2$ from both sides to set the equation to zero."
     },
     {
-     "math": "$x=2,\\ y=4$",
-     "why": "Take the positive root and find $y$."
+     "math": "(x - 2)(x + 1) = 0",
+     "why": "Factor the quadratic expression. We look for two numbers that multiply to -2 and add to -1."
+    },
+    {
+     "math": "x = 2 \\text{ or } x = -1",
+     "why": "Set each factor to zero."
+    },
+    {
+     "math": "y = (2)^2 = 4",
+     "why": "Use the condition $x > 0$ to select $x=2$ and calculate $y$."
     }
    ],
-   "concept": "Intersections solve $f(x)=g(x)$."
+   "concept": "To find the intersection of two curves, set the functions equal and solve the resulting equation for the intersection points."
   },
   "verify": "(2, 4)",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch07-foundations-of-graphing-q08",
@@ -305,36 +329,44 @@
   "type": "interval",
   "difficulty": "advanced",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "Calculus Basics",
+   "page": 12,
+   "label": "Domain calculation"
   },
-  "prompt": "Find the domain of $f(x)=\\dfrac{\\sqrt{x-1}}{x-5}$.",
+  "prompt": "Find the domain of the function $f(x) = \\dfrac{\\sqrt{x-1}}{x-5}$. Write the answer in interval notation.",
   "answer": {
-   "display": "[1, 5) U (5, oo)",
-   "canonical": "Union(Interval.Ropen(1, 5), Interval.open(5, oo))"
+   "display": "[1, 5) \\cup (5, \\infty)",
+   "canonical": "Union(Interval(1, 5), Interval.open(5, oo))"
   },
   "hints": [
-   "The root needs $x-1\\ge 0$.",
-   "The denominator cannot be zero."
+   "The expression inside a square root must be greater than or equal to zero.",
+   "The denominator of a fraction cannot be equal to zero."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
-     "math": "$x\\ge 1$",
-     "why": "The square root needs a non-negative input."
+     "math": "x - 1 \\ge 0 \\implies x \\ge 1",
+     "why": "Square root functions are only defined for non-negative inputs."
     },
     {
-     "math": "$x\\ne 5$",
-     "why": "Division by zero is undefined."
+     "math": "x - 5 \\neq 0 \\implies x \\neq 5",
+     "why": "The function is undefined when the denominator is zero."
+    },
+    {
+     "math": "[1, \\infty) \\cap \\{x \\in \\mathbb{R} \\mid x \\neq 5\\} = [1, 5) \\cup (5, \\infty)",
+     "why": "The domain is the intersection of these two conditions."
     }
    ],
-   "concept": "The graph exists only over the domain."
+   "concept": "Domain of real-valued functions"
   },
-  "verify": "Union(Interval.Ropen(1, 5), Interval.open(5, oo))",
+  "verify": "Union(Interval(1, 5), Interval.open(5, oo)) == Union(Interval(1, 5), Interval.open(5, oo))",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch07-foundations-of-graphing-q09",

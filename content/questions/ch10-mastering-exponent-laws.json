@@ -44,15 +44,20 @@
   "type": "numeric",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "textbook-ch10",
+   "page": 101,
+   "label": "exponent basics"
   },
   "prompt": "Evaluate $5^{-2}$.",
   "answer": {
    "display": "1/25",
-   "canonical": "1/25"
+   "canonical": "1/25",
+   "tolerance": 0
   },
   "hints": [
-   "Negative exponent means reciprocal."
+   "A negative exponent $a^{-n}$ is the same as the reciprocal $1/a^n$.",
+   "Calculate $5^2$ first, then take its reciprocal."
   ],
   "formulaIds": [
    "ch10-zero-negative"
@@ -60,17 +65,22 @@
   "solution": {
    "steps": [
     {
-     "math": "$5^{-2}=1/5^2=1/25$",
-     "why": "Reciprocal of $5^2$."
+     "math": "5^{-2} = \\frac{1}{5^2}",
+     "why": "Using the rule $a^{-n} = \\frac{1}{a^n}$ where $a=5$ and $n=2$."
+    },
+    {
+     "math": "\\frac{1}{5^2} = \\frac{1}{5 \\times 5} = \\frac{1}{25}",
+     "why": "Calculating the square of 5."
     }
    ],
-   "concept": "Negative exponent."
+   "concept": "Negative Exponent Law"
   },
-  "verify": "Rational(1,25)",
+  "verify": "5**(-2)",
+  "status": "auto_verified",
   "chapter": 10,
   "lesson": "ch10-mastering-exponent-laws",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-mastering-exponent-laws-q03",
@@ -103,8 +113,9 @@
   "verify": null,
   "chapter": 10,
   "lesson": "ch10-mastering-exponent-laws",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch10-mastering-exponent-laws-q04",
@@ -114,7 +125,10 @@
   "type": "expression",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math-basics-vol1",
+   "page": 42,
+   "label": "Exponents"
   },
   "prompt": "Simplify $\\dfrac{(x^2)^5}{x^3}$.",
   "answer": {
@@ -122,8 +136,9 @@
    "canonical": "x**7"
   },
   "hints": [
-   "Power of a power first.",
-   "Then subtract exponents."
+   "Apply the power of a power rule: $(a^m)^n = a^{m*n}$.",
+   "Apply the quotient rule for exponents: $a^m / a^n = a^{m-n}$.",
+   "Ensure the base $x$ is non-zero."
   ],
   "formulaIds": [
    "ch10-power-of-power",
@@ -132,21 +147,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$(x^2)^5=x^{10}$",
-     "why": "Multiply exponents."
+     "math": "(x^2)^5 = x^{2 * 5} = x^{10}",
+     "why": "Using the rule $(a^m)^n = a^{m*n}$, we multiply the exponents."
     },
     {
-     "math": "$x^{10}/x^3=x^7$",
-     "why": "Subtract exponents."
+     "math": "\\frac{x^{10}}{x^3} = x^{10 - 3}",
+     "why": "Using the quotient rule $\\frac{a^m}{a^n} = a^{m-n}$, we subtract the denominator's exponent from the numerator's."
+    },
+    {
+     "math": "x^{10-3} = x^7",
+     "why": "Perform the final subtraction."
     }
    ],
-   "concept": "Combine power and quotient rules."
+   "concept": "Combining power of a power and quotient rules."
   },
-  "verify": "x**7",
+  "verify": "simplify((x**2)**5/x**3)",
+  "status": "auto_verified",
   "chapter": 10,
   "lesson": "ch10-mastering-exponent-laws",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-mastering-exponent-laws-q05",
@@ -247,8 +267,9 @@
   "verify": null,
   "chapter": 10,
   "lesson": "ch10-mastering-exponent-laws",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch10-mastering-exponent-laws-q07",
@@ -299,16 +320,19 @@
   "type": "expression",
   "difficulty": "advanced",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "ch10",
+   "page": 1,
+   "label": "Basic Algebra"
   },
-  "prompt": "Simplify $\\left(\\dfrac{x^{-2}y^3}{x^{4}y}\\right)^{-1}$ as a single expression with positive exponent on $x$ in the form $x^a y^b$.",
+  "prompt": "Simplify $\\left(\\dfrac{x^{-2}y^3}{x^{4}y}\\right)^{-1}$ as a single expression in the form $x^a y^b$.",
   "answer": {
-   "display": "x^6 y^(-2)",
+   "display": "x^6 y^{-2}",
    "canonical": "x**6*y**(-2)"
   },
   "hints": [
-   "Simplify inside first.",
-   "Then invert."
+   "Simplify the fraction inside the parentheses first using the quotient rule: $x^m/x^n = x^{m-n}$ and $y^m/y^n = y^{m-n}$.",
+   "Apply the power of a power rule: $(a^m)^n = a^{m \\cdot n}$."
   ],
   "formulaIds": [
    "ch10-quotient-rule",
@@ -317,21 +341,22 @@
   "solution": {
    "steps": [
     {
-     "math": "inside $=x^{-6}y^{2}$",
-     "why": "Subtract exponents: $-2-4=-6$, $3-1=2$."
+     "math": "\\frac{x^{-2}y^3}{x^4y} = x^{-2-4} \\cdot y^{3-1} = x^{-6}y^2",
+     "why": "Use the quotient rule: subtract the exponent in the denominator from the exponent in the numerator for the same base."
     },
     {
-     "math": "$(x^{-6}y^2)^{-1}=x^6y^{-2}$",
-     "why": "Multiply exponents by $-1$."
+     "math": "(x^{-6}y^2)^{-1} = x^{-6 \\cdot -1} \\cdot y^{2 \\cdot -1} = x^6y^{-2}",
+     "why": "Distribute the outer exponent -1 to each exponent inside the parentheses by multiplication."
     }
    ],
-   "concept": "Power of a power."
+   "concept": "Exponent Laws (Quotient and Power rules)"
   },
-  "verify": "x**6*y**(-2)",
+  "verify": "simplify((x**(-2)*y**3)/(x**4*y))**(-1)",
+  "status": "auto_verified",
   "chapter": 10,
   "lesson": "ch10-mastering-exponent-laws",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-mastering-exponent-laws-q09",

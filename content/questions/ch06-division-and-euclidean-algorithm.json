@@ -9,31 +9,46 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "When $95$ is divided by $12$, what is the quotient?",
+  "prompt": "Using the Division Algorithm, find the quotient $q$ when $a = 95$ is divided by $b = 12$.",
   "answer": {
    "display": "7",
    "canonical": "7"
   },
   "hints": [
-   "How many full 12s fit in 95?"
+   "Recall the formula $a = bq + r$, where $0 \\le r < b$.",
+   "Check multiples of 12 like $12 \\times 7$ and $12 \\times 8$.",
+   "The quotient is the largest integer $q$ such that $12q \\le 95$."
   ],
   "formulaIds": [
-   "ch06-division-algorithm"
+   "division-algorithm"
   ],
   "solution": {
    "steps": [
     {
-     "math": "$95=12(7)+11$",
-     "why": "84 is the largest multiple of 12 not exceeding 95."
+     "math": "$a = 95, b = 12$",
+     "why": "First, we identify the dividend $a$ and the divisor $b$ from the problem statement."
+    },
+    {
+     "math": "$12 \\times 7 = 84$",
+     "why": "Multiplying 12 by 7 gives 84. This is the largest multiple of 12 that is less than or equal to 95 because the next multiple, 96, is greater than 95."
+    },
+    {
+     "math": "$95 = 12(7) + 11$",
+     "why": "By writing 95 in the form $a = bq + r$, we find that 12 goes into 95 seven times with a remainder of 11 ($95 - 84 = 11$)."
+    },
+    {
+     "math": "$q = 7$",
+     "why": "Since $q$ is the integer that represents how many full groups of 12 fit into 95, $q = 7$."
     }
    ],
-   "concept": "Quotient counts full groups."
+   "concept": "In Euclidean division, the quotient represents the number of times the divisor fits completely into the dividend."
   },
-  "verify": "95//12",
+  "verify": "floor(Rational(95, 12))",
+  "status": "auto_verified",
   "chapter": 6,
   "lesson": "ch06-division-and-euclidean-algorithm",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch06-division-and-euclidean-algorithm-q02",
@@ -130,8 +145,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-division-and-euclidean-algorithm",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-division-and-euclidean-algorithm-q04",
@@ -246,8 +262,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-division-and-euclidean-algorithm",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-division-and-euclidean-algorithm-q07",

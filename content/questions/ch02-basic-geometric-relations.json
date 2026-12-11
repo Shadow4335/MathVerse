@@ -105,8 +105,9 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-basic-geometric-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch02-basic-geometric-relations-q04",
@@ -203,8 +204,9 @@
   "verify": null,
   "chapter": 2,
   "lesson": "ch02-basic-geometric-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch02-basic-geometric-relations-q06",
@@ -222,7 +224,8 @@
    "canonical": "6"
   },
   "hints": [
-   "Set the distance equal to 5 and square."
+   "Apply the distance formula between $(x,0)$ and $(3,4)$ and set it equal to 5.",
+   "Square both sides to eliminate the square root and solve the resulting quadratic equation for $x$."
   ],
   "formulaIds": [
    "ch02-distance-formula"
@@ -230,21 +233,38 @@
   "solution": {
    "steps": [
     {
-     "math": "(x-3)^2+16=25",
-     "why": "Square the distance condition."
+     "math": "\\sqrt{(x-3)^2 + (0-4)^2} = 5",
+     "why": "Apply the distance formula $d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$ between $(x,0)$ and $(3,4)$."
     },
     {
-     "math": "x-3=\\pm3\\Rightarrow x=6 \\text{ (since } x>3)",
-     "why": "Pick the root with $x>3$."
+     "math": "(x-3)^2 + 16 = 25",
+     "why": "Square both sides to clear the radical, evaluating $(-4)^2 = 16$ and $5^2 = 25$."
+    },
+    {
+     "math": "(x-3)^2 = 9",
+     "why": "Subtract 16 from both sides."
+    },
+    {
+     "math": "x - 3 = \\pm 3",
+     "why": "Take the square root of both sides."
+    },
+    {
+     "math": "x = 6 \\text{ or } x = 0",
+     "why": "Add 3 to both possible values."
+    },
+    {
+     "math": "x = 6",
+     "why": "Select $x = 6$ since the problem specifies $x > 3$."
     }
    ],
    "concept": "Distance equations give quadratics."
   },
-  "verify": "6",
+  "verify": "max(solve((x - 3)**2 + (0 - 4)**2 - 5**2, x))",
+  "status": "auto_verified",
   "chapter": 2,
   "lesson": "ch02-basic-geometric-relations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch02-basic-geometric-relations-q07",

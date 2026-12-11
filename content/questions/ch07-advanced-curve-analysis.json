@@ -9,13 +9,15 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "A 12 km route is driven at speed $v$ km/h, so $T(v)=\\dfrac{12}{v}$. Find $T(6)$ in hours.",
+  "prompt": "A 12 km route is driven at speed $v$ km/h, so $T(v) = \\dfrac{12}{v}$. Find $T(6)$ in hours.",
   "answer": {
    "display": "2",
-   "canonical": "2"
+   "canonical": "2",
+   "tolerance": 0
   },
   "hints": [
-   "Divide 12 by 6."
+   "Identify the function $T(v)$ which is $\\frac{12}{v}$.",
+   "Substitute 6 in place of $v$ in the formula."
   ],
   "formulaIds": [
    "ch07-reciprocal-asymptotes"
@@ -23,17 +25,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$T(6)=12/6=2$",
-     "why": "Substitute $v=6$."
+     "math": "$T(v) = \\frac{12}{v}$",
+     "why": "This is the given function for time taken based on speed."
+    },
+    {
+     "math": "$T(6) = \\frac{12}{6}$",
+     "why": "Substitute the given speed $v=6$ km/h into the function."
+    },
+    {
+     "math": "$T(6) = 2$",
+     "why": "Perform the division 12 divided by 6, which equals 2."
     }
    ],
-   "concept": "Reciprocal model."
+   "concept": "Reciprocal model"
   },
   "verify": "12/6",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch07-advanced-curve-analysis-q02",
@@ -68,8 +79,9 @@
   "verify": null,
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch07-advanced-curve-analysis-q03",
@@ -130,8 +142,9 @@
   "verify": null,
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch07-advanced-curve-analysis-q04",
@@ -230,7 +243,8 @@
    "canonical": "(x-3)**2+1"
   },
   "hints": [
-   "Right by $h$ replaces $x$ with $x-h$."
+   "To shift a graph right by $h$ units, we replace $x$ with $x-h$.",
+   "To shift a graph up by $k$ units, we add $k$ to the entire function."
   ],
   "formulaIds": [
    "ch07-shift-rule"
@@ -238,21 +252,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$(x-3)^2$",
-     "why": "Right shift by 3."
+     "math": "f(x) = x^2",
+     "why": "Define the parent function."
     },
     {
-     "math": "$(x-3)^2+1$",
-     "why": "Up shift by 1."
+     "math": "f(x-3) = (x-3)^2",
+     "why": "A horizontal shift of 3 units to the right replaces $x$ with $x-3$."
+    },
+    {
+     "math": "f(x-3) + 1 = (x-3)^2 + 1",
+     "why": "A vertical shift of 1 unit upward involves adding 1 to the function value."
     }
    ],
-   "concept": "$y=f(x-h)+k$."
+   "concept": "Translation of functions: $y = f(x-h) + k$"
   },
-  "verify": "(x-3)**2+1",
+  "verify": "(x - 3)**2 + 1",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch07-advanced-curve-analysis-q07",
@@ -296,37 +315,48 @@
    "interpretation"
   ],
   "type": "interval",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Find the range of $f(x)=x^2+1$.",
+  "prompt": "Find the range of the function $f(x) = x^2 + 1$ for all real values of $x$.",
   "answer": {
-   "display": "[1, oo)",
+   "display": "[1, \\infty)",
    "canonical": "Interval(1, oo)"
   },
   "hints": [
-   "The smallest value of $x^2$ is 0."
+   "The square of any real number is at least zero, so $x^2 \\ge 0$.",
+   "What is the smallest value the expression $x^2 + 1$ can take?",
+   "As $x$ becomes very large, does the function have an upper limit?"
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
-     "math": "$x^2\\ge0$",
-     "why": "Squares are non-negative."
+     "math": "$x^2 \\ge 0$",
+     "why": "The square of any real number is always non-negative (0 or positive)."
     },
     {
-     "math": "$f\\ge1$",
-     "why": "Add 1; $1$ is reached at $x=0$ and larger values too."
+     "math": "$x^2 + 1 \\ge 0 + 1$",
+     "why": "Adding 1 to both sides of the inequality $x^2 \\ge 0$ creates our function expression and shows the lowest possible value."
+    },
+    {
+     "math": "$f(x) \\ge 1$",
+     "why": "This inequality tells us that the output of the function never drops below 1."
+    },
+    {
+     "math": "$\\lim_{x \\to \\pm\\infty} (x^2 + 1) = \\infty$",
+     "why": "As $x$ increases or decreases significantly, $x^2$ grows without bound, meaning there is no maximum value."
     }
    ],
-   "concept": "Range comes from the minimum and the direction of the graph."
+   "concept": "The range is the set of all possible y-values. For a parabola opening upwards, the range starts from the minimum (the vertex) and extends to positive infinity."
   },
   "verify": "Interval(1, oo)",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch07-advanced-curve-analysis-q09",

@@ -58,8 +58,9 @@
   "verify": null,
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch15-advanced-transformations-and-symmetry-q02",
@@ -94,8 +95,9 @@
   "verify": null,
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch15-advanced-transformations-and-symmetry-q03",
@@ -177,15 +179,17 @@
   "type": "interval",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "ch15",
+   "label": "ch15"
   },
-  "prompt": "$L(t)$ has domain $[0,6]$. Find the domain of $g(t)=\\tfrac12L(t-1)+2$.",
+  "prompt": "The function $L(t)$ is defined on the domain $[0, 6]$. Determine the domain of the transformed function $g(t) = \\frac{1}{2}L(t-1) + 2$.",
   "answer": {
    "display": "[1, 7]",
    "canonical": "Interval(1, 7)"
   },
   "hints": [
-   "Need $0\\le t-1\\le6$."
+   "The inner expression $(t-1)$ must fall within the original domain of $L$."
   ],
   "formulaIds": [
    "ch15-combined-transformation"
@@ -193,21 +197,22 @@
   "solution": {
    "steps": [
     {
-     "math": "0\\le t-1\\le6",
-     "why": "The bracket must lie in the domain of $L$."
+     "math": "0 \\le t - 1 \\le 6",
+     "why": "The input to the function $L$ must be within the defined domain $[0, 6]$."
     },
     {
-     "math": "1\\le t\\le7",
-     "why": "Add 1 throughout."
+     "math": "1 \\le t \\le 7",
+     "why": "By adding 1 to all sides of the inequality, we find the range of valid inputs $t$."
     }
    ],
-   "concept": "Domain shifts right by $h$."
+   "concept": "Domain shift"
   },
-  "verify": "Interval(1, 7)",
+  "verify": "Interval(0,6) + 1",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch15-advanced-transformations-and-symmetry-q06",
@@ -217,15 +222,20 @@
   "type": "expression",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "manual",
+   "page": 1,
+   "label": "basic transformation theory"
   },
   "prompt": "Starting from $f(x)=x^2$, shift right 1, then halve every output, then add 2. Write the final function.",
   "answer": {
-   "display": "$\\tfrac12(x-1)^2+2$",
+   "display": "\\frac{1}{2}(x-1)^2+2",
    "canonical": "(x-1)**2/2+2"
   },
   "hints": [
-   "Stages: $f(x-1)$, then $\\tfrac12f(x-1)$, then $+2$."
+   "A shift to the right by 1 replaces $x$ with $(x-1)$.",
+   "Halving every output multiplies the entire function by $1/2$.",
+   "Adding 2 happens after the halving process."
   ],
   "formulaIds": [
    "ch15-combined-transformation"
@@ -234,20 +244,25 @@
    "steps": [
     {
      "math": "f(x-1)=(x-1)^2",
-     "why": "Inside shift."
+     "why": "A shift right by $h$ units is represented as $f(x-h)$."
     },
     {
-     "math": "\\tfrac12(x-1)^2+2",
-     "why": "Halve, then add 2."
+     "math": "\\frac{1}{2}f(x-1)=\\frac{1}{2}(x-1)^2",
+     "why": "Halving the output scales the entire function value by $1/2$."
+    },
+    {
+     "math": "\\frac{1}{2}(x-1)^2+2",
+     "why": "Adding 2 to the output shifts the graph upward."
     }
    ],
-   "concept": "Build one stage at a time."
+   "concept": "Transformation of graphs"
   },
-  "verify": "(x-1)**2/2+2",
+  "verify": "(x-1)**2/2 + 2",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch15-advanced-transformations-and-symmetry-q07",

@@ -139,8 +139,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-calculating-gcd-and-lcm",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-calculating-gcd-and-lcm-q04",
@@ -255,8 +256,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-calculating-gcd-and-lcm",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-calculating-gcd-and-lcm-q07",

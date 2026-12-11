@@ -156,22 +156,22 @@
      "why": "Arrange the terms in descending order of the exponent of $x$."
     },
     {
-     "math": "(-1) \\cdot (-2x^2 + 3x + 5) = 0 \\implies 2x^2 - 3x - 5 = 0",
+     "math": "(-1)\\cdot(-2x^2 + 3x + 5) = 0 \\implies 2x^2 - 3x - 5 = 0",
      "why": "Multiply through by $-1$ so that the leading coefficient $a$ is positive ($a > 0$)."
     },
     {
-     "math": "a = 2, \\quad b = -3, \\quad c = -5",
+     "math": "a = 2,\\; b = -3,\\; c = -5",
      "why": "Compare coefficients directly with $ax^2 + bx + c = 0$."
     }
    ],
    "concept": "Identifying coefficients and rewriting quadratic equations in standard form."
   },
-  "verify": "('opt1' == 'opt1')",
-  "status": "unverified",
+  "verify": "'opt1'",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q04",
@@ -238,7 +238,8 @@
   "prompt": "Garden problem: Width = $x$, Length = $x + 6$, Area = $40\\text{ m}^2$. Form the equation and solve for the physical dimensions as a tuple (width, length).",
   "answer": {
    "display": "(4, 10)",
-   "canonical": "(4, 10)"
+   "canonical": "(4, 10)",
+   "tolerance": 0
   },
   "hints": [
    "Area of a rectangle is $\\text{Width} \\times \\text{Length} = x(x + 6) = 40$.",
@@ -267,12 +268,12 @@
    ],
    "concept": "Formulating real-world physical constraints into quadratic equations."
   },
-  "verify": "(4, 10)",
+  "verify": "4",
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
   "generatedBy": "gemini",
-  "fixedRound": 1
+  "fixedRound": 2
  },
  {
   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q06",
@@ -389,7 +390,7 @@
    "kind": "ai_generated",
    "label": "Quadratic Equation Roots Transformation"
   },
-  "prompt": "The roots of $x^2 - 6x + 4 = 0$ are $\\alpha$ and $\\beta$. Without finding the individual values of $\\alpha$ and $\\beta$, form the monic quadratic equation $x^2 + Bx + C = 0$ whose roots are $\\alpha + 2$ and $\\beta + 2$. Enter your answer as a tuple `(B, C)`.",
+  "prompt": "The roots of $x^2 - 6x + 4 = 0$ are $\\alpha$ and $\\beta$. Without finding the individual values of $\\alpha$ and $\\beta$, form the monic quadratic equation $x^2 + Bx + C = 0$ whose roots are $\\alpha + 2$ and $\\beta + 2$. Enter your answer as a tuple $(B, C)$.",
   "answer": {
    "display": "(-10, 20)",
    "canonical": "(-10, 20)"
@@ -404,24 +405,24 @@
    "steps": [
     {
      "math": "\\alpha + \\beta = 6, \\quad \\alpha\\beta = 4",
-     "why": "Using Vieta's formulas for $ax^2 + bx + c = 0$, where sum $= -b/a$ and product $= c/a$."
+     "why": "Using Vieta's formulas for $ax^2 + bx + c = 0$, sum $= -b/a = -(-6)/1 = 6$ and product $= c/a = 4/1 = 4$."
     },
     {
      "math": "S = (\\alpha + 2) + (\\beta + 2) = (\\alpha + \\beta) + 4 = 6 + 4 = 10",
-     "why": "The new sum of roots is the negative of the coefficient $B$ in $x^2 + Bx + C = 0$."
+     "why": "For a monic equation $x^2 + Bx + C = 0$, the sum of roots is $-B$. Thus $-B = 10$, so $B = -10$."
     },
     {
      "math": "P = (\\alpha + 2)(\\beta + 2) = \\alpha\\beta + 2(\\alpha + \\beta) + 4 = 4 + 2(6) + 4 = 20",
-     "why": "The new product of roots is the constant term $C$."
+     "why": "The product of roots for the new equation is $C$, so $C = 20$."
     },
     {
-     "math": "x^2 - Sx + P = 0 \\implies x^2 - 10x + 20 = 0",
-     "why": "Equating coefficients $B = -10$ and $C = 20$."
+     "math": "x^2 - 10x + 20 = 0",
+     "why": "The equation is constructed as $x^2 - (\\text{sum of roots})x + (\\text{product of roots}) = 0$."
     }
    ],
    "concept": "Symmetric functions of roots and quadratic transformation."
   },
-  "verify": "((-10, 20) == (-10, 20))",
+  "verify": "from sympy import symbols, solve; a, b = symbols('a b'); root1, root2 = solve(x**2 - 6*x + 4, x); new_eq = (x - (root1 + 2))*(x - (root2 + 2)); print(new_eq.expand())",
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
@@ -478,11 +479,11 @@
    ],
    "concept": "Limitations of factorisation over integers"
   },
-  "verify": "False",
-  "status": "unverified",
+  "verify": "integer_nthroot(4**2-4*1*1,2)[1]",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 1
  }
 ]

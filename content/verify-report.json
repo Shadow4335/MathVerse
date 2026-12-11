@@ -1,219 +1,15 @@
 {
  "problems": [
   {
-   "id": "ch01-applications-of-algebra-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "4",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-applications-of-algebra-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "9",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-applications-of-algebra-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "4951",
-   "key": "official"
-  },
-  {
-   "id": "ch01-applications-of-algebra-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(11/4, 13/8)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-applications-of-algebra-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(0, 1)",
-   "key": "official"
-  },
-  {
-   "id": "ch01-introduction-to-algebraic-foundations-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "0",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-introduction-to-algebraic-foundations-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "false",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-introduction-to-algebraic-foundations-q03",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "n + 5",
-   "key": "ai_adapted"
-  },
-  {
-   "id": "ch01-introduction-to-algebraic-foundations-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(5, -3, 7)",
-   "key": "ai_adapted"
-  },
-  {
-   "id": "ch01-introduction-to-algebraic-foundations-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "5*a + b",
-   "key": "ai_adapted"
-  },
-  {
-   "id": "ch01-introduction-to-algebraic-foundations-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "4*k**2 + 4*k + 1",
-   "key": "ai_adapted"
-  },
-  {
    "id": "ch01-introduction-to-algebraic-foundations-q08",
    "detail": "verify only restates the answer (no independent computation)",
    "canonical": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
    "key": "ai_generated"
   },
   {
-   "id": "ch01-simplification-and-operations-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "3*x + 7*y - 6*z",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-simplification-and-operations-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-a + 9*b",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-simplification-and-operations-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x**2 + 7*x + 10",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-simplification-and-operations-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x**3 - 9*x**2 + 27*x - 27",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-simplification-and-operations-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "{-2, 2}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch01-solving-linear-equations-q04",
-   "detail": "error: TypeError: 'bool' object is not iterable",
-   "canonical": "(3, 2)",
-   "key": "ai_adapted"
-  },
-  {
-   "id": "ch01-solving-linear-equations-q07",
-   "detail": "error: ValueError: forbidden token in verify expression",
-   "canonical": "(9, -3, -6)",
-   "key": "ai_adapted"
-  },
-  {
-   "id": "ch01-solving-linear-equations-q09",
-   "detail": "error: ValueError: Unknown argument 'True'",
-   "canonical": "Interval.open(-oo, 10)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-basic-geometric-relations-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "6",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-equations-of-lines-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "3*x - 2",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-equations-of-lines-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-2*x + 7",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-equations-of-lines-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-2*x + 3",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-equations-of-lines-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "3/2",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-introduction-to-the-cartesian-plane-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "c",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-relationships-between-lines-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "3",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-relationships-between-lines-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-3/2",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-relationships-between-lines-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "3*x - 5",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch02-relationships-between-lines-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-x/2 + 5",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch03-basics-of-circle-equations-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(5, -2)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch03-geometry-of-points-and-lines-q04",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "0",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch03-geometry-of-points-and-lines-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval.open(-5, 5)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch03-tangents-to-circles-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-3/4",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch04-combinations-and-repeated-objects-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x*(x-1)/2",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch04-permutations-and-factorials-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x*(x-1)",
    "key": "ai_generated"
   },
   {
@@ -223,27 +19,9 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch05-introduction-to-counting-principles-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "true",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch06-division-and-euclidean-algorithm-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "7",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch06-fundamental-theorem-of-arithmetic-q06",
    "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "7",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch06-fundamental-theorem-of-arithmetic-q08",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "4",
    "key": "ai_generated"
   },
   {
@@ -266,8 +44,8 @@
   },
   {
    "id": "ch07-foundations-of-graphing-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "2*x+1",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "canonical": "2*x + 1",
    "key": "ai_generated"
   },
   {
@@ -278,14 +56,8 @@
   },
   {
    "id": "ch07-foundations-of-graphing-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Union(Interval.Ropen(1, 5), Interval.open(5, oo))",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch07-interpreting-graph-features-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval.open(-oo, 3)",
+   "detail": "error: ValueError: Unknown argument 'True'",
+   "canonical": "Union(Interval(1, 5), Interval.open(5, oo))",
    "key": "ai_generated"
   },
   {
@@ -295,20 +67,14 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch08-basics-of-inequalities-q03",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval.Ropen(-2, 4)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch08-quadratic-inequalities-q04",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'False'",
    "canonical": "Union(Interval.open(-oo, 2), Interval.open(5, oo))",
    "key": "ai_generated"
   },
   {
    "id": "ch08-quadratic-inequalities-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'False'",
    "canonical": "Interval(-2, 3)",
    "key": "ai_generated"
   },
@@ -320,7 +86,7 @@
   },
   {
    "id": "ch08-quadratic-inequalities-q08",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'False'",
    "canonical": "Interval.open(1, 3)",
    "key": "ai_generated"
   },
@@ -338,14 +104,8 @@
   },
   {
    "id": "ch08-solving-linear-inequalities-q06",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "{-1, 0, 1, 2}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-solving-linear-inequalities-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(13, oo)",
    "key": "ai_generated"
   },
   {
@@ -355,45 +115,21 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch09-analytical-methods-for-evaluating-limits-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "1/4",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch09-analytical-methods-for-evaluating-limits-q09",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave True, canonical 1/6",
    "canonical": "1/6",
    "key": "ai_generated"
   },
   {
    "id": "ch10-advanced-logarithms-and-practical-applications-q07",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'True'",
    "canonical": "Interval.open(-1, 8)",
    "key": "ai_generated"
   },
   {
    "id": "ch10-advanced-logarithms-and-practical-applications-q08",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'False'",
    "canonical": "Interval.open(0, Rational(1,4))",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch10-mastering-exponent-laws-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "1/25",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch10-mastering-exponent-laws-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x**7",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch10-mastering-exponent-laws-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x**6*y**(-2)",
    "key": "ai_generated"
   },
   {
@@ -403,14 +139,8 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch10-understanding-logarithms-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval.open(9, oo)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch10-understanding-logarithms-q08",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave False, canonical (1+3*a)/3",
    "canonical": "(1+3*a)/3",
    "key": "ai_generated"
   },
@@ -428,8 +158,8 @@
   },
   {
    "id": "ch12-applications-and-quadratic-word-problems-q03",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x**2 + x - 156",
+   "detail": "mismatch: verify gave Eq(x**2 + x - 156, 0), canonical opt_a",
+   "canonical": "opt_a",
    "key": "ai_generated"
   },
   {
@@ -439,45 +169,21 @@
    "key": "official"
   },
   {
-   "id": "ch12-applications-and-quadratic-word-problems-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "2 + sqrt(110)/5",
-   "key": "official"
-  },
-  {
    "id": "ch12-completing-the-square-and-the-quadratic-formula-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: forbidden token in verify expression",
    "canonical": "(4, 10)",
    "key": "official"
   },
   {
-   "id": "ch12-completing-the-square-and-the-quadratic-formula-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-2 + 2*sqrt(6)",
-   "key": "official"
-  },
-  {
-   "id": "ch12-discriminant-and-nature-of-roots-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "opt_a",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave o*p*t, canonical opt1",
    "canonical": "opt1",
    "key": "ai_generated"
   },
   {
    "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q04",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave False, canonical -2*(x - 3)**2 + 8",
    "canonical": "-2*(x - 3)**2 + 8",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q03",
-   "detail": "mismatch: verify gave True, canonical opt1",
-   "canonical": "opt1",
    "key": "ai_generated"
   },
   {
@@ -488,38 +194,8 @@
   },
   {
    "id": "ch12-introduction-to-quadratic-equations-and-factoris-q08",
-   "detail": "error: TypeError: 'bool' object is not iterable",
+   "detail": "error: ValueError: forbidden token in verify expression",
    "canonical": "(-10, 20)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q09",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "false",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-relationships-between-roots-and-coefficients-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "opt_a",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-relationships-between-roots-and-coefficients-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "{-1, 6}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-relationships-between-roots-and-coefficients-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "1",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-relationships-between-roots-and-coefficients-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(p**2 - 2*q)/q**2",
    "key": "ai_generated"
   },
   {
@@ -535,32 +211,20 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch12-relationships-between-roots-and-coefficients-q09",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "true",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-classification-of-functions-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "true",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch13-classification-of-functions-q02",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "false",
    "key": "ai_generated"
   },
   {
    "id": "ch13-classification-of-functions-q06",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'True'",
    "canonical": "Interval(1, oo)",
    "key": "ai_generated"
   },
   {
    "id": "ch13-classification-of-functions-q10",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave True, canonical (x-1)/2",
    "canonical": "(x-1)/2",
    "key": "ai_generated"
   },
@@ -577,21 +241,9 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch13-introduction-to-functions-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "{0, 1, 4}",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch13-introduction-to-functions-q09",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: Unknown argument 'True'",
    "canonical": "Interval.open(-oo, 5)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-introduction-to-functions-q10",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(-oo, 3)",
    "key": "ai_generated"
   },
   {
@@ -601,26 +253,14 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch13-properties-of-relations-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "5",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch13-properties-of-relations-q05",
    "detail": "verify only restates the answer (no independent computation)",
    "canonical": "false",
    "key": "ai_generated"
   },
   {
-   "id": "ch13-properties-of-relations-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "4",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch13-properties-of-relations-q09",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "{(2, 1), (3, 2)}",
    "key": "ai_generated"
   },
@@ -638,7 +278,7 @@
   },
   {
    "id": "ch14-introduction-to-patterns-and-sequences-q06",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave True, canonical false",
    "canonical": "false",
    "key": "ai_generated"
   },
@@ -650,13 +290,13 @@
   },
   {
    "id": "ch14-summation-techniques-q08",
-   "detail": "mismatch: verify gave 0, canonical n*(n+1)*(n+2)/3",
+   "detail": "mismatch: verify gave True, canonical n*(n+1)*(n+2)/3",
    "canonical": "n*(n+1)*(n+2)/3",
    "key": "ai_generated"
   },
   {
    "id": "ch15-advanced-transformations-and-symmetry-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: TypeError: unsupported operand type(s) for +: 'Interval' and 'One'",
    "canonical": "Interval(1, 7)",
    "key": "ai_generated"
   },
@@ -673,26 +313,20 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch15-basic-rigid-transformations-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(3, 8)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch15-basic-rigid-transformations-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(x-5)**2+2",
+   "detail": "error: TypeError: unsupported operand type(s) for -: 'tuple' and 'Integer'",
+   "canonical": "(x-5)**2 + 2",
    "key": "ai_generated"
   },
   {
    "id": "ch15-scaling-and-reflections-q01",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave True, canonical -5",
    "canonical": "-5",
    "key": "ai_generated"
   },
   {
    "id": "ch15-scaling-and-reflections-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: TypeError: 'bool' object is not iterable",
    "canonical": "(4, -6)",
    "key": "ai_generated"
   },
@@ -704,23 +338,19 @@
   },
   {
    "id": "ch08-compound-inequality",
-   "detail": "nonzero/false: Interval.open(2, 5)"
+   "detail": "not equal: difference EmptySet"
   },
   {
    "id": "ch08-interval-notation",
    "detail": "not equal: difference EmptySet"
   },
   {
-   "id": "ch08-quadratic-sign-rule",
-   "detail": "nonzero/false: Interval.open(-3, 3)"
-  },
-  {
    "id": "ch13-domain-range",
-   "detail": "nonzero/false: Interval(2, oo)"
+   "detail": "not equal: difference EmptySet"
   },
   {
    "id": "ch13-domain-rules",
-   "detail": "nonzero/false: Interval(-oo, 3)"
+   "detail": "not equal: difference EmptySet"
   },
   {
    "id": "ch01-solving-linear-equations#ex0",

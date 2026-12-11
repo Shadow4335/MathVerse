@@ -353,7 +353,8 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-understanding-modulo",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  }
 ]

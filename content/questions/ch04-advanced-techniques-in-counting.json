@@ -68,8 +68,9 @@
   "verify": null,
   "chapter": 4,
   "lesson": "ch04-advanced-techniques-in-counting",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch04-advanced-techniques-in-counting-q03",

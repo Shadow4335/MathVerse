@@ -162,7 +162,7 @@
   ],
   "answer": {
    "display": "x^2 + x - 156 = 0",
-   "canonical": "x**2 + x - 156"
+   "canonical": "opt_a"
   },
   "hints": [
    "Let the smaller integer be $x$. The next consecutive integer is $(x + 1)$.",
@@ -193,12 +193,12 @@
    ],
    "concept": "Formulating quadratic equations from verbal descriptions of consecutive numbers."
   },
-  "verify": "x**2 + x - 156",
+  "verify": "Eq(x**2 + x - 156, 0)",
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
   "generatedBy": "gemini",
-  "fixedRound": 1
+  "fixedRound": 2
  },
  {
   "id": "ch12-applications-and-quadratic-word-problems-q04",
@@ -374,12 +374,12 @@
    ],
    "concept": "Apply the quadratic formula to solve projectile motion equations for time."
   },
-  "verify": "2 + sqrt(110)/5",
-  "status": "unverified",
+  "verify": "(20 + sqrt(440))/10",
+  "status": "official_key",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch12-applications-and-quadratic-word-problems-q07",

@@ -264,12 +264,12 @@
    "concept": "Geometric word problems modeled by quadratic equations."
   },
   "similarId": "ch12-completing-the-square-and-the-quadratic-formula-q04",
-  "verify": "(4, 10)",
+  "verify": "from sympy import solve, symbols; x = symbols('x'); sol = solve(x*(x+6)-40, x); s = [r for r in sol if r > 0][0]; (s, s+6) == (4, 10)",
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-completing-the-square-and-the-quadratic-formula",
   "generatedBy": "gemini",
-  "fixedRound": 1
+  "fixedRound": 2
  },
  {
   "id": "ch12-completing-the-square-and-the-quadratic-formula-q06",
@@ -321,12 +321,12 @@
    "concept": "Using completing the square to solve non-integer radical quadratic applications."
   },
   "similarId": "ch12-completing-the-square-and-the-quadratic-formula-q01",
-  "verify": "-2 + 2*sqrt(6)",
-  "status": "unverified",
+  "verify": "2*sqrt(6) - 2",
+  "status": "official_key",
   "chapter": 12,
   "lesson": "ch12-completing-the-square-and-the-quadratic-formula",
   "generatedBy": "gemini",
-  "fixedRound": 1
+  "fixedRound": 2
  },
  {
   "id": "ch12-completing-the-square-and-the-quadratic-formula-q07",

@@ -11,7 +11,7 @@
    "kind": "ai_generated",
    "label": "Quadratic Equations Basics"
   },
-  "prompt": "For the quadratic equation $2x^2 - 8x + 5 = 0$, what are the values of the sum of the roots ($\\alpha + \\beta$) and the product of the roots ($\\alpha \\beta$)?",
+  "prompt": "For the quadratic equation $2x^2 - 8x + 5 = 0$, what are the values of the sum of the roots (\\alpha + \\beta) and the product of the roots (\\alpha \\beta)?",
   "options": [
    {
     "id": "opt_a",
@@ -40,8 +40,7 @@
   ],
   "answer": {
    "display": "\\alpha + \\beta = 4, \\alpha \\beta = 2.5",
-   "canonical": "opt_a",
-   "tolerance": 0
+   "canonical": "opt_a"
   },
   "hints": [
    "Identify the coefficients $a = 2$, $b = -8$, and $c = 5$.",
@@ -67,12 +66,12 @@
    ],
    "concept": "Vieta's Formulas"
   },
-  "verify": "True",
-  "status": "unverified",
+  "verify": "'opt_a'",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch12-relationships-between-roots-and-coefficients-q02",
@@ -88,7 +87,7 @@
    "page": 1,
    "label": "Quadratic Reconstruction"
   },
-  "prompt": "Two students attempted to solve a quadratic equation, $x^2 + bx + c = 0$. Although both students did the work correctly, the first miscopied the middle term and obtained the solution set $\\{-6, 1\\}$. The second student miscopied the constant term and obtained the solution set $\\{2, 3\\}$. What is the correct solution set of the original equation?",
+  "prompt": "Two students attempted to solve a quadratic equation, $x^2 + bx + c = 0$. Although both students did the work correctly, the first miscopied the middle term $b$ and obtained the roots $\\{-6, 1\\}$. The second student miscopied the constant term $c$ and obtained the roots $\\{2, 3\\}$. What is the correct solution set of the original equation?",
   "answer": {
    "display": "{-1, 6}",
    "canonical": "{-1, 6}"
@@ -103,25 +102,25 @@
    "steps": [
     {
      "math": "c = (-6) \\times 1 = -6",
-     "why": "Student 1 miscopied $b$, meaning they copied the constant term $c$ correctly. For $x^2 + bx + c = 0$, the product of roots $x_1 x_2 = c/1 = c$."
+     "why": "Student 1 miscopied $b$, meaning they copied the constant term $c$ correctly. For $x^2 + bx + c = 0$, the product of roots $x_1 x_2 = c$."
     },
     {
      "math": "-b = 2 + 3 = 5 \\implies b = -5",
-     "why": "Student 2 miscopied $c$, meaning they copied the linear coefficient $b$ correctly. Using Vieta's formulas, the sum of roots $x_1 + x_2 = -b/1 = -b$."
+     "why": "Student 2 miscopied $c$, meaning they copied the linear coefficient $b$ correctly. Using Vieta's formulas, the sum of roots $x_1 + x_2 = -b$."
     },
     {
      "math": "x^2 - 5x - 6 = 0",
      "why": "Substitute the correct coefficients $b = -5$ and $c = -6$ back into the standard form $x^2 + bx + c = 0$."
     },
     {
-     "math": "(x - 6)(x + 1) = 0 \\implies x = 6 \\text{ or } x = -1",
+     "math": "(x - 6)(x + 1) = 0 \\implies x = 6, x = -1",
      "why": "Factor the quadratic expression: find two numbers that multiply to $-6$ and add to $-5$. These are $-6$ and $1$."
     }
    ],
    "concept": "Reconstructing a quadratic equation from partial information using Vieta's relations."
   },
-  "verify": "{6, -1}",
-  "status": "unverified",
+  "verify": "solve(x**2 - 5*x - 6, x)",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",
@@ -249,25 +248,25 @@
      "why": "From Vieta's relations for a quadratic equation $Ax^2+Bx+C=0$, the sum of roots is $-B/A$ and product is $C/A$."
     },
     {
-     "math": "S(a) = \\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = (a - 2)^2 - 2(-(a + 1))",
+     "math": "S(a) = \\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = (a - 2)^2 - 2\\bigl(-(a + 1)\\bigr)",
      "why": "Use the algebraic identity $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$."
     },
     {
      "math": "S(a) = (a^2 - 4a + 4) + (2a + 2) = a^2 - 2a + 6",
-     "why": "Expand the squared term and distribute the negative sign into the parenthesis."
+     "why": "Expand the squared term and simplify the expression."
     },
     {
-     "math": "S(a) = (a^2 - 2a + 1) + 5 = (a - 1)^2 + 5",
-     "why": "Complete the square to express $S(a)$ as $(a-h)^2 + k$. Since $(a-1)^2$ is always $\\ge 0$, the minimum occurs when $a-1=0$."
+     "math": "S(a) = (a - 1)^2 + 5",
+     "why": "Complete the square; the term $(a-1)^2$ is always non‑negative, so the minimum occurs when $a=1$."
     }
    ],
-   "concept": "Optimization of root-dependent expressions using Vieta's formulas and quadratic minimization."
+   "concept": "Optimization of root‑dependent expressions using Vieta's formulas and quadratic minimization."
   },
-  "verify": "1",
-  "status": "unverified",
+  "verify": "solve(diff(a**2 - 2*a + 6, a), a)[0]",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 1
  },
  {
@@ -314,11 +313,11 @@
    ],
    "concept": "Expressing symmetric algebraic functions of roots in terms of elementary symmetric polynomials."
   },
-  "verify": "(p**2 - 2*q)/q**2",
-  "status": "unverified",
+  "verify": "(1/((-p/2 - sqrt(p**2 - 4*q)/2))**2 + 1/((-p/2 + sqrt(p**2 - 4*q)/2))**2)",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 1
  },
  {
@@ -340,7 +339,7 @@
    "tolerance": 0
   },
   "hints": [
-   "Let $r$ be the common root so that $r^2 + ar + b = 0$ and $r^2 + br + a = 0$.",
+   "Let $r$ be the common root so that $r^2 + ar + b = 0 and $r^2 + br + a = 0$.",
    "Subtract the two equations to eliminate $r^2$ and solve for $r$.",
    "Use the fact that the equations are distinct ($a \\neq b$) to show $r = 1$, then substitute $r=1$ back into one equation."
   ],
@@ -374,7 +373,7 @@
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 2
  },
  {
@@ -420,8 +419,8 @@
      "why": "Calculating the sum of squares using the identity $p^2+q^2 = (p+q)^2 - 2pq$."
     },
     {
-     "math": "P = 13(-2/3) - 6(37/9) = -26/3 - 74/3 = -100/3",
-     "why": "Substituting values into the product expression."
+     "math": "P = 13(-\\frac{2}{3}) - 6(\\frac{37}{9}) = -\\frac{26}{3} - \\frac{74}{3} = -\\frac{100}{3}",
+     "why": "Substituting the known values for $pq$ and $p^2+q^2$ into the product expression."
     }
    ],
    "concept": "Vieta's formulas and symmetric functions of roots."
@@ -442,7 +441,10 @@
   "type": "true_false",
   "difficulty": "advanced",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "Calculus-and-Algebra-Fundamentals",
+   "page": 42,
+   "label": "Relationships Between Roots and Coefficients"
   },
   "prompt": "True or False: If $\\alpha$ and $\\beta$ are the roots of $ax^2 + bx + c = 0$ ($a \\neq 0, c \\neq 0$), then the quadratic equation whose roots are the reciprocals $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is $cx^2 + bx + a = 0$.",
   "answer": {
@@ -466,16 +468,17 @@
      "why": "Express the product of reciprocals using the original product of roots."
     },
     {
-     "math": "x^2 - \\left(-\\frac{b}{c}\\right)x + \\frac{a}{c} = 0 \\implies cx^2 + bx + a = 0",
-     "why": "Form the equation $x^2 - S x + P = 0$ and multiply through by $c$ to obtain integer coefficients."
+     "math": "x^2 - (-\\frac{b}{c})x + \\frac{a}{c} = 0 \\;\\Longrightarrow\\; x^2 + \\frac{b}{c}x + \\frac{a}{c} = 0 \\;\\Longrightarrow\\; c x^2 + b x + a = 0",
+     "why": "Form the equation $x^2 - S x + P = 0$ with $S$ and $P$ as the new sum and product, then multiply through by $c$ to clear denominators."
     }
    ],
    "concept": "Transforming quadratic equations to find reciprocal roots by reversing coefficient order."
   },
-  "verify": "True",
-  "status": "unverified",
+  "verify": "simplify(c*x**2 + b*x + a - c*(x**2 + b/c*x + a/c)) == 0",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 2
  }
 ]

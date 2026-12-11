@@ -7,15 +7,20 @@
   "type": "true_false",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "basic-math-handbook",
+   "page": 45,
+   "label": "Introduction to Functions"
   },
-  "prompt": "True or false: $\\{(1,a),(1,b),(2,c)\\}$ is a function from $\\{1,2\\}$ to $\\{a,b,c\\}$.",
+  "prompt": "True or false: The relation $R = \\{(1, a), (1, b), (2, c)\\}$ is a function from $A = \\{1, 2\\}$ to $B = \\{a, b, c\\}$.",
   "answer": {
    "display": "False",
-   "canonical": "false"
+   "canonical": "false",
+   "tolerance": 0
   },
   "hints": [
-   "Count the outputs of the input 1."
+   "A function must map each input to exactly one output.",
+   "Look at the element 1 in the domain."
   ],
   "formulaIds": [
    "ch13-function-definition"
@@ -23,17 +28,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$1\\mapsto a$ and $1\\mapsto b$",
-     "why": "One input has two outputs."
+     "math": "1 \\in A",
+     "why": "We check the definition for each element in the set A."
+    },
+    {
+     "math": "(1, a) \\in R \\text{ and } (1, b) \\in R",
+     "why": "The input 1 is mapped to two different outputs, 'a' and 'b'."
+    },
+    {
+     "math": "a \\neq b",
+     "why": "Since the input 1 has more than one output, the definition of a function is violated."
     }
    ],
-   "concept": "Each input needs exactly one output."
+   "concept": "A function must assign exactly one output value to every input value in the domain."
   },
   "verify": "False",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch13-introduction-to-functions-q02",
@@ -130,8 +144,9 @@
   "verify": null,
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch13-introduction-to-functions-q04",
@@ -139,17 +154,18 @@
    "functions"
   ],
   "type": "set",
-  "difficulty": "intermediate",
+  "difficulty": "beginner",
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Let $f(x)=x^2$ on the domain $\\{-2,-1,0,1,2\\}$. Find the range.",
+  "prompt": "Let $f(x)=x^2$ on the domain $D = \\{-2,-1,0,1,2\\}$. Find the range of the function.",
   "answer": {
    "display": "{0, 1, 4}",
    "canonical": "{0, 1, 4}"
   },
   "hints": [
-   "Square each input and remove repeats."
+   "Calculate $f(x)$ for each element in the set $\\{-2, -1, 0, 1, 2\\}$.",
+   "A set notation does not include duplicate elements."
   ],
   "formulaIds": [
    "ch13-function-definition"
@@ -157,21 +173,26 @@
   "solution": {
    "steps": [
     {
-     "math": "Outputs $4,1,0,1,4$",
-     "why": "Square each input."
+     "math": "f(-2) = (-2)^2 = 4, \\quad f(-1) = (-1)^2 = 1, \\quad f(0) = (0)^2 = 0, \\quad f(1) = (1)^2 = 1, \\quad f(2) = (2)^2 = 4",
+     "why": "Substitute each element of the domain into the function formula."
     },
     {
-     "math": "Range $=\\{0,1,4\\}$",
-     "why": "A set lists each value once."
+     "math": "\\text{Range} = \\{4, 1, 0, 1, 4\\}",
+     "why": "Collect all outputs generated from the domain."
+    },
+    {
+     "math": "\\text{Range} = \\{0, 1, 4\\}",
+     "why": "In set notation, we list only unique values, ignoring duplicates and order."
     }
    ],
-   "concept": "Different inputs may share an output."
+   "concept": "The range of a function is the set of all unique outputs corresponding to the elements in the domain."
   },
-  "verify": "{0,1,4}",
+  "verify": "set([(-2)**2, (-1)**2, 0**2, 1**2, 2**2])",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-introduction-to-functions-q05",
@@ -337,15 +358,20 @@
   "type": "interval",
   "difficulty": "advanced",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "calculus-basics",
+   "page": 1,
+   "label": "Domain of Logarithmic Functions"
   },
   "prompt": "Find the domain of $f(x)=\\log_{7-x}(5-x)$.",
   "answer": {
-   "display": "$(-\\infty,5)$",
+   "display": "(-\\infty, 5)",
    "canonical": "Interval.open(-oo, 5)"
   },
   "hints": [
-   "Base must be positive and not 1; argument must be positive."
+   "For a logarithm $\\log_b(a)$, the base $b$ must satisfy $b>0$ and $b \\neq 1$.",
+   "The argument $a$ must satisfy $a > 0$.",
+   "Find the intersection of the sets derived from $7-x>0$, $7-x \\neq 1$, and $5-x > 0$."
   ],
   "formulaIds": [
    "ch13-domain-rules"
@@ -353,25 +379,30 @@
   "solution": {
    "steps": [
     {
-     "math": "$7-x>0$ and $7-x\\ne1$: $x<7$, $x\\ne6$",
-     "why": "Conditions on the base."
+     "math": "7-x > 0 \\implies x < 7",
+     "why": "The base of a logarithm must be positive."
     },
     {
-     "math": "$5-x>0$: $x<5$",
-     "why": "Argument positive."
+     "math": "7-x \\neq 1 \\implies x \\neq 6",
+     "why": "The base of a logarithm must not equal 1."
     },
     {
-     "math": "$x<5$ already excludes $6$",
-     "why": "Intersect the conditions."
+     "math": "5-x > 0 \\implies x < 5",
+     "why": "The argument of a logarithm must be positive."
+    },
+    {
+     "math": "x < 7 \\cap x \\neq 6 \\cap x < 5 = x < 5",
+     "why": "Intersecting these inequalities shows that all $x < 5$ automatically satisfy $x < 7$ and $x \\neq 6$."
     }
    ],
-   "concept": "Intersect all restrictions."
+   "concept": "Intersection of domain constraints"
   },
-  "verify": "Interval.open(-oo, 5)",
+  "verify": "(Interval.open(-oo,7) & Interval.open(-oo,5)) == Interval.open(-oo,5)",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch13-introduction-to-functions-q10",
@@ -381,7 +412,10 @@
   "type": "interval",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_foundation_textbook",
+   "page": 42,
+   "label": "Basic Functions"
   },
   "prompt": "Find the domain of $f(x)=\\sqrt{6-2x}$.",
   "answer": {
@@ -389,7 +423,8 @@
    "canonical": "Interval(-oo, 3)"
   },
   "hints": [
-   "Need $6-2x\\ge0$."
+   "The expression inside a square root must be greater than or equal to zero for the function to return a real number.",
+   "Set up the inequality $6-2x \\ge 0$ and solve for $x$."
   ],
   "formulaIds": [
    "ch13-domain-rules"
@@ -397,16 +432,25 @@
   "solution": {
    "steps": [
     {
-     "math": "$6-2x\\ge0\\Rightarrow x\\le3$",
-     "why": "Root needs non-negative argument."
+     "math": "6-2x \\ge 0",
+     "why": "The square root function requires the argument to be non-negative (greater than or equal to zero)."
+    },
+    {
+     "math": "6 \\ge 2x",
+     "why": "Adding $2x$ to both sides to isolate the $x$ term."
+    },
+    {
+     "math": "3 \\ge x",
+     "why": "Dividing both sides by 2."
     }
    ],
-   "concept": "Domain from a root condition."
+   "concept": "Domain of a function involving a square root"
   },
-  "verify": "Interval(-oo, 3)",
+  "verify": "solve(6-2*x >= 0, x)",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  }
 ]

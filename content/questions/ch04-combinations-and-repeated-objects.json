@@ -104,8 +104,9 @@
   "verify": null,
   "chapter": 4,
   "lesson": "ch04-combinations-and-repeated-objects",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch04-combinations-and-repeated-objects-q04",
@@ -287,17 +288,18 @@
    "combinations"
   ],
   "type": "expression",
-  "difficulty": "intermediate",
+  "difficulty": "beginner",
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Write $\\binom{n}{2}$ as a polynomial in $n$.",
+  "prompt": "Write $\\binom{n}{2}$ as a simplified polynomial in $n$.",
   "answer": {
-   "display": "n(n-1)/2",
-   "canonical": "x*(x-1)/2"
+   "display": "\\frac{n(n-1)}{2}",
+   "canonical": "n*(n-1)/2"
   },
   "hints": [
-   "Expand $\\frac{n!}{2!(n-2)!}$."
+   "Apply the combination formula: $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$ with $r=2$.",
+   "Recall that $n! = n(n-1)(n-2)!$."
   ],
   "formulaIds": [
    "ch04-combination-formula"
@@ -305,17 +307,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$\\dfrac{n(n-1)(n-2)!}{2\\,(n-2)!}=\\dfrac{n(n-1)}{2}$",
-     "why": "Cancel $(n-2)!$."
+     "math": "$\\binom{n}{2} = \\frac{n!}{2!(n-2)!}$",
+     "why": "official: Applying the standard formula for combinations where $r=2$."
+    },
+    {
+     "math": "$\\frac{n(n-1)(n-2)!}{2 \\times 1 \\times (n-2)!}$",
+     "why": "We expand the numerator factorial $n!$ until we reach $(n-2)!$ so we can cancel it with the denominator."
+    },
+    {
+     "math": "$\\frac{n(n-1)}{2}$",
+     "why": "Cancelling the $(n-2)!$ factor from both the top and the bottom."
     }
    ],
-   "concept": "Cancel factorial tails."
+   "concept": "Simplifying factorial expressions into polynomials."
   },
-  "verify": "x*(x-1)/2",
+  "verify": "binomial(n, 2)",
+  "status": "auto_verified",
   "chapter": 4,
   "lesson": "ch04-combinations-and-repeated-objects",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch04-combinations-and-repeated-objects-q09",

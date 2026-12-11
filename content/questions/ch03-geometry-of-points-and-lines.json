@@ -53,8 +53,9 @@
   "verify": null,
   "chapter": 3,
   "lesson": "ch03-geometry-of-points-and-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch03-geometry-of-points-and-lines-q02",
@@ -89,8 +90,9 @@
   "verify": null,
   "chapter": 3,
   "lesson": "ch03-geometry-of-points-and-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch03-geometry-of-points-and-lines-q03",
@@ -144,8 +146,8 @@
    "canonical": "0"
   },
   "hints": [
-   "Find $d$ from the origin to the line.",
-   "Compare $d$ with 3."
+   "Find the perpendicular distance $d$ from the origin $(0,0)$ to the line $x+y=5$.",
+   "Compare $d$ with the radius $r=3$ of the circle."
   ],
   "formulaIds": [
    "ch03-line-circle-distance"
@@ -153,21 +155,22 @@
   "solution": {
    "steps": [
     {
-     "math": "$d=\\dfrac{5}{\\sqrt2}\\approx3.54$",
-     "why": "Distance from the centre to $x+y-5=0$."
+     "math": "$d = \\dfrac{|0 + 0 - 5|}{\\sqrt{1^2 + 1^2}} = \\dfrac{5}{\\sqrt{2}} \\approx 3.54$",
+     "why": "Calculate the perpendicular distance from the centre $(0,0)$ to the line $x+y-5=0$."
     },
     {
-     "math": "$3.54>3$",
-     "why": "$d>r$, so the line misses the circle."
+     "math": "$d = \\dfrac{5}{\\sqrt{2}} > 3$",
+     "why": "Since $d > r = 3$, the line lies outside the circle and does not intersect it, giving 0 common points."
     }
    ],
-   "concept": "$d>r$ means no intersection."
+   "concept": "A line and a circle have no intersection points when the distance from the centre to the line is greater than the radius ($d > r$)."
   },
-  "verify": "0",
+  "verify": "len([r for r in solve(x**2 + (5-x)**2 - 9, x) if r.is_real])",
+  "status": "unverified",
   "chapter": 3,
   "lesson": "ch03-geometry-of-points-and-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch03-geometry-of-points-and-lines-q05",
@@ -221,14 +224,15 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "For which values of $c$ is the line $y=2x+c$ a secant of $x^2+y^2=5$? Give an interval.",
+  "prompt": "For which values of $c$ is the line $y=2x+c$ a secant of the circle $x^2+y^2=5$? Give your answer as an interval.",
   "answer": {
    "display": "(-5, 5)",
    "canonical": "Interval.open(-5, 5)"
   },
   "hints": [
-   "Need $d<r$.",
-   "Line: $2x-y+c=0$, so $d=|c|/\\sqrt5$."
+   "A line is a secant if its perpendicular distance from the center of the circle is strictly less than the radius.",
+   "The circle $x^2+y^2=5$ has center $(0,0)$ and radius $\\sqrt{5}$.",
+   "Use the distance formula $d = \\frac{|ax_1 + by_1 + c|}{\\sqrt{a^2 + b^2}}$ for the line $ax + by + c = 0$."
   ],
   "formulaIds": [
    "ch03-line-circle-distance"
@@ -236,21 +240,34 @@
   "solution": {
    "steps": [
     {
-     "math": "$\\dfrac{|c|}{\\sqrt5}<\\sqrt5$",
-     "why": "Secant requires $d<r$."
+     "math": "2x - y + c = 0",
+     "why": "We rewrite the line equation $y = 2x + c$ into the standard form $Ax + By + C = 0$ to identify the coefficients for the distance formula."
     },
     {
-     "math": "$|c|<5$",
-     "why": "Multiply by $\\sqrt5$."
+     "math": "\\text{Center} = (0,0), r = \\sqrt{5}",
+     "why": "By comparing $x^2 + y^2 = 5$ with the standard circle equation $x^2 + y^2 = r^2$, we see the center is the origin and the radius is $\\sqrt{5}$."
+    },
+    {
+     "math": "d = \\frac{|2(0) - (0) + c|}{\\sqrt{2^2 + (-1)^2}} = \\frac{|c|}{\\sqrt{5}}",
+     "why": "We calculate the perpendicular distance $d$ from the center $(0,0)$ to the line $2x - y + c = 0$ using the formula $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$."
+    },
+    {
+     "math": "\\frac{|c|}{\\sqrt{5}} < \\sqrt{5}",
+     "why": "A line is a secant only if it passes through the interior of the circle, which means the distance from the center to the line must be less than the radius."
+    },
+    {
+     "math": "|c| < 5 \\implies -5 < c < 5",
+     "why": "Multiplying both sides by $\\sqrt{5}$ gives $|c| < 5$. This inequality defines the interval of values for $c$ between $-5$ and $5$."
     }
    ],
-   "concept": "Secant when $d<r$."
+   "concept": "A line is a secant to a circle if the perpendicular distance from the center of the circle to the line is less than the radius ($d < r$)."
   },
-  "verify": "Interval.open(-5, 5)",
+  "verify": "solve_univariate_inequality(100 - 4*Symbol('c')**2 > 0, Symbol('c'), relational=False)",
+  "status": "auto_verified",
   "chapter": 3,
   "lesson": "ch03-geometry-of-points-and-lines",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch03-geometry-of-points-and-lines-q07",

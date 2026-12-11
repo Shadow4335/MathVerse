@@ -131,8 +131,9 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-division-and-remainders",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch11-division-and-remainders-q04",
@@ -240,8 +241,9 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-division-and-remainders",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch11-division-and-remainders-q07",
@@ -289,17 +291,20 @@
    "division with remainder"
   ],
   "type": "set",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "division-theory",
+   "page": 1,
+   "label": "Properties of squares"
   },
-  "prompt": "List all possible remainders when a perfect square is divided by $4$, as a set.",
+  "prompt": "List all possible remainders when a perfect square $n^2$ is divided by $4$, expressed as a set.",
   "answer": {
    "display": "{0, 1}",
    "canonical": "{0, 1}"
   },
   "hints": [
-   "Even numbers are $2k$, odd numbers are $2k+1$."
+   "Consider the cases where $n$ is even ($n=2k$) and where $n$ is odd ($n=2k+1$)."
   ],
   "formulaIds": [
    "ch11-division-algorithm"
@@ -307,17 +312,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$(2k)^2=4k^2$, $(2k+1)^2=4(k^2+k)+1$",
-     "why": "Split into even and odd."
+     "math": "n = 2k \\implies n^2 = (2k)^2 = 4k^2",
+     "why": "When $n$ is even, it is represented as $2k$."
+    },
+    {
+     "math": "n = 2k+1 \\implies n^2 = (2k+1)^2 = 4k^2 + 4k + 1 = 4(k^2+k) + 1",
+     "why": "When $n$ is odd, it is represented as $2k+1$."
+    },
+    {
+     "math": "n^2 \\equiv 0 \\pmod{4} \\text{ or } n^2 \\equiv 1 \\pmod{4}",
+     "why": "The division algorithm shows the remainder is 0 for even numbers and 1 for odd numbers."
     }
    ],
-   "concept": "Squares mod 4 are 0 or 1."
+   "concept": "Properties of perfect squares under modulo arithmetic"
   },
-  "verify": "FiniteSet(0, 1)",
+  "verify": "FiniteSet(0,1)",
+  "status": "unverified",
   "chapter": 11,
   "lesson": "ch11-division-and-remainders",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch11-division-and-remainders-q09",

@@ -199,17 +199,19 @@
    "patterns"
   ],
   "type": "expression",
-  "difficulty": "intermediate",
+  "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "label": "Exponential Growth Modeling"
   },
-  "prompt": "A culture starts with $500$ cells and the number gets multiplied by $4$ every hour. Write the number of cells $N$ after $t$ hours (in terms of $t$).",
+  "prompt": "A culture starts with $500$ cells and the number of cells quadruples every hour. Write an expression for the number of cells $N$ after $t$ hours.",
   "answer": {
-   "display": "500*4^t",
+   "display": "500 \\times 4^t",
    "canonical": "500*4**t"
   },
   "hints": [
-   "Use $P_0b^t$."
+   "Identify the starting amount (initial value) and the growth factor.",
+   "The formula for exponential growth is $N(t) = P_0 \\cdot r^t$, where $P_0$ is the initial amount and $r$ is the growth factor."
   ],
   "formulaIds": [
    "ch10-growth-model"
@@ -217,21 +219,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$P_0=500,\\ b=4$",
-     "why": "Starting value and factor."
+     "math": "$P_0 = 500$",
+     "why": "The problem states the initial number of cells at $t=0$ is $500$."
     },
     {
-     "math": "$N(t)=500\\cdot4^t$",
-     "why": "Substitute into $P_0b^t$."
+     "math": "$r = 4$",
+     "why": "The number of cells gets multiplied by $4$ every hour, so the growth factor is $4$."
+    },
+    {
+     "math": "$N(t) = 500 \\cdot 4^t$",
+     "why": "Substituting the initial value and growth factor into the exponential growth model $N(t) = P_0 \\cdot r^t$."
     }
    ],
-   "concept": "Initial amount times factor to the power of time."
+   "concept": "Initial amount times the growth factor raised to the power of time."
   },
   "verify": "500*4**t",
   "status": "unverified",
   "chapter": 10,
   "lesson": "ch10-patterns-and-foundations-of-exponents",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-patterns-and-foundations-of-exponents-q06",

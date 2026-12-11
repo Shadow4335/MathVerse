@@ -112,8 +112,9 @@
   "verify": null,
   "chapter": 5,
   "lesson": "ch05-recurrence-relations-in-counting",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch05-recurrence-relations-in-counting-q04",
@@ -208,8 +209,9 @@
   "verify": null,
   "chapter": 5,
   "lesson": "ch05-recurrence-relations-in-counting",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch05-recurrence-relations-in-counting-q06",

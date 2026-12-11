@@ -71,8 +71,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-fundamental-theorem-of-arithmetic-q03",
@@ -133,8 +134,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-fundamental-theorem-of-arithmetic-q04",
@@ -227,11 +229,12 @@
   "prompt": "Find the smallest positive integer $n$ such that $252n$ is a perfect square.",
   "answer": {
    "display": "7",
-   "canonical": "7"
+   "canonical": "7",
+   "tolerance": 0
   },
   "hints": [
    "Factorise 252.",
-   "A square has all even exponents."
+   "A number is a perfect square if all the exponents in its prime factorisation are even."
   ],
   "formulaIds": [
    "ch06-fta-prime-factorisation"
@@ -239,21 +242,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$252=2^2\\times3^2\\times7$",
-     "why": "Prime factorisation."
+     "math": "252 = 2^2 \\times 3^2 \\times 7^1",
+     "why": "Perform prime factorisation by dividing 252 repeatedly by the smallest prime numbers."
     },
     {
-     "math": "Only 7 has an odd exponent, so $n=7$",
-     "why": "One more 7 makes every exponent even; $252\\times7=1764=42^2$."
+     "math": "252 \\times n = 2^2 \\times 3^2 \\times 7^1 \\times n",
+     "why": "To make this a perfect square, every exponent must be even."
+    },
+    {
+     "math": "n = 7",
+     "why": "Since 7 has an exponent of 1 (odd), multiplying by 7 makes it 7^2 (even). Thus, $252 \\times 7 = 2^2 \\times 3^2 \\times 7^2 = (2 \\times 3 \\times 7)^2 = 42^2$."
     }
    ],
-   "concept": "Fix odd exponents."
+   "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "min(n for n in range(1,100) if sqrt(252*n).is_integer)",
+  "verify": "min([n for n in range(1,1000) if (252*n).is_square])",
+  "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch06-fundamental-theorem-of-arithmetic-q07",
@@ -302,9 +310,10 @@
    "prime factorisation"
   ],
   "type": "numeric",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "label": "Number Theory Basics"
   },
   "prompt": "How many positive divisors of $360$ are perfect squares?",
   "answer": {
@@ -312,8 +321,9 @@
    "canonical": "4"
   },
   "hints": [
-   "Divisors look like $2^a3^b5^c$.",
-   "Square means a, b, c all even."
+   "Write the prime factorisation of 360 as $2^3 \\times 3^2 \\times 5^1$.",
+   "A divisor $d = 2^a \\times 3^b \\times 5^c$ is a perfect square if the exponents $a, b, c$ are all even integers.",
+   "List the possible even values for $a$ (from 0 to 3), $b$ (from 0 to 2), and $c$ (from 0 to 1)."
   ],
   "formulaIds": [
    "ch06-number-of-divisors"
@@ -321,25 +331,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$360=2^3 3^2 5$",
-     "why": "Factorise."
+     "math": "360 = 2^3 \\times 3^2 \\times 5^1",
+     "why": "Factorise 360 into prime powers."
     },
     {
-     "math": "$a\\in\\{0,2\\},\\ b\\in\\{0,2\\},\\ c=0$",
-     "why": "Exponents must be even and within limits."
+     "math": "a \\in \\{0, 2\\}, b \\in \\{0, 2\\}, c \\in \\{0\\}",
+     "why": "For the divisor $2^a \\times 3^b \\times 5^c$ to be a perfect square, each exponent must be even and $\\le$ the corresponding exponent in 360."
     },
     {
-     "math": "$2\\times2\\times1=4$",
-     "why": "Multiply the choices: 1, 4, 9, 36."
+     "math": "2 \\times 2 \\times 1 = 4",
+     "why": "We multiply the number of choices for each exponent: 2 choices for $a$ (0, 2), 2 choices for $b$ (0, 2), and 1 choice for $c$ (0)."
     }
    ],
-   "concept": "Even exponents in a divisor."
+   "concept": "A number is a perfect square if all exponents in its prime factorisation are even."
   },
-  "verify": "len([d for d in divisors(360) if sqrt(d).is_integer])",
+  "verify": "((3)//2 + 1)*((2)//2 + 1)*((1)//2 + 1)",
+  "status": "auto_verified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch06-fundamental-theorem-of-arithmetic-q09",

@@ -105,8 +105,9 @@
   "verify": null,
   "chapter": 10,
   "lesson": "ch10-advanced-logarithms-and-practical-applications",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch10-advanced-logarithms-and-practical-applications-q04",
@@ -243,8 +244,9 @@
   "verify": null,
   "chapter": 10,
   "lesson": "ch10-advanced-logarithms-and-practical-applications",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch10-advanced-logarithms-and-practical-applications-q07",
@@ -254,7 +256,8 @@
   "type": "interval",
   "difficulty": "advanced",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "label": "Logarithm inequality"
   },
   "prompt": "Solve $\\log_3(x+1)<2$, including the domain. Give an interval.",
   "answer": {
@@ -262,8 +265,8 @@
    "canonical": "Interval.open(-1, 8)"
   },
   "hints": [
-   "Domain: $x+1>0$.",
-   "Base 3 keeps the direction."
+   "Domain: The argument must be positive, so $x+1 > 0$.",
+   "Since the base $3 > 1$, the inequality sign remains in the same direction when you exponentiate: $x+1 < 3^2$."
   ],
   "formulaIds": [
    "ch10-log-inequality"
@@ -271,21 +274,30 @@
   "solution": {
    "steps": [
     {
-     "math": "$0<x+1<9$",
-     "why": "Domain and $3^2=9$."
+     "math": "x+1>0 \\implies x>-1",
+     "why": "The argument of a logarithm must be strictly positive."
     },
     {
-     "math": "$-1<x<8$",
-     "why": "Subtract 1."
+     "math": "\\log_3(x+1) < 2 \\implies x+1 < 3^2",
+     "why": "Since the base $3 > 1$, the function is increasing and the inequality direction is preserved."
+    },
+    {
+     "math": "x+1 < 9 \\implies x < 8",
+     "why": "Calculate $3^2 = 9$ and isolate $x$."
+    },
+    {
+     "math": "x \\in (-1, 8)",
+     "why": "Combine the domain condition $x > -1$ and the result $x < 8$."
     }
    ],
-   "concept": "Log inequality, base $>1$."
+   "concept": "Solving logarithmic inequalities with base > 1"
   },
-  "verify": "Interval.open(-1, 8)",
+  "verify": "str(solve(log(x+1, 3) < 2, x)) == '(-1 < x) & (x < 8)'",
+  "status": "unverified",
   "chapter": 10,
   "lesson": "ch10-advanced-logarithms-and-practical-applications",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch10-advanced-logarithms-and-practical-applications-q08",
@@ -295,15 +307,20 @@
   "type": "interval",
   "difficulty": "advanced",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "course_material_10",
+   "page": 1,
+   "label": "Logarithm Inequalities"
   },
-  "prompt": "Solve $\\log_{1/2}x>2$. Give an interval.",
+  "prompt": "Solve the inequality $\\log_{1/2}(x) > 2$. Give the solution as an interval.",
   "answer": {
    "display": "(0, 1/4)",
    "canonical": "Interval.open(0, Rational(1,4))"
   },
   "hints": [
-   "Base is below 1, so the direction flips."
+   "The domain of the logarithm requires $x > 0$.",
+   "Since the base $1/2$ is between 0 and 1, the inequality symbol reverses when you remove the log.",
+   "Solve the resulting inequality $x < (1/2)^2$ while keeping $x > 0$ in mind."
   ],
   "formulaIds": [
    "ch10-log-inequality"
@@ -311,21 +328,30 @@
   "solution": {
    "steps": [
     {
-     "math": "$0<x<(1/2)^2$",
-     "why": "Domain, and reversed inequality."
+     "math": "x > 0",
+     "why": "The argument of a logarithm must be strictly positive."
     },
     {
-     "math": "$0<x<1/4$",
-     "why": "Simplify."
+     "math": "\\log_{1/2}(x) > 2 \\implies x < (1/2)^2",
+     "why": "Because the base $b = 1/2$ satisfies $0 < b < 1$, the function is strictly decreasing; therefore, removing the log reverses the inequality direction."
+    },
+    {
+     "math": "x < 1/4",
+     "why": "Calculate $(1/2)^2 = 1/4$."
+    },
+    {
+     "math": "0 < x < 1/4",
+     "why": "Combine the domain condition $x > 0$ with the result $x < 1/4$."
     }
    ],
-   "concept": "Decay base reverses order."
+   "concept": "Logarithmic inequality with a base between 0 and 1."
   },
-  "verify": "Interval.open(0, Rational(1,4))",
+  "verify": "solve_univariate_inequality(log(x, Rational(1,2)) > 2, x) == Interval.open(0, Rational(1,4))",
+  "status": "unverified",
   "chapter": 10,
   "lesson": "ch10-advanced-logarithms-and-practical-applications",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-advanced-logarithms-and-practical-applications-q09",

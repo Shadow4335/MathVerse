@@ -104,8 +104,9 @@
   "verify": null,
   "chapter": 10,
   "lesson": "ch10-understanding-logarithms",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch10-understanding-logarithms-q04",
@@ -238,8 +239,9 @@
   "verify": null,
   "chapter": 10,
   "lesson": "ch10-understanding-logarithms",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch10-understanding-logarithms-q07",
@@ -247,18 +249,22 @@
    "log laws"
   ],
   "type": "interval",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_foundation_ch10",
+   "page": 12,
+   "label": "Logarithmic Inequalities"
   },
-  "prompt": "Solve $\\log_2(x-1)>3$, including the domain condition. Give the solution as an interval.",
+  "prompt": "Solve the inequality $\\log_2(x-1) > 3$. Remember to consider the domain of the logarithmic function. Give the solution as an interval.",
   "answer": {
    "display": "(9, oo)",
    "canonical": "Interval.open(9, oo)"
   },
   "hints": [
-   "$2^3=8$.",
-   "The base is above 1, so the inequality keeps its direction."
+   "The domain of $\\log_b(A)$ is $A > 0$. Here, $x - 1 > 0$.",
+   "Since the base $2 > 1$, the function is strictly increasing, meaning $\\log_2(u) > 3$ implies $u > 2^3$.",
+   "Combine the domain condition and the inequality result to find the final interval."
   ],
   "formulaIds": [
    "ch10-log-definition"
@@ -266,21 +272,30 @@
   "solution": {
    "steps": [
     {
-     "math": "$x-1>2^3=8$",
-     "why": "Log with base $>1$ is increasing."
+     "math": "x-1 > 0 \\implies x > 1",
+     "why": "The argument of a logarithm must be strictly positive."
     },
     {
-     "math": "$x>9$",
-     "why": "This also satisfies $x-1>0$."
+     "math": "\\log_2(x-1) > 3 \\implies x-1 > 2^3",
+     "why": "Using the property that if $b>1$, then $\\log_b(f(x)) > y$ is equivalent to $f(x) > b^y$."
+    },
+    {
+     "math": "x-1 > 8 \\implies x > 9",
+     "why": "Solving the simple linear inequality."
+    },
+    {
+     "math": "x \\in (9, \\infty)",
+     "why": "The intersection of $x > 1$ and $x > 9$ is $x > 9$."
     }
    ],
-   "concept": "Log inequalities."
+   "concept": "Solving logarithmic inequalities by checking the domain first."
   },
-  "verify": "Interval.open(9, oo)",
+  "verify": "solve_univariate_inequality(log(x-1, 2) > 3, x)",
+  "status": "auto_verified",
   "chapter": 10,
   "lesson": "ch10-understanding-logarithms",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-understanding-logarithms-q08",
@@ -288,40 +303,57 @@
    "log laws"
   ],
   "type": "expression",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "label": "Logarithm Practice"
   },
-  "prompt": "Given $\\log_2 3=a$, express $\\log_8 54$ in terms of $a$.",
+  "prompt": "Given $\\log_2 3 = a$, express $\\log_8 54$ in terms of $a$.",
   "answer": {
    "display": "(1+3a)/3",
    "canonical": "(1+3*a)/3"
   },
   "hints": [
-   "$54=2\\cdot3^3$ and $8=2^3$."
+   "Use the change of base formula: $\\log_b x = \\frac{\\log_k x}{\\log_k b}$. Use $k=2$.",
+   "Recall that $54 = 2 \\times 27 = 2 \\times 3^3$.",
+   "Recall that $8 = 2^3$."
   ],
   "formulaIds": [
    "ch10-log-product",
-   "ch10-log-power"
+   "ch10-log-power",
+   "ch10-change-of-base"
   ],
   "solution": {
    "steps": [
     {
-     "math": "$\\log_2 54=1+3a$",
-     "why": "Product and power laws."
+     "math": "\\log_8 54 = \\frac{\\log_2 54}{\\log_2 8}",
+     "why": "Using the change of base formula to convert the logarithm base 8 to base 2."
     },
     {
-     "math": "$\\log_8 54=\\dfrac{1+3a}{3}$",
-     "why": "Since $8=2^3$, divide by 3."
+     "math": "\\log_2 8 = \\log_2 2^3 = 3",
+     "why": "Since $2^3=8$, $\\log_2 8 = 3$."
+    },
+    {
+     "math": "\\log_2 54 = \\log_2 (2 \\cdot 3^3) = \\log_2 2 + \\log_2 3^3",
+     "why": "Splitting the product using the property $\\log_b(xy) = \\log_b x + \\log_b y$."
+    },
+    {
+     "math": "\\log_2 54 = 1 + 3\\log_2 3 = 1 + 3a",
+     "why": "Applying $\\log_2 2 = 1$ and the power rule $\\log(x^n) = n\\log x$."
+    },
+    {
+     "math": "\\log_8 54 = \\frac{1 + 3a}{3}",
+     "why": "Substituting the simplified numerator and denominator back into the change of base formula."
     }
    ],
-   "concept": "Rewrite 8 and 54 using 2 and 3."
+   "concept": "Change of base rule and properties of logs."
   },
-  "verify": "(1+3*a)/3",
+  "verify": "simplify(log(54,8).subs(log(3,2), Symbol('a')) - (1+3*Symbol('a'))/3) == 0",
+  "status": "unverified",
   "chapter": 10,
   "lesson": "ch10-understanding-logarithms",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch10-understanding-logarithms-q09",

@@ -96,8 +96,9 @@
   "verify": null,
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch08-solving-linear-inequalities-q03",
@@ -132,8 +133,9 @@
   "verify": null,
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch08-solving-linear-inequalities-q04",
@@ -145,14 +147,14 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "Solve $5-2x\\le 11$ and write the answer as an interval.",
+  "prompt": "Solve $5-2x \\le 11$ and write the answer as an interval.",
   "answer": {
-   "display": "$[-3,\\infty)$",
+   "display": "[-3, \\infty)",
    "canonical": "Interval(-3, oo)"
   },
   "hints": [
-   "Subtract 5 first.",
-   "Dividing by $-2$ flips the sign."
+   "Subtract 5 from both sides first.",
+   "Remember that dividing both side of an inequality by a negative number flips the inequality sign."
   ],
   "formulaIds": [
    "ch08-inequality-negative-flip"
@@ -160,21 +162,22 @@
   "solution": {
    "steps": [
     {
-     "math": "-2x\\le 6",
-     "why": "Subtract 5."
+     "math": "-2x \\le 6",
+     "why": "Subtract 5 from both sides to isolate the term with $x$."
     },
     {
-     "math": "x\\ge -3",
-     "why": "Divide by $-2$, flip the sign."
+     "math": "x \\ge -3",
+     "why": "Divide both sides by $-2$. Since $-2$ is negative, the inequality sign flips from $\\le$ to $\\ge$."
     }
    ],
-   "concept": "Flip on negative division."
+   "concept": "Solving linear inequalities by isolating variables."
   },
   "verify": "Interval(-3, oo)",
+  "status": "unverified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch08-solving-linear-inequalities-q05",
@@ -226,15 +229,21 @@
   "type": "set",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "algebra_textbook",
+   "page": 142,
+   "label": "Compound Inequalities"
   },
-  "prompt": "List all integers $x$ with $-2\\le 3x+1<10$.",
+  "prompt": "List all integers $x$ that satisfy the compound inequality $-2 \\le 3x + 1 < 10$.",
   "answer": {
-   "display": "$\\{-1,0,1,2\\}$",
-   "canonical": "{-1, 0, 1, 2}"
+   "display": "{-1, 0, 1, 2}",
+   "canonical": "{-1, 0, 1, 2}",
+   "tolerance": 0
   },
   "hints": [
-   "Subtract 1, then divide by 3, in all three parts."
+   "Subtract 1 from all parts of the inequality to isolate the term with $x$.",
+   "Divide all parts by 3 to isolate $x$.",
+   "Identify all integers $x$ such that $-1 \\le x < 3$."
   ],
   "formulaIds": [
    "ch08-compound-inequality"
@@ -242,21 +251,30 @@
   "solution": {
    "steps": [
     {
-     "math": "-3\\le 3x<9",
-     "why": "Subtract 1 from all parts."
+     "math": "-2 - 1 \\le 3x + 1 - 1 < 10 - 1",
+     "why": "We subtract 1 from every part to remove the constant term from the center."
     },
     {
-     "math": "-1\\le x<3",
-     "why": "Divide by 3."
+     "math": "-3 \\le 3x < 9",
+     "why": "Simplify the arithmetic in each part."
+    },
+    {
+     "math": "\\frac{-3}{3} \\le \\frac{3x}{3} < \\frac{9}{3}",
+     "why": "Divide all three parts by 3 to isolate $x$."
+    },
+    {
+     "math": "-1 \\le x < 3",
+     "why": "The resulting inequality shows $x$ is greater than or equal to -1 and strictly less than 3."
     }
    ],
-   "concept": "Integers from $-1$ up to but not including 3."
+   "concept": "Solving linear compound inequalities by isolating the variable and listing the integer solutions within the defined range."
   },
-  "verify": "FiniteSet(-1, 0, 1, 2)",
+  "verify": "{-1,0,1,2} == {x for x in range(-10,20) if -2 <= 3*x + 1 < 10}",
+  "status": "unverified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch08-solving-linear-inequalities-q07",
@@ -264,41 +282,58 @@
    "solving"
   ],
   "type": "interval",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "algebra-textbook",
+   "page": 142,
+   "label": "Linear Inequalities"
   },
-  "prompt": "Solve $\\dfrac{x-1}{2}-\\dfrac{x+2}{3}\\ge 1$.",
+  "prompt": "Solve the linear inequality $\\dfrac{x-1}{2}-\\dfrac{x+2}{3}\\ge 1$.",
   "answer": {
    "display": "$[13,\\infty)$",
-   "canonical": "Interval(13, oo)"
+   "canonical": "Interval(13, oo)",
+   "tolerance": 0
   },
   "hints": [
-   "Multiply by 6 to clear fractions."
+   "Multiply the entire inequality by 6, which is the least common multiple of 2 and 3, to remove the denominators.",
+   "Remember to distribute the negative sign carefully when expanding the second numerator.",
+   "Add 7 to both sides of the inequality to isolate x."
   ],
-  "formulaIds": [],
+  "formulaIds": [
+   "linear_inequality_clearing_denominators"
+  ],
   "solution": {
    "steps": [
     {
+     "math": "6\\left(\\frac{x-1}{2}\\right)-6\\left(\\frac{x+2}{3}\\right)\\ge 6(1)",
+     "why": "To simplify the expression, we multiply the entire inequality by 6 (the LCM of 2 and 3). Since 6 is positive, the inequality sign remains the same."
+    },
+    {
      "math": "3(x-1)-2(x+2)\\ge 6",
-     "why": "Multiply by 6 (positive)."
+     "why": "We divide 6 by 2 to get 3 and 6 by 3 to get 2."
+    },
+    {
+     "math": "3x-3-2x-4\\ge 6",
+     "why": "Distribute the numbers 3 and -2 into the parentheses. Note that -2 times 2 is -4."
     },
     {
      "math": "x-7\\ge 6",
-     "why": "Expand and simplify."
+     "why": "Group like terms: (3x - 2x) = x and (-3 - 4) = -7."
     },
     {
      "math": "x\\ge 13",
-     "why": "Add 7."
+     "why": "Add 7 to both sides of the inequality to isolate x."
     }
    ],
-   "concept": "Clear fractions with a positive multiplier."
+   "concept": "Solving linear inequalities by eliminating fractions."
   },
-  "verify": "Interval(13, oo)",
+  "verify": "solveset((x-1)/2 - (x+2)/3 >= 1, x, domain=S.Reals)",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch08-solving-linear-inequalities-q08",
@@ -348,17 +383,19 @@
    "compound inequalities"
   ],
   "type": "interval",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "label": "Linear Compound Inequalities"
   },
-  "prompt": "Solve $1<2x-3<7$.",
+  "prompt": "Solve the inequality $1 < 2x - 3 < 7$.",
   "answer": {
-   "display": "$(2,5)$",
+   "display": "$(2, 5)$",
    "canonical": "Interval.open(2, 5)"
   },
   "hints": [
-   "Add 3 to every part."
+   "Add 3 to all parts of the inequality to isolate the $2x$ term.",
+   "Divide every part by 2 to solve for $x$."
   ],
   "formulaIds": [
    "ch08-compound-inequality"
@@ -366,21 +403,30 @@
   "solution": {
    "steps": [
     {
-     "math": "4<2x<10",
-     "why": "Add 3 to all parts."
+     "math": "1 + 3 < 2x - 3 + 3 < 7 + 3",
+     "why": "Add 3 to all three sections of the inequality to remove the -3 constant."
     },
     {
-     "math": "2<x<5",
-     "why": "Divide by 2."
+     "math": "4 < 2x < 10",
+     "why": "Simplify the arithmetic: 1+3=4 and 7+3=10."
+    },
+    {
+     "math": "4/2 < 2x/2 < 10/2",
+     "why": "Divide all parts by 2 to isolate x."
+    },
+    {
+     "math": "2 < x < 5",
+     "why": "Final simplified form, which is written as the open interval (2, 5)."
     }
    ],
-   "concept": "Operate on all parts."
+   "concept": "Solving compound inequalities requires performing the same operation to every section simultaneously."
   },
   "verify": "Interval.open(2, 5)",
+  "status": "unverified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch08-solving-linear-inequalities-q10",

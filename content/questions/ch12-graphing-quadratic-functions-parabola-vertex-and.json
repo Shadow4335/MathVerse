@@ -18,31 +18,31 @@
   "options": [
    {
     "id": "opt1",
-    "text": "$x = 2$",
+    "text": "x = 2",
     "correct": true,
-    "explanation": "Correct. Using $x = -b / (2a)$, we get $x = -(-8)/(2 \\cdot 2) = 2$."
+    "explanation": "Correct. Using $x = -b / (2a)$, we get $x = -(-8)/(2 * 2) = 2$."
    },
    {
     "id": "opt2",
-    "text": "$x = -2$",
+    "text": "x = -2",
     "correct": false,
     "explanation": "Incorrect. Be careful with the negative sign in $-\\frac{b}{2a}$; since $b = -8$, $-b$ becomes $+8$."
    },
    {
     "id": "opt3",
-    "text": "$x = 4$",
+    "text": "x = 4",
     "correct": false,
     "explanation": "Incorrect. Remember to divide by $2a = 4$, not just $a = 2$."
    },
    {
     "id": "opt4",
-    "text": "$x = -4$",
+    "text": "x = -4",
     "correct": false,
     "explanation": "Incorrect. Check both sign manipulation and division by $2a$."
    }
   ],
   "answer": {
-   "display": "$x = 2$",
+   "display": "x = 2",
    "canonical": "opt1"
   },
   "hints": [
@@ -63,11 +63,11 @@
    ],
    "concept": "The axis of symmetry of a parabola in standard form $y = ax^2 + bx + c$ is the vertical line $x = -\\frac{b}{2a}$."
   },
-  "verify": "2",
+  "verify": "Symbol('opt1')",
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 2
  },
  {
@@ -175,7 +175,10 @@
   "type": "expression",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "textbook",
+   "page": 142,
+   "label": "Graphing Quadratic Functions"
   },
   "prompt": "Rewrite the quadratic function $y = -2x^2 + 12x - 10$ in vertex form $y = a(x - h)^2 + k$. Enter the expression for $y$ in terms of $x$.",
   "answer": {
@@ -187,7 +190,9 @@
    "Complete the square inside the parentheses for $x^2 - 6x$.",
    "Distribute and combine constants to get $a(x - h)^2 + k$."
   ],
-  "formulaIds": [],
+  "formulaIds": [
+   "vertex-form-quadratic"
+  ],
   "solution": {
    "steps": [
     {
@@ -213,12 +218,12 @@
    ],
    "concept": "Completing the square converts standard form $ax^2 + bx + c$ into vertex form $a(x - h)^2 + k$, revealing the vertex $(h, k)$ directly."
   },
-  "verify": "-2*(x - 3)**2 + 8",
+  "verify": "-2*(x - 3)**2 + 8 == -2*x**2 + 12*x - 10",
   "status": "unverified",
   "chapter": 12,
   "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
   "generatedBy": "gemini",
-  "fixedRound": 1
+  "fixedRound": 2
  },
  {
   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q05",

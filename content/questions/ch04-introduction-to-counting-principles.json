@@ -102,11 +102,12 @@
    ],
    "concept": "AND-type successive choices multiply."
   },
-  "status": "unverified",
+  "status": "blind_agreed",
   "verify": null,
   "chapter": 4,
   "lesson": "ch04-introduction-to-counting-principles",
-  "generatedBy": "claude"
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch04-introduction-to-counting-principles-q03",

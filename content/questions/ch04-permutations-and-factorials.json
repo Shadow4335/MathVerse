@@ -105,8 +105,9 @@
   "verify": null,
   "chapter": 4,
   "lesson": "ch04-permutations-and-factorials",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch04-permutations-and-factorials-q04",
@@ -260,10 +261,12 @@
   "prompt": "Simplify $\\dfrac{n!}{(n-2)!}$ for $n\\ge2$.",
   "answer": {
    "display": "n(n-1)",
-   "canonical": "x*(x-1)"
+   "canonical": "n*(n-1)"
   },
   "hints": [
-   "Write $n!=n(n-1)(n-2)!$."
+   "Recall that $n! = n \\times (n-1) \\times (n-2) \\times \\dots \\times 1$.",
+   "Write $n!$ in terms of $(n-2)!$ to cancel the denominator.",
+   "Identify which is larger: $n!$ or $(n-2)!$."
   ],
   "formulaIds": [
    "ch04-factorial"
@@ -271,17 +274,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$\\dfrac{n(n-1)(n-2)!}{(n-2)!}=n(n-1)$",
-     "why": "Cancel $(n-2)!$."
+     "math": "n! = n(n-1)(n-2)!",
+     "why": "By the definition of factorials, $n!$ is the product of all integers from $n$ down to $1$. We expand it until we reach $(n-2)$ so we can cancel it later."
+    },
+    {
+     "math": "\\dfrac{n(n-1)(n-2)!}{(n-2)!}",
+     "why": "Substitute the expanded form of $n!$ into the numerator of the given fraction."
+    },
+    {
+     "math": "n(n-1)",
+     "why": "Divide both the numerator and the denominator by the common term $(n-2)!$ to simplify the expression."
     }
    ],
-   "concept": "Expand the larger factorial just enough."
+   "concept": "To simplify a fraction involving factorials, we expand the larger factorial until it contains the smaller factorial as a product, allowing us to cancel common terms."
   },
-  "verify": "x*(x-1)",
+  "verify": "simplify(factorial(n)/factorial(n-2))",
+  "status": "auto_verified",
   "chapter": 4,
   "lesson": "ch04-permutations-and-factorials",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch04-permutations-and-factorials-q08",

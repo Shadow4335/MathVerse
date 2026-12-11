@@ -160,36 +160,35 @@
    "page": 10,
    "label": "Solving a Pair of Linear Equations"
   },
-  "prompt": "Solve the system: x + y = 5 and x - y = 1 for the pair (x, y).",
+  "prompt": "Solve the system: $x + y = 5$ and $x - y = 1$ for the pair $(x, y)$.",
   "answer": {
    "display": "(3, 2)",
-   "canonical": "(3, 2)",
-   "tolerance": 0
+   "canonical": "(3, 2)"
   },
   "hints": [
-   "Add the two equations together to eliminate y.",
-   "Substitute the value of x into the first equation to find y."
+   "Add the two equations together to eliminate $y$.",
+   "Substitute the value of $x$ into the first equation to find $y$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
      "math": "(x + y) + (x - y) = 5 + 1",
-     "why": "Adding equations eliminates the y variable."
+     "why": "Adding equations eliminates the $y$ variable."
     },
     {
      "math": "2x = 6 \\Rightarrow x = 3",
-     "why": "Solve for x by dividing both sides by 2."
+     "why": "Solve for $x$ by dividing both sides by $2$."
     },
     {
      "math": "3 + y = 5 \\Rightarrow y = 2",
-     "why": "Substitute x=3 back into the first equation to find y."
+     "why": "Substitute $x=3$ back into the first equation to find $y$."
     }
    ],
    "concept": "Elimination method"
   },
-  "verify": "solve([x + y - 5, x - y - 1], (x, y)) == {x: 3, y: 2}",
-  "status": "unverified",
+  "verify": "(solve([x + y - 5, x - y - 1], (x, y))[x], solve([x + y - 5, x - y - 1], (x, y))[y])",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-solving-linear-equations",
   "generatedBy": "gemini",
@@ -349,12 +348,12 @@
    ],
    "concept": "Solving a system of linear equations by substitution"
   },
-  "verify": "from sympy import solve, symbols; x, y, z = symbols('x y z'); sol = solve([x+y+z, x-y-12, y-z-3], [x, y, z]); sol == (9, -3, -6)",
-  "status": "unverified",
+  "verify": "(solve([x+y+z, x-y-12, y-z-3], (x, y, z))[x], solve([x+y+z, x-y-12, y-z-3], (x, y, z))[y], solve([x+y+z, x-y-12, y-z-3], (x, y, z))[z])",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-solving-linear-equations",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch01-solving-linear-equations-q08",
@@ -412,7 +411,7 @@
    "page": 1,
    "label": "Basic Linear Inequalities"
   },
-  "prompt": "For the equation $2x + a = 10$, find the range of 'a' such that $x > 0$.",
+  "prompt": "For the equation $2x + a = 10$, find the range of $a$ such that $x > 0$.",
   "answer": {
    "display": "(-oo, 10)",
    "canonical": "Interval.open(-oo, 10)"
@@ -434,29 +433,29 @@
      "why": "Subtract a from both sides to begin isolating x."
     },
     {
-     "math": "x = (10 - a) / 2",
+     "math": "x = \\frac{10 - a}{2}",
      "why": "Divide by 2 to solve for x."
     },
     {
-     "math": "(10 - a) / 2 > 0",
+     "math": "\\frac{10 - a}{2} > 0",
      "why": "Apply the condition that x must be greater than 0."
     },
     {
      "math": "10 - a > 0",
-     "why": "Multiply both sides by 2 (positive number does not change inequality sign)."
+     "why": "Multiply both sides by 2 (a positive number does not change the inequality sign)."
     },
     {
-     "math": "10 > a",
-     "why": "Add a to both sides to find the range of a."
+     "math": "a < 10",
+     "why": "Subtract 10 and multiply by -1 (reversing the inequality) to find the range of a."
     }
    ],
    "concept": "Solving linear inequalities"
   },
-  "verify": "Interval.open(-oo, 10) == Interval.open(-oo, 10)",
-  "status": "unverified",
+  "verify": "solveset((10 - Symbol('a')) / 2 > 0, Symbol('a'), domain=S.Reals)",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-solving-linear-equations",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  }
 ]

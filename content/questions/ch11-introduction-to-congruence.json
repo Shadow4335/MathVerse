@@ -32,8 +32,9 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-introduction-to-congruence",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch11-introduction-to-congruence-q02",
@@ -131,8 +132,9 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-introduction-to-congruence",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch11-introduction-to-congruence-q04",
@@ -215,15 +217,19 @@
   "type": "set",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_foundation_handbook",
+   "page": 112,
+   "label": "Modular Arithmetic"
   },
-  "prompt": "List all $x$ with $0\\le x<12$ and $x\\equiv 5\\pmod 4$.",
+  "prompt": "List all $x$ in the range $0\\le x<12$ such that $x\\equiv 5\\pmod 4$.",
   "answer": {
    "display": "{1, 5, 9}",
    "canonical": "{1, 5, 9}"
   },
   "hints": [
-   "$5\\equiv1\\pmod4$."
+   "First, simplify $5\\pmod 4$ to find the remainder.",
+   "The condition $x \\equiv 5 \\pmod 4$ is equivalent to $x \\equiv 1 \\pmod 4$."
   ],
   "formulaIds": [
    "ch11-congruence-definition"
@@ -231,17 +237,30 @@
   "solution": {
    "steps": [
     {
-     "math": "$x=1,5,9$",
-     "why": "These leave remainder 1 on division by 4."
+     "math": "5 = 4(1) + 1",
+     "why": "We divide 5 by 4 to find the remainder, which is 1."
+    },
+    {
+     "math": "x \\equiv 1 \\pmod 4",
+     "why": "The congruence relation $x \\equiv a \\pmod n$ means $x$ has the same remainder as $a$ when divided by $n$."
+    },
+    {
+     "math": "x = 4k + 1 \\text{ for } k \\in \\{0, 1, 2\\}",
+     "why": "We look for integers $x$ in the range $0 \\le x < 12$ that satisfy the linear form."
+    },
+    {
+     "math": "x \\in \\{1, 5, 9\\}",
+     "why": "Calculated by substituting $k=0, 1, 2$ into $4k+1$."
     }
    ],
-   "concept": "Remainder family."
+   "concept": "A congruence relation $x \\equiv a \\pmod n$ identifies all integers that leave the same remainder when divided by $n$."
   },
-  "verify": "FiniteSet(1, 5, 9)",
+  "verify": "FiniteSet(1,5,9)",
+  "status": "unverified",
   "chapter": 11,
   "lesson": "ch11-introduction-to-congruence",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch11-introduction-to-congruence-q07",

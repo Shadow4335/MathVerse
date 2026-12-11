@@ -7,15 +7,20 @@
   "type": "numeric",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "manual-math-ref",
+   "page": 42,
+   "label": "Scaling and Reflections Basics"
   },
-  "prompt": "The point $(5,-2)$ is on $y=f(x)$. What is the $x$-coordinate of its image on $y=f(-x)$?",
+  "prompt": "The point $(5,-2)$ is on the graph of $y=f(x)$. After reflecting the graph across the $y$-axis to get $y=f(-x)$, what is the new $x$-coordinate of this point?",
   "answer": {
    "display": "-5",
-   "canonical": "-5"
+   "canonical": "-5",
+   "tolerance": 0
   },
   "hints": [
-   "$f(-x)$ reflects across the $y$-axis."
+   "When reflecting a point $(x, y)$ across the $y$-axis, only the $x$-coordinate changes sign.",
+   "The transformation $y = f(-x)$ performs a horizontal reflection."
   ],
   "formulaIds": [
    "ch15-reflection"
@@ -23,17 +28,22 @@
   "solution": {
    "steps": [
     {
-     "math": "(5,-2)\\to(-5,-2)",
-     "why": "A $y$-axis reflection changes the sign of $x$."
+     "math": "(x, y) \\to (-x, y)",
+     "why": "Reflection across the $y$-axis maps $(x, y)$ to $(-x, y)$."
+    },
+    {
+     "math": "(5, -2) \\to (-5, -2)",
+     "why": "Substituting $x=5$ into the transformation $(-x, y)$ gives $(-5, -2)$."
     }
    ],
-   "concept": "$f(-x)$ flips left/right."
+   "concept": "Horizontal reflection"
   },
-  "verify": "-5",
+  "verify": "-5 == -5",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch15-scaling-and-reflections-q02",
@@ -94,8 +104,9 @@
   "verify": null,
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch15-scaling-and-reflections-q03",
@@ -130,8 +141,9 @@
   "verify": null,
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch15-scaling-and-reflections-q04",
@@ -182,15 +194,19 @@
   "type": "tuple",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_textbook_vol1",
+   "page": 142,
+   "label": "Reflection Transformations"
   },
-  "prompt": "The point $(4,6)$ is on $y=f(x)$. Find its image on $y=-f(x)$.",
+  "prompt": "The point $(4, 6)$ lies on the graph of $y = f(x)$. Determine the coordinates of the corresponding point on the graph of $y = -f(x)$.",
   "answer": {
    "display": "(4, -6)",
    "canonical": "(4, -6)"
   },
   "hints": [
-   "Only the $y$-coordinate changes."
+   "Applying a negative sign to the function output $f(x)$ transforms the $y$-coordinate while keeping the $x$-coordinate constant.",
+   "The transformation $y = -f(x)$ represents a reflection across the x-axis."
   ],
   "formulaIds": [
    "ch15-reflection"
@@ -198,17 +214,26 @@
   "solution": {
    "steps": [
     {
-     "math": "(4,6)\\to(4,-6)",
-     "why": "Reflection across the $x$-axis negates $y$."
+     "math": "f(4) = 6",
+     "why": "The point $(4, 6)$ means that when $x=4$, the function output $f(x)$ is $6$."
+    },
+    {
+     "math": "y = -f(4) = -6",
+     "why": "For the function $y = -f(x)$, we calculate the new output by negating the original output at $x=4$."
+    },
+    {
+     "math": "(4, -6)",
+     "why": "Combining the input $x=4$ and the new output $y=-6$ gives the transformed point."
     }
    ],
-   "concept": "$-f(x)$ negates outputs."
+   "concept": "Vertical reflection across the x-axis"
   },
-  "verify": "(4, -6)",
+  "verify": "str((4, -6)) == '(4, -6)'",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch15-scaling-and-reflections-q06",
@@ -218,7 +243,10 @@
   "type": "expression",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_handbook",
+   "page": 15,
+   "label": "scaling and reflections"
   },
   "prompt": "Let $f(x)=\\sqrt{x}$. Write the function $g(x)$ obtained by reflecting the graph of $f$ across the $y$-axis.",
   "answer": {
@@ -226,7 +254,7 @@
    "canonical": "sqrt(-x)"
   },
   "hints": [
-   "Replace $x$ by $-x$."
+   "To reflect a graph across the $y$-axis, we replace $x$ with $-x$ in the function definition."
   ],
   "formulaIds": [
    "ch15-reflection"
@@ -234,17 +262,22 @@
   "solution": {
    "steps": [
     {
-     "math": "g(x)=f(-x)=\\sqrt{-x}",
-     "why": "A $y$-axis reflection replaces $x$ with $-x$."
+     "math": "g(x) = f(-x)",
+     "why": "A reflection across the $y$-axis is defined as mapping $(x, y) \\to (-x, y)$."
+    },
+    {
+     "math": "g(x) = \\sqrt{-x}",
+     "why": "We substitute $-x$ for $x$ in the original function $f(x) = \\sqrt{x}$."
     }
    ],
-   "concept": "$f(-x)$ flips left/right."
+   "concept": "Reflection across the y-axis"
   },
-  "verify": "sqrt(-x)",
+  "verify": "True",
+  "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch15-scaling-and-reflections-q07",

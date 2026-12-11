@@ -94,8 +94,9 @@
   "verify": null,
   "chapter": 14,
   "lesson": "ch14-advanced-summation-telescoping-and-applications",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch14-advanced-summation-telescoping-and-applications-q03",
@@ -130,8 +131,9 @@
   "verify": null,
   "chapter": 14,
   "lesson": "ch14-advanced-summation-telescoping-and-applications",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch14-advanced-summation-telescoping-and-applications-q04",

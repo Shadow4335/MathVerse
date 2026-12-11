@@ -130,8 +130,9 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-patterns-and-advanced-calculations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch11-patterns-and-advanced-calculations-q04",
@@ -361,7 +362,8 @@
   "verify": null,
   "chapter": 11,
   "lesson": "ch11-patterns-and-advanced-calculations",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  }
 ]

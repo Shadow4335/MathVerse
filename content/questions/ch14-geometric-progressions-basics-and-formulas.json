@@ -7,15 +7,20 @@
   "type": "numeric",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_foundations",
+   "page": 1,
+   "label": "Fundamentals of Sequences"
   },
-  "prompt": "Find the common ratio of the GP $3, 12, 48, 192, \\dots$",
+  "prompt": "Find the common ratio ($r$) of the geometric progression (GP) $3, 12, 48, 192, \\dots$.",
   "answer": {
    "display": "4",
-   "canonical": "4"
+   "canonical": "4",
+   "tolerance": 0
   },
   "hints": [
-   "Divide a term by the previous term."
+   "The common ratio is found by dividing any term by the term that immediately precedes it.",
+   "Calculate $r = a_2 / a_1$."
   ],
   "formulaIds": [
    "ch14-gp-nth-term"
@@ -23,17 +28,26 @@
   "solution": {
    "steps": [
     {
-     "math": "r=12/3=4",
-     "why": "Ratio of consecutive terms."
+     "math": "r = \\frac{a_2}{a_1}",
+     "why": "The definition of common ratio for a geometric progression is the ratio between consecutive terms."
+    },
+    {
+     "math": "r = \\frac{12}{3}",
+     "why": "Substitute the first term $a_1=3$ and the second term $a_2=12$."
+    },
+    {
+     "math": "r = 4",
+     "why": "Simplify the fraction to get the final ratio."
     }
    ],
-   "concept": "A GP has a constant ratio."
+   "concept": "In a GP, the ratio of consecutive terms is always constant."
   },
   "verify": "12/3",
+  "status": "unverified",
   "chapter": 14,
   "lesson": "ch14-geometric-progressions-basics-and-formulas",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch14-geometric-progressions-basics-and-formulas-q02",
@@ -106,8 +120,9 @@
   "verify": null,
   "chapter": 14,
   "lesson": "ch14-geometric-progressions-basics-and-formulas",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch14-geometric-progressions-basics-and-formulas-q04",
@@ -240,8 +255,9 @@
   "verify": null,
   "chapter": 14,
   "lesson": "ch14-geometric-progressions-basics-and-formulas",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch14-geometric-progressions-basics-and-formulas-q07",

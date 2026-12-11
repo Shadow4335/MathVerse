@@ -66,8 +66,9 @@
   "verify": null,
   "chapter": 7,
   "lesson": "ch07-interpreting-graph-features",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch07-interpreting-graph-features-q03",
@@ -128,8 +129,9 @@
   "verify": null,
   "chapter": 7,
   "lesson": "ch07-interpreting-graph-features",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch07-interpreting-graph-features-q04",
@@ -179,16 +181,19 @@
   "type": "interval",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "Calculus Basics",
+   "page": 42,
+   "label": "Function Analysis"
   },
-  "prompt": "On what interval is $f(x)=x^2-6x+5$ decreasing?",
+  "prompt": "On what interval is the function $f(x)=x^2-6x+5$ strictly decreasing?",
   "answer": {
-   "display": "(-oo, 3)",
+   "display": "(-∞, 3)",
    "canonical": "Interval.open(-oo, 3)"
   },
   "hints": [
-   "Find the turning point $x=-b/(2a)$.",
-   "The parabola opens upward."
+   "Find the derivative $f'(x)$ and determine where $f'(x) < 0$.",
+   "The function decreases where its slope is negative."
   ],
   "formulaIds": [
    "ch07-quadratic-turning-point"
@@ -196,21 +201,22 @@
   "solution": {
    "steps": [
     {
-     "math": "$x=\\frac{6}{2}=3$",
-     "why": "Turning point."
+     "math": "f'(x) = \\frac{d}{dx}(x^2 - 6x + 5) = 2x - 6",
+     "why": "We find the derivative to determine the rate of change or slope of the function."
     },
     {
-     "math": "falls before $x=3$",
-     "why": "An upward parabola falls to its valley."
+     "math": "2x - 6 < 0 \\implies 2x < 6 \\implies x < 3",
+     "why": "The function is decreasing where its derivative is less than zero."
     }
    ],
-   "concept": "Direction changes at the turning point."
+   "concept": "A function is strictly decreasing on intervals where its first derivative is negative."
   },
-  "verify": "Interval.open(-oo, 3)",
+  "verify": "solve(2*x - 6 < 0, x)",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-interpreting-graph-features",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch07-interpreting-graph-features-q06",
@@ -295,17 +301,20 @@
    "maxima and minima"
   ],
   "type": "tuple",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "label": "Quadratic Vertex Form"
   },
-  "prompt": "Find the turning point of $y=-(x+1)^2+4$ as an ordered pair.",
+  "prompt": "Find the turning point (vertex) of the parabola defined by $y = -(x + 1)^2 + 4$. Give your answer as an ordered pair $(h, k)$.",
   "answer": {
    "display": "(-1, 4)",
    "canonical": "(-1, 4)"
   },
   "hints": [
-   "The squared term is zero when $x=-1$."
+   "A quadratic equation in vertex form is written as $y = a(x - h)^2 + k$, where $(h, k)$ is the turning point.",
+   "Compare the given equation $y = -(x + 1)^2 + 4$ to the form $y = a(x - h)^2 + k$.",
+   "Note that $(x + 1)$ is the same as $(x - (-1))$."
   ],
   "formulaIds": [
    "ch07-quadratic-turning-point"
@@ -313,21 +322,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$x=-1$",
-     "why": "Makes $(x+1)^2=0$."
+     "math": "y = a(x - h)^2 + k",
+     "why": "This is the standard vertex form of a quadratic equation."
     },
     {
-     "math": "$y=4$",
-     "why": "Then $y=0+4$. It is a peak since the square is subtracted."
+     "math": "y = -1(x - (-1))^2 + 4",
+     "why": "Rewrite the equation $y = -(x + 1)^2 + 4$ to match the standard form $y = a(x - h)^2 + k$."
+    },
+    {
+     "math": "h = -1, k = 4",
+     "why": "By direct comparison, the values inside the parentheses and the constant term give the coordinates of the vertex."
     }
    ],
-   "concept": "Vertex form shows the turning point."
+   "concept": "Vertex form identification"
   },
   "verify": "(-1, 4)",
+  "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-interpreting-graph-features",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch07-interpreting-graph-features-q09",

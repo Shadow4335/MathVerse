@@ -27,7 +27,7 @@
   "solution": {
    "steps": [
     {
-     "math": "((2x + 8) / 2) - x",
+     "math": "((2*x + 8) / 2) - x",
      "why": "Represent the steps as an algebraic expression."
     },
     {
@@ -41,11 +41,12 @@
    ],
    "concept": "Algebraic simplification"
   },
-  "verify": "4",
-  "status": "unverified",
+  "verify": "((2*x + 8)/2) - x",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-applications-of-algebra-q02",
@@ -93,11 +94,12 @@
    ],
    "concept": "Linear equation formulation"
   },
-  "verify": "9",
-  "status": "unverified",
+  "verify": "solve(2*G + 9 - 27, G)[0]",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
-  "generatedBy": "gemini"
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch01-applications-of-algebra-q03",
@@ -197,7 +199,7 @@
     },
     {
      "math": "Result = S - (n-1)",
-     "why": "Each operation (a, b -> a+b-1) decreases the sum of numbers on the board by 1. Since we make 99 operations, we subtract 99 from the total sum."
+     "why": "Each operation (a, b \\to a+b-1) decreases the sum of numbers on the board by 1. Since we make 99 operations, we subtract 99 from the total sum."
     },
     {
      "math": "5050 - 99 = 4951",
@@ -206,11 +208,11 @@
    ],
    "concept": "Invariance"
   },
-  "verify": "4951",
-  "status": "unverified",
+  "verify": "100*101/2 - 99",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 1
  },
  {
@@ -310,8 +312,8 @@
    ],
    "concept": "Solving a system of linear equations by elimination"
   },
-  "verify": "(Rational(11,4), Rational(13,8))",
-  "status": "unverified",
+  "verify": "list(linsolve([3*Symbol('x') - 2*Symbol('y') - 5, -2*Symbol('x') + 4*Symbol('y') - 1], (Symbol('x'), Symbol('y'))))[0]",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
   "generatedBy": "gemini",
@@ -330,35 +332,44 @@
    "page": 5,
    "label": "Cyclic System"
   },
-  "prompt": "Let x, y, z > 0 satisfy x^2 <= y, y^2 <= z, z^2 <= x. Determine the set of possible values for x.",
+  "prompt": "Let $x, y, z > 0$ satisfy $x^2 \\le y$, $y^2 \\le z$, and $z^2 \\le x$. Determine the set of possible values for $x$.",
   "answer": {
    "display": "(0, 1]",
-   "canonical": "Interval(0, 1)"
+   "canonical": "Interval.Lopen(0, 1)"
   },
   "hints": [
-   "If x > 1, then x^2 > x.",
-   "If x > 1, then y >= x^2 > 1.",
-   "If x > 1, then z >= y^2 > 1."
+   "Chain the inequalities together by squaring: $x^2 \\le y \\implies x^4 \\le y^2 \\le z \\implies x^8 \\le z^2 \\le x$.",
+   "Simplify the resulting inequality $x^8 \\le x$ for $x > 0$.",
+   "Since $x > 0$, dividing $x^8 \\le x$ by $x$ gives $x^7 \\le 1$, so $x \\le 1$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
-     "math": "x <= 1",
-     "why": "If any variable is > 1, the chain forces all to be > 1, which contradicts the cyclic growth."
+     "math": "x^8 \\le (y^2)^2 \\le z^2 \\le x",
+     "why": "We square $x^2 \\le y$ to get $x^4 \\le y^2$. Using $y^2 \\le z$, we get $x^4 \\le z$. Squaring again gives $x^8 \\le z^2 \\le x$."
     },
     {
-     "math": "x > 0",
-     "why": "Given as positive real numbers."
+     "math": "x(x^7 - 1) \\le 0",
+     "why": "We subtract $x$ from both sides to get $x^8 - x \\le 0$, then factor out $x$."
+    },
+    {
+     "math": "x^7 - 1 \\le 0 \\implies x \\le 1",
+     "why": "Since $x > 0$, dividing both sides by $x$ does not change the direction of the inequality."
+    },
+    {
+     "math": "x \\in (0, 1]",
+     "why": "We combine the given condition $x > 0$ with $x \\le 1$ to obtain the half-open interval $(0, 1]$."
     }
    ],
-   "concept": "Monotonicity/Boundedness"
+   "concept": "Monotonicity and Chained Inequalities"
   },
-  "verify": "Interval(0, 1)",
-  "status": "unverified",
+  "verify": "solveset(x - x**8 >= 0, x, domain=Interval.open(0, oo))",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-applications-of-algebra",
-  "generatedBy": "gemini"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch01-applications-of-algebra-q08",

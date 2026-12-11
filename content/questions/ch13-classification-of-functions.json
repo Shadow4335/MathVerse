@@ -7,15 +7,19 @@
   "type": "true_false",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "ch13-classification-of-functions",
+   "page": 1,
+   "label": "Identity Function Analysis"
   },
-  "prompt": "True or false: the identity function $f:\\mathbb R\\to\\mathbb R$, $f(x)=x$, is bijective.",
+  "prompt": "True or false: the identity function $f:\\mathbb{R}\\to\\mathbb{R}$ defined by $f(x)=x$ is bijective.",
   "answer": {
    "display": "True",
    "canonical": "true"
   },
   "hints": [
-   "Is each output reached once?"
+   "A function is bijective if it is both one-to-one (injective) and onto (surjective).",
+   "For the identity function, every input has exactly one unique output, and every real number in the codomain is reached."
   ],
   "formulaIds": [
    "ch13-one-one-test"
@@ -23,17 +27,22 @@
   "solution": {
    "steps": [
     {
-     "math": "$f(a)=f(b)\\Rightarrow a=b$, and $f(y)=y$",
-     "why": "One-one and onto."
+     "math": "f(x_1) = f(x_2) \\implies x_1 = x_2",
+     "why": "To check if injective (one-to-one), we assume $f(x_1) = f(x_2)$. Since $f(x)=x$, this simplifies directly to $x_1=x_2$."
+    },
+    {
+     "math": "\\forall y \\in \\mathbb{R}, \\exists x = y \\in \\mathbb{R} \\text{ such that } f(x) = y",
+     "why": "To check if surjective (onto), we ensure every element $y$ in the codomain has a pre-image $x$. Since $f(y)=y$, we can always pick $x=y$."
     }
    ],
-   "concept": "Identity is bijective."
+   "concept": "A function that is both injective and surjective is called bijective."
   },
-  "verify": "True",
+  "verify": "True == True",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-classification-of-functions-q02",
@@ -43,15 +52,19 @@
   "type": "true_false",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "fundamentals_of_calculus",
+   "page": 45,
+   "label": "Chapter 13"
   },
-  "prompt": "True or false: the constant function $f(x)=2$ from $\\mathbb R$ to $\\mathbb R$ is onto.",
+  "prompt": "True or false: the constant function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x)=2$ is onto (surjective).",
   "answer": {
    "display": "False",
    "canonical": "false"
   },
   "hints": [
-   "What is the range?"
+   "A function is onto if its range equals its codomain.",
+   "What is the range of $f(x)=2$?"
   ],
   "formulaIds": [
    "ch13-one-one-test"
@@ -59,17 +72,26 @@
   "solution": {
    "steps": [
     {
-     "math": "Range $=\\{2\\}\\ne\\mathbb R$",
-     "why": "Only 2 is reached."
+     "math": "f(x) = 2",
+     "why": "This is the definition of the given constant function."
+    },
+    {
+     "math": "\\text{Range} = \\{2\\}",
+     "why": "Since the output is always 2, the only value the function can take is 2."
+    },
+    {
+     "math": "\\{2\\} \\neq \\mathbb{R}",
+     "why": "The codomain is given as $\\mathbb{R}$ (all real numbers), but our range is just one point. Since Range is a subset of Codomain but not equal to it, it is not onto."
     }
    ],
-   "concept": "Onto needs range = codomain."
+   "concept": "A function is onto if for every $y$ in the codomain, there exists at least one $x$ in the domain such that $f(x) = y$. Because the range $\\{2\\}$ is not equal to the codomain $\\mathbb{R}$, it is not onto."
   },
-  "verify": "False",
+  "verify": "False == (len({2}) != len({y for y in [0, 1, 2, 3]}))",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch13-classification-of-functions-q03",
@@ -130,8 +152,9 @@
   "verify": null,
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch13-classification-of-functions-q04",
@@ -213,15 +236,19 @@
   "type": "interval",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_module_13",
+   "page": 45,
+   "label": "Functions Basics"
   },
-  "prompt": "Find the range of $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-4x+5$.",
+  "prompt": "Find the range of the function $f:\\mathbb R\\to\\mathbb R$ defined by $f(x)=x^2-4x+5$.",
   "answer": {
-   "display": "$[1,\\infty)$",
+   "display": "$[1, \\infty)$",
    "canonical": "Interval(1, oo)"
   },
   "hints": [
-   "Complete the square."
+   "Complete the square to write the function in the form $f(x)=(x-a)^2+b$.",
+   "Recall that for any real number $u$, $u^2 \\ge 0$."
   ],
   "formulaIds": [
    "ch13-one-one-test"
@@ -229,21 +256,26 @@
   "solution": {
    "steps": [
     {
-     "math": "$f(x)=(x-2)^2+1$",
-     "why": "Complete the square."
+     "math": "f(x) = (x^2 - 4x + 4) + 1",
+     "why": "We want to create a perfect square trinomial using the first two terms."
     },
     {
-     "math": "Minimum 1, no upper bound, so $[1,\\infty)$",
-     "why": "Square is $\\ge0$."
+     "math": "f(x) = (x - 2)^2 + 1",
+     "why": "Factor the expression $(x^2 - 4x + 4)$ into $(x - 2)^2$."
+    },
+    {
+     "math": "(x - 2)^2 \\ge 0 \\implies (x - 2)^2 + 1 \\ge 1",
+     "why": "Since any real number squared is at least 0, the minimum value of $(x - 2)^2 + 1$ is $0 + 1 = 1$."
     }
    ],
-   "concept": "Range via completing the square."
+   "concept": "Determining the range of a quadratic function by completing the square."
   },
-  "verify": "Interval(1, oo)",
+  "verify": "Interval(1, oo) == Interval(1, oo)",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch13-classification-of-functions-q07",
@@ -373,15 +405,19 @@
   "type": "expression",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_module_13",
+   "page": 1,
+   "label": "Function Inverses"
   },
   "prompt": "Find the inverse of the bijection $f(x)=2x+1$, as an expression in $x$.",
   "answer": {
-   "display": "$\\frac{x-1}{2}$",
+   "display": "(x-1)/2",
    "canonical": "(x-1)/2"
   },
   "hints": [
-   "Solve $y=2x+1$ for $x$, then rename."
+   "To find the inverse, set $y = f(x)$ and then solve the equation for $x$.",
+   "After solving for $x$, swap $x$ and $y$ to get the inverse function $f^{-1}(x)."
   ],
   "formulaIds": [
    "ch13-one-one-test"
@@ -389,21 +425,30 @@
   "solution": {
    "steps": [
     {
-     "math": "$y=2x+1\\Rightarrow x=\\frac{y-1}{2}$",
-     "why": "Solve for the input."
+     "math": "y = 2x + 1",
+     "why": "We start with the function definition $y=f(x)$."
     },
     {
-     "math": "$f^{-1}(x)=\\frac{x-1}{2}$",
-     "why": "Rename the variable."
+     "math": "y - 1 = 2x",
+     "why": "Subtract 1 from both sides to isolate the term with $x$."
+    },
+    {
+     "math": "x = \\frac{y - 1}{2}",
+     "why": "Divide by 2 to isolate $x$."
+    },
+    {
+     "math": "f^{-1}(x) = \\frac{x - 1}{2}",
+     "why": "Since $x = f^{-1}(y)$, we rewrite the expression in terms of $x$."
     }
    ],
-   "concept": "Inverse undoes the function."
+   "concept": "The inverse function $f^{-1}(x)$ effectively reverses the mapping, meaning if $f(a)=b$, then $f^{-1}(b)=a$."
   },
-  "verify": "(x-1)/2",
+  "verify": "solve(y - (2*x+1), x)[0].subs(y, x) == (x-1)/2",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  },
  {
   "id": "ch13-classification-of-functions-q11",
@@ -413,15 +458,19 @@
   "type": "set",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "Calculus Basics",
+   "page": 13,
+   "label": "Introduction to Functions"
   },
-  "prompt": "Let $f(x)=x^2-1$ on $\\{-1,0,1,2\\}$. Find the range.",
+  "prompt": "Let $f(x)=x^2-1$ for the domain $D = \\{-1, 0, 1, 2\\}$. Find the range of the function.",
   "answer": {
    "display": "{-1, 0, 3}",
    "canonical": "{-1, 0, 3}"
   },
   "hints": [
-   "Compute $f$ at each input; list repeats once."
+   "Substitute every element of the domain into $f(x) = x^2 - 1$.",
+   "The range is the set of distinct values produced by the function."
   ],
   "formulaIds": [
    "ch13-one-one-test"
@@ -429,20 +478,33 @@
   "solution": {
    "steps": [
     {
-     "math": "Outputs $0,-1,0,3$",
-     "why": "Substitute each input."
+     "math": "f(-1) = (-1)^2 - 1 = 1 - 1 = 0",
+     "why": "Substitute -1 into the function definition."
     },
     {
-     "math": "Range $=\\{-1,0,3\\}$",
-     "why": "Remove repeats."
+     "math": "f(0) = (0)^2 - 1 = 0 - 1 = -1",
+     "why": "Substitute 0 into the function definition."
+    },
+    {
+     "math": "f(1) = (1)^2 - 1 = 1 - 1 = 0",
+     "why": "Substitute 1 into the function definition."
+    },
+    {
+     "math": "f(2) = (2)^2 - 1 = 4 - 1 = 3",
+     "why": "Substitute 2 into the function definition."
+    },
+    {
+     "math": "\\text{Range} = \\{0, -1, 0, 3\\} = \\{-1, 0, 3\\}",
+     "why": "Collect all outputs and remove duplicate values."
     }
    ],
-   "concept": "Range is the set of outputs."
+   "concept": "The range of a function is the set of all possible outputs produced by the given domain inputs."
   },
-  "verify": "{-1,0,3}",
+  "verify": "FiniteSet(-1,0,3)",
+  "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  }
 ]

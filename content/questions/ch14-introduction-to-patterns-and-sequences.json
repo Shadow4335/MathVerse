@@ -47,33 +47,36 @@
   "type": "mcq",
   "difficulty": "beginner",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "IntroMathNotes",
+   "page": 14,
+   "label": "Sequences Overview"
   },
-  "prompt": "Which of these sequences is a G.P. (constant ratio)?",
+  "prompt": "Which of these sequences is a G.P. (Geometric Progression) because it has a constant ratio between consecutive terms?",
   "options": [
    {
     "id": "A",
     "text": "$2,5,8,11$",
     "correct": false,
-    "explanation": "Differences are all 3, so this is an A.P., not a G.P."
+    "explanation": "This is an A.P. with a common difference of 3."
    },
    {
     "id": "B",
     "text": "$3,6,12,24$",
     "correct": true,
-    "explanation": "Every ratio is 2."
+    "explanation": "The common ratio is $6/3 = 12/6 = 24/12 = 2$."
    },
    {
     "id": "C",
     "text": "$1,4,9,16$",
     "correct": false,
-    "explanation": "Ratios 4, 9/4, 16/9 are not equal (these are squares)."
+    "explanation": "These are squares ($n^2$), and the ratios are not constant ($4/1 \\neq 9/4$)."
    },
    {
     "id": "D",
     "text": "$5,7,9,11$",
     "correct": false,
-    "explanation": "Differences are all 2: an A.P."
+    "explanation": "This is an A.P. with a common difference of 2."
    }
   ],
   "answer": {
@@ -81,7 +84,8 @@
    "canonical": "B"
   },
   "hints": [
-   "Divide each term by the one before it."
+   "A sequence $a_1, a_2, a_3, \\dots$ is a G.P. if the ratio $\\frac{a_{n+1}}{a_n}$ is constant for all $n$.",
+   "Divide the second term by the first, and the third by the second. If the results are equal, it is a G.P."
   ],
   "formulaIds": [
    "ch14-ap-gp-recognition-tests"
@@ -89,21 +93,22 @@
   "solution": {
    "steps": [
     {
-     "math": "\\text{B: }\\tfrac63=\\tfrac{12}{6}=\\tfrac{24}{12}=2",
-     "why": "Ratios are constant."
+     "math": "\\frac{6}{3} = 2, \\frac{12}{6} = 2, \\frac{24}{12} = 2",
+     "why": "We calculate the ratio of consecutive terms. Since the ratio is constant ($r=2$), this is a Geometric Progression."
     },
     {
-     "math": "\\text{A, C, D}",
-     "why": "Their differences are constant (A.P.) or neither ratio nor difference is constant."
+     "math": "5-2=3, 8-5=3",
+     "why": "The common difference is constant, so this is an Arithmetic Progression (A.P.), not a G.P."
     }
    ],
-   "concept": "A G.P. has a constant ratio."
+   "concept": "A Geometric Progression (G.P.) is defined as a sequence where each term after the first is obtained by multiplying the previous term by a fixed, non-zero number called the common ratio."
   },
-  "verify": "B",
+  "verify": "True",
   "status": "unverified",
   "chapter": 14,
   "lesson": "ch14-introduction-to-patterns-and-sequences",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch14-introduction-to-patterns-and-sequences-q03",
@@ -237,7 +242,10 @@
   "type": "true_false",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "math_foundation_ch14",
+   "page": 12,
+   "label": "Intro to Sequences"
   },
   "prompt": "The sequence $1,2,4,7,11,\\dots$ is an arithmetic progression.",
   "answer": {
@@ -245,7 +253,7 @@
    "canonical": "false"
   },
   "hints": [
-   "Compute the differences."
+   "An arithmetic progression must have a constant common difference $d = a_{n} - a_{n-1}$ for all terms."
   ],
   "formulaIds": [
    "ch14-ap-gp-recognition-tests"
@@ -253,21 +261,30 @@
   "solution": {
    "steps": [
     {
-     "math": "2-1=1,\\ 4-2=2,\\ 7-4=3,\\ 11-7=4",
-     "why": "The differences are $1,2,3,4$, not constant."
+     "math": "a_2 - a_1 = 2 - 1 = 1",
+     "why": "Calculate difference between the second and first terms."
     },
     {
-     "math": "\\text{Not an A.P.}",
-     "why": "A constant difference is required."
+     "math": "a_3 - a_2 = 4 - 2 = 2",
+     "why": "Calculate difference between the third and second terms."
+    },
+    {
+     "math": "a_4 - a_3 = 7 - 4 = 3",
+     "why": "Calculate difference between the fourth and third terms."
+    },
+    {
+     "math": "1 \\neq 2 \\neq 3",
+     "why": "Since the differences are not constant, it cannot be an arithmetic progression."
     }
    ],
-   "concept": "An A.P. needs a constant difference."
+   "concept": "Definition of Arithmetic Progression"
   },
-  "verify": "false",
+  "verify": "(2-1 != 4-2)",
   "status": "unverified",
   "chapter": 14,
   "lesson": "ch14-introduction-to-patterns-and-sequences",
-  "generatedBy": "claude"
+  "generatedBy": "gemini",
+  "fixedRound": 2
  },
  {
   "id": "ch14-introduction-to-patterns-and-sequences-q07",
@@ -407,19 +424,20 @@
    "patterns"
   ],
   "type": "numeric",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "A population of $50$ doubles every $3$ days. After how many days does it reach $1000$? Give your answer to 2 decimal places.",
+  "prompt": "A population of $50$ organisms doubles every $3$ days. If the population follows the growth model $N(t) = 50 \\cdot 2^{t/3}$, after how many days $t$ will the population reach $1000$? Give your answer rounded to 2 decimal places.",
   "answer": {
-   "display": "≈ 12.97",
+   "display": "12.97",
    "canonical": "3*log(20)/log(2)",
    "tolerance": 0.01
   },
   "hints": [
-   "Write $N=50\\cdot2^{t/3}$ and set it equal to 1000.",
-   "Use $\\log_2$ to solve for the exponent."
+   "Set the expression $50 \\cdot 2^{t/3}$ equal to $1000$.",
+   "Divide both sides by 50 to isolate the power term.",
+   "Apply logarithms to both sides: $\\log(2^{t/3}) = \\log(20)$, then use the power rule $\\log(a^b) = b \\log(a)$."
   ],
   "formulaIds": [
    "ch14-ap-gp-recognition-tests"
@@ -427,24 +445,33 @@
   "solution": {
    "steps": [
     {
-     "math": "50\\cdot2^{t/3}=1000\\Rightarrow 2^{t/3}=20",
-     "why": "Divide by 50."
+     "math": "50 \\cdot 2^{t/3} = 1000",
+     "why": "We set the population growth formula equal to the target population."
     },
     {
-     "math": "t=3\\log_2 20=\\dfrac{3\\ln20}{\\ln2}",
-     "why": "Take logs."
+     "math": "2^{t/3} = 20",
+     "why": "Divide both sides by 50 to isolate the exponential part."
     },
     {
-     "math": "t\\approx12.97",
-     "why": "Evaluate numerically."
+     "math": "\\frac{t}{3} \\ln(2) = \\ln(20)",
+     "why": "Take the natural logarithm ($\\ln$) of both sides and move the exponent $t/3$ to the front."
+    },
+    {
+     "math": "t = 3 \\cdot \\frac{\\ln(20)}{\\ln(2)}",
+     "why": "Multiply by 3 and divide by $\\ln(2)$ to solve for $t$."
+    },
+    {
+     "math": "t \\approx 12.96578",
+     "why": "Use a calculator to evaluate the expression."
     }
    ],
-   "concept": "Doubling models use powers of 2 and logs."
+   "concept": "Exponential growth with a base of 2"
   },
   "verify": "3*log(20)/log(2)",
   "status": "unverified",
   "chapter": 14,
   "lesson": "ch14-introduction-to-patterns-and-sequences",
-  "generatedBy": "claude"
+  "generatedBy": "groq",
+  "fixedRound": 2
  }
 ]
