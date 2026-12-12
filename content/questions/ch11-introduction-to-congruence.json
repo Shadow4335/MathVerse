@@ -237,7 +237,7 @@
   "solution": {
    "steps": [
     {
-     "math": "5 = 4(1) + 1",
+     "math": "5 = 4\\cdot 1 + 1",
      "why": "We divide 5 by 4 to find the remainder, which is 1."
     },
     {
@@ -245,17 +245,17 @@
      "why": "The congruence relation $x \\equiv a \\pmod n$ means $x$ has the same remainder as $a$ when divided by $n$."
     },
     {
-     "math": "x = 4k + 1 \\text{ for } k \\in \\{0, 1, 2\\}",
+     "math": "x = 4k + 1 \\text{ for } k \\in \\{0,1,2\\}",
      "why": "We look for integers $x$ in the range $0 \\le x < 12$ that satisfy the linear form."
     },
     {
-     "math": "x \\in \\{1, 5, 9\\}",
-     "why": "Calculated by substituting $k=0, 1, 2$ into $4k+1$."
+     "math": "x \\in \\{1,5,9\\}",
+     "why": "Calculated by substituting $k=0,1,2$ into $4k+1$."
     }
    ],
    "concept": "A congruence relation $x \\equiv a \\pmod n$ identifies all integers that leave the same remainder when divided by $n$."
   },
-  "verify": "FiniteSet(1,5,9)",
+  "verify": "FiniteSet(1, 5, 9)",
   "status": "unverified",
   "chapter": 11,
   "lesson": "ch11-introduction-to-congruence",

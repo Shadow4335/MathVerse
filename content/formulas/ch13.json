@@ -200,32 +200,32 @@
  {
   "id": "ch13-domain-range",
   "name": "Domain and range",
-  "latex": "\\text{Dom}(f)=\\{x: f(x)\\text{ defined}\\},\\ \\text{Range}(f)=\\{f(x)\\}",
-  "explanation": "Domain is the set of all possible input values (x) for which the function is defined. The range is the set of all resulting output values (f(x)) produced by the function.",
+  "latex": "\\text{Dom}(f)=\\{x: f(x) \\text{ is defined}\\}, \\text{Range}(f)=\\{f(x)\\}",
+  "explanation": "The domain is the set of all input values (x) for which a function is mathematically defined and produces a real number. The range is the set of all possible output values (f(x)) that result from those inputs.",
   "variables": [
    {
     "symbol": "f",
-    "meaning": "function"
+    "meaning": "The function being analyzed"
    }
   ],
   "conditions": [
-   "real-valued function"
+   "The function must be a real-valued function"
   ],
-  "whenToUse": "Finding the set of all valid inputs for which a mathematical expression remains a real number.",
+  "whenToUse": "Use this to identify the set of valid inputs for functions involving square roots, logarithms, or fractions.",
   "example": {
-   "problem": "Find the domain of f(x) = $\\sqrt{x-2}$.",
+   "problem": "Find the domain of $f(x) = \\sqrt{x-2}$.",
    "steps": [
-    "For a square root to be real, the expression inside must be zero or positive. So, $x-2 \\ge 0$.",
-    "Add 2 to both sides: $x \\ge 2$.",
-    "The domain starts at 2 (inclusive) and goes up to infinity."
+    "For the square root to be a real number, the expression inside must be greater than or equal to zero ($x-2 \\ge 0$). Why? The square root of a negative number is not a real number.",
+    "Solve the inequality for $x$ by adding 2 to both sides: $x \\ge 2$. Why? This identifies the minimum value $x$ can take for the function to be defined.",
+    "The domain includes all real numbers from 2 onwards, which we write in interval notation as $[2, \\infty)$. Why? The square bracket '[' shows that the number 2 itself is included in the set."
    ],
    "answer": "Interval(2, oo)",
-   "verify": "Interval(2, oo) == Interval(2, oo)"
+   "verify": "solveset(x - 2 >= 0, x, domain=S.Reals) == Interval(2, oo)"
   },
   "mistakes": [
-   "Thinking range is the same as the codomain (all possible real numbers).",
-   "Forgetting that denominators cannot be zero.",
-   "Forgetting that expressions inside an even root must be non-negative."
+   "Using a round bracket for included values (like 2) instead of a square bracket.",
+   "Forgetting that the value under a square root can be exactly zero.",
+   "Assuming the domain is always 'all real numbers' without checking for roots or denominators."
   ],
   "verify": null,
   "chapter": 13,
@@ -236,35 +236,41 @@
  {
   "id": "ch13-domain-rules",
   "name": "Natural domain rules",
-  "latex": "\\frac{1}{g}:\\ g\\ne0;\\quad \\sqrt{g}:\\ g\\ge0;\\quad \\log_b g:\\ g>0,\\ b>0,\\ b\\ne1",
-  "explanation": "Exclude inputs that break a denominator, root or logarithm, then intersect.",
+  "latex": "\\frac{1}{g}: g \\neq 0; \\quad \\sqrt{g}: g \\ge 0; \\quad \\log_b g: g > 0, b > 0, b \\neq 1",
+  "explanation": "The 'natural domain' is the set of all real numbers that can be plugged into a function to get a real number as a result. We find it by excluding values that cause mathematical errors like dividing by zero, taking square roots of negative numbers, or taking logarithms of zero or negative numbers.",
   "variables": [
    {
     "symbol": "g",
-    "meaning": "expression in x"
+    "meaning": "An algebraic expression containing the variable x"
    },
    {
     "symbol": "b",
-    "meaning": "log base"
+    "meaning": "The base of the logarithm"
    }
   ],
   "conditions": [
-   "real numbers"
+   "Inputs and outputs must be real numbers",
+   "Denominators must not be zero",
+   "The radicand (inside) of an even root must be non-negative",
+   "The argument of a logarithm must be strictly positive"
   ],
-  "whenToUse": "Finding domains.",
+  "whenToUse": "Finding the set of all valid x-values for a real-valued function.",
   "example": {
-   "problem": "Domain of $\\sqrt{6-2x}$.",
+   "problem": "Find the domain of $f(x) = \\sqrt{6-2x}$.",
    "steps": [
-    "1. Set the expression inside the square root to be greater than or equal to zero because the square root of a negative number is not a real number: $6-2x \\ge 0$.",
-    "2. Subtract 6 from both sides: $-2x \\ge -6$.",
-    "3. Divide by -2. Remember to flip the inequality sign when dividing by a negative number: $x \\le 3$."
+    "Step 1: Identify the constraint for a square root. For $\\sqrt{g}$ to be a real number, the term inside must be non-negative. Official: $\\sqrt{g}$ requires $g \\ge 0$.",
+    "Step 2: Apply the rule to create an inequality: $6 - 2x \\ge 0$. Why? We must avoid negative values inside a square root because they produce imaginary numbers.",
+    "Step 3: Subtract 6 from both sides to get $-2x \\ge -6$. Why? We need to isolate the term containing $x$ to solve the inequality.",
+    "Step 4: Divide both sides by -2 to get $x \\le 3$. Why? Dividing an inequality by a negative number reverses the direction of the symbol (from $\\ge$ to $\\le$).",
+    "Step 5: Write the result in interval notation. Since $x$ can be any value less than or equal to 3, the domain is $(-\\infty, 3]$. Official: Interval(-oo, 3)."
    ],
-   "answer": "(-oo, 3]",
-   "verify": "Interval(-oo, 3) == Interval(-oo, 3)"
+   "answer": "Interval(-oo, 3)",
+   "verify": "solveset_univariate_inequality(6 - 2*x >= 0, x) == Interval(-oo, 3)"
   },
   "mistakes": [
-   "Forgetting the base restrictions of a logarithm.",
-   "Flipping the inequality sign when dividing by a negative number in an inequality."
+   "Forgetting to flip the inequality sign when dividing or multiplying by a negative number.",
+   "Using square brackets [ ] for infinity (infinity is always represented with round brackets).",
+   "Assuming the argument of a log can be zero (it must be strictly greater than zero)."
   ],
   "verify": null,
   "chapter": 13,

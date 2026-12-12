@@ -179,13 +179,13 @@
     },
     {
      "math": "x < 2 \\text{ or } x > 5",
-     "why": "The quadratic represents an upward parabola. It is positive outside the roots $x=2$ and $x=5$."
+     "why": "The quadratic opens upward, so it is positive outside its roots $x=2$ and $x=5$."
     }
    ],
    "concept": "Solving quadratic inequalities by finding roots and using test intervals or the sign rule for parabolas."
   },
-  "verify": "solve(x**2 - 7*x + 10 > 0, x) == Union(Interval.open(-oo, 2), Interval.open(5, oo))",
-  "status": "unverified",
+  "verify": "solveset(x**2 - 7*x + 10 > 0, x, S.Reals)",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-quadratic-inequalities",
   "generatedBy": "gemini",
@@ -207,8 +207,7 @@
   "prompt": "Solve $x^2-x-6\\le 0$.",
   "answer": {
    "display": "[-2, 3]",
-   "canonical": "Interval(-2, 3)",
-   "tolerance": 0
+   "canonical": "Interval(-2, 3)"
   },
   "hints": [
    "Factor the quadratic expression as $(x-3)(x+2) \\le 0$.",
@@ -235,12 +234,12 @@
    ],
    "concept": "Solving quadratic inequalities involves finding the roots and checking the intervals between them."
   },
-  "verify": "bool(solve(x**2 - x - 6 <= 0, x) == Interval(-2, 3))",
-  "status": "unverified",
+  "verify": "solve_univariate_inequality(x**2 - x - 6 <= 0, x, relational=False)",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-quadratic-inequalities",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch08-quadratic-inequalities-q06",
@@ -328,12 +327,12 @@
    ],
    "concept": "A quadratic expression with a negative discriminant $D = b^2-4ac < 0$ and a positive leading coefficient $a > 0$ is positive for all real $x$."
   },
-  "verify": "Interval(-oo, oo)",
-  "status": "unverified",
+  "verify": "solve_univariate_inequality(x**2 + 2*x + 5 > 0, x, relational=False)",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-quadratic-inequalities",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch08-quadratic-inequalities-q08",
@@ -382,12 +381,12 @@
    ],
    "concept": "To solve quadratic inequalities, ensure the leading coefficient is positive, factorize, and check the sign intervals on the number line."
   },
-  "verify": "solve_univariate_inequality(-x**2 + 4*x - 3 > 0, x) == Interval.open(1, 3)",
-  "status": "unverified",
+  "verify": "solve_univariate_inequality(-x**2 + 4*x - 3 > 0, x, relational=False)",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-quadratic-inequalities",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch08-quadratic-inequalities-q09",
@@ -418,26 +417,30 @@
   "solution": {
    "steps": [
     {
-     "math": "(x-4)^2 \\ge 0 \\text{ for all } x",
-     "why": "A squared real number is never negative."
+     "math": "(x-4)^2 \\ge 0 \\text{ for all real } x",
+     "why": "Any real number squared is always greater than or equal to zero. This means our numerator can never be negative."
     },
     {
-     "math": "\\frac{(x-4)^2}{x+1} > 0",
-     "why": "We need the numerator to be positive and denominator to be positive, or numerator negative and denominator negative."
+     "math": "\\frac{(x-4)^2}{x+1} > 0 \\implies x+1 > 0 \\text{ and } (x-4)^2 \\neq 0",
+     "why": "For a fraction to be strictly positive ($>0$), the numerator and denominator must have the same sign. Since the numerator $(x-4)^2$ cannot be negative, it MUST be positive, and the denominator $x+1$ MUST also be positive."
     },
     {
-     "math": "x+1 > 0 \\text{ and } x \\neq 4",
-     "why": "Since $(x-4)^2 > 0$ for $x \\neq 4$, we only need $x+1 > 0$ to ensure the whole fraction is positive."
+     "math": "x+1 > 0 \\implies x > -1",
+     "why": "Adding $-1$ to both sides of the inequality gives the range where the denominator is positive."
     },
     {
-     "math": "x > -1 \\text{ and } x \\neq 4",
-     "why": "Solving $x > -1$ excludes the vertical asymptote at $x = -1$, and $x \\neq 4$ removes the zero of the expression."
+     "math": "(x-4)^2 \\neq 0 \\implies x-4 \\neq 0 \\implies x \\neq 4",
+     "why": "We must exclude $x=4$ because at this value the numerator becomes zero, making the whole fraction $0$. However, our inequality asks for values strictly greater than zero."
+    },
+    {
+     "math": "x \\in (-1, 4) \\cup (4, \\infty)",
+     "why": "Combining the conditions $x > -1$ and $x \\neq 4$ results in two separate intervals: from $-1$ to $4$, and everything greater than $4$."
     }
    ],
    "concept": "Sign analysis of rational functions."
   },
-  "verify": "True",
-  "status": "unverified",
+  "verify": "solve_univariate_inequality((x-4)**2/(x+1) > 0, x, relational=False)",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-quadratic-inequalities",
   "generatedBy": "gemini",

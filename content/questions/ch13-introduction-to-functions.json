@@ -15,8 +15,7 @@
   "prompt": "True or false: The relation $R = \\{(1, a), (1, b), (2, c)\\}$ is a function from $A = \\{1, 2\\}$ to $B = \\{a, b, c\\}$.",
   "answer": {
    "display": "False",
-   "canonical": "false",
-   "tolerance": 0
+   "canonical": "false"
   },
   "hints": [
    "A function must map each input to exactly one output.",
@@ -28,25 +27,25 @@
   "solution": {
    "steps": [
     {
-     "math": "1 \\in A",
-     "why": "We check the definition for each element in the set A."
-    },
-    {
      "math": "(1, a) \\in R \\text{ and } (1, b) \\in R",
-     "why": "The input 1 is mapped to two different outputs, 'a' and 'b'."
+     "why": "We look at the set of ordered pairs $R$ to see if any input from set $A$ is repeated with different outputs."
     },
     {
-     "math": "a \\neq b",
-     "why": "Since the input 1 has more than one output, the definition of a function is violated."
+     "math": "1 \\to a, 1 \\to b",
+     "why": "The input 1 is associated with two different elements, 'a' and 'b', from the set $B$."
+    },
+    {
+     "math": "R \\text{ is not a function}",
+     "why": "By the \"official\" definition, a relation is a function only if each input in the domain corresponds to exactly one output; here, the input 1 has multiple outputs."
     }
    ],
    "concept": "A function must assign exactly one output value to every input value in the domain."
   },
-  "verify": "False",
+  "verify": "all(len({v for k,v in [(1,'a'),(1,'b'),(2,'c')] if k==x}) <= 1 for x in [1,2])",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 2
  },
  {
@@ -392,17 +391,17 @@
     },
     {
      "math": "x < 7 \\cap x \\neq 6 \\cap x < 5 = x < 5",
-     "why": "Intersecting these inequalities shows that all $x < 5$ automatically satisfy $x < 7$ and $x \\neq 6$."
+     "why": "Intersecting these conditions means finding where all of them are true. Since every number less than 5 is automatically less than 7 and is not equal to 6, the simplest condition is $x < 5$."
     }
    ],
    "concept": "Intersection of domain constraints"
   },
-  "verify": "(Interval.open(-oo,7) & Interval.open(-oo,5)) == Interval.open(-oo,5)",
-  "status": "unverified",
+  "verify": "Intersection(Interval.open(-oo, 7), Complement(Interval(-oo, oo), FiniteSet(6)), Interval.open(-oo, 5))",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-introduction-to-functions-q10",

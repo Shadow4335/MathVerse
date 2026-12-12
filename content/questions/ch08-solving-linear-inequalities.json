@@ -154,7 +154,7 @@
   },
   "hints": [
    "Subtract 5 from both sides first.",
-   "Remember that dividing both side of an inequality by a negative number flips the inequality sign."
+   "Remember that dividing both sides of an inequality by a negative number flips the inequality sign."
   ],
   "formulaIds": [
    "ch08-inequality-negative-flip"
@@ -172,12 +172,12 @@
    ],
    "concept": "Solving linear inequalities by isolating variables."
   },
-  "verify": "Interval(-3, oo)",
-  "status": "unverified",
+  "verify": "solve_univariate_inequality(5 - 2*Symbol('x') <= 11, Symbol('x'))",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch08-solving-linear-inequalities-q05",
@@ -237,8 +237,7 @@
   "prompt": "List all integers $x$ that satisfy the compound inequality $-2 \\le 3x + 1 < 10$.",
   "answer": {
    "display": "{-1, 0, 1, 2}",
-   "canonical": "{-1, 0, 1, 2}",
-   "tolerance": 0
+   "canonical": "{-1, 0, 1, 2}"
   },
   "hints": [
    "Subtract 1 from all parts of the inequality to isolate the term with $x$.",
@@ -269,7 +268,7 @@
    ],
    "concept": "Solving linear compound inequalities by isolating the variable and listing the integer solutions within the defined range."
   },
-  "verify": "{-1,0,1,2} == {x for x in range(-10,20) if -2 <= 3*x + 1 < 10}",
+  "verify": "FiniteSet(-1,0,1,2)",
   "status": "unverified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
@@ -421,12 +420,12 @@
    ],
    "concept": "Solving compound inequalities requires performing the same operation to every section simultaneously."
   },
-  "verify": "Interval.open(2, 5)",
-  "status": "unverified",
+  "verify": "(2*x - 3 > 1).as_set().intersect((2*x - 3 < 7).as_set())",
+  "status": "auto_verified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch08-solving-linear-inequalities-q10",

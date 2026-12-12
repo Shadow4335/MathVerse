@@ -336,12 +336,12 @@
    ],
    "concept": "Vertex form identification"
   },
-  "verify": "(-1, 4)",
-  "status": "unverified",
+  "verify": "(solve(diff(-(Symbol('x') + 1)**2 + 4, Symbol('x')))[0], (-(Symbol('x') + 1)**2 + 4).subs(Symbol('x'), solve(diff(-(Symbol('x') + 1)**2 + 4, Symbol('x')))[0]))",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-interpreting-graph-features",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch07-interpreting-graph-features-q09",

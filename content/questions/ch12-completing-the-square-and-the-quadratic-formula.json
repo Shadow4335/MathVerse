@@ -233,43 +233,47 @@
    "canonical": "(4, 10)"
   },
   "hints": [
-   "The area of a rectangle is width multiplied by length: $x(x + 6) = 40$.",
-   "Expand to get $x^2 + 6x - 40 = 0$ and factor it.",
-   "Solve for positive $x$ because physical dimensions cannot be negative."
+   "The area of a rectangle is its width multiplied by its length. Set up the equation $x(x + 6) = 40$.",
+   "Expand the equation to $x^2 + 6x - 40 = 0$ and factor it by finding two numbers that multiply to $-40$ and add to $6$.",
+   "Remember that physical measurements like width must be positive, so discard any negative values for $x$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
      "math": "x(x + 6) = 40",
-     "why": "Area of rectangle = width * length."
+     "why": "official: Width = x, Length = x + 6, Area = 40m^2. We use the area formula for a rectangle: $\\text{width} \\times \\text{length} = \\text{area}$."
     },
     {
      "math": "x^2 + 6x - 40 = 0",
-     "why": "Expand the left side and subtract 40 from both sides."
+     "why": "We multiply $x$ by both terms inside the parentheses to get $x^2 + 6x = 40$, then subtract $40$ from both sides to put the quadratic in standard form."
     },
     {
      "math": "(x + 10)(x - 4) = 0",
-     "why": "Factor the quadratic expression where product is -40 and sum is 6."
+     "why": "We look for two numbers that multiply to $-40$ and add to $6$. These are $10$ and $-4$, so we can write the expression in its factored form."
     },
     {
      "math": "x = -10 \\quad \\text{or} \\quad x = 4",
-     "why": "Apply Zero Product Property to solve for x."
+     "why": "By the Zero Product Property, if $(x+10)(x-4)=0$, then either $x+10=0$ (which gives $x=-10$) or $x-4=0$ (which gives $x=4$)."
     },
     {
-     "math": "\\text{width} = 4\\text{ m}, \\quad \\text{length} = 4 + 6 = 10\\text{ m}",
-     "why": "Since dimensions must be positive, discard x = -10 and choose x = 4."
+     "math": "x = 4",
+     "why": "Since the width of a garden cannot be a negative number, we discard $x = -10$."
+    },
+    {
+     "math": "\\text{width} = 4, \\quad \\text{length} = 10",
+     "why": "The width is $x = 4$ meters. The length is $x + 6$, so $4 + 6 = 10$ meters."
     }
    ],
-   "concept": "Geometric word problems modeled by quadratic equations."
+   "concept": "Modeling geometric problems using quadratic equations and solving for real-world dimensions."
   },
   "similarId": "ch12-completing-the-square-and-the-quadratic-formula-q04",
-  "verify": "from sympy import solve, symbols; x = symbols('x'); sol = solve(x*(x+6)-40, x); s = [r for r in sol if r > 0][0]; (s, s+6) == (4, 10)",
-  "status": "unverified",
+  "verify": "(solve(x*(x + 6) - 40, x)[1], solve(x*(x + 6) - 40, x)[1] + 6)",
+  "status": "official_key",
   "chapter": 12,
   "lesson": "ch12-completing-the-square-and-the-quadratic-formula",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch12-completing-the-square-and-the-quadratic-formula-q06",

@@ -64,30 +64,34 @@
   },
   "hints": [
    "A function is onto if its range equals its codomain.",
-   "What is the range of $f(x)=2$?"
+   "The codomain is given as the set of all real numbers, $\\mathbb{R}$. What values can $f(x)$ actually produce?"
   ],
   "formulaIds": [
-   "ch13-one-one-test"
+   "ch13-onto-definition"
   ],
   "solution": {
    "steps": [
     {
      "math": "f(x) = 2",
-     "why": "This is the definition of the given constant function."
+     "why": "This is the definition of the given constant function. No matter what input $x$ we choose, the output is always 2."
     },
     {
      "math": "\\text{Range} = \\{2\\}",
-     "why": "Since the output is always 2, the only value the function can take is 2."
+     "why": "Since the function only produces the number 2, the range is the set containing only the number 2."
+    },
+    {
+     "math": "\\text{Codomain} = \\mathbb{R}",
+     "why": "The function is defined as $f: \\mathbb{R} \\to \\mathbb{R}$, where the second $\\mathbb{R}$ represents the codomain."
     },
     {
      "math": "\\{2\\} \\neq \\mathbb{R}",
-     "why": "The codomain is given as $\\mathbb{R}$ (all real numbers), but our range is just one point. Since Range is a subset of Codomain but not equal to it, it is not onto."
+     "why": "For a function to be onto, the range must cover the entire codomain. Since there are many real numbers (like 3 or 0) that are never reached by this function, the range does not equal the codomain."
     }
    ],
-   "concept": "A function is onto if for every $y$ in the codomain, there exists at least one $x$ in the domain such that $f(x) = y$. Because the range $\\{2\\}$ is not equal to the codomain $\\mathbb{R}$, it is not onto."
+   "concept": "A function is onto if for every $y$ in the codomain, there exists at least one $x$ in the domain such that $f(x) = y$. In this case, the range contains only one value, while the codomain contains infinitely many values, so it is not onto."
   },
-  "verify": "False == (len({2}) != len({y for y in [0, 1, 2, 3]}))",
-  "status": "unverified",
+  "verify": "FiniteSet(2) == Interval(-oo, oo)",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
   "generatedBy": "gemini",
@@ -231,6 +235,7 @@
  {
   "id": "ch13-classification-of-functions-q06",
   "topics": [
+   "range",
    "onto"
   ],
   "type": "interval",
@@ -257,21 +262,29 @@
    "steps": [
     {
      "math": "f(x) = (x^2 - 4x + 4) + 1",
-     "why": "We want to create a perfect square trinomial using the first two terms."
+     "why": "We rewrite the constant term 5 as 4 + 1 to group the first three terms into a perfect square trinomial."
     },
     {
      "math": "f(x) = (x - 2)^2 + 1",
-     "why": "Factor the expression $(x^2 - 4x + 4)$ into $(x - 2)^2$."
+     "why": "The expression $(x^2 - 4x + 4)$ is a perfect square that factors into $(x - 2)^2$."
     },
     {
-     "math": "(x - 2)^2 \\ge 0 \\implies (x - 2)^2 + 1 \\ge 1",
-     "why": "Since any real number squared is at least 0, the minimum value of $(x - 2)^2 + 1$ is $0 + 1 = 1$."
+     "math": "(x - 2)^2 \\ge 0",
+     "why": "In the real number system, any value squared is always zero or positive."
+    },
+    {
+     "math": "(x - 2)^2 + 1 \\ge 1",
+     "why": "Since the smallest possible value for $(x - 2)^2$ is 0, adding 1 means the smallest possible value for $f(x)$ is $0 + 1 = 1$."
+    },
+    {
+     "math": "\\text{Range} = [1, \\infty)",
+     "why": "Because the function's minimum value is 1 and it increases without bound as $x$ moves away from 2, the range includes all real numbers from 1 to positive infinity."
     }
    ],
    "concept": "Determining the range of a quadratic function by completing the square."
   },
-  "verify": "Interval(1, oo) == Interval(1, oo)",
-  "status": "unverified",
+  "verify": "Interval(5 - Rational((-4)**2, 4*1), oo)",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
   "generatedBy": "gemini",
@@ -443,12 +456,12 @@
    ],
    "concept": "The inverse function $f^{-1}(x)$ effectively reverses the mapping, meaning if $f(a)=b$, then $f^{-1}(b)=a$."
   },
-  "verify": "solve(y - (2*x+1), x)[0].subs(y, x) == (x-1)/2",
-  "status": "unverified",
+  "verify": "solve(y - (2*x+1), x)[0].subs(y, x)",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-classification-of-functions-q11",
@@ -470,37 +483,36 @@
   },
   "hints": [
    "Substitute every element of the domain into $f(x) = x^2 - 1$.",
-   "The range is the set of distinct values produced by the function."
+   "The range is the set of all unique output values.",
+   "Remember that in a set, you do not repeat the same number."
   ],
-  "formulaIds": [
-   "ch13-one-one-test"
-  ],
+  "formulaIds": [],
   "solution": {
    "steps": [
     {
      "math": "f(-1) = (-1)^2 - 1 = 1 - 1 = 0",
-     "why": "Substitute -1 into the function definition."
+     "why": "We start by substituting the first domain value, -1, into the function $x^2 - 1$."
     },
     {
      "math": "f(0) = (0)^2 - 1 = 0 - 1 = -1",
-     "why": "Substitute 0 into the function definition."
+     "why": "Next, we substitute 0 into the function."
     },
     {
      "math": "f(1) = (1)^2 - 1 = 1 - 1 = 0",
-     "why": "Substitute 1 into the function definition."
+     "why": "Then we substitute 1. Note that squaring a positive or negative number often gives the same result, here $1^2 = (-1)^2 = 1$."
     },
     {
      "math": "f(2) = (2)^2 - 1 = 4 - 1 = 3",
-     "why": "Substitute 2 into the function definition."
+     "why": "Finally, we substitute the last domain value, 2, into the function."
     },
     {
      "math": "\\text{Range} = \\{0, -1, 0, 3\\} = \\{-1, 0, 3\\}",
-     "why": "Collect all outputs and remove duplicate values."
+     "why": "We list all the answers found. Since '0' appears twice, we only include it once in the final set of the range."
     }
    ],
-   "concept": "The range of a function is the set of all possible outputs produced by the given domain inputs."
+   "concept": "The range of a function is the collection of all actual output values (images) produced when every element of the domain is plugged into the function."
   },
-  "verify": "FiniteSet(-1,0,3)",
+  "verify": "FiniteSet(*[i**2 - 1 for i in [-1, 0, 1, 2]])",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",

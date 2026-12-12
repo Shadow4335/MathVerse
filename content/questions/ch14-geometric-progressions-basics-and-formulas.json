@@ -42,7 +42,7 @@
    ],
    "concept": "In a GP, the ratio of consecutive terms is always constant."
   },
-  "verify": "12/3",
+  "verify": "12/3 == 4",
   "status": "unverified",
   "chapter": 14,
   "lesson": "ch14-geometric-progressions-basics-and-formulas",

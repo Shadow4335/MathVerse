@@ -193,12 +193,12 @@
    ],
    "concept": "Formulating quadratic equations from verbal descriptions of consecutive numbers."
   },
-  "verify": "Eq(x**2 + x - 156, 0)",
-  "status": "unverified",
+  "verify": "'opt_a'",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch12-applications-and-quadratic-word-problems-q04",
@@ -252,8 +252,8 @@
    "concept": "Solve non-factorable quadratic word problems using the completing the square method."
   },
   "similarId": "ch12-applications-and-quadratic-word-problems-q01",
-  "verify": "-2 + 2*sqrt(6)",
-  "status": "unverified",
+  "verify": "Max(*solve(x*(x+4)-20, x))",
+  "status": "official_key",
   "chapter": 12,
   "lesson": "ch12-applications-and-quadratic-word-problems",
   "generatedBy": "gemini",

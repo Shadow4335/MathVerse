@@ -339,7 +339,7 @@
    "tolerance": 0
   },
   "hints": [
-   "Let $r$ be the common root so that $r^2 + ar + b = 0 and $r^2 + br + a = 0$.",
+   "Let $r$ be the common root so that $r^2 + ar + b = 0$ and $r^2 + br + a = 0$.",
    "Subtract the two equations to eliminate $r^2$ and solve for $r$.",
    "Use the fact that the equations are distinct ($a \\neq b$) to show $r = 1$, then substitute $r=1$ back into one equation."
   ],
@@ -348,23 +348,27 @@
    "steps": [
     {
      "math": "r^2 + ar + b = 0 \\quad (1), \\quad r^2 + br + a = 0 \\quad (2)",
-     "why": "Since $r$ is a common root, it must satisfy both quadratic equations."
+     "why": "If $r$ is a common root, it must satisfy both quadratic equations by definition."
     },
     {
      "math": "(r^2 + ar + b) - (r^2 + br + a) = 0 \\implies (a - b)r + (b - a) = 0",
-     "why": "Subtract equation (2) from equation (1) to eliminate the $r^2$ term."
+     "why": "By subtracting equation (2) from equation (1), the $r^2$ terms cancel out, leaving a linear equation in $r$."
     },
     {
      "math": "(a - b)r - (a - b) = 0 \\implies (a - b)(r - 1) = 0",
-     "why": "Factor the expression $(a - b)r - (a - b)$ as $(a - b)(r - 1)$."
+     "why": "We rewrite $(b - a)$ as $-(a - b)$ to factor out the common term $(a - b)$."
     },
     {
      "math": "r = 1",
-     "why": "Since $a \\neq b$, we know $a - b \\neq 0$. Therefore, $(r - 1)$ must be $0$ for the product to be zero."
+     "why": "We are given that $a \\neq b$, which means $(a - b) \\neq 0$. Dividing both sides of $(a - b)(r - 1) = 0$ by $(a - b)$ gives $r - 1 = 0$."
     },
     {
-     "math": "1^2 + a(1) + b = 0 \\implies 1 + a + b = 0 \\implies a + b = -1",
-     "why": "Substitute $r=1$ into the first equation to find the value of $a + b$."
+     "math": "1^2 + a(1) + b = 0 \\implies 1 + a + b = 0",
+     "why": "Now that we know the common root is $1$, we substitute $r=1$ back into equation (1)."
+    },
+    {
+     "math": "a + b = -1",
+     "why": "Subtracting 1 from both sides gives the value of the sum $a + b$."
     }
    ],
    "concept": "Finding common roots of polynomial equations by linear combination and elimination."
@@ -391,42 +395,46 @@
   "prompt": "If $3p^2 = 5p + 2$ and $3q^2 = 5q + 2$, where $p \\neq q$, find the quadratic expression with leading coefficient $1$ in $x$ whose roots are $3p - 2q$ and $3q - 2p$.",
   "answer": {
    "display": "x^2 - \\frac{5}{3}x - \\frac{100}{3}",
-   "canonical": "x**2 - (5/3)*x - 100/3",
+   "canonical": "x**2 - Rational(5,3)*x - Rational(100,3)",
    "tolerance": 0
   },
   "hints": [
-   "Recognize that $p$ and $q$ are the roots of $3t^2 - 5t - 2 = 0$.",
-   "Find $p + q = 5/3$ and $pq = -2/3$ using Vieta's formulas.",
-   "Compute the sum $S$ and product $P$ of the new roots $u = 3p - 2q$ and $v = 3q - 2p$, then construct $x^2 - Sx + P$."
+   "Recognize that $p$ and $q$ are the roots of the quadratic equation $3t^2 - 5t - 2 = 0$.",
+   "Use Vieta's formulas to find $p + q = 5/3$ and $pq = -2/3$.",
+   "Calculate the sum $S$ and product $P$ of the new roots $u = 3p - 2q$ and $v = 3q - 2p$, then the expression is $x^2 - Sx + P$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
      "math": "3t^2 - 5t - 2 = 0 \\implies p + q = \\frac{5}{3}, \\quad pq = -\\frac{2}{3}",
-     "why": "Since $p$ and $q$ are distinct roots of $3t^2 - 5t - 2 = 0$, Vieta's relations apply."
+     "why": "The given equations $3p^2 = 5p + 2$ and $3q^2 = 5q + 2$ show that $p$ and $q$ satisfy the quadratic $3t^2 - 5t - 2 = 0$. By Vieta's formulas, the sum of roots is $-b/a$ and the product is $c/a$."
     },
     {
      "math": "S = (3p - 2q) + (3q - 2p) = p + q = \\frac{5}{3}",
-     "why": "Combining terms: $(3p-2p) + (3q-2q) = p+q$."
+     "why": "The sum of the new roots $S$ simplifies by grouping like terms: $3p - 2p + 3q - 2q = p + q$."
     },
     {
      "math": "P = (3p - 2q)(3q - 2p) = 9pq - 6p^2 - 6q^2 + 4pq = 13pq - 6(p^2 + q^2)",
-     "why": "Expanding the product of the two new roots."
+     "why": "Expanding the product $(3p-2q)(3q-2p)$ and grouping terms gives this expression."
     },
     {
-     "math": "p^2 + q^2 = (p + q)^2 - 2pq = (5/3)^2 - 2(-2/3) = 25/9 + 4/3 = 37/9",
-     "why": "Calculating the sum of squares using the identity $p^2+q^2 = (p+q)^2 - 2pq$."
+     "math": "p^2 + q^2 = (p + q)^2 - 2pq = \\left(\\frac{5}{3}\\right)^2 - 2\\left(-\\frac{2}{3}\\right) = \\frac{25}{9} + \\frac{4}{3} = \\frac{37}{9}",
+     "why": "We calculate the sum of squares using the identity $p^2+q^2 = (p+q)^2 - 2pq$ and substituting the known values."
     },
     {
-     "math": "P = 13(-\\frac{2}{3}) - 6(\\frac{37}{9}) = -\\frac{26}{3} - \\frac{74}{3} = -\\frac{100}{3}",
-     "why": "Substituting the known values for $pq$ and $p^2+q^2$ into the product expression."
+     "math": "P = 13\\left(-\\frac{2}{3}\\right) - 6\\left(\\frac{37}{9}\\right) = -\\frac{26}{3} - \\frac{74}{3} = -\\frac{100}{3}",
+     "why": "Substituting $pq = -2/3$ and $p^2+q^2 = 37/9$ into the product formula $P = 13pq - 6(p^2+q^2)$ gives the result."
+    },
+    {
+     "math": "x^2 - \\frac{5}{3}x - \\frac{100}{3}",
+     "why": "A quadratic expression with leading coefficient 1 and roots $u, v$ is given by $x^2 - (u+v)x + uv$."
     }
    ],
    "concept": "Vieta's formulas and symmetric functions of roots."
   },
-  "verify": "x**2 - (5/3)*x - 100/3",
-  "status": "unverified",
+  "verify": "expand((x - (3*p - 2*q)) * (x - (3*q - 2*p))).subs({p: 2, q: Rational(-1, 3)})",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
   "generatedBy": "gemini",

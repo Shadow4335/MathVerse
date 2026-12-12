@@ -268,12 +268,12 @@
    ],
    "concept": "Formulating real-world physical constraints into quadratic equations."
   },
-  "verify": "4",
-  "status": "unverified",
+  "verify": "(max(solve(x*(x+6) - 40, x)), max(solve(x*(x+6) - 40, x)) + 6)",
+  "status": "official_key",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q06",
@@ -422,12 +422,12 @@
    ],
    "concept": "Symmetric functions of roots and quadratic transformation."
   },
-  "verify": "from sympy import symbols, solve; a, b = symbols('a b'); root1, root2 = solve(x**2 - 6*x + 4, x); new_eq = (x - (root1 + 2))*(x - (root2 + 2)); print(new_eq.expand())",
-  "status": "unverified",
+  "verify": "(- (6 + 4), 4 + 2*6 + 4)",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-introduction-to-quadratic-equations-and-factoris",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q09",

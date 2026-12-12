@@ -17,33 +17,33 @@
   "prompt": "Find the equation of the axis of symmetry for the parabola given by $y = 2x^2 - 8x + 5$.",
   "options": [
    {
-    "id": "opt1",
+    "id": "A",
     "text": "x = 2",
     "correct": true,
-    "explanation": "Correct. Using $x = -b / (2a)$, we get $x = -(-8)/(2 * 2) = 2$."
+    "explanation": "Correct. Applying the formula $x = -b / (2a)$ with $a = 2$ and $b = -8$, we get $x = -(-8)/(2 * 2) = 8/4 = 2$."
    },
    {
-    "id": "opt2",
+    "id": "B",
     "text": "x = -2",
     "correct": false,
-    "explanation": "Incorrect. Be careful with the negative sign in $-\\frac{b}{2a}$; since $b = -8$, $-b$ becomes $+8$."
+    "explanation": "Incorrect. Be careful with the negative sign in the formula $x = -\\frac{b}{2a}$. Since $b$ is $-8$, the numerator $-b$ becomes $+8$."
    },
    {
-    "id": "opt3",
+    "id": "C",
     "text": "x = 4",
     "correct": false,
-    "explanation": "Incorrect. Remember to divide by $2a = 4$, not just $a = 2$."
+    "explanation": "Incorrect. Remember to divide by $2a$ (which is $2 \\times 2 = 4$) rather than just $a$."
    },
    {
-    "id": "opt4",
+    "id": "D",
     "text": "x = -4",
     "correct": false,
-    "explanation": "Incorrect. Check both sign manipulation and division by $2a$."
+    "explanation": "Incorrect. This result comes from neglecting both the sign change in $-b$ and the $2$ in the denominator $2a$."
    }
   ],
   "answer": {
    "display": "x = 2",
-   "canonical": "opt1"
+   "canonical": "A"
   },
   "hints": [
    "The standard form of a quadratic equation is $y = ax^2 + bx + c$. Identify the coefficients $a$ and $b$.",
@@ -54,21 +54,25 @@
    "steps": [
     {
      "math": "a = 2, \\quad b = -8, \\quad c = 5",
-     "why": "Compare $y = 2x^2 - 8x + 5$ with the standard form $y = ax^2 + bx + c$ to extract coefficients."
+     "why": "Compare the given equation $y = 2x^2 - 8x + 5$ with the standard form $y = ax^2 + bx + c$ to extract the coefficients $a$, $b$, and $c$."
     },
     {
-     "math": "x = -\\frac{b}{2a} = -\\frac{-8}{2(2)} = \\frac{8}{4} = 2",
-     "why": "Substitute $a = 2$ and $b = -8$ into the axis of symmetry formula."
+     "math": "x = -\\frac{b}{2a}",
+     "why": "official: The axis of symmetry for a parabola in standard form $y = ax^2 + bx + c$ is the vertical line defined by $x = -b/2a$."
+    },
+    {
+     "math": "x = -\\frac{-8}{2(2)} = \\frac{8}{4} = 2",
+     "why": "Substitute $a = 2$ and $b = -8$ into the formula and simplify to find the value of $x$."
     }
    ],
-   "concept": "The axis of symmetry of a parabola in standard form $y = ax^2 + bx + c$ is the vertical line $x = -\\frac{b}{2a}$."
+   "concept": "The axis of symmetry of a parabola is the vertical line that passes through the vertex and divides the parabola into two symmetrical halves."
   },
-  "verify": "Symbol('opt1')",
-  "status": "unverified",
+  "verify": "Symbol('A')",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q02",
@@ -213,17 +217,17 @@
     },
     {
      "math": "y = -2(x - 3)^2 + 8",
-     "why": "Finally, we combine the constant terms $18$ and $-10$ to arrive at the vertex form."
+     "why": "Finally, we combine the constant terms $18$ and $-10$ to arrive the vertex form."
     }
    ],
    "concept": "Completing the square converts standard form $ax^2 + bx + c$ into vertex form $a(x - h)^2 + k$, revealing the vertex $(h, k)$ directly."
   },
-  "verify": "-2*(x - 3)**2 + 8 == -2*x**2 + 12*x - 10",
-  "status": "unverified",
+  "verify": "-2*(x - (-12/(2*(-2))))**2 + (-10 - 12**2/(4*(-2)))",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-graphing-quadratic-functions-parabola-vertex-and",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q05",

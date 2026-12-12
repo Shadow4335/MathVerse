@@ -174,7 +174,9 @@
  {
   "id": "ch15-advanced-transformations-and-symmetry-q05",
   "topics": [
-   "combined"
+   "Functions",
+   "Domain",
+   "Horizontal Shifting"
   ],
   "type": "interval",
   "difficulty": "intermediate",
@@ -189,7 +191,8 @@
    "canonical": "Interval(1, 7)"
   },
   "hints": [
-   "The inner expression $(t-1)$ must fall within the original domain of $L$."
+   "Only the transformation inside the function's parentheses affects the domain.",
+   "Set the inside expression $(t-1)$ within the boundaries of the original domain: $0 \\le t-1 \\le 6$."
   ],
   "formulaIds": [
    "ch15-combined-transformation"
@@ -198,20 +201,24 @@
    "steps": [
     {
      "math": "0 \\le t - 1 \\le 6",
-     "why": "The input to the function $L$ must be within the defined domain $[0, 6]$."
+     "why": "The function $L$ is only defined for inputs between 0 and 6. Therefore, the expression inside $L$ in the new function, which is $(t-1)$, must stay within those limits."
+    },
+    {
+     "math": "0 + 1 \\le t - 1 + 1 \\le 6 + 1",
+     "why": "To isolate $t$, we add 1 to every part of the inequality."
     },
     {
      "math": "1 \\le t \\le 7",
-     "why": "By adding 1 to all sides of the inequality, we find the range of valid inputs $t$."
+     "why": "Adding 1 shifts the entire range of valid $t$ values to the right by 1 unit, giving us the new domain $[1, 7]$."
     }
    ],
    "concept": "Domain shift"
   },
-  "verify": "Interval(0,6) + 1",
+  "verify": "Interval(1, 7) == Interval(0, 6) + 1",
   "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
-  "generatedBy": "groq",
+  "generatedBy": "gemini",
   "fixedRound": 2
  },
  {
@@ -257,12 +264,12 @@
    ],
    "concept": "Transformation of graphs"
   },
-  "verify": "(x-1)**2/2 + 2",
-  "status": "unverified",
+  "verify": "(x**2).subs(x, x - 1)/2 + 2",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch15-advanced-transformations-and-symmetry-q07",

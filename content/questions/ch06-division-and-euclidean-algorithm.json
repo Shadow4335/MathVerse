@@ -347,8 +347,9 @@
   "verify": null,
   "chapter": 6,
   "lesson": "ch06-division-and-euclidean-algorithm",
-  "status": "unverified",
-  "generatedBy": "claude"
+  "status": "blind_agreed",
+  "generatedBy": "claude",
+  "blindBy": "gemini"
  },
  {
   "id": "ch06-division-and-euclidean-algorithm-q09",

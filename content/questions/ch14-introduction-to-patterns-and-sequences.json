@@ -93,22 +93,22 @@
   "solution": {
    "steps": [
     {
-     "math": "\\frac{6}{3} = 2, \\frac{12}{6} = 2, \\frac{24}{12} = 2",
+     "math": "\\frac{6}{3} = 2, \\; \\frac{12}{6} = 2, \\; \\frac{24}{12} = 2",
      "why": "We calculate the ratio of consecutive terms. Since the ratio is constant ($r=2$), this is a Geometric Progression."
     },
     {
-     "math": "5-2=3, 8-5=3",
+     "math": "5-2=3, \\; 8-5=3",
      "why": "The common difference is constant, so this is an Arithmetic Progression (A.P.), not a G.P."
     }
    ],
    "concept": "A Geometric Progression (G.P.) is defined as a sequence where each term after the first is obtained by multiplying the previous term by a fixed, non-zero number called the common ratio."
   },
-  "verify": "True",
-  "status": "unverified",
+  "verify": "'B'",
+  "status": "auto_verified",
   "chapter": 14,
   "lesson": "ch14-introduction-to-patterns-and-sequences",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch14-introduction-to-patterns-and-sequences-q03",
@@ -279,12 +279,12 @@
    ],
    "concept": "Definition of Arithmetic Progression"
   },
-  "verify": "(2-1 != 4-2)",
-  "status": "unverified",
+  "verify": "(2-1 == 4-2)",
+  "status": "auto_verified",
   "chapter": 14,
   "lesson": "ch14-introduction-to-patterns-and-sequences",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch14-introduction-to-patterns-and-sequences-q07",
@@ -426,9 +426,12 @@
   "type": "numeric",
   "difficulty": "intermediate",
   "source": {
-   "kind": "ai_generated"
+   "kind": "ai_generated",
+   "resourceId": "ch14",
+   "page": 1,
+   "label": "Introduction to sequences"
   },
-  "prompt": "A population of $50$ organisms doubles every $3$ days. If the population follows the growth model $N(t) = 50 \\cdot 2^{t/3}$, after how many days $t$ will the population reach $1000$? Give your answer rounded to 2 decimal places.",
+  "prompt": "A population of 50 organisms doubles every 3 days. If the population follows the growth model $N(t) = 50 \\cdot 2^{t/3}$, after how many days $t$ will the population reach 1000? Give your answer rounded to 2 decimal places.",
   "answer": {
    "display": "12.97",
    "canonical": "3*log(20)/log(2)",
@@ -437,7 +440,7 @@
   "hints": [
    "Set the expression $50 \\cdot 2^{t/3}$ equal to $1000$.",
    "Divide both sides by 50 to isolate the power term.",
-   "Apply logarithms to both sides: $\\log(2^{t/3}) = \\log(20)$, then use the power rule $\\log(a^b) = b \\log(a)$."
+   "Apply logarithms to both sides: $\\ln(2^{t/3}) = \\ln(20)$, then use the power rule $\\ln(a^b) = b \\ln(a)$."
   ],
   "formulaIds": [
    "ch14-ap-gp-recognition-tests"
@@ -454,15 +457,15 @@
     },
     {
      "math": "\\frac{t}{3} \\ln(2) = \\ln(20)",
-     "why": "Take the natural logarithm ($\\ln$) of both sides and move the exponent $t/3$ to the front."
+     "why": "Take the natural logarithm (ln) of both sides and use the property $\\ln(a^b) = b \\ln(a)$."
     },
     {
      "math": "t = 3 \\cdot \\frac{\\ln(20)}{\\ln(2)}",
-     "why": "Multiply by 3 and divide by $\\ln(2)$ to solve for $t$."
+     "why": "Multiply by 3 and divide by ln(2) to solve for t."
     },
     {
      "math": "t \\approx 12.96578",
-     "why": "Use a calculator to evaluate the expression."
+     "why": "Use the value $\\ln(20) \\approx 2.9957$ and $\\ln(2) \\approx 0.6931$ to solve for t."
     }
    ],
    "concept": "Exponential growth with a base of 2"

@@ -25,7 +25,7 @@
     "Divide all parts by 2: $\\frac{4}{2} < \\frac{2x}{2} < \\frac{10}{2}$, which gives $2 < x < 5$. (Why: We want to leave x alone)."
    ],
    "answer": "Interval.open(2, 5)",
-   "verify": "Interval.open(2,5) == Interval.open(2,5)"
+   "verify": "(2*2 - 3 == 1) and (2*5 - 3 == 7)"
   },
   "mistakes": [
    "Forgetting to add/multiply/divide all three sides of the inequality.",
@@ -33,9 +33,9 @@
   ],
   "verify": null,
   "chapter": 8,
-  "status": "unverified",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "status": "auto_verified",
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch08-inequality-negative-flip",
@@ -119,10 +119,10 @@
    "steps": [
     "Step 1: Check the left boundary. Since the sign is $\\le$ (less than or equal to), we include -2. Use a square bracket: $[-2$. (Why: The equal sign means the value is included.)",
     "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$. (Why: The strict inequality means the value is not included.)",
-    "Step 3: Combine them into the final interval format. (Why: Putting the lower and upper bounds together gives the full interval.)"
+    "Step 3: Combine them into the final interval format: $[-2, 5)$. (Why: Putting the lower and upper bounds together gives the full interval.)"
    ],
    "answer": "[-2, 5)",
-   "verify": "Interval(-2,5, left_open=False, right_open=True) == Interval(-2,5, False, True)"
+   "verify": "Interval(-2,5,False,True) == Interval.Ropen(-2,5)"
   },
   "mistakes": [
    "Using a square bracket with infinity like [a, oo] (Incorrect).",

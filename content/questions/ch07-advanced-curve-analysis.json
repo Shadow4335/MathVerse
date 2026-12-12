@@ -12,8 +12,7 @@
   "prompt": "A 12 km route is driven at speed $v$ km/h, so $T(v) = \\dfrac{12}{v}$. Find $T(6)$ in hours.",
   "answer": {
    "display": "2",
-   "canonical": "2",
-   "tolerance": 0
+   "canonical": "2"
   },
   "hints": [
    "Identify the function $T(v)$ which is $\\frac{12}{v}$.",
@@ -39,7 +38,7 @@
    ],
    "concept": "Reciprocal model"
   },
-  "verify": "12/6",
+  "verify": "Rational(12,6)",
   "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
@@ -239,12 +238,12 @@
   },
   "prompt": "Write the equation (right-hand side) of the graph of $y=x^2$ shifted 3 units right and 1 unit up.",
   "answer": {
-   "display": "(x-3)^2+1",
+   "display": "(x - 3)^2 + 1",
    "canonical": "(x-3)**2+1"
   },
   "hints": [
-   "To shift a graph right by $h$ units, we replace $x$ with $x-h$.",
-   "To shift a graph up by $k$ units, we add $k$ to the entire function."
+   "To shift a graph right by $h$ units, replace $x$ with $x-h$.",
+   "To shift a graph up by $k$ units, add $k$ to the function: $f(x-h) + k$."
   ],
   "formulaIds": [
    "ch07-shift-rule"
@@ -261,17 +260,17 @@
     },
     {
      "math": "f(x-3) + 1 = (x-3)^2 + 1",
-     "why": "A vertical shift of 1 unit upward involves adding 1 to the function value."
+     "why": "A vertical shift of 1 unit upward adds 1 to the function."
     }
    ],
    "concept": "Translation of functions: $y = f(x-h) + k$"
   },
-  "verify": "(x - 3)**2 + 1",
-  "status": "unverified",
+  "verify": "(x**2).subs(x, x - 3) + 1",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch07-advanced-curve-analysis-q07",

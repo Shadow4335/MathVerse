@@ -229,8 +229,7 @@
   "prompt": "Find the smallest positive integer $n$ such that $252n$ is a perfect square.",
   "answer": {
    "display": "7",
-   "canonical": "7",
-   "tolerance": 0
+   "canonical": "7"
   },
   "hints": [
    "Factorise 252.",
@@ -242,21 +241,21 @@
   "solution": {
    "steps": [
     {
-     "math": "252 = 2^2 \\times 3^2 \\times 7^1",
+     "math": "252 = 2^{2} \\times 3^{2} \\times 7^{1}",
      "why": "Perform prime factorisation by dividing 252 repeatedly by the smallest prime numbers."
     },
     {
-     "math": "252 \\times n = 2^2 \\times 3^2 \\times 7^1 \\times n",
-     "why": "To make this a perfect square, every exponent must be even."
+     "math": "252 \\times n = 2^{2} \\times 3^{2} \\times 7^{1} \\times n",
+     "why": "To make this a perfect square, every exponent in the prime factorisation must be an even integer."
     },
     {
      "math": "n = 7",
-     "why": "Since 7 has an exponent of 1 (odd), multiplying by 7 makes it 7^2 (even). Thus, $252 \\times 7 = 2^2 \\times 3^2 \\times 7^2 = (2 \\times 3 \\times 7)^2 = 42^2$."
+     "why": "Since the prime 7 appears with exponent 1 (odd), multiplying by another 7 makes the exponent even: $7^{1}\\times7 = 7^{2}$. Thus $252 \\times 7 = 2^{2}\\times3^{2}\\times7^{2} = (2\\times3\\times7)^{2}=42^{2}$."
     }
    ],
    "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "min([n for n in range(1,1000) if (252*n).is_square])",
+  "verify": "Integer(252).squarefree_part()",
   "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",

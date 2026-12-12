@@ -312,25 +312,25 @@
   "solution": {
    "steps": [
     {
-     "math": "n = 2k \\implies n^2 = (2k)^2 = 4k^2",
-     "why": "When $n$ is even, it is represented as $2k$."
+     "math": "n = 2k \\implies n^2 = (2k)^2 = 4k^2 = 4(k^2) + 0",
+     "why": "When $n$ is even, we write $n = 2k$."
     },
     {
      "math": "n = 2k+1 \\implies n^2 = (2k+1)^2 = 4k^2 + 4k + 1 = 4(k^2+k) + 1",
-     "why": "When $n$ is odd, it is represented as $2k+1$."
+     "why": "When $n$ is odd, we write $n = 2k+1$."
     },
     {
-     "math": "n^2 \\equiv 0 \\pmod{4} \\text{ or } n^2 \\equiv 1 \\pmod{4}",
-     "why": "The division algorithm shows the remainder is 0 for even numbers and 1 for odd numbers."
+     "math": "\\text{Possible remainders } = \\{0, 1\\}",
+     "why": "Since every integer is either even or odd, $n^2 \\pmod{4}$ can only equal $0$ or $1$."
     }
    ],
    "concept": "Properties of perfect squares under modulo arithmetic"
   },
-  "verify": "FiniteSet(0,1)",
-  "status": "unverified",
+  "verify": "FiniteSet(0**2 % 4, 1**2 % 4, 2**2 % 4, 3**2 % 4)",
+  "status": "auto_verified",
   "chapter": 11,
   "lesson": "ch11-division-and-remainders",
-  "generatedBy": "groq",
+  "generatedBy": "gemini",
   "fixedRound": 2
  },
  {

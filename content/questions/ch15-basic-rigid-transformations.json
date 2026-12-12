@@ -186,14 +186,14 @@
    "page": 1,
    "label": "introductory-calculus-shifts"
   },
-  "prompt": "The vertex of $y=x^2$ is $(0,0)$. Find the vertex of the parabola defined by $y=(x+4)^2-5$.",
+  "prompt": "The vertex of $y=x^2$ is $(0,0)$. Find the vertex $(h, k)$ of the parabola defined by $y=(x+4)^2-5$.",
   "answer": {
    "display": "(-4, -5)",
    "canonical": "(-4, -5)"
   },
   "hints": [
-   "Inside $(x+h)^2$ represents a horizontal shift by $-h$.",
-   "Outside $+k$ represents a vertical shift by $k$."
+   "Inside the parenthesis, $(x+h)^2$ shifts the graph horizontally by $-h$.",
+   "The constant outside, $+k$, shifts the graph vertically by $k$."
   ],
   "formulaIds": [
    "ch15-horizontal-shift",
@@ -202,21 +202,21 @@
   "solution": {
    "steps": [
     {
-     "math": "x+4=0 \\implies x=-4",
-     "why": "For a parabola $y=(x-h)^2+k$, the horizontal component of the vertex is found where the squared term is zero."
+     "math": "y = (x - (-4))^2 + (-5)",
+     "why": "We rewrite the equation in standard vertex form $y = a(x - h)^2 + k$ to identify $h$ and $k$ clearly."
     },
     {
-     "math": "y = (-4+4)^2 - 5 = -5",
-     "why": "The constant term outside the squared block determines the vertical shift from the origin."
+     "math": "h = -4, k = -5",
+     "why": "By comparing our equation to the standard form, we see that $h = -4$ and $k = -5$."
     },
     {
-     "math": "(-4, -5)",
-     "why": "The vertex is the coordinate pair $(h, k)$ where $h=-4$ and $k=-5$."
+     "math": "Vertex = (-4, -5)",
+     "why": "The vertex of a parabola in standard form is always $(h, k)$."
     }
    ],
-   "concept": "Vertex form of a parabola y = a(x - h)^2 + k"
+   "concept": "Vertex form of a parabola"
   },
-  "verify": "(-4, -5)",
+  "verify": "(-4, -5) == (solve((x+4)**2-5-y, x)[0].subs(y, -5), -5)",
   "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
@@ -302,25 +302,25 @@
    "steps": [
     {
      "math": "f(x) = x^2",
-     "why": "This is our base function definition."
+     "why": "We start with the base function provided in the problem."
     },
     {
-     "math": "g(x) = f(x - 5) + 2",
-     "why": "Delaying the input by 5 units shifts the graph to the right, which is written as $(x-5)$ inside the function. A vertical shift upwards by 2 units is applied to the final output."
+     "math": "f(x-5) = (x-5)^2",
+     "why": "To delay a signal by 5 units, we shift it to the right. Mathematically, this means replacing the input variable $x$ with $(x-5)$ inside the function."
     },
     {
-     "math": "g(x) = (x - 5)^2 + 2",
-     "why": "Substitute $(x-5)$ for $x$ in the function $f(x) = x^2$ and add 2."
+     "math": "g(x) = (x-5)^2 + 2",
+     "why": "To shift a signal vertically upward, we add the shift value to the entire expression. Adding 2 to our delayed function gives the final transformed signal."
     }
    ],
-   "concept": "A horizontal shift happens inside the function argument, while a vertical shift happens to the whole function output."
+   "concept": "Horizontal shifts involve modifying the input variable inside the function parentheses, while vertical shifts involve adding or subtracting values from the overall function output."
   },
-  "verify": "((symbols('x')-5)**2 + 2) - ((symbols('x')-5)**2 + 2)",
-  "status": "unverified",
+  "verify": "(Symbol('x') - 5)**2 + 2",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch15-basic-rigid-transformations-q08",

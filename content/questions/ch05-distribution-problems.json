@@ -49,7 +49,7 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "In the stars and bars method, we represent the distribution of identical objects into distinct boxes using stars (\\star) and bars (|). For three boxes $A, B,$ and $C$, the diagram \\star\\star\\star|\\star|\\star represents the counts of objects in each box $(x_A, x_B, x_C)$. Determine this tuple.",
+  "prompt": "In the stars and bars method, we represent the distribution of identical objects into distinct boxes using stars ($\\star$) and bars ($|$). For three boxes $A, B,$ and $C$, the diagram $\\star\\star\\star|\\star|\\star$ represents the counts of objects in each box $(x_A, x_B, x_C)$. Determine this tuple.",
   "answer": {
    "display": "(3, 1, 1)",
    "canonical": "(3, 1, 1)"
@@ -64,21 +64,21 @@
   "solution": {
    "steps": [
     {
-     "math": "x_A = 3",
-     "why": "We count the number of stars appearing before the first bar in the diagram \\star\\star\\star|\\star|\\star."
+     "math": "$x_A = 3$",
+     "why": "We count the number of stars appearing before the first bar in the diagram $\\star\\star\\star|\\star|\\star$."
     },
     {
-     "math": "x_B = 1",
+     "math": "$x_B = 1$",
      "why": "We count the number of stars appearing between the first and the second bar."
     },
     {
-     "math": "x_C = 1",
+     "math": "$x_C = 1$",
      "why": "We count the number of stars appearing after the final bar."
     }
    ],
    "concept": "The stars and bars visual notation uses $k-1$ bars to partition $n$ identical stars into $k$ distinct bins."
   },
-  "verify": "(3, 1, 1)",
+  "verify": "tuple(len(x) for x in '***|*|*'.split('|'))",
   "status": "unverified",
   "chapter": 5,
   "lesson": "ch05-distribution-problems",

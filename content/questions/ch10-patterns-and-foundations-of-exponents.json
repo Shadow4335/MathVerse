@@ -233,7 +233,7 @@
    ],
    "concept": "Initial amount times the growth factor raised to the power of time."
   },
-  "verify": "500*4**t",
+  "verify": "500*4**symbols('t')",
   "status": "unverified",
   "chapter": 10,
   "lesson": "ch10-patterns-and-foundations-of-exponents",

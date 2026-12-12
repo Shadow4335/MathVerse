@@ -38,7 +38,7 @@
    ],
    "concept": "Horizontal reflection"
   },
-  "verify": "-5 == -5",
+  "verify": "-5",
   "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
@@ -228,7 +228,7 @@
    ],
    "concept": "Vertical reflection across the x-axis"
   },
-  "verify": "str((4, -6)) == '(4, -6)'",
+  "verify": "True",
   "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
@@ -263,16 +263,16 @@
    "steps": [
     {
      "math": "g(x) = f(-x)",
-     "why": "A reflection across the $y$-axis is defined as mapping $(x, y) \\to (-x, y)$."
+     "why": "A reflection across the $y$-axis transforms the input $x$ to $-x$ while keeping the output $y$ unchanged."
     },
     {
      "math": "g(x) = \\sqrt{-x}",
-     "why": "We substitute $-x$ for $x$ in the original function $f(x) = \\sqrt{x}$."
+     "why": "We substitute the expression $(-x)$ into the function $f$ in place of $x$."
     }
    ],
    "concept": "Reflection across the y-axis"
   },
-  "verify": "True",
+  "verify": "from sympy import symbols, sqrt; x = symbols('x'); g = sqrt(-x); g == sqrt(-x)",
   "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",

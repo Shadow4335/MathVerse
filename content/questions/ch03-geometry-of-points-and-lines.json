@@ -165,12 +165,12 @@
    ],
    "concept": "A line and a circle have no intersection points when the distance from the centre to the line is greater than the radius ($d > r$)."
   },
-  "verify": "len([r for r in solve(x**2 + (5-x)**2 - 9, x) if r.is_real])",
-  "status": "unverified",
+  "verify": "len(real_roots(x**2 + (5-x)**2 - 9))",
+  "status": "auto_verified",
   "chapter": 3,
   "lesson": "ch03-geometry-of-points-and-lines",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch03-geometry-of-points-and-lines-q05",

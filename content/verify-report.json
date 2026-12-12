@@ -2,25 +2,19 @@
  "problems": [
   {
    "id": "ch01-introduction-to-algebraic-foundations-q08",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
    "key": "ai_generated"
   },
   {
-   "id": "ch03-geometry-of-points-and-lines-q04",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "0",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch05-distribution-problems-q02",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "(3, 1, 1)",
    "key": "ai_generated"
   },
   {
    "id": "ch06-fundamental-theorem-of-arithmetic-q06",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "detail": "error: AttributeError: 'Integer' object has no attribute 'squarefree_part'",
    "canonical": "7",
    "key": "ai_generated"
   },
@@ -31,123 +25,27 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch07-advanced-curve-analysis-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(x-3)**2+1",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch07-advanced-curve-analysis-q08",
    "detail": "verify only restates the answer (no independent computation)",
    "canonical": "Interval(1, oo)",
    "key": "ai_generated"
   },
   {
-   "id": "ch07-foundations-of-graphing-q06",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "2*x + 1",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch07-foundations-of-graphing-q07",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "(2, 4)",
    "key": "ai_generated"
   },
   {
-   "id": "ch07-foundations-of-graphing-q08",
-   "detail": "error: ValueError: Unknown argument 'True'",
-   "canonical": "Union(Interval(1, 5), Interval.open(5, oo))",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch07-interpreting-graph-features-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(-1, 4)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-quadratic-inequalities-q04",
-   "detail": "error: ValueError: Unknown argument 'False'",
-   "canonical": "Union(Interval.open(-oo, 2), Interval.open(5, oo))",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-quadratic-inequalities-q05",
-   "detail": "error: ValueError: Unknown argument 'False'",
-   "canonical": "Interval(-2, 3)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-quadratic-inequalities-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(-oo, oo)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-quadratic-inequalities-q08",
-   "detail": "error: ValueError: Unknown argument 'False'",
-   "canonical": "Interval.open(1, 3)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-quadratic-inequalities-q09",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Union(Interval.open(-1, 4), Interval.open(4, oo))",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch08-solving-linear-inequalities-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(-3, oo)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch08-solving-linear-inequalities-q06",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "detail": "verify only restates the answer (no independent computation)",
    "canonical": "{-1, 0, 1, 2}",
    "key": "ai_generated"
   },
   {
-   "id": "ch08-solving-linear-inequalities-q09",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval.open(2, 5)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch09-analytical-methods-for-evaluating-limits-q09",
-   "detail": "mismatch: verify gave True, canonical 1/6",
-   "canonical": "1/6",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch10-advanced-logarithms-and-practical-applications-q07",
-   "detail": "error: ValueError: Unknown argument 'True'",
-   "canonical": "Interval.open(-1, 8)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch10-advanced-logarithms-and-practical-applications-q08",
-   "detail": "error: ValueError: Unknown argument 'False'",
-   "canonical": "Interval.open(0, Rational(1,4))",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch10-patterns-and-foundations-of-exponents-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: TypeError: unsupported operand type(s) for ** or pow(): 'Integer' and 'tuple'",
    "canonical": "500*4**t",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch10-understanding-logarithms-q08",
-   "detail": "mismatch: verify gave False, canonical (1+3*a)/3",
-   "canonical": "(1+3*a)/3",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch11-division-and-remainders-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "{0, 1}",
    "key": "ai_generated"
   },
   {
@@ -157,129 +55,33 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch12-applications-and-quadratic-word-problems-q03",
-   "detail": "mismatch: verify gave Eq(x**2 + x - 156, 0), canonical opt_a",
-   "canonical": "opt_a",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-applications-and-quadratic-word-problems-q04",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-2 + 2*sqrt(6)",
-   "key": "official"
-  },
-  {
-   "id": "ch12-completing-the-square-and-the-quadratic-formula-q05",
-   "detail": "error: ValueError: forbidden token in verify expression",
-   "canonical": "(4, 10)",
-   "key": "official"
-  },
-  {
-   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q01",
-   "detail": "mismatch: verify gave o*p*t, canonical opt1",
-   "canonical": "opt1",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-graphing-quadratic-functions-parabola-vertex-and-q04",
-   "detail": "mismatch: verify gave False, canonical -2*(x - 3)**2 + 8",
-   "canonical": "-2*(x - 3)**2 + 8",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(4, 10)",
-   "key": "official"
-  },
-  {
-   "id": "ch12-introduction-to-quadratic-equations-and-factoris-q08",
-   "detail": "error: ValueError: forbidden token in verify expression",
-   "canonical": "(-10, 20)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch12-relationships-between-roots-and-coefficients-q07",
    "detail": "verify only restates the answer (no independent computation)",
    "canonical": "-1",
    "key": "ai_generated"
   },
   {
-   "id": "ch12-relationships-between-roots-and-coefficients-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "x**2 - (5/3)*x - 100/3",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-classification-of-functions-q02",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "false",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-classification-of-functions-q06",
-   "detail": "error: ValueError: Unknown argument 'True'",
-   "canonical": "Interval(1, oo)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-classification-of-functions-q10",
-   "detail": "mismatch: verify gave True, canonical (x-1)/2",
-   "canonical": "(x-1)/2",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch13-classification-of-functions-q11",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: Invalid star expression (<string>, line 1)",
    "canonical": "{-1, 0, 3}",
    "key": "ai_generated"
   },
   {
    "id": "ch13-introduction-to-functions-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "false",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-introduction-to-functions-q09",
-   "detail": "error: ValueError: Unknown argument 'True'",
-   "canonical": "Interval.open(-oo, 5)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-properties-of-relations-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "false",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-properties-of-relations-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "false",
    "key": "ai_generated"
   },
   {
    "id": "ch13-properties-of-relations-q09",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "detail": "error: SyntaxError: Invalid star expression (<string>, line 1)",
    "canonical": "{(2, 1), (3, 2)}",
    "key": "ai_generated"
   },
   {
    "id": "ch14-geometric-progressions-basics-and-formulas-q01",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "mismatch: verify gave True, canonical 4",
    "canonical": "4",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch14-introduction-to-patterns-and-sequences-q02",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "B",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch14-introduction-to-patterns-and-sequences-q06",
-   "detail": "mismatch: verify gave True, canonical false",
-   "canonical": "false",
    "key": "ai_generated"
   },
   {
@@ -289,56 +91,34 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch14-summation-techniques-q08",
-   "detail": "mismatch: verify gave True, canonical n*(n+1)*(n+2)/3",
-   "canonical": "n*(n+1)*(n+2)/3",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch15-advanced-transformations-and-symmetry-q05",
    "detail": "error: TypeError: unsupported operand type(s) for +: 'Interval' and 'One'",
    "canonical": "Interval(1, 7)",
    "key": "ai_generated"
   },
   {
-   "id": "ch15-advanced-transformations-and-symmetry-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(x-1)**2/2+2",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch15-basic-rigid-transformations-q05",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: TypeError: 'bool' object is not iterable",
    "canonical": "(-4, -5)",
    "key": "ai_generated"
   },
   {
-   "id": "ch15-basic-rigid-transformations-q07",
-   "detail": "error: TypeError: unsupported operand type(s) for -: 'tuple' and 'Integer'",
-   "canonical": "(x-5)**2 + 2",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch15-scaling-and-reflections-q01",
-   "detail": "mismatch: verify gave True, canonical -5",
+   "detail": "verify only restates the answer (no independent computation)",
    "canonical": "-5",
    "key": "ai_generated"
   },
   {
    "id": "ch15-scaling-and-reflections-q05",
-   "detail": "error: TypeError: 'bool' object is not iterable",
+   "detail": "verify only restates the answer (no independent computation)",
    "canonical": "(4, -6)",
    "key": "ai_generated"
   },
   {
    "id": "ch15-scaling-and-reflections-q06",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: ValueError: forbidden token in verify expression",
    "canonical": "sqrt(-x)",
    "key": "ai_generated"
-  },
-  {
-   "id": "ch08-compound-inequality",
-   "detail": "not equal: difference EmptySet"
   },
   {
    "id": "ch08-interval-notation",
@@ -350,7 +130,7 @@
   },
   {
    "id": "ch13-domain-rules",
-   "detail": "not equal: difference EmptySet"
+   "detail": "error: TypeError: can't multiply sequence by non-int of type 'Symbol'"
   },
   {
    "id": "ch01-solving-linear-equations#ex0",

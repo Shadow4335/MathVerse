@@ -256,12 +256,12 @@
    ],
    "concept": "A line can be defined by its slope $m$ and intercept $c$."
   },
-  "verify": "((2*0+1-1)==0) and ((2*2+1-5)==0)",
-  "status": "unverified",
+  "verify": "Rational(5 - 1, 2 - 0)*x + 1",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch07-foundations-of-graphing-q07",
@@ -293,7 +293,7 @@
    "steps": [
     {
      "math": "x^2 = x + 2",
-     "why": "At the intersection points, the y-coordinates are the same."
+     "why": "At the intersection points, the y‑coordinates are the same."
     },
     {
      "math": "x^2 - x - 2 = 0",
@@ -301,7 +301,7 @@
     },
     {
      "math": "(x - 2)(x + 1) = 0",
-     "why": "Factor the quadratic expression. We look for two numbers that multiply to -2 and add to -1."
+     "why": "Factor the quadratic expression. The numbers $2$ and $-1$ multiply to $-2$ and add to $-1$."
     },
     {
      "math": "x = 2 \\text{ or } x = -1",
@@ -309,12 +309,12 @@
     },
     {
      "math": "y = (2)^2 = 4",
-     "why": "Use the condition $x > 0$ to select $x=2$ and calculate $y$."
+     "why": "Use the condition $x>0$ to select $x=2$ and then compute $y$."
     }
    ],
    "concept": "To find the intersection of two curves, set the functions equal and solve the resulting equation for the intersection points."
   },
-  "verify": "(2, 4)",
+  "verify": "([s for s in solve(x**2 - x - 2, x) if s>0][0], [s for s in solve(x**2 - x - 2, x) if s>0][0]**2)",
   "status": "unverified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
@@ -337,11 +337,12 @@
   "prompt": "Find the domain of the function $f(x) = \\dfrac{\\sqrt{x-1}}{x-5}$. Write the answer in interval notation.",
   "answer": {
    "display": "[1, 5) \\cup (5, \\infty)",
-   "canonical": "Union(Interval(1, 5), Interval.open(5, oo))"
+   "canonical": "Union(Interval.Ropen(1, 5), Interval.open(5, oo))"
   },
   "hints": [
-   "The expression inside a square root must be greater than or equal to zero.",
-   "The denominator of a fraction cannot be equal to zero."
+   "The expression inside a square root must be greater than or equal to zero: $x - 1 \\ge 0$.",
+   "The denominator of a fraction cannot be zero: $x - 5 \\neq 0$.",
+   "Combine these conditions by taking values $x \\ge 1$ and removing $x = 5$."
   ],
   "formulaIds": [],
   "solution": {
@@ -355,14 +356,14 @@
      "why": "The function is undefined when the denominator is zero."
     },
     {
-     "math": "[1, \\infty) \\cap \\{x \\in \\mathbb{R} \\mid x \\neq 5\\} = [1, 5) \\cup (5, \\infty)",
-     "why": "The domain is the intersection of these two conditions."
+     "math": "[1, \\infty) \\setminus \\{5\\} = [1, 5) \\cup (5, \\infty)",
+     "why": "The domain is the set of all real numbers greater than or equal to 1, excluding 5."
     }
    ],
    "concept": "Domain of real-valued functions"
   },
-  "verify": "Union(Interval(1, 5), Interval.open(5, oo)) == Union(Interval(1, 5), Interval.open(5, oo))",
-  "status": "unverified",
+  "verify": "solveset(x - 1 >= 0, x, S.Reals) - solveset(x - 5, x, S.Reals)",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
   "generatedBy": "gemini",

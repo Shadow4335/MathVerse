@@ -310,15 +310,15 @@
    "page": 8,
    "label": "Domain interpretation"
   },
-  "prompt": "Given the equation 10x + 5y = 100 where x and y represent the number of apples and bananas, determine the set of possible values for x if y must be at least 2.",
+  "prompt": "Given the equation $10x + 5y = 100$ where $x$ and $y$ represent the number of apples and bananas, determine the set of possible values for $x$ if $y$ must be at least 2.",
   "answer": {
    "display": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
    "canonical": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}"
   },
   "hints": [
-   "If y >= 2, then 5y >= 10.",
-   "Substitute 5y >= 10 into the equation: 10x + 10 <= 100.",
-   "Solve for x."
+   "If $y \\ge 2$, then $5y \\ge 10$.",
+   "Substitute $5y \\ge 10$ into the equation: $10x + 10 \\le 100$.",
+   "Solve for $x$ as a non-negative integer."
   ],
   "formulaIds": [],
   "solution": {
@@ -342,11 +342,11 @@
    ],
    "concept": "Variable constraints"
   },
-  "verify": "FiniteSet(0,1,2,3,4,5,6,7,8,9)",
+  "verify": "FiniteSet.fromiterable([x for x in range(100) for y in range(2, 101) if 10*x + 5*y == 100])",
   "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
-  "generatedBy": "groq",
+  "generatedBy": "gemini",
   "fixedRound": 2
  },
  {

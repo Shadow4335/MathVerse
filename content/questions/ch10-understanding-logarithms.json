@@ -314,9 +314,9 @@
    "canonical": "(1+3*a)/3"
   },
   "hints": [
-   "Use the change of base formula: $\\log_b x = \\frac{\\log_k x}{\\log_k b}$. Use $k=2$.",
-   "Recall that $54 = 2 \\times 27 = 2 \\times 3^3$.",
-   "Recall that $8 = 2^3$."
+   "Use the change of base formula: $\\log_b x = \\frac{\\log_k x}{\\log_k b}$. Here, it's easiest to use base $k=2$.",
+   "Factorize 54 into powers of 2 and 3: $54 = 2 \\times 27 = 2 \\times 3^3$.",
+   "Recall that the denominator $\\log_2 8$ can be simplified because $8 = 2^3$."
   ],
   "formulaIds": [
    "ch10-log-product",
@@ -327,29 +327,33 @@
    "steps": [
     {
      "math": "\\log_8 54 = \\frac{\\log_2 54}{\\log_2 8}",
-     "why": "Using the change of base formula to convert the logarithm base 8 to base 2."
+     "why": "We use the change of base formula to convert the logarithm from base 8 to base 2, because our given value $a$ is in base 2."
     },
     {
-     "math": "\\log_2 8 = \\log_2 2^3 = 3",
-     "why": "Since $2^3=8$, $\\log_2 8 = 3$."
+     "math": "\\log_2 8 = \\log_2 (2^3) = 3",
+     "why": "Since $2^3 = 8$, the logarithm of 8 to the base 2 is exactly 3."
     },
     {
-     "math": "\\log_2 54 = \\log_2 (2 \\cdot 3^3) = \\log_2 2 + \\log_2 3^3",
-     "why": "Splitting the product using the property $\\log_b(xy) = \\log_b x + \\log_b y$."
+     "math": "\\log_2 54 = \\log_2 (2 \\times 3^3) = \\log_2 2 + \\log_2 (3^3)",
+     "why": "We split the product $54 = 2 \\times 27$ into a sum of logarithms using the property $\\log(xy) = \\log x + \\log y$."
     },
     {
-     "math": "\\log_2 54 = 1 + 3\\log_2 3 = 1 + 3a",
-     "why": "Applying $\\log_2 2 = 1$ and the power rule $\\log(x^n) = n\\log x$."
+     "math": "\\log_2 54 = 1 + 3\\log_2 3",
+     "why": "We use $\\log_2 2 = 1$ and the power rule $\\log(x^n) = n\\log x$ to move the exponent 3 in front of the log."
+    },
+    {
+     "math": "\\log_2 54 = 1 + 3a",
+     "why": "We substitute the given value $\\log_2 3 = a$ into the expression."
     },
     {
      "math": "\\log_8 54 = \\frac{1 + 3a}{3}",
-     "why": "Substituting the simplified numerator and denominator back into the change of base formula."
+     "why": "Finally, we substitute the simplified numerator and denominator back into our change-of-base fraction to get the final answer in terms of $a$."
     }
    ],
    "concept": "Change of base rule and properties of logs."
   },
-  "verify": "simplify(log(54,8).subs(log(3,2), Symbol('a')) - (1+3*Symbol('a'))/3) == 0",
-  "status": "unverified",
+  "verify": "((log(2) + 3*log(3)) / (3*log(2))).subs(log(3), Symbol('a')*log(2)).simplify()",
+  "status": "auto_verified",
   "chapter": 10,
   "lesson": "ch10-understanding-logarithms",
   "generatedBy": "groq",
