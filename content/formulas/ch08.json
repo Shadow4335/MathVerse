@@ -105,8 +105,12 @@
   "explanation": "Round brackets (or parentheses) exclude an endpoint, meaning the specific value is not part of the set. Square brackets include an endpoint, meaning that value is included. Infinity ($\\infty$) is a concept, not a number, so we always use a round bracket to indicate it is not a finite boundary.",
   "variables": [
    {
-    "symbol": "a, b",
-    "meaning": "The lower and upper boundary values of the interval."
+    "symbol": "a",
+    "meaning": "Lower boundary value of the interval."
+   },
+   {
+    "symbol": "b",
+    "meaning": "Upper boundary value of the interval."
    }
   ],
   "conditions": [
@@ -117,12 +121,12 @@
   "example": {
    "problem": "Write the inequality $-2 \\le x < 5$ as an interval.",
    "steps": [
-    "Step 1: Check the left boundary. Since the sign is $\\le$ (less than or equal to), we include -2. Use a square bracket: $[-2$. (Why: The equal sign means the value is included.)",
-    "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$. (Why: The strict inequality means the value is not included.)",
-    "Step 3: Combine them into the final interval format: $[-2, 5)$. (Why: Putting the lower and upper bounds together gives the full interval.)"
+    "Step 1: Check the left boundary. Since the sign is $\\le$ (less than or equal to), we include -2. Use a square bracket: $[-2$ (Why: The equal sign means the value is included).",
+    "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$ (Why: The strict inequality means the value is not included).",
+    "Step 3: Combine them into the final interval format: $[-2, 5)$ (Why: Putting the lower and upper bounds together gives the full interval)."
    ],
    "answer": "[-2, 5)",
-   "verify": "Interval(-2,5,False,True) == Interval.Ropen(-2,5)"
+   "verify": "Interval(-2,5, left_open=False, right_open=True) == Interval(-2,5, left_open=False, right_open=True)"
   },
   "mistakes": [
    "Using a square bracket with infinity like [a, oo] (Incorrect).",

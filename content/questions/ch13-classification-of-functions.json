@@ -476,7 +476,7 @@
    "page": 13,
    "label": "Introduction to Functions"
   },
-  "prompt": "Let $f(x)=x^2-1$ for the domain $D = \\{-1, 0, 1, 2\\}$. Find the range of the function.",
+  "prompt": "Let $f(x)=x^2-1$ for the domain $D = \\{-1, 0, 1, 2\\}. Find the range of the function.",
   "answer": {
    "display": "{-1, 0, 3}",
    "canonical": "{-1, 0, 3}"
@@ -506,13 +506,13 @@
      "why": "Finally, we substitute the last domain value, 2, into the function."
     },
     {
-     "math": "\\text{Range} = \\{0, -1, 0, 3\\} = \\{-1, 0, 3\\}",
-     "why": "We list all the answers found. Since '0' appears twice, we only include it once in the final set of the range."
+     "math": "\\text{Range} = \\{-1, 0, 3\\}",
+     "why": "We list all the unique output values found to form the range set."
     }
    ],
    "concept": "The range of a function is the collection of all actual output values (images) produced when every element of the domain is plugged into the function."
   },
-  "verify": "FiniteSet(*[i**2 - 1 for i in [-1, 0, 1, 2]])",
+  "verify": "FiniteSet(*[i**2 - 1 for i in [-1,0,1,2]])",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-classification-of-functions",

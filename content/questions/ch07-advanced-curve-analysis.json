@@ -15,7 +15,7 @@
    "canonical": "2"
   },
   "hints": [
-   "Identify the function $T(v)$ which is $\\frac{12}{v}$.",
+   "Identify the function $T(v)$ which is $\\dfrac{12}{v}$.",
    "Substitute 6 in place of $v$ in the formula."
   ],
   "formulaIds": [
@@ -24,11 +24,11 @@
   "solution": {
    "steps": [
     {
-     "math": "$T(v) = \\frac{12}{v}$",
+     "math": "$T(v) = \\dfrac{12}{v}$",
      "why": "This is the given function for time taken based on speed."
     },
     {
-     "math": "$T(6) = \\frac{12}{6}$",
+     "math": "$T(6) = \\dfrac{12}{6}$",
      "why": "Substitute the given speed $v=6$ km/h into the function."
     },
     {
@@ -38,12 +38,12 @@
    ],
    "concept": "Reciprocal model"
   },
-  "verify": "Rational(12,6)",
-  "status": "unverified",
+  "verify": "(12/Symbol('v')).subs(Symbol('v'), 6)",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch07-advanced-curve-analysis-q02",
@@ -350,11 +350,11 @@
    ],
    "concept": "The range is the set of all possible y-values. For a parabola opening upwards, the range starts from the minimum (the vertex) and extends to positive infinity."
   },
-  "verify": "Interval(1, oo)",
-  "status": "unverified",
+  "verify": "Interval(minimum(x**2 + 1, x), oo)",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-advanced-curve-analysis",
-  "generatedBy": "groq",
+  "generatedBy": "gemini",
   "fixedRound": 2
  },
  {

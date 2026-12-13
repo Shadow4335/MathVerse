@@ -268,7 +268,7 @@
    ],
    "concept": "Solving linear compound inequalities by isolating the variable and listing the integer solutions within the defined range."
   },
-  "verify": "FiniteSet(-1,0,1,2)",
+  "verify": "FiniteSet(-1, 0, 1, 2)",
   "status": "unverified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",

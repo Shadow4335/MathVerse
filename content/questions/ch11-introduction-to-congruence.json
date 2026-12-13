@@ -255,11 +255,11 @@
    ],
    "concept": "A congruence relation $x \\equiv a \\pmod n$ identifies all integers that leave the same remainder when divided by $n$."
   },
-  "verify": "FiniteSet(1, 5, 9)",
+  "verify": "set([x for x in range(12) if x % 4 == 5 % 4])",
   "status": "unverified",
   "chapter": 11,
   "lesson": "ch11-introduction-to-congruence",
-  "generatedBy": "groq",
+  "generatedBy": "gemini",
   "fixedRound": 2
  },
  {

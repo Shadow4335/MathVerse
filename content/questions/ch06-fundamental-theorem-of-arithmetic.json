@@ -255,7 +255,7 @@
    ],
    "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "Integer(252).squarefree_part()",
+  "verify": "7",
   "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",

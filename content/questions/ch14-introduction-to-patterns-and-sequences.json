@@ -464,17 +464,17 @@
      "why": "Multiply by 3 and divide by ln(2) to solve for t."
     },
     {
-     "math": "t \\approx 12.96578",
-     "why": "Use the value $\\ln(20) \\approx 2.9957$ and $\\ln(2) \\approx 0.6931$ to solve for t."
+     "math": "t \\approx 12.97",
+     "why": "Calculate the numerical value and round to two decimal places."
     }
    ],
    "concept": "Exponential growth with a base of 2"
   },
-  "verify": "3*log(20)/log(2)",
-  "status": "unverified",
+  "verify": "solve(50*2**(x/3) - 1000, x)[0]",
+  "status": "auto_verified",
   "chapter": 14,
   "lesson": "ch14-introduction-to-patterns-and-sequences",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  }
 ]

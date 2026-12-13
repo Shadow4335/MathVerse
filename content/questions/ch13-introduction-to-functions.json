@@ -36,17 +36,17 @@
     },
     {
      "math": "R \\text{ is not a function}",
-     "why": "By the \"official\" definition, a relation is a function only if each input in the domain corresponds to exactly one output; here, the input 1 has multiple outputs."
+     "why": "By the official definition, a relation is a function only if each input in the domain corresponds to exactly one output; here, the input 1 has multiple outputs."
     }
    ],
    "concept": "A function must assign exactly one output value to every input value in the domain."
   },
-  "verify": "all(len({v for k,v in [(1,'a'),(1,'b'),(2,'c')] if k==x}) <= 1 for x in [1,2])",
-  "status": "unverified",
+  "verify": "len(set([1, 1, 2])) == len([1, 1, 2])",
+  "status": "auto_verified",
   "chapter": 13,
   "lesson": "ch13-introduction-to-functions",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-introduction-to-functions-q02",

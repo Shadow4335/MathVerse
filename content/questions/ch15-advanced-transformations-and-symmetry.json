@@ -192,7 +192,8 @@
   },
   "hints": [
    "Only the transformation inside the function's parentheses affects the domain.",
-   "Set the inside expression $(t-1)$ within the boundaries of the original domain: $0 \\le t-1 \\le 6$."
+   "Set the inside expression $(t-1)$ within the boundaries of the original domain: $0 \\le t-1 \\le 6$.",
+   "Add 1 to all sides of the inequality to solve for $t$."
   ],
   "formulaIds": [
    "ch15-combined-transformation"
@@ -201,20 +202,20 @@
    "steps": [
     {
      "math": "0 \\le t - 1 \\le 6",
-     "why": "The function $L$ is only defined for inputs between 0 and 6. Therefore, the expression inside $L$ in the new function, which is $(t-1)$, must stay within those limits."
+     "why": "The original function $L$ only accepts values from 0 to 6. For the transformed function $g(t)$ to be defined, its input to $L$ (which is $t-1$) must fall within that specific range."
     },
     {
      "math": "0 + 1 \\le t - 1 + 1 \\le 6 + 1",
-     "why": "To isolate $t$, we add 1 to every part of the inequality."
+     "why": "To isolate the variable $t$ and find the new domain boundaries, we add 1 to every part of the inequality. This undoes the subtraction inside the function."
     },
     {
      "math": "1 \\le t \\le 7",
-     "why": "Adding 1 shifts the entire range of valid $t$ values to the right by 1 unit, giving us the new domain $[1, 7]$."
+     "why": "Simplifying the addition gives us the interval $[1, 7]$. Vertical transformations like multiplying by $1/2$ or adding 2 affect the output (range) but do not change this input domain."
     }
    ],
-   "concept": "Domain shift"
+   "concept": "Horizontal transformation of domain"
   },
-  "verify": "Interval(1, 7) == Interval(0, 6) + 1",
+  "verify": "solve_univariate_inequality((Symbol('t')-1 >= 0) & (Symbol('t')-1 <= 6), Symbol('t'), relational=False)",
   "status": "unverified",
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",

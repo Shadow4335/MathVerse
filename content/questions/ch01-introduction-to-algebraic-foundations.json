@@ -317,32 +317,32 @@
   },
   "hints": [
    "If $y \\ge 2$, then $5y \\ge 10$.",
-   "Substitute $5y \\ge 10$ into the equation: $10x + 10 \\le 100$.",
-   "Solve for $x$ as a non-negative integer."
+   "Substitute $5y = 100 - 10x$ into $5y \\ge 10$ to get $100 - 10x \\ge 10$.",
+   "Solve for non-negative integers $x$: $10x \\le 90 \\implies x \\le 9$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
      "math": "y \\ge 2 \\implies 5y \\ge 10",
-     "why": "Multiplying both sides of the constraint by 5."
+     "why": "Multiplying both sides of the constraint by 5 gives the lower bound for $5y$."
     },
     {
-     "math": "10x + 5y = 100 \\implies 10x = 100 - 5y \\le 100 - 10 = 90",
-     "why": "Substituting the upper bound for 5y."
+     "math": "10x + 5y = 100 \\implies 5y = 100 - 10x",
+     "why": "Rearranging the equation to isolate $5y$."
     },
     {
-     "math": "10x \\le 90 \\implies x \\le 9",
-     "why": "Dividing both sides by 10."
+     "math": "100 - 10x \\ge 10 \\implies 10x \\le 90 \\implies x \\le 9",
+     "why": "Substituting $5y = 100 - 10x$ into the inequality $5y \\ge 10$ and solving for $x$."
     },
     {
      "math": "x \\in \\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}",
-     "why": "Since x must be a non-negative integer representing a count of apples."
+     "why": "Since $x$ represents the number of apples, it must be a non-negative integer less than or equal to 9."
     }
    ],
    "concept": "Variable constraints"
   },
-  "verify": "FiniteSet.fromiterable([x for x in range(100) for y in range(2, 101) if 10*x + 5*y == 100])",
+  "verify": "FiniteSet(*[x for x in range(100) if (100 - 10*x) >= 10 and (100 - 10*x) % 5 == 0])",
   "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",

@@ -192,8 +192,8 @@
    "canonical": "(-4, -5)"
   },
   "hints": [
-   "Inside the parenthesis, $(x+h)^2$ shifts the graph horizontally by $-h$.",
-   "The constant outside, $+k$, shifts the graph vertically by $k$."
+   "Inside the parenthesis, $(x+4)^2$ corresponds to $x - (-4)$, shifting the graph horizontally left by $4$ units.",
+   "The constant $-5$ outside shifts the graph down by $5$ units."
   ],
   "formulaIds": [
    "ch15-horizontal-shift",
@@ -207,21 +207,21 @@
     },
     {
      "math": "h = -4, k = -5",
-     "why": "By comparing our equation to the standard form, we see that $h = -4$ and $k = -5$."
+     "why": "By comparing our equation to standard form $y = a(x - h)^2 + k$, we get $h = -4$ and $k = -5$."
     },
     {
-     "math": "Vertex = (-4, -5)",
-     "why": "The vertex of a parabola in standard form is always $(h, k)$."
+     "math": "\\text{Vertex} = (-4, -5)",
+     "why": "The vertex of a parabola in standard form is $(h, k)$."
     }
    ],
    "concept": "Vertex form of a parabola"
   },
-  "verify": "(-4, -5) == (solve((x+4)**2-5-y, x)[0].subs(y, -5), -5)",
-  "status": "unverified",
+  "verify": "(solve(diff((x+4)**2-5, x), x)[0], ((x+4)**2-5).subs(x, solve(diff((x+4)**2-5, x), x)[0]))",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-basic-rigid-transformations",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch15-basic-rigid-transformations-q06",

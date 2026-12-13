@@ -38,8 +38,8 @@
    ],
    "concept": "Horizontal reflection"
   },
-  "verify": "-5",
-  "status": "unverified",
+  "verify": "solve(x + 5, x)[0]",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
   "generatedBy": "gemini",
@@ -214,22 +214,22 @@
   "solution": {
    "steps": [
     {
-     "math": "f(4) = 6",
-     "why": "The point $(4, 6)$ means that when $x=4$, the function output $f(x)$ is $6$."
+     "math": "$f(4) = 6$",
+     "why": "The coordinate $(4, 6)$ tells us that when the input $x$ is $4$, the original function $f$ gives an output of $6$."
     },
     {
-     "math": "y = -f(4) = -6",
-     "why": "For the function $y = -f(x)$, we calculate the new output by negating the original output at $x=4$."
+     "math": "$y = -f(4) = -6$",
+     "why": "The new function equation is $y = -f(x)$. To find the new $y$, we take the old output $6$ and multiply it by $-1$."
     },
     {
-     "math": "(4, -6)",
-     "why": "Combining the input $x=4$ and the new output $y=-6$ gives the transformed point."
+     "math": "$(4, -6)$",
+     "why": "We pair the original $x$-coordinate $4$ with the newly calculated $y$-coordinate $-6$ to find the point on the transformed graph."
     }
    ],
    "concept": "Vertical reflection across the x-axis"
   },
-  "verify": "True",
-  "status": "unverified",
+  "verify": "(4, -1 * 6)",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
   "generatedBy": "gemini",
@@ -241,7 +241,7 @@
    "reflections"
   ],
   "type": "expression",
-  "difficulty": "intermediate",
+  "difficulty": "beginner",
   "source": {
    "kind": "ai_generated",
    "resourceId": "math_handbook",
@@ -254,7 +254,8 @@
    "canonical": "sqrt(-x)"
   },
   "hints": [
-   "To reflect a graph across the $y$-axis, we replace $x$ with $-x$ in the function definition."
+   "A reflection across the $y$-axis is a horizontal transformation that changes the sign of every $x$-coordinate.",
+   "To find the reflected function $g(x)$, substitute $-x$ for every $x$ in the original function $f(x)$."
   ],
   "formulaIds": [
    "ch15-reflection"
@@ -263,17 +264,17 @@
    "steps": [
     {
      "math": "g(x) = f(-x)",
-     "why": "A reflection across the $y$-axis transforms the input $x$ to $-x$ while keeping the output $y$ unchanged."
+     "why": "To reflect a graph across the $y$-axis, we replace the original input $x$ with its negative counterpart $-x$ because the graph flips horizontally."
     },
     {
      "math": "g(x) = \\sqrt{-x}",
-     "why": "We substitute the expression $(-x)$ into the function $f$ in place of $x$."
+     "why": "We substitute the expression $(-x)$ into the function $f(x) = \\sqrt{x}$ in place of the variable $x$."
     }
    ],
    "concept": "Reflection across the y-axis"
   },
-  "verify": "from sympy import symbols, sqrt; x = symbols('x'); g = sqrt(-x); g == sqrt(-x)",
-  "status": "unverified",
+  "verify": "sqrt(x).subs(x, -x)",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-scaling-and-reflections",
   "generatedBy": "gemini",

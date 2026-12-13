@@ -460,7 +460,7 @@
    ],
    "concept": "Symmetric closure of a relation"
   },
-  "verify": "FiniteSet(*[Tuple(b,a) for (a,b) in [(1,2),(2,3)] if Tuple(b,a) not in FiniteSet(Tuple(1,2), Tuple(2,3))])",
+  "verify": "FiniteSet(*[Tuple(b, a) for (a, b) in [(1, 2), (2, 3)]]) - FiniteSet(Tuple(1, 2), Tuple(2, 3))",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",

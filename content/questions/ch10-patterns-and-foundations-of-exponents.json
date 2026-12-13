@@ -233,12 +233,12 @@
    ],
    "concept": "Initial amount times the growth factor raised to the power of time."
   },
-  "verify": "500*4**symbols('t')",
-  "status": "unverified",
+  "verify": "500*4**Symbol('t')",
+  "status": "auto_verified",
   "chapter": 10,
   "lesson": "ch10-patterns-and-foundations-of-exponents",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch10-patterns-and-foundations-of-exponents-q06",

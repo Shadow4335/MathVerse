@@ -373,12 +373,12 @@
    ],
    "concept": "Finding common roots of polynomial equations by linear combination and elimination."
   },
-  "verify": "-1",
-  "status": "unverified",
+  "verify": "solve((r**2 + a*r + b).subs(r, solve((r**2 + a*r + b) - (r**2 + b*r + a), r)[0]), a)[0] + b",
+  "status": "auto_verified",
   "chapter": 12,
   "lesson": "ch12-relationships-between-roots-and-coefficients",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch12-relationships-between-roots-and-coefficients-q08",

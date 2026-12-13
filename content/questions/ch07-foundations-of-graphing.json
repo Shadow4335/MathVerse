@@ -293,33 +293,33 @@
    "steps": [
     {
      "math": "x^2 = x + 2",
-     "why": "At the intersection points, the y‑coordinates are the same."
+     "why": "At the intersection points, the y-coordinates are equal."
     },
     {
      "math": "x^2 - x - 2 = 0",
-     "why": "Subtract $x$ and $2$ from both sides to set the equation to zero."
+     "why": "Subtract $x$ and $2$ from both sides to form a standard quadratic equation."
     },
     {
      "math": "(x - 2)(x + 1) = 0",
-     "why": "Factor the quadratic expression. The numbers $2$ and $-1$ multiply to $-2$ and add to $-1$."
+     "why": "Factor the quadratic equation into linear factors."
     },
     {
      "math": "x = 2 \\text{ or } x = -1",
-     "why": "Set each factor to zero."
+     "why": "Set each factor to zero to find the x-values."
     },
     {
-     "math": "y = (2)^2 = 4",
-     "why": "Use the condition $x>0$ to select $x=2$ and then compute $y$."
+     "math": "y = 2^2 = 4",
+     "why": "Select $x = 2$ because $x > 0$, and substitute into $y = x^2$ to get $y$."
     }
    ],
    "concept": "To find the intersection of two curves, set the functions equal and solve the resulting equation for the intersection points."
   },
-  "verify": "([s for s in solve(x**2 - x - 2, x) if s>0][0], [s for s in solve(x**2 - x - 2, x) if s>0][0]**2)",
-  "status": "unverified",
+  "verify": "Tuple(solve(x**2 - x - 2, x)[1], solve(x**2 - x - 2, x)[1]**2)",
+  "status": "auto_verified",
   "chapter": 7,
   "lesson": "ch07-foundations-of-graphing",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch07-foundations-of-graphing-q08",

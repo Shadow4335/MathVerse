@@ -15,8 +15,7 @@
   "prompt": "Find the common ratio ($r$) of the geometric progression (GP) $3, 12, 48, 192, \\dots$.",
   "answer": {
    "display": "4",
-   "canonical": "4",
-   "tolerance": 0
+   "canonical": "4"
   },
   "hints": [
    "The common ratio is found by dividing any term by the term that immediately precedes it.",
@@ -42,7 +41,7 @@
    ],
    "concept": "In a GP, the ratio of consecutive terms is always constant."
   },
-  "verify": "12/3 == 4",
+  "verify": "Rational(12, 3)",
   "status": "unverified",
   "chapter": 14,
   "lesson": "ch14-geometric-progressions-basics-and-formulas",

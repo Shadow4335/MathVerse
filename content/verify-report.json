@@ -2,38 +2,20 @@
  "problems": [
   {
    "id": "ch01-introduction-to-algebraic-foundations-q08",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "detail": "error: SyntaxError: Invalid star expression (<string>, line 1)",
    "canonical": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
    "key": "ai_generated"
   },
   {
    "id": "ch05-distribution-problems-q02",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "detail": "verify only restates the answer (no independent computation)",
    "canonical": "(3, 1, 1)",
    "key": "ai_generated"
   },
   {
    "id": "ch06-fundamental-theorem-of-arithmetic-q06",
-   "detail": "error: AttributeError: 'Integer' object has no attribute 'squarefree_part'",
+   "detail": "verify only restates the answer (no independent computation)",
    "canonical": "7",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch07-advanced-curve-analysis-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "2",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch07-advanced-curve-analysis-q08",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "Interval(1, oo)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch07-foundations-of-graphing-q07",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "(2, 4)",
    "key": "ai_generated"
   },
   {
@@ -43,33 +25,15 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch10-patterns-and-foundations-of-exponents-q05",
-   "detail": "error: TypeError: unsupported operand type(s) for ** or pow(): 'Integer' and 'tuple'",
-   "canonical": "500*4**t",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch11-introduction-to-congruence-q06",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "{1, 5, 9}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch12-relationships-between-roots-and-coefficients-q07",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-1",
    "key": "ai_generated"
   },
   {
    "id": "ch13-classification-of-functions-q11",
    "detail": "error: SyntaxError: Invalid star expression (<string>, line 1)",
    "canonical": "{-1, 0, 3}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-introduction-to-functions-q01",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "false",
    "key": "ai_generated"
   },
   {
@@ -80,44 +44,14 @@
   },
   {
    "id": "ch14-geometric-progressions-basics-and-formulas-q01",
-   "detail": "mismatch: verify gave True, canonical 4",
+   "detail": "verify only restates the answer (no independent computation)",
    "canonical": "4",
    "key": "ai_generated"
   },
   {
-   "id": "ch14-introduction-to-patterns-and-sequences-q10",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "3*log(20)/log(2)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch15-advanced-transformations-and-symmetry-q05",
-   "detail": "error: TypeError: unsupported operand type(s) for +: 'Interval' and 'One'",
+   "detail": "error: AttributeError: 'And' object has no attribute 'lhs'",
    "canonical": "Interval(1, 7)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch15-basic-rigid-transformations-q05",
-   "detail": "error: TypeError: 'bool' object is not iterable",
-   "canonical": "(-4, -5)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch15-scaling-and-reflections-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "-5",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch15-scaling-and-reflections-q05",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "(4, -6)",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch15-scaling-and-reflections-q06",
-   "detail": "error: ValueError: forbidden token in verify expression",
-   "canonical": "sqrt(-x)",
    "key": "ai_generated"
   },
   {
@@ -130,7 +64,7 @@
   },
   {
    "id": "ch13-domain-rules",
-   "detail": "error: TypeError: can't multiply sequence by non-int of type 'Symbol'"
+   "detail": "error: TypeError: unsupported operand type(s) for -: 'And' and 'Interval'"
   },
   {
    "id": "ch01-solving-linear-equations#ex0",

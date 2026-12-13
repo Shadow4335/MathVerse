@@ -220,7 +220,7 @@
     "The domain includes all real numbers from 2 onwards, which we write in interval notation as $[2, \\infty)$. Why? The square bracket '[' shows that the number 2 itself is included in the set."
    ],
    "answer": "Interval(2, oo)",
-   "verify": "solveset(x - 2 >= 0, x, domain=S.Reals) == Interval(2, oo)"
+   "verify": "solve_univariate_inequality(x - 2 >= 0, x, relational=False) == Interval(2, oo)"
   },
   "mistakes": [
    "Using a round bracket for included values (like 2) instead of a square bracket.",
@@ -236,8 +236,8 @@
  {
   "id": "ch13-domain-rules",
   "name": "Natural domain rules",
-  "latex": "\\frac{1}{g}: g \\neq 0; \\quad \\sqrt{g}: g \\ge 0; \\quad \\log_b g: g > 0, b > 0, b \\neq 1",
-  "explanation": "The 'natural domain' is the set of all real numbers that can be plugged into a function to get a real number as a result. We find it by excluding values that cause mathematical errors like dividing by zero, taking square roots of negative numbers, or taking logarithms of zero or negative numbers.",
+  "latex": "\\frac{1}{g}: g \\neq 0; \\quad \\sqrt{g}: g \\ge 0; \\quad \\log_{b} g: g > 0, \\; b > 0, \\; b \\neq 1",
+  "explanation": "The *natural domain* of a real‑valued function is the set of all real numbers that can be substituted for the variable without causing an undefined or non‑real expression. We obtain it by excluding values that would make a denominator zero, produce a negative radicand for an even root, or give a non‑positive argument for a logarithm.",
   "variables": [
    {
     "symbol": "g",
@@ -251,26 +251,26 @@
   "conditions": [
    "Inputs and outputs must be real numbers",
    "Denominators must not be zero",
-   "The radicand (inside) of an even root must be non-negative",
+   "The radicand (inside) of an even root must be non‑negative",
    "The argument of a logarithm must be strictly positive"
   ],
-  "whenToUse": "Finding the set of all valid x-values for a real-valued function.",
+  "whenToUse": "Use these rules when you need the set of all permissible x‑values (the domain) for a real‑valued function.",
   "example": {
-   "problem": "Find the domain of $f(x) = \\sqrt{6-2x}$.",
+   "problem": "Find the domain of $f(x)=\\sqrt{6-2x}$.",
    "steps": [
-    "Step 1: Identify the constraint for a square root. For $\\sqrt{g}$ to be a real number, the term inside must be non-negative. Official: $\\sqrt{g}$ requires $g \\ge 0$.",
-    "Step 2: Apply the rule to create an inequality: $6 - 2x \\ge 0$. Why? We must avoid negative values inside a square root because they produce imaginary numbers.",
-    "Step 3: Subtract 6 from both sides to get $-2x \\ge -6$. Why? We need to isolate the term containing $x$ to solve the inequality.",
-    "Step 4: Divide both sides by -2 to get $x \\le 3$. Why? Dividing an inequality by a negative number reverses the direction of the symbol (from $\\ge$ to $\\le$).",
-    "Step 5: Write the result in interval notation. Since $x$ can be any value less than or equal to 3, the domain is $(-\\infty, 3]$. Official: Interval(-oo, 3)."
+    "Step 1: Identify the constraint for a square‑root. For $\\sqrt{g}$ to be real we need $g\\ge 0$. Official: $\\sqrt{g}$ requires $g \\ge 0$.",
+    "Step 2: Apply the rule to the expression inside the root: $6-2x \\ge 0$. Why? Because the radicand must be non‑negative.",
+    "Step 3: Move the constant term to the right side: $-2x \\ge -6$. Why? Isolating the term containing $x$ makes it easier to solve the inequality.",
+    "Step 4: Divide both sides by $-2$ (a negative number) and flip the inequality sign: $x \\le 3$. Why? Dividing by a negative reverses the direction of the inequality.",
+    "Step 5: Express the solution in interval notation. All real numbers less than or equal to $3$ form the interval $(-\\infty,3]$. Official: $\\text{Interval}(-\\infty,3)$."
    ],
    "answer": "Interval(-oo, 3)",
-   "verify": "solveset_univariate_inequality(6 - 2*x >= 0, x) == Interval(-oo, 3)"
+   "verify": "solve_univariate_inequality(6 - 2*Symbol('x') >= 0, Symbol('x')) == Interval(-oo, 3)"
   },
   "mistakes": [
-   "Forgetting to flip the inequality sign when dividing or multiplying by a negative number.",
-   "Using square brackets [ ] for infinity (infinity is always represented with round brackets).",
-   "Assuming the argument of a log can be zero (it must be strictly greater than zero)."
+   "Forgetting to reverse the inequality sign when dividing or multiplying by a negative number.",
+   "Using square brackets for infinity (infinity is always represented with round brackets).",
+   "Assuming the argument of a logarithm can be zero; it must be strictly greater than zero."
   ],
   "verify": null,
   "chapter": 13,
