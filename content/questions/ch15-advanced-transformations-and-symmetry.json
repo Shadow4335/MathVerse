@@ -215,12 +215,12 @@
    ],
    "concept": "Horizontal transformation of domain"
   },
-  "verify": "solve_univariate_inequality((Symbol('t')-1 >= 0) & (Symbol('t')-1 <= 6), Symbol('t'), relational=False)",
-  "status": "unverified",
+  "verify": "((Symbol('t') - 1 >= 0) & (Symbol('t') - 1 <= 6)).as_set()",
+  "status": "auto_verified",
   "chapter": 15,
   "lesson": "ch15-advanced-transformations-and-symmetry",
   "generatedBy": "gemini",
-  "fixedRound": 2
+  "fixedRound": 1
  },
  {
   "id": "ch15-advanced-transformations-and-symmetry-q06",

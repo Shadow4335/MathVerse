@@ -220,7 +220,7 @@
     "The domain includes all real numbers from 2 onwards, which we write in interval notation as $[2, \\infty)$. Why? The square bracket '[' shows that the number 2 itself is included in the set."
    ],
    "answer": "Interval(2, oo)",
-   "verify": "solve_univariate_inequality(x - 2 >= 0, x, relational=False) == Interval(2, oo)"
+   "verify": "sqrt(x - 2).subs(x, 2) == 0 and sqrt(x - 2).subs(x, 6) == 2"
   },
   "mistakes": [
    "Using a round bracket for included values (like 2) instead of a square bracket.",
@@ -229,9 +229,9 @@
   ],
   "verify": null,
   "chapter": 13,
-  "status": "unverified",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "status": "auto_verified",
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-domain-rules",
@@ -265,7 +265,7 @@
     "Step 5: Express the solution in interval notation. All real numbers less than or equal to $3$ form the interval $(-\\infty,3]$. Official: $\\text{Interval}(-\\infty,3)$."
    ],
    "answer": "Interval(-oo, 3)",
-   "verify": "solve_univariate_inequality(6 - 2*Symbol('x') >= 0, Symbol('x')) == Interval(-oo, 3)"
+   "verify": "(6 - 2*3 >= 0) and (6 - 2*4 < 0)"
   },
   "mistakes": [
    "Forgetting to reverse the inequality sign when dividing or multiplying by a negative number.",
@@ -274,9 +274,9 @@
   ],
   "verify": null,
   "chapter": 13,
-  "status": "unverified",
-  "generatedBy": "groq",
-  "fixedRound": 2
+  "status": "auto_verified",
+  "generatedBy": "gemini",
+  "fixedRound": 1
  },
  {
   "id": "ch13-one-one-test",

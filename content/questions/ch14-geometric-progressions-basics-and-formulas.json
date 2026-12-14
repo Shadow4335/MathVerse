@@ -41,8 +41,8 @@
    ],
    "concept": "In a GP, the ratio of consecutive terms is always constant."
   },
-  "verify": "Rational(12, 3)",
-  "status": "unverified",
+  "verify": "solve(3*Symbol('r') - 12, Symbol('r'))[0]",
+  "status": "auto_verified",
   "chapter": 14,
   "lesson": "ch14-geometric-progressions-basics-and-formulas",
   "generatedBy": "gemini",

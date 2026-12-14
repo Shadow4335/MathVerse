@@ -20,20 +20,8 @@
   },
   {
    "id": "ch08-solving-linear-inequalities-q06",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "{-1, 0, 1, 2}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch11-introduction-to-congruence-q06",
    "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
-   "canonical": "{1, 5, 9}",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch13-classification-of-functions-q11",
-   "detail": "error: SyntaxError: Invalid star expression (<string>, line 1)",
-   "canonical": "{-1, 0, 3}",
+   "canonical": "{-1, 0, 1, 2}",
    "key": "ai_generated"
   },
   {
@@ -43,28 +31,8 @@
    "key": "ai_generated"
   },
   {
-   "id": "ch14-geometric-progressions-basics-and-formulas-q01",
-   "detail": "verify only restates the answer (no independent computation)",
-   "canonical": "4",
-   "key": "ai_generated"
-  },
-  {
-   "id": "ch15-advanced-transformations-and-symmetry-q05",
-   "detail": "error: AttributeError: 'And' object has no attribute 'lhs'",
-   "canonical": "Interval(1, 7)",
-   "key": "ai_generated"
-  },
-  {
    "id": "ch08-interval-notation",
    "detail": "not equal: difference EmptySet"
-  },
-  {
-   "id": "ch13-domain-range",
-   "detail": "not equal: difference EmptySet"
-  },
-  {
-   "id": "ch13-domain-rules",
-   "detail": "error: TypeError: unsupported operand type(s) for -: 'And' and 'Interval'"
   },
   {
    "id": "ch01-solving-linear-equations#ex0",
