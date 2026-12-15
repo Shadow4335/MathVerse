@@ -268,7 +268,7 @@
    ],
    "concept": "Solving linear compound inequalities by isolating the variable and listing the integer solutions within the defined range."
   },
-  "verify": "{x for x in range(-10, 10) if -2 <= 3*x + 1 < 10}",
+  "verify": "FiniteSet(*[x for x in range(-10, 10) if -2 <= 3*x + 1 < 10])",
   "status": "unverified",
   "chapter": 8,
   "lesson": "ch08-solving-linear-inequalities",

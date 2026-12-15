@@ -255,7 +255,7 @@
    ],
    "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "7",
+  "verify": "[n for n in range(1, 100) if Integer(252*n).is_square][0]",
   "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",

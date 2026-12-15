@@ -303,46 +303,50 @@
    "variables and constants"
   ],
   "type": "set",
-  "difficulty": "advanced",
+  "difficulty": "beginner",
   "source": {
    "kind": "ai_generated",
    "resourceId": "R19",
    "page": 8,
    "label": "Domain interpretation"
   },
-  "prompt": "Given the equation $10x + 5y = 100$ where $x$ and $y$ represent the number of apples and bananas, determine the set of possible values for $x$ if $y$ must be at least 2.",
+  "prompt": "Given the equation $10x + 5y = 100$ where $x$ and $y$ represent the number of apples and bananas respectively, determine the set of possible values for $x$ if the number of bananas $y$ must be at least 2.",
   "answer": {
    "display": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
    "canonical": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}"
   },
   "hints": [
-   "If $y \\ge 2$, then $5y \\ge 10$.",
-   "Substitute $5y = 100 - 10x$ into $5y \\ge 10$ to get $100 - 10x \\ge 10$.",
-   "Solve for non-negative integers $x$: $10x \\le 90 \\implies x \\le 9$."
+   "Since $x$ and $y$ are counts of items, they must be non-negative integers.",
+   "Rearrange the equation to express $y$ in terms of $x$: $y = 20 - 2x$.",
+   "Use the constraint $y \\ge 2$ to find the inequality for $x$."
   ],
   "formulaIds": [],
   "solution": {
    "steps": [
     {
-     "math": "y \\ge 2 \\implies 5y \\ge 10",
-     "why": "Multiplying both sides of the constraint by 5 gives the lower bound for $5y$."
+     "math": "10x + 5y = 100 \\implies 2x + y = 20",
+     "why": "We divide every term by 5 to simplify the equation for easier calculation."
     },
     {
-     "math": "10x + 5y = 100 \\implies 5y = 100 - 10x",
-     "why": "Rearranging the equation to isolate $5y$."
+     "math": "y = 20 - 2x",
+     "why": "We isolate $y$ on one side to see how it depends on the value of $x$."
     },
     {
-     "math": "100 - 10x \\ge 10 \\implies 10x \\le 90 \\implies x \\le 9",
-     "why": "Substituting $5y = 100 - 10x$ into the inequality $5y \\ge 10$ and solving for $x$."
+     "math": "20 - 2x \\ge 2",
+     "why": "We substitute the expression for $y$ into the given condition $y \\ge 2$."
+    },
+    {
+     "math": "18 \\ge 2x \\implies x \\le 9",
+     "why": "Subtracting 2 from both sides and adding $2x$ to both sides gives $18 \\ge 2x$, which simplifies to $x \\le 9$."
     },
     {
      "math": "x \\in \\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}",
-     "why": "Since $x$ represents the number of apples, it must be a non-negative integer less than or equal to 9."
+     "why": "Since $x$ represents a count of apples, it must be a non-negative integer (0 or more) and we found it must be less than or equal to 9."
     }
    ],
    "concept": "Variable constraints"
   },
-  "verify": "FiniteSet(*[x for x in range(101) if (100 - 10*x) % 5 == 0 and (100 - 10*x) >= 10])",
+  "verify": "FiniteSet(*[x for x in range(100) if (100 - 10*x) >= 10 and (100 - 10*x) % 5 == 0])",
   "status": "unverified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
