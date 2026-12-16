@@ -346,8 +346,8 @@
    ],
    "concept": "Variable constraints"
   },
-  "verify": "FiniteSet(*[x for x in range(100) if (100 - 10*x) >= 10 and (100 - 10*x) % 5 == 0])",
-  "status": "unverified",
+  "verify": "set(range(0, (100 - 5 * 2) // 10 + 1))",
+  "status": "auto_verified",
   "chapter": 1,
   "lesson": "ch01-introduction-to-algebraic-foundations",
   "generatedBy": "gemini",

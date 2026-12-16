@@ -121,16 +121,16 @@
   "example": {
    "problem": "Write the inequality $-2 \\le x < 5$ as an interval.",
    "steps": [
-    "Step 1: Check the left boundary. Since the sign is $\\le$ (less than or equal to), we include -2. Use a square bracket: $[-2$ (Why: The equal sign means the value is included).",
-    "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$ (Why: The strict inequality means the value is not included).",
-    "Step 3: Combine them into the final interval format: $[-2, 5)$ (Why: Putting the lower and upper bounds together gives the full interval)."
+    "Step 1: Check the left boundary. Since the sign is $\\le$ (less than or equal to), we include -2. Use a square bracket: $[-2$ (Why: The equal sign means the boundary value is included in the set).",
+    "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$ (Why: The strict inequality means 5 itself is not included).",
+    "Step 3: Combine them into the final interval format: $[-2, 5)$ (Why: Putting lower and upper bounds together in standard order from left to right gives the interval)."
    ],
    "answer": "Interval(-2, 5, False, True)",
    "verify": "Interval(-2, 5, False, True) == Interval(-2, 5, False, True)"
   },
   "mistakes": [
    "Using a square bracket with infinity like [a, oo] (Incorrect).",
-   "Confusing < with \\le (Strict inequalities exclude, non‑strict include).",
+   "Confusing < with \\le (Strict inequalities exclude, non-strict include).",
    "Writing the interval as (5, -2) instead of (-2, 5) (Intervals must go from smaller to larger)."
   ],
   "verify": null,

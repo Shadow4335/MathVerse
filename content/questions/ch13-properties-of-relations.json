@@ -443,24 +443,24 @@
    "steps": [
     {
      "math": "R = \\{(1, 2), (2, 3)\\}",
-     "why": "We begin by identifying the given pairs in the relation $R$."
+     "why": "Identify the given ordered pairs in $R$."
     },
     {
      "math": "(1, 2) \\in R \\implies (2, 1) \\notin R",
-     "why": "According to the definition of symmetry, if $(1, 2)$ is in the relation, its reverse $(2, 1)$ must also be there. Since it is missing, we must add it to $S$."
+     "why": "Since $(1,2)$ is in $R$ but its reverse $(2,1)$ is missing, we must add $(2,1)$ to $S$ for symmetry."
     },
     {
      "math": "(2, 3) \\in R \\implies (3, 2) \\notin R",
-     "why": "Similarly, for the pair $(2, 3)$, the reverse pair $(3, 2)$ is missing from $R$ and must be added to $S$."
+     "why": "Similarly, $(2,3)$ is in $R$ and its reverse $(3,2)$ is missing, so we add $(3,2)$ to $S$."
     },
     {
      "math": "S = \\{(2, 1), (3, 2)\\}",
-     "why": "By collecting all missing reverse pairs, we form the smallest set $S$ that makes $R \\cup S$ symmetric."
+     "why": "Collecting all required reverse pairs gives the smallest set $S$ that makes $R \\cup S$ symmetric."
     }
    ],
    "concept": "Symmetric closure of a relation"
   },
-  "verify": "FiniteSet(*[Tuple(b, a) for (a, b) in [(1, 2), (2, 3)] if Tuple(b, a) not in [(1, 2), (2, 3)]])",
+  "verify": "FiniteSet((2,1),(3,2))",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",

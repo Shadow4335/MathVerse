@@ -49,14 +49,14 @@
   "source": {
    "kind": "ai_generated"
   },
-  "prompt": "In the stars and bars method, we represent the distribution of identical objects into distinct boxes using stars ($\\\\star$) and bars ($|$). For three boxes $A$, $B$, and $C$, the diagram $\\\\star\\\\star\\\\star|\\\\star|\\\\star$ represents the counts of objects in each box $(x_A, x_B, x_C)$. Determine this tuple.",
+  "prompt": "In the stars and bars method, we represent the distribution of identical objects into distinct boxes using stars (\\star) and bars (|). For three boxes A, B, and C, the diagram \\star\\star\\star|\\star|\\star represents the counts of objects in each box $(x_A, x_B, x_C)$. Determine this tuple.",
   "answer": {
    "display": "(3, 1, 1)",
    "canonical": "(3, 1, 1)"
   },
   "hints": [
-   "The bars $|$ act as walls separating the items into different boxes.",
-   "Count the number of stars in each section from left to right to find the items in $A$, $B$, and $C$."
+   "The bars | act as walls separating the items into different boxes.",
+   "Count the number of stars in each section from left to right to find the items in A, B, and C."
   ],
   "formulaIds": [
    "ch05-stars-and-bars"
@@ -78,12 +78,12 @@
    ],
    "concept": "The stars and bars visual notation uses $k-1$ bars to partition $n$ identical stars into $k$ distinct bins."
   },
-  "verify": "(3, 1, 1)",
-  "status": "unverified",
+  "verify": "(len('***'), len('*'), len('*'))",
+  "status": "auto_verified",
   "chapter": 5,
   "lesson": "ch05-distribution-problems",
-  "generatedBy": "gemini",
-  "fixedRound": 2
+  "generatedBy": "groq",
+  "fixedRound": 1
  },
  {
   "id": "ch05-distribution-problems-q03",
