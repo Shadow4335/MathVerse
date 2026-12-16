@@ -2,7 +2,7 @@
  "problems": [
   {
    "id": "ch06-fundamental-theorem-of-arithmetic-q06",
-   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
+   "detail": "error: SyntaxError: Invalid star expression (<string>, line 1)",
    "canonical": "7",
    "key": "ai_generated"
   },

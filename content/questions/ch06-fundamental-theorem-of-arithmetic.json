@@ -256,7 +256,7 @@
    ],
    "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "Rational(252, max([k**2 for k in range(1, 253) if 252 % (k**2) == 0]))",
+  "verify": "Mul(*[p for p,e in factorint(252).items() if e%2==1])",
   "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
