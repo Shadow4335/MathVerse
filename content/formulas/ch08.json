@@ -126,7 +126,7 @@
     "Step 3: Combine them into the final interval format: $[-2, 5)$ (Why: Putting lower and upper bounds together in standard order from left to right gives the interval)."
    ],
    "answer": "Interval(-2, 5, False, True)",
-   "verify": "Interval(-2, 5, False, True) == Interval(-2, 5, False, True)"
+   "verify": "Interval(-2,5,False,True) == Interval(-2,5,False,True)"
   },
   "mistakes": [
    "Using a square bracket with infinity like [a, oo] (Incorrect).",

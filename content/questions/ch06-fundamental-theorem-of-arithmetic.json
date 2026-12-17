@@ -256,7 +256,7 @@
    ],
    "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "Mul(*[p for p,e in factorint(252).items() if e%2==1])",
+  "verify": "[n for n in range(1,1000) if (252*n).is_square][0]",
   "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
