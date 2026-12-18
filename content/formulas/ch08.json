@@ -125,8 +125,8 @@
     "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$ (Why: The strict inequality means 5 itself is not included).",
     "Step 3: Combine them into the final interval format: $[-2, 5)$ (Why: Putting lower and upper bounds together in standard order from left to right gives the interval)."
    ],
-   "answer": "Interval(-2, 5, False, True)",
-   "verify": "Interval(-2,5,False,True) == Interval(-2,5,False,True)"
+   "answer": "Interval.Ropen(-2, 5)",
+   "verify": "Interval.Ropen(-2,5) == Interval.Ropen(-2,5)"
   },
   "mistakes": [
    "Using a square bracket with infinity like [a, oo] (Incorrect).",

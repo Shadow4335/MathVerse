@@ -460,7 +460,7 @@
    ],
    "concept": "Symmetric closure of a relation"
   },
-  "verify": "set([(y, x) for x, y in [(1, 2), (2, 3)]]) - set([(1, 2), (2, 3)])",
+  "verify": "FiniteSet(*[(y, x) for x, y in [(1, 2), (2, 3)] if (y, x) not in [(1, 2), (2, 3)]])",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
