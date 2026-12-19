@@ -101,8 +101,8 @@
  {
   "id": "ch08-interval-notation",
   "name": "Interval notation",
-  "latex": "(a,b),\\ [a,b],\\ (a,\\infty),\\ (-\\infty,b]",
-  "explanation": "Round brackets (or parentheses) exclude an endpoint, meaning the specific value is not part of the set. Square brackets include an endpoint, meaning that value is included. Infinity ($\\infty$) is a concept, not a number, so we always use a round bracket to indicate it is not a finite boundary.",
+  "latex": "(a,b),\\\\ [a,b],\\\\ (a,\\\\infty),\\\\ (-\\\\infty,b]",
+  "explanation": "Round brackets (or parentheses) exclude an endpoint, meaning the specific value is not part of the set. Square brackets include an endpoint, meaning that value is included. Infinity ($\\\\infty$) is a concept, not a number, so we always use a round bracket to indicate it is not a finite boundary.",
   "variables": [
    {
     "symbol": "a",
@@ -125,8 +125,8 @@
     "Step 2: Check the right boundary. Since the sign is $<$ (less than), we exclude 5. Use a round bracket: $5)$ (Why: The strict inequality means 5 itself is not included).",
     "Step 3: Combine them into the final interval format: $[-2, 5)$ (Why: Putting lower and upper bounds together in standard order from left to right gives the interval)."
    ],
-   "answer": "Interval.Ropen(-2, 5)",
-   "verify": "Interval.Ropen(-2,5) == Interval.Ropen(-2,5)"
+   "answer": "Interval(-2, 5, False, True)",
+   "verify": "Interval(-2, 5, False, True) == Interval(-2, 5, False, True)"
   },
   "mistakes": [
    "Using a square bracket with infinity like [a, oo] (Incorrect).",
