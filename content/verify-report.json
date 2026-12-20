@@ -2,7 +2,7 @@
  "problems": [
   {
    "id": "ch06-fundamental-theorem-of-arithmetic-q06",
-   "detail": "verify only restates the answer (no independent computation)",
+   "detail": "error: SyntaxError: invalid syntax (<string>, line 1)",
    "canonical": "7",
    "key": "ai_generated"
   },

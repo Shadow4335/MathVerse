@@ -460,11 +460,11 @@
    ],
    "concept": "Symmetric closure of a relation"
   },
-  "verify": "FiniteSet(*[(y, x) for x, y in [(1, 2), (2, 3)]]) - FiniteSet((1, 2), (2, 3))",
+  "verify": "FiniteSet(*[(b, a) for (a, b) in FiniteSet((1,2),(2,3))]) - FiniteSet((1,2),(2,3))",
   "status": "unverified",
   "chapter": 13,
   "lesson": "ch13-properties-of-relations",
-  "generatedBy": "gemini",
+  "generatedBy": "groq",
   "fixedRound": 2
  }
 ]
