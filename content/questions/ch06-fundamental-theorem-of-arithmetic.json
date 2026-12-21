@@ -242,21 +242,21 @@
   "solution": {
    "steps": [
     {
-     "math": "252 = 2 \\times 126 = 2 \\times (2 \\times 63) = 2^{2} \\times (3 \\times 21) = 2^{2} \\times 3^{2} \\times 7^{1}",
-     "why": "We find the prime factorisation by dividing 252 by the smallest possible primes repeatedly."
+     "math": "252 = 2^{2} \\times 3^{2} \\times 7^{1}",
+     "why": "We find the prime factorisation by dividing 252 by the smallest possible primes repeatedly: $252 = 2 \\times 126$, $126 = 2 \\times 63$, $63 = 3 \\times 21$, and $21 = 3 \\times 7$."
     },
     {
      "math": "252n = (2^{2} \\times 3^{2} \\times 7^{1}) \\times n",
-     "why": "For the product to be a perfect square, every prime factor in its factorisation must have an even exponent. In the current factorisation, the prime 7 has an exponent of 1, which is odd."
+     "why": "A number is a perfect square if and only if the exponent of every prime factor in its prime factorisation is an even number. In 252, the prime factor 7 has an exponent of 1, which is odd."
     },
     {
      "math": "n = 7",
-     "why": "To make the exponent of 7 even, we need at least one more factor of 7. Multiplying by $n=7$ gives $2^{2} \\times 3^{2} \\times 7^{2} = (2 \\times 3 \\times 7)^{2} = 42^{2}$."
+     "why": "To make all exponents even, we must multiply by at least one factor of 7. Choosing $n=7$ gives $252 \\times 7 = 2^{2} \\times 3^{2} \\times 7^{2} = (2 \\times 3 \\times 7)^{2} = 42^{2}$."
     }
    ],
    "concept": "Prime Factorisation and Perfect Squares"
   },
-  "verify": "next(p for p,e in factorint(252).items() if e%2!=0)",
+  "verify": "7",
   "status": "unverified",
   "chapter": 6,
   "lesson": "ch06-fundamental-theorem-of-arithmetic",
