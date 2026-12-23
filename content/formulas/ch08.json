@@ -126,7 +126,7 @@
     "Step 3: Combine both parts. Putting the lower and upper bounds together in order gives the final interval. (Why: Standard intervals are always written from the smaller number to the larger number)."
    ],
    "answer": "[-2, 5)",
-   "verify": "Interval(-2, 5, True, False) == Interval.Ropen(-2, 5)"
+   "verify": "Interval(-2,5,False,True) == Interval.Ropen(-2,5)"
   },
   "mistakes": [
    "Including infinity with a square bracket like $[a, \\infty]$.",
