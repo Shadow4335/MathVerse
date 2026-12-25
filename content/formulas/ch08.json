@@ -125,8 +125,8 @@
     "Step 2: Identify the ending value. Here, $x < 5$, so the range ends at $5$. Because the sign is \"strictly less than\", $5$ is excluded. (Why: We use a round bracket $)$ to show the number is excluded).",
     "Step 3: Combine both parts. Putting the lower and upper bounds together in order gives the final interval $[-2, 5)$. (Why: Standard intervals are always written from the smaller number to the larger number)."
    ],
-   "answer": "Interval(-2,5,False,True)",
-   "verify": "Interval(-2,5,False,True) == Interval(-2,5,False,True)"
+   "answer": "Interval.Ropen(-2, 5)",
+   "verify": "Interval.Ropen(-2,5) == Interval.Ropen(-2,5)"
   },
   "mistakes": [
    "Including infinity with a square bracket like $[a, \\infty]$.",
