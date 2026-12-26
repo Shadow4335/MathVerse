@@ -102,7 +102,7 @@
   "id": "ch08-interval-notation",
   "name": "Interval notation",
   "latex": "(a, b), [a, b], (a, \\infty), (-\\infty, b]",
-  "explanation": "Interval notation is a way to describe a continuous set of numbers between two boundaries. We use round brackets $( )$ to show that a boundary is *open* (the number itself is excluded). We use square brackets $[ ]$ to show that a boundary is *closed* (the number is included). Because infinity ($\\infty$) isn’t a finite number you can stop at, we always use a round bracket for it.",
+  "explanation": "Interval notation is a way to describe a continuous set of numbers between two boundaries. We use round brackets $( )$ to show that a boundary is *open* (the number itself is excluded from the set). We use square brackets $[ ]$ to show that a boundary is *closed* (the number is included in the set). Because infinity ($\\infty$) isn't a finite number you can stop at, we always use a round bracket for it to show the range continues forever.",
   "variables": [
    {
     "symbol": "a",
@@ -117,21 +117,21 @@
    "a < b",
    "Use round brackets for \\infty and -\\infty"
   ],
-  "whenToUse": "Use interval notation when you need to express the range of values that satisfy an inequality.",
+  "whenToUse": "Use interval notation when you need to express the range of values that satisfy an inequality or define the domain of a function.",
   "example": {
    "problem": "Write the inequality $-2 \\le x < 5$ in interval notation.",
    "steps": [
-    "Step 1: Identify the starting value. Here, $-2 \\le x$, so the range starts at $-2$. Because the sign is \"less than or equal to\", $-2$ is included. (Why: In interval notation we use a square bracket $[$ to show the number is included).",
-    "Step 2: Identify the ending value. Here, $x < 5$, so the range ends at $5$. Because the sign is \"strictly less than\", $5$ is excluded. (Why: We use a round bracket $)$ to show the number is excluded).",
-    "Step 3: Combine both parts. Putting the lower and upper bounds together in order gives the final interval $[-2, 5)$. (Why: Standard intervals are always written from the smaller number to the larger number)."
+    "Step 1: Identify the starting boundary. Here, $-2 \\le x$ (or $x \\ge -2$), so the range starts at $-2$. (Why: The 'less than or equal to' symbol $\\le$ means that $-2$ is included in the solution, so we use a square bracket $[$ for the left side).",
+    "Step 2: Identify the ending boundary. Here, $x < 5$, so the range ends at $5$. (Why: The 'strictly less than' symbol $<$ means that $5$ is not included in the solution, so we use a round bracket $)$ for the right side).",
+    "Step 3: Combine both boundaries with a comma in between, always placing the smaller number first. (Why: Standard interval notation lists values from left to right as they appear on a number line, resulting in $[-2, 5)$)."
    ],
-   "answer": "Interval.Ropen(-2, 5)",
-   "verify": "Interval.Ropen(-2,5) == Interval.Ropen(-2,5)"
+   "answer": "Interval(-2, 5, False, True)",
+   "verify": "Interval(-2,5,False,True) == Interval(-2,5,False,True)"
   },
   "mistakes": [
-   "Including infinity with a square bracket like $[a, \\infty]$.",
-   "Swapping the order of numbers, like $(5, -2)$.",
-   "Confusing the signs, such as using a square bracket for a strict inequality ($<$)."
+   "Using a square bracket for infinity, such as $[a, \\infty]$.",
+   "Writing the numbers in the wrong order, like $(5, -2)$, which is mathematically invalid.",
+   "Using a square bracket when the inequality sign is strictly less than ($<$) or strictly greater than ($>$)."
   ],
   "verify": null,
   "chapter": 8,
